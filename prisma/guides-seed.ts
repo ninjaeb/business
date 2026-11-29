@@ -51590,4 +51590,1296 @@ Membetulkan gaji dan jadual bukan kerja yang gemilang, tetapi ia asas pasukan ya
       },
     },
   },
+  {
+    slug: "email-and-messaging-marketing-for-malaysian-smes",
+    title: "Email and Messaging Marketing: Building a Consent-Based List and Sending Campaigns That Work for Malaysian SMEs",
+    seoTitle: "Email and Messaging Marketing for Malaysian SMEs",
+    seoDescription:
+      "Build a consent-based contact list and send email or WhatsApp campaigns that work: sign-ups, welcome series, timing, unsubscribes and honest measurement.",
+    coverImage: {
+      file: "email-and-messaging-marketing-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman in a light blue linen shirt standing against a plain white wall, holding a pink laptop in one hand and looking at a pink smartphone in the other",
+      altTranslations: {
+        zh: "一位身穿浅蓝色亚麻衬衫的女士站在纯白墙前，一只手拿着粉色笔记本电脑，另一只手拿着粉色智能手机低头查看",
+        ms: "Seorang wanita berkemeja linen biru muda berdiri di hadapan dinding putih biasa, memegang komputer riba merah jambu di satu tangan dan melihat telefon pintar merah jambu di tangan yang satu lagi",
+      },
+    },
+    contentImages: {
+      tablet: {
+        file: "email-and-messaging-marketing-for-malaysian-smes-chat.webp",
+        mimeType: "image/webp",
+        alt: "A smiling woman holding a tablet against her chest in a clothing boutique, with racks of folded jeans, coats, boots and a striped shopping bag behind her",
+        altTranslations: {
+          zh: "一位微笑的女士在服装精品店里把平板电脑抱在胸前，身后是摆放着折叠牛仔裤、外套、靴子和条纹购物袋的货架",
+          ms: "Seorang wanita tersenyum memeluk tablet di dadanya di sebuah butik pakaian, dengan rak seluar jeans terlipat, kot, but dan beg beli-belah berjalur di belakangnya",
+        },
+        after: "Keep a tablet or a sign-up sheet at the till so customers can join in person.",
+        afterTranslations: {
+          zh: "在收银台放一台平板或一张登记表，让顾客可以当场加入。",
+          ms: "Sediakan tablet atau helaian pendaftaran di kaunter bayaran supaya pelanggan boleh menyertai secara peribadi.",
+        },
+      },
+    },
+    excerpt:
+      "Social platforms change their rules without warning, but a list of customers who agreed to hear from you is yours to keep. This guide helps Malaysian SMEs collect contacts with clear consent, choose between email and chat broadcasts, write messages people act on, handle unsubscribes, and measure results honestly.",
+    body: `Social media platforms change their rules, algorithms, and fees without asking you. A list of customers who have said "yes, contact me" is different: it is an asset you can reach directly, whatever any platform decides.
+
+For many Malaysian SMEs, that list is a WhatsApp broadcast group, an email newsletter, or both. Used well, it brings repeat orders cheaply. Used badly, it gets you muted, blocked, or reported.
+
+This is general information, not legal advice. Personal data rules in Malaysia have been amended in recent years and can change again, so confirm the current requirements with the Personal Data Protection Department or a qualified adviser before you collect or use contact details.
+
+## 1. Understand why your own list matters
+
+### You own the connection
+A follower belongs to the platform, but a phone number or email address that someone chose to share belongs to your relationship with them. If an account is suspended or reach drops, your list still works.
+
+### Messages reach people more directly
+A social post is shown to a small share of followers at a time that suits the platform. A message to someone who asked for it lands in a place they check daily.
+
+### Repeat customers are cheaper than new ones
+Telling past customers about a restock, a seasonal offer, or a new service costs little compared with advertising. Our guide on building customer loyalty explains why repeat business matters so much.
+
+### Permission is the foundation
+A list only works if people expect your messages. Buying lists or adding people without asking damages trust and can breach data rules.
+
+## 2. Collect contacts with clear consent
+
+### Say what you will send
+Tell people what they are signing up for, how often, and in which language. "Monthly offers and new arrivals by email" is clearer than a vague "stay updated".
+
+### Ask for permission with a clear reason and a clear benefit
+Give people a reason to say yes, such as early access, a reminder service, or a small first-order treat, and make the choice theirs.
+
+### Collect at the counter
+Keep a tablet or a sign-up sheet at the till so customers can join in person. Have staff explain it in a sentence and never add someone's details without their agreement.
+
+### Collect online
+Add a sign-up form to your website, your online shop checkout, and your social profiles. Use an unticked box rather than a pre-ticked one, and keep a record of when and how each person agreed.
+
+### Be careful with personal data
+Collect only what you need, usually a name and one contact method. Store it securely, restrict who can see it, and do not share it with other businesses. Treat the rules on consent and direct marketing as something to confirm, not assume.
+
+## 3. Choose between email and chat broadcasts
+
+### Compare what each does well
+Email suits longer content, images, receipts, and professional audiences. Chat broadcasts suit short, timely messages to customers who already talk to you on WhatsApp. Our guide on serving customers on WhatsApp explains how to run that channel well.
+
+### Know the limits of chat tools
+Messaging platforms have their own terms, limits, and rules for business messaging, which change. Read the current policy for the tool you use, and avoid sending bulk messages from an ordinary personal account in a way that breaks it.
+
+### Match the channel to the customer
+A corporate buyer may prefer email, while a neighbourhood customer may reply faster on chat. Ask people which they prefer when they join.
+
+### Start with one channel
+Choose the channel your customers already use and do it well for three months before adding another. Two neglected channels are worse than one good one.
+
+### Keep one source of truth
+Keep your contacts in one simple sheet or tool, with the channel, language, consent date, and any opt-outs, so a request to stop is honoured everywhere.
+
+## 4. Build simple welcome and promotion sequences
+
+### Send a welcome message
+Thank new subscribers within a day, remind them what they signed up for, and give them one useful thing, such as a guide, a discount, or your opening hours. This is the message most likely to be read.
+
+### Plan a short welcome series
+Two or three messages over about two weeks are enough: who you are, your most popular products or services, and a customer story. Stop there and move people into regular messages.
+
+### Plan regular promotions
+Decide on a rhythm that you can keep, such as one offer a month, plus extra messages for real events like festive seasons. Our guide on running promotions and discounts explains how to design offers that do not hurt your margins.
+
+### Segment lightly
+Even two groups help, such as new customers and repeat customers, or retail and business buyers. Send each group what is relevant to it.
+
+### Write in the right language
+If your customers are mixed, offer messages in the language they chose. Our guide on serving a multicultural market and tourists explains how.
+
+## 5. Write messages people open and act on
+
+### Write clear subject lines
+Say what is inside in plain words: "Raya order cut-off: 10 April" beats "Big news!". Avoid all capitals, too many symbols, and promises you cannot keep.
+
+### Put one idea in each message
+One message should have one main point and one call to action. A person who has to choose between five links usually clicks none.
+
+### Make the call to action obvious
+Use one clear action such as "Reply to order", "Book a slot", or "See the new menu", and make it easy to complete from a phone.
+
+### Sound like a person
+Write as you would talk to a regular customer. Include your business name and a real way to reply.
+
+### Check before you send
+Read the message on a phone, test every link, and check prices, dates, and spelling. A wrong date sent to your whole list is hard to take back.
+
+## 6. Set timing and frequency, and handle unsubscribes
+
+### Choose a sensible frequency
+Start with fewer messages than you think you need. Weekly may suit a restaurant, monthly may suit a service business. Watch for complaints and opt-outs, not just sales.
+
+### Choose sensible times
+Send when your customers are likely to read, not when it suits you. Test a few times and keep notes. Avoid late nights and prayer times, and respect public holidays.
+
+### Make unsubscribing easy
+Put a clear unsubscribe option or an "unsubscribe by replying STOP" line in every message, and act on requests promptly. A person who can leave easily is less likely to complain.
+
+### Keep a do-not-contact list
+Record everyone who has opted out and check every list against it before you send, so nobody is added again by mistake.
+
+### Respond to replies
+Messages work as conversations. Answer questions quickly, or at least say when you will. A list that gets no replies from you soon stops replying to you.
+
+> A good list is built from permission, not purchase: every person who chose to hear from you is worth more than a thousand who did not.
+
+## 7. Measure what works, honestly
+
+### Track a few simple numbers
+Count sign-ups, messages sent, replies, orders that mention the message, and opt-outs. You do not need a dashboard to learn from a spreadsheet.
+
+### Treat open rates with caution
+Privacy features in some email apps can inflate open counts, so use opens as a rough guide only. Replies, clicks, and orders tell you more.
+
+### Link messages to sales
+Use a simple code, a unique link, or just ask "how did you hear about us?" so you can see which messages led to orders.
+
+### Test one thing at a time
+Try two subject lines or two send times and keep the better one. Changing five things at once teaches you nothing.
+
+### Review every quarter
+Look at what grew the list, what drove orders, and what caused opt-outs. Do more of the first two and less of the third.
+
+## 8. Protect your reputation and avoid complaints
+
+### Never add people without asking
+Adding customers to a broadcast group or newsletter because they once bought something is the fastest route to complaints. Ask first.
+
+### Do not send too much
+Too many messages is the most common reason for people to leave. If your opt-outs rise, send less and make each message more useful.
+
+### Avoid spammy habits
+Misleading subject lines, hidden unsubscribe options, and messages with only a discount all damage trust. Value first, offer second.
+
+### Keep data safe
+Use strong passwords, limit access, and remove contacts you no longer need. If you suspect a breach, find out what the current duty to report is and act quickly.
+
+### Know when to ask for help
+If you plan to send large volumes, use a service from a reputable provider and read its rules. You can [browse the directory](/en) to find marketing and web providers near you, and [create a free business listing](/en/signup) so customers can find and contact you directly.
+
+## Common mistakes Malaysian SMEs make with email and messaging marketing
+
+- **Adding people without permission.** It breaks trust and may breach data rules, so ask, record the consent, and honour opt-outs.
+- **Sending too often with nothing useful to say.** Fewer, better messages keep people subscribed and reading.
+- **Treating opens as sales.** Open counts can mislead, so track replies, orders, and opt-outs.
+
+## Where to start
+
+- **This week:** Add a sign-up option at your till and online, with a clear promise of what you will send.
+- **Next:** Write a welcome message and one regular message you can send each month.
+- **Then:** Add an unsubscribe line, a do-not-contact record, and a simple sheet of contacts with consent dates.
+- **Every quarter:** Review sign-ups, replies, orders, and opt-outs, and adjust your frequency and content.
+
+A consent-based list grows slowly, but it is yours. A few honest, useful messages to people who asked for them will do more for your business than any number of messages sent to people who did not.`,
+    faqs: [
+      {
+        question: "Why build my own contact list instead of relying on social media?",
+        answer:
+          "A platform controls who sees your posts and can change its rules or suspend an account. A list of people who chose to hear from you lets you reach them directly, and it keeps its value whatever any platform decides.",
+      },
+      {
+        question: "Do I need permission before adding someone to my list?",
+        answer:
+          "Yes. Ask first, say what you will send and how often, and keep a record of when and how the person agreed. Personal data rules in Malaysia have been amended recently, so confirm the current requirements with the Personal Data Protection Department or an adviser.",
+      },
+      {
+        question: "Should I use email or WhatsApp broadcasts?",
+        answer:
+          "Use the channel your customers already read and reply to. Email suits longer content and business buyers, while chat suits short, timely messages. Start with one channel, do it well, and check the platform's current rules for business messaging.",
+      },
+      {
+        question: "How often should I send messages?",
+        answer:
+          "Start with fewer than you think you need, such as monthly, and raise the rhythm only if people keep reading and replying. Watch complaints and opt-outs as well as sales, and send less if opt-outs rise.",
+      },
+      {
+        question: "What should a welcome message include?",
+        answer:
+          "Thank the person, remind them what they signed up for, and give one useful thing such as a guide, an offer, or your opening hours. Keep it short and send it within a day.",
+      },
+      {
+        question: "How do I handle unsubscribe requests?",
+        answer:
+          "Make leaving easy with a clear unsubscribe option or a reply-STOP line, act on requests promptly, and record everyone who has opted out so they are not added again by mistake.",
+      },
+      {
+        question: "Are email open rates a reliable measure?",
+        answer:
+          "Only roughly. Privacy features in some email apps can inflate opens, so track replies, clicks, orders that mention the message, and opt-outs, which tell you far more about what works.",
+      },
+      {
+        question: "Can I buy a list of contacts to message?",
+        answer:
+          "It is best not to. People who never asked to hear from you are likely to complain or ignore you, and using their data without proper consent can breach data rules, so grow your list from real permission.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "电邮与消息营销：为马来西亚中小企业建立基于同意的名单并发送有效的营销信息",
+        excerpt:
+          "社交平台会在没有预警的情况下更改规则，但同意收到您信息的客户名单却永远属于您。本指南帮助马来西亚中小企业在明确同意的前提下收集联系方式，在电子邮件和聊天广播之间做选择，撰写让人行动的信息，处理退订，并诚实地衡量成效。",
+        body: `社交媒体平台会在不征求您意见的情况下更改规则、算法和费用。而一份由客户亲口说“好的，请联系我”建立起来的名单则不同：无论平台如何决定，它都是您可以直接触达的资产。
+
+对许多马来西亚中小企业来说，这份名单就是 WhatsApp 广播群组、电子邮件通讯，或者两者兼有。用得好，它能以低成本带来回头生意；用得不好，您会被静音、屏蔽，甚至被举报。
+
+本文仅为一般信息，并非法律意见。马来西亚的个人数据规则近年已有修订，将来也可能再次变动，因此在收集或使用联系方式之前，请向个人数据保护局或合资格的顾问确认最新要求。
+
+## 1. 了解为什么自己的名单很重要
+
+### 您拥有这层联系
+粉丝属于平台，但一个人主动提供的电话号码或电子邮件地址，属于您与对方之间的关系。即使账号被停用或触达率下降，您的名单依然有效。
+
+### 信息触达更直接
+社交帖子只会在平台认为合适的时间展示给一小部分粉丝。而发给主动要求接收的人的信息，会出现在对方每天查看的地方。
+
+### 回头客比新客户便宜
+向老客户介绍补货、节庆优惠或新服务，成本远低于投放广告。我们关于建立客户忠诚度的指南解释了回头生意为何如此重要。
+
+### 许可是基础
+名单只有在人们预期收到您的信息时才有效。购买名单或未经询问就添加他人，会损害信任，还可能违反数据规则。
+
+## 2. 在明确同意的前提下收集联系方式
+
+### 说明您会发送什么
+告诉人们他们订阅的内容、频率和语言。“每月通过电子邮件发送优惠和新品”比含糊的“保持关注”更清楚。
+
+### 以明确的理由和明确的好处征求许可
+给人们一个说“好”的理由，例如抢先体验、提醒服务或首单小优惠，并让选择权掌握在对方手中。
+
+### 在柜台收集
+在收银台放一台平板或一张登记表，让顾客可以当场加入。让员工用一句话解释清楚，切勿在未经同意的情况下登记任何人的资料。
+
+### 在线上收集
+在网站、网店结账页面和社交主页添加订阅表单。使用未勾选的方框，而不是预先勾选的，并记录每个人同意的时间和方式。
+
+### 谨慎处理个人数据
+只收集所需的内容，通常是姓名和一种联系方式。妥善保存，限制可查看的人员，不要与其他企业分享。关于同意和直接营销的规则，请把它当作需要确认的事项，而不是想当然。
+
+## 3. 在电子邮件和聊天广播之间做选择
+
+### 比较各自的长处
+电子邮件适合较长的内容、图片、收据和专业受众。聊天广播适合向已经通过 WhatsApp 与您交流的客户发送简短、及时的信息。我们关于在 WhatsApp 上服务客户的指南介绍了如何经营好这个渠道。
+
+### 了解聊天工具的限制
+各消息平台有自己的条款、限制和商业信息规则，而且会变动。请阅读您所用工具的最新政策，避免用普通个人账号以违反规定的方式群发消息。
+
+### 让渠道配合客户
+企业买家可能更喜欢电子邮件，而街坊客户在聊天工具上回复更快。在人们加入时询问他们的偏好。
+
+### 先从一个渠道开始
+选择客户已经在用的渠道，做好三个月，再增加另一个。两个被忽视的渠道不如一个做得好的渠道。
+
+### 保持唯一的信息来源
+把联系人集中在一张简单的表格或一个工具中，记录渠道、语言、同意日期和任何退订记录，让停止联系的要求在所有渠道都得到执行。
+
+## 4. 建立简单的欢迎和促销序列
+
+### 发送欢迎信息
+在一天内感谢新订阅者，提醒他们所订阅的内容，并提供一样有用的东西，例如指南、折扣或营业时间。这是最有可能被阅读的信息。
+
+### 规划简短的欢迎系列
+大约两周内发送两到三条信息就够了：您是谁、最受欢迎的产品或服务，以及一个客户故事。到此为止，然后把人们转入常规信息。
+
+### 规划定期促销
+确定一个您能坚持的节奏，例如每月一次优惠，再加上节庆等真实事件的额外信息。我们关于举办促销和折扣的指南介绍了如何设计不损害利润的优惠。
+
+### 轻度分组
+哪怕只分两组也有帮助，例如新客户和回头客，或零售和企业买家。向每一组发送与其相关的内容。
+
+### 使用合适的语言
+如果您的客户来自不同群体，请用他们选择的语言发送信息。我们关于服务多元文化市场和游客的指南介绍了方法。
+
+## 5. 撰写让人打开并行动的信息
+
+### 写清楚的主题行
+用平实的话说明内容：“开斋节订单截止：4 月 10 日”胜过“大消息！”。避免全部大写、过多符号以及无法兑现的承诺。
+
+### 每条信息只放一个想法
+一条信息应该只有一个重点和一个行动号召。需要在五个链接中选择的人，通常一个也不会点。
+
+### 让行动号召显而易见
+使用一个清晰的行动，例如“回复下单”“预约时段”或“查看新菜单”，并确保在手机上也容易完成。
+
+### 像真人一样说话
+用您对熟客说话的方式来写。包含您的企业名称和一个真实可用的回复方式。
+
+### 发送前检查
+在手机上阅读信息，测试每个链接，检查价格、日期和拼写。发给整份名单的错误日期很难收回。
+
+## 6. 设定时间和频率，并处理退订
+
+### 选择合理的频率
+从比您认为需要的更少的信息开始。餐厅可能适合每周一次，服务型企业可能适合每月一次。要留意投诉和退订，而不只是销售。
+
+### 选择合理的时间
+在客户可能阅读的时间发送，而不是在您方便的时间。测试几个时间并做记录。避开深夜和祈祷时间，并尊重公共假期。
+
+### 让退订变得容易
+在每条信息中加入清晰的退订选项，或“回复 STOP 即可退订”的字样，并及时处理请求。可以轻松离开的人，投诉的可能性较低。
+
+### 保留不联系名单
+记录所有已退订的人，并在每次发送前用它核对所有名单，避免有人被误加回来。
+
+### 回应回复
+信息是一种对话。快速回答问题，或至少说明何时回复。一份得不到您回复的名单，很快就不会再回复您。
+
+> 好的名单靠许可建立，而不是靠购买：每一位主动选择收到您信息的人，都比一千位没有选择的人更有价值。
+
+## 7. 诚实地衡量什么有效
+
+### 追踪几个简单的数字
+统计订阅数、发送的信息数、回复数、提到该信息的订单数和退订数。不需要仪表板，一张表格就能让您学到东西。
+
+### 谨慎看待打开率
+某些电子邮件应用的隐私功能可能抬高打开次数，因此打开率只能作为粗略参考。回复、点击和订单能告诉您更多。
+
+### 把信息与销售联系起来
+使用简单的优惠码、专属链接，或直接问“您是怎么知道我们的？”，这样就能看出哪些信息带来了订单。
+
+### 一次只测试一件事
+尝试两个主题行或两个发送时间，保留较好的一个。同时改变五件事什么也学不到。
+
+### 每季度检视
+看看是什么让名单增长、什么带来订单、什么导致退订。多做前两者，少做第三者。
+
+## 8. 保护声誉，避免投诉
+
+### 切勿未经询问就添加他人
+仅仅因为客户曾经购买过，就把他们加入广播群组或通讯，是引发投诉的最快途径。请先询问。
+
+### 不要发送过多
+信息过多是人们离开的最常见原因。如果退订上升，就少发一些，并让每条信息更有用。
+
+### 避免垃圾信息的习惯
+误导性的主题行、隐藏的退订选项以及只有折扣的信息都会损害信任。先给价值，再给优惠。
+
+### 保护数据安全
+使用强密码，限制访问，并删除不再需要的联系人。如果怀疑发生泄露，请了解目前的通报义务并迅速行动。
+
+### 知道何时求助
+如果您打算大量发送，请使用信誉良好的服务商并阅读其规则。您可以[浏览名录](/zh)寻找附近的营销和网络服务商，并[创建免费商家列表](/zh/signup)，让顾客可以直接找到并联系您。
+
+## 马来西亚中小企业在电邮和消息营销中常犯的错误
+
+- **未经许可就添加他人。** 这会破坏信任，还可能违反数据规则，所以请先询问、记录同意，并遵守退订。
+- **发得太频繁却没有有用的内容。** 更少、更好的信息能让人们继续订阅并阅读。
+- **把打开当作销售。** 打开次数可能误导，所以要追踪回复、订单和退订。
+
+## 从哪里开始
+
+- **本周：**在收银台和线上添加订阅选项，并清楚承诺您会发送什么。
+- **接下来：**写一条欢迎信息，以及一条您每月都能发送的常规信息。
+- **然后：**加入退订字样、不联系记录，以及一张带有同意日期的简单联系人表格。
+- **每个季度：**检视订阅、回复、订单和退订，并调整频率和内容。
+
+以同意为基础的名单增长缓慢，但它属于您。向主动要求的人发送几条诚实而有用的信息，对您生意的帮助，胜过发给没有要求的人的任何数量的信息。`,
+        faqs: [
+          {
+            question: "为什么要建立自己的联系人名单，而不是依赖社交媒体？",
+            answer:
+              "平台控制谁能看到您的帖子，也可以更改规则或停用账号。由主动选择收到您信息的人组成的名单，让您可以直接联系他们，无论平台如何决定，它都保持价值。",
+          },
+          {
+            question: "把某人加入名单之前需要获得许可吗？",
+            answer:
+              "需要。先询问，说明您会发送什么和多久发一次，并记录对方何时、以何种方式同意。马来西亚的个人数据规则近来已有修订，因此请向个人数据保护局或顾问确认最新要求。",
+          },
+          {
+            question: "我应该使用电子邮件还是 WhatsApp 广播？",
+            answer:
+              "使用客户已经阅读和回复的渠道。电子邮件适合较长的内容和企业买家，聊天适合简短及时的信息。先从一个渠道开始并做好，同时查看平台目前关于商业信息的规则。",
+          },
+          {
+            question: "我应该多久发送一次信息？",
+            answer:
+              "从比您认为需要的更少的频率开始，例如每月一次，只有在人们持续阅读和回复时才提高频率。要留意投诉和退订，而不只是销售，退订上升时就少发一些。",
+          },
+          {
+            question: "欢迎信息应该包含什么？",
+            answer:
+              "感谢对方，提醒他们订阅的内容，并提供一样有用的东西，例如指南、优惠或营业时间。保持简短，并在一天内发送。",
+          },
+          {
+            question: "我该如何处理退订请求？",
+            answer:
+              "通过清晰的退订选项或回复 STOP 的字样让退订变得容易，及时处理请求，并记录所有已退订的人，避免他们被误加回来。",
+          },
+          {
+            question: "电子邮件的打开率是可靠的衡量标准吗？",
+            answer:
+              "只能作为粗略参考。某些电子邮件应用的隐私功能可能抬高打开次数，所以请追踪回复、点击、提到该信息的订单以及退订，这些更能说明什么有效。",
+          },
+          {
+            question: "我可以购买联系人名单来发送信息吗？",
+            answer:
+              "最好不要。从未要求收到您信息的人很可能会投诉或忽略您，未经适当同意使用他们的数据也可能违反数据规则，所以请从真正的许可中发展您的名单。",
+          },
+        ],
+      },
+      ms: {
+        title: "Pemasaran E-mel dan Pemesejan: Membina Senarai Berasaskan Persetujuan dan Menghantar Kempen yang Berkesan untuk PKS Malaysia",
+        excerpt:
+          "Platform sosial mengubah peraturan tanpa amaran, tetapi senarai pelanggan yang bersetuju mendengar daripada anda kekal milik anda. Panduan ini membantu PKS Malaysia mengumpul hubungan dengan persetujuan yang jelas, memilih antara e-mel dan siaran sembang, menulis mesej yang diambil tindakan, mengendalikan pembatalan langganan dan mengukur hasil dengan jujur.",
+        body: `Platform media sosial mengubah peraturan, algoritma dan bayaran tanpa bertanya kepada anda. Senarai pelanggan yang telah berkata "ya, hubungi saya" adalah lain: ia aset yang boleh anda capai terus, apa pun keputusan platform.
+
+Bagi kebanyakan PKS Malaysia, senarai itu ialah kumpulan siaran WhatsApp, surat berita e-mel, atau kedua-duanya. Jika digunakan dengan baik, ia mendatangkan pesanan berulang dengan kos rendah. Jika digunakan dengan buruk, anda akan disenyapkan, disekat atau dilaporkan.
+
+Ini maklumat umum, bukan nasihat undang-undang. Peraturan data peribadi di Malaysia telah dipinda sejak kebelakangan ini dan boleh berubah lagi, jadi sahkan keperluan semasa dengan Jabatan Perlindungan Data Peribadi atau penasihat yang layak sebelum anda mengumpul atau menggunakan butiran hubungan.
+
+## 1. Fahami mengapa senarai anda sendiri penting
+
+### Anda memiliki hubungan itu
+Pengikut milik platform, tetapi nombor telefon atau alamat e-mel yang dikongsi secara sukarela milik hubungan anda dengan orang itu. Jika akaun digantung atau capaian merosot, senarai anda masih berfungsi.
+
+### Mesej sampai lebih terus
+Catatan media sosial dipaparkan kepada sebahagian kecil pengikut pada masa yang sesuai dengan platform. Mesej kepada orang yang memintanya sampai ke tempat yang mereka semak setiap hari.
+
+### Pelanggan berulang lebih murah daripada pelanggan baharu
+Memberitahu pelanggan lama tentang stok baharu, tawaran bermusim atau perkhidmatan baharu menelan kos kecil berbanding pengiklanan. Panduan kami tentang membina kesetiaan pelanggan menjelaskan mengapa perniagaan berulang amat penting.
+
+### Kebenaran ialah asasnya
+Senarai hanya berkesan jika orang menjangkakan mesej anda. Membeli senarai atau menambah orang tanpa bertanya merosakkan kepercayaan dan boleh melanggar peraturan data.
+
+## 2. Kumpulkan hubungan dengan persetujuan yang jelas
+
+### Nyatakan apa yang akan anda hantar
+Beritahu orang apa yang mereka daftar, berapa kerap dan dalam bahasa apa. "Tawaran bulanan dan ketibaan baharu melalui e-mel" lebih jelas daripada "kekal dikemas kini" yang kabur.
+
+### Minta kebenaran dengan sebab dan manfaat yang jelas
+Beri orang sebab untuk berkata ya, seperti akses awal, perkhidmatan peringatan atau layanan kecil untuk pesanan pertama, dan biarkan pilihan itu di tangan mereka.
+
+### Kumpulkan di kaunter
+Sediakan tablet atau helaian pendaftaran di kaunter bayaran supaya pelanggan boleh menyertai secara peribadi. Minta kakitangan menerangkannya dalam satu ayat dan jangan sekali-kali menambah butiran sesiapa tanpa persetujuan mereka.
+
+### Kumpulkan dalam talian
+Tambah borang pendaftaran pada laman web, pembayaran kedai dalam talian dan profil sosial anda. Gunakan kotak yang tidak ditanda, bukan yang sudah ditanda, dan simpan rekod bila dan bagaimana setiap orang bersetuju.
+
+### Berhati-hati dengan data peribadi
+Kumpulkan hanya apa yang anda perlukan, biasanya nama dan satu cara hubungan. Simpan dengan selamat, hadkan siapa yang boleh melihatnya dan jangan kongsikan dengan perniagaan lain. Anggap peraturan tentang persetujuan dan pemasaran langsung sebagai sesuatu untuk disahkan, bukan diandaikan.
+
+## 3. Pilih antara e-mel dan siaran sembang
+
+### Bandingkan kelebihan setiap satu
+E-mel sesuai untuk kandungan lebih panjang, imej, resit dan khalayak profesional. Siaran sembang sesuai untuk mesej ringkas dan tepat pada masanya kepada pelanggan yang sudah berhubung dengan anda di WhatsApp. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara menguruskan saluran itu dengan baik.
+
+### Ketahui had alat sembang
+Platform pemesejan mempunyai terma, had dan peraturan sendiri untuk mesej perniagaan, yang berubah. Baca dasar semasa bagi alat yang anda gunakan, dan elakkan menghantar mesej pukal daripada akaun peribadi biasa dengan cara yang melanggarnya.
+
+### Padankan saluran dengan pelanggan
+Pembeli korporat mungkin lebih suka e-mel, manakala pelanggan kejiranan mungkin membalas lebih pantas di sembang. Tanya orang apa pilihan mereka apabila mereka menyertai.
+
+### Mulakan dengan satu saluran
+Pilih saluran yang sudah digunakan pelanggan anda dan lakukannya dengan baik selama tiga bulan sebelum menambah yang lain. Dua saluran yang diabaikan lebih buruk daripada satu saluran yang baik.
+
+### Simpan satu sumber kebenaran
+Simpan hubungan anda dalam satu hamparan atau alat ringkas, dengan saluran, bahasa, tarikh persetujuan dan sebarang pembatalan langganan, supaya permintaan untuk berhenti dihormati di mana-mana.
+
+## 4. Bina urutan sambutan dan promosi yang ringkas
+
+### Hantar mesej selamat datang
+Ucap terima kasih kepada pelanggan baharu dalam masa sehari, ingatkan mereka apa yang mereka daftar, dan beri satu perkara berguna, seperti panduan, diskaun atau waktu operasi anda. Ini mesej yang paling mungkin dibaca.
+
+### Rancang siri sambutan yang pendek
+Dua atau tiga mesej dalam tempoh kira-kira dua minggu sudah memadai: siapa anda, produk atau perkhidmatan paling popular, dan kisah pelanggan. Berhenti di situ dan pindahkan orang ke mesej biasa.
+
+### Rancang promosi tetap
+Tentukan rentak yang boleh anda kekalkan, seperti satu tawaran sebulan, ditambah mesej tambahan untuk acara sebenar seperti musim perayaan. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara mereka bentuk tawaran yang tidak menjejaskan margin anda.
+
+### Kumpulkan secara ringan
+Dua kumpulan pun membantu, seperti pelanggan baharu dan pelanggan berulang, atau pembeli runcit dan perniagaan. Hantar kepada setiap kumpulan apa yang relevan dengannya.
+
+### Tulis dalam bahasa yang betul
+Jika pelanggan anda pelbagai, tawarkan mesej dalam bahasa pilihan mereka. Panduan kami tentang melayani pasaran pelbagai budaya dan pelancong menerangkan caranya.
+
+## 5. Tulis mesej yang dibuka dan diambil tindakan
+
+### Tulis baris subjek yang jelas
+Nyatakan kandungannya dengan kata-kata mudah: "Tarikh akhir tempahan Raya: 10 April" lebih baik daripada "Berita besar!". Elakkan huruf besar semuanya, terlalu banyak simbol dan janji yang tidak dapat anda tepati.
+
+### Letakkan satu idea dalam setiap mesej
+Satu mesej patut mempunyai satu perkara utama dan satu seruan tindakan. Orang yang perlu memilih antara lima pautan biasanya tidak mengklik satu pun.
+
+### Jadikan seruan tindakan jelas
+Gunakan satu tindakan yang jelas seperti "Balas untuk menempah", "Tempah slot" atau "Lihat menu baharu", dan permudahkan penyelesaiannya daripada telefon.
+
+### Bunyi seperti manusia
+Tulis seperti anda bercakap dengan pelanggan tetap. Sertakan nama perniagaan anda dan cara balas yang sebenar.
+
+### Semak sebelum menghantar
+Baca mesej pada telefon, uji setiap pautan, dan semak harga, tarikh dan ejaan. Tarikh yang salah yang dihantar kepada seluruh senarai sukar ditarik balik.
+
+## 6. Tetapkan masa dan kekerapan, dan uruskan pembatalan langganan
+
+### Pilih kekerapan yang munasabah
+Mulakan dengan lebih sedikit mesej daripada yang anda sangka perlu. Mingguan mungkin sesuai untuk restoran, bulanan mungkin sesuai untuk perniagaan perkhidmatan. Perhatikan aduan dan pembatalan langganan, bukan jualan sahaja.
+
+### Pilih masa yang munasabah
+Hantar apabila pelanggan anda mungkin membaca, bukan apabila ia sesuai dengan anda. Uji beberapa masa dan simpan nota. Elakkan lewat malam dan waktu solat, dan hormati cuti umum.
+
+### Permudahkan pembatalan langganan
+Letakkan pilihan berhenti melanggan yang jelas atau baris "berhenti melanggan dengan membalas STOP" dalam setiap mesej, dan bertindak atas permintaan dengan segera. Orang yang boleh keluar dengan mudah kurang cenderung membuat aduan.
+
+### Simpan senarai jangan hubungi
+Rekodkan semua yang telah berhenti melanggan dan semak setiap senarai terhadapnya sebelum menghantar, supaya tiada sesiapa ditambah semula secara tidak sengaja.
+
+### Balas jawapan
+Mesej berfungsi sebagai perbualan. Jawab soalan dengan cepat, atau sekurang-kurangnya nyatakan bila anda akan menjawab. Senarai yang tidak mendapat balasan daripada anda tidak lama kemudian berhenti membalas anda.
+
+> Senarai yang baik dibina daripada kebenaran, bukan pembelian: setiap orang yang memilih untuk mendengar daripada anda lebih bernilai daripada seribu orang yang tidak.
+
+## 7. Ukur apa yang berkesan dengan jujur
+
+### Jejaki beberapa angka mudah
+Kira pendaftaran, mesej yang dihantar, balasan, pesanan yang menyebut mesej itu dan pembatalan langganan. Anda tidak memerlukan papan pemuka untuk belajar daripada hamparan.
+
+### Layan kadar buka dengan berhati-hati
+Ciri privasi dalam sesetengah aplikasi e-mel boleh menaikkan kiraan buka, jadi gunakan bukaan sebagai panduan kasar sahaja. Balasan, klik dan pesanan memberitahu anda lebih banyak.
+
+### Kaitkan mesej dengan jualan
+Gunakan kod mudah, pautan unik, atau tanya sahaja "bagaimana anda tahu tentang kami?" supaya anda dapat melihat mesej mana yang membawa pesanan.
+
+### Uji satu perkara pada satu masa
+Cuba dua baris subjek atau dua masa hantar dan kekalkan yang lebih baik. Mengubah lima perkara serentak tidak mengajar anda apa-apa.
+
+### Semak setiap suku tahun
+Lihat apa yang menambah senarai, apa yang mendorong pesanan, dan apa yang menyebabkan pembatalan langganan. Lakukan lebih banyak dua yang pertama dan kurangkan yang ketiga.
+
+## 8. Lindungi reputasi anda dan elakkan aduan
+
+### Jangan tambah orang tanpa bertanya
+Menambah pelanggan ke kumpulan siaran atau surat berita kerana mereka pernah membeli sesuatu ialah jalan terpantas kepada aduan. Tanya dahulu.
+
+### Jangan hantar terlalu banyak
+Terlalu banyak mesej ialah sebab paling biasa orang pergi. Jika pembatalan langganan meningkat, hantar kurang dan jadikan setiap mesej lebih berguna.
+
+### Elakkan tabiat spam
+Baris subjek mengelirukan, pilihan berhenti melanggan tersembunyi dan mesej yang hanya mengandungi diskaun semuanya merosakkan kepercayaan. Nilai dahulu, tawaran kemudian.
+
+### Pastikan data selamat
+Gunakan kata laluan kukuh, hadkan akses dan buang hubungan yang tidak lagi diperlukan. Jika anda mengesyaki pelanggaran, ketahui kewajipan melapor semasa dan bertindak segera.
+
+### Tahu bila meminta bantuan
+Jika anda merancang menghantar jumlah besar, gunakan perkhidmatan daripada pembekal bereputasi dan baca peraturannya. Anda boleh [layari direktori](/ms) untuk mencari pembekal pemasaran dan web berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari dan menghubungi anda terus.
+
+## Kesilapan biasa PKS Malaysia dalam pemasaran e-mel dan pemesejan
+
+- **Menambah orang tanpa kebenaran.** Ia merosakkan kepercayaan dan mungkin melanggar peraturan data, jadi tanya, rekodkan persetujuan dan hormati pembatalan langganan.
+- **Menghantar terlalu kerap tanpa sesuatu yang berguna.** Mesej yang lebih sedikit dan lebih baik mengekalkan orang melanggan dan membaca.
+- **Menganggap bukaan sebagai jualan.** Kiraan buka boleh mengelirukan, jadi jejaki balasan, pesanan dan pembatalan langganan.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Tambah pilihan pendaftaran di kaunter dan dalam talian, dengan janji yang jelas tentang apa yang akan anda hantar.
+- **Seterusnya:** Tulis mesej selamat datang dan satu mesej tetap yang boleh anda hantar setiap bulan.
+- **Kemudian:** Tambah baris berhenti melanggan, rekod jangan hubungi, dan hamparan ringkas hubungan dengan tarikh persetujuan.
+- **Setiap suku tahun:** Semak pendaftaran, balasan, pesanan dan pembatalan langganan, dan laraskan kekerapan serta kandungan anda.
+
+Senarai berasaskan persetujuan berkembang perlahan, tetapi ia milik anda. Beberapa mesej yang jujur dan berguna kepada orang yang memintanya akan memberi lebih banyak manfaat kepada perniagaan anda daripada sebarang jumlah mesej yang dihantar kepada orang yang tidak memintanya.`,
+        faqs: [
+          {
+            question: "Mengapa membina senarai hubungan sendiri dan bukannya bergantung pada media sosial?",
+            answer:
+              "Platform mengawal siapa yang melihat catatan anda dan boleh mengubah peraturan atau menggantung akaun. Senarai orang yang memilih untuk mendengar daripada anda membolehkan anda mencapai mereka secara terus, dan ia mengekalkan nilainya apa pun keputusan platform.",
+          },
+          {
+            question: "Adakah saya perlu kebenaran sebelum menambah seseorang ke senarai saya?",
+            answer:
+              "Ya. Tanya dahulu, nyatakan apa yang akan anda hantar dan berapa kerap, dan simpan rekod bila dan bagaimana orang itu bersetuju. Peraturan data peribadi di Malaysia telah dipinda baru-baru ini, jadi sahkan keperluan semasa dengan Jabatan Perlindungan Data Peribadi atau penasihat.",
+          },
+          {
+            question: "Patutkah saya menggunakan siaran e-mel atau WhatsApp?",
+            answer:
+              "Gunakan saluran yang sudah dibaca dan dibalas oleh pelanggan anda. E-mel sesuai untuk kandungan lebih panjang dan pembeli perniagaan, manakala sembang sesuai untuk mesej ringkas dan tepat pada masanya. Mulakan dengan satu saluran, lakukannya dengan baik, dan semak peraturan semasa platform untuk pemesejan perniagaan.",
+          },
+          {
+            question: "Berapa kerap saya patut menghantar mesej?",
+            answer:
+              "Mulakan dengan lebih sedikit daripada yang anda sangka perlu, seperti sebulan sekali, dan tingkatkan rentak hanya jika orang terus membaca dan membalas. Perhatikan aduan dan pembatalan langganan serta jualan, dan hantar kurang jika pembatalan meningkat.",
+          },
+          {
+            question: "Apakah yang patut ada dalam mesej selamat datang?",
+            answer:
+              "Ucap terima kasih, ingatkan mereka apa yang mereka daftar, dan beri satu perkara berguna seperti panduan, tawaran atau waktu operasi anda. Pastikan ia ringkas dan hantar dalam masa sehari.",
+          },
+          {
+            question: "Bagaimana saya mengendalikan permintaan berhenti melanggan?",
+            answer:
+              "Permudahkan keluar dengan pilihan berhenti melanggan yang jelas atau baris balas STOP, bertindak atas permintaan dengan segera, dan rekodkan semua yang telah berhenti supaya mereka tidak ditambah semula secara tidak sengaja.",
+          },
+          {
+            question: "Adakah kadar buka e-mel ukuran yang boleh dipercayai?",
+            answer:
+              "Hanya secara kasar. Ciri privasi dalam sesetengah aplikasi e-mel boleh menaikkan bukaan, jadi jejaki balasan, klik, pesanan yang menyebut mesej itu dan pembatalan langganan, yang memberitahu anda lebih banyak tentang apa yang berkesan.",
+          },
+          {
+            question: "Bolehkah saya membeli senarai hubungan untuk dihantar mesej?",
+            answer:
+              "Lebih baik jangan. Orang yang tidak pernah meminta mendengar daripada anda mungkin membuat aduan atau mengabaikan anda, dan menggunakan data mereka tanpa persetujuan yang sewajarnya boleh melanggar peraturan data, jadi kembangkan senarai anda daripada kebenaran sebenar.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "invoicing-basics-for-malaysian-smes",
+    title: "Invoicing Basics for Small Businesses: Clear Invoices, Receipts, and Payment Terms for Malaysian SMEs",
+    seoTitle: "Invoicing Basics for Malaysian SMEs: Invoices and Terms",
+    seoDescription:
+      "Create clear invoices, receipts and payment terms: what to include, numbering and records, deposits, tax details, reminders and when e-invoicing matters.",
+    coverImage: {
+      file: "invoicing-basics-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling woman in a white shirt with a black jacket tied over her shoulders sitting at a sunlit desk, resting a hand on a calculator over a stack of papers beside a plant, a laptop and a card payment terminal",
+      altTranslations: {
+        zh: "一位身穿白衬衫、肩上系着黑色外套的微笑女士坐在阳光照射的书桌前，一只手放在叠着纸张的计算器上，旁边有一盆植物、一台笔记本电脑和一台刷卡机",
+        ms: "Seorang wanita tersenyum berbaju putih dengan jaket hitam diikat di bahunya duduk di meja yang diterangi cahaya matahari, meletakkan tangan pada kalkulator di atas timbunan kertas bersebelahan pokok, komputer riba dan mesin terminal pembayaran kad",
+      },
+    },
+    contentImages: {
+      records: {
+        file: "invoicing-basics-for-malaysian-smes-records.webp",
+        mimeType: "image/webp",
+        alt: "A woman seen in profile at a window desk, pen in one hand and the other on a calculator over a notebook, with a laptop, a payment terminal and a potted plant beside her",
+        altTranslations: {
+          zh: "一位女士侧身坐在窗边的书桌前，一只手拿着笔，另一只手放在笔记本上的计算器上，旁边有笔记本电脑、刷卡机和一盆盆栽",
+          ms: "Seorang wanita kelihatan dari sisi di meja tepi tingkap, memegang pen di satu tangan dan tangan satu lagi pada kalkulator di atas buku nota, dengan komputer riba, terminal pembayaran dan pasu tumbuhan di sebelahnya",
+        },
+        after: "File every invoice and receipt where you can find it in under a minute.",
+        afterTranslations: {
+          zh: "把每张发票和收据存放在一分钟内能找到的地方。",
+          ms: "Failkan setiap invois dan resit di tempat yang boleh anda temui dalam masa kurang seminit.",
+        },
+      },
+    },
+    excerpt:
+      "A clear invoice proves what you sold, what was agreed, and when payment is due. This guide helps Malaysian SMEs write complete invoices, follow the quotation-invoice-receipt flow, keep tidy records, set payment terms, handle deposits and tax details, send reminders, and know when e-invoicing software makes sense.",
+    body: `An invoice is more than a request for money. It is the document that proves what you sold, what was agreed, and when payment is due, and it is the first thing your customer, your accountant, and any tax officer will look for.
+
+Many small businesses lose time and cash to vague invoices, missing numbers, and unclear terms. A simple, consistent system fixes most of that, whether you invoice five customers a month or five hundred.
+
+This is general information, not legal or tax advice. Tax rules, registration thresholds, and e-invoicing requirements in Malaysia have been revised more than once and can change again, so confirm what applies to your business with the Inland Revenue Board, the Royal Malaysian Customs Department, or a qualified accountant.
+
+## 1. Know what a clear invoice contains
+
+### Identify both parties
+Show your business name, registration number if you have one, address, and contact details, and the customer's name and address. Correct names avoid delays when the customer's accounts team processes payment.
+
+### Give it a number and a date
+Every invoice needs a unique number and an issue date. These two details make it easy to find, discuss, and record.
+
+### Describe what was sold
+List each item or service in plain words, with quantity, unit price, and line total. "Website design, 3 pages" is better than "services".
+
+### Show the total clearly
+Show the subtotal, any discount, any tax if you are registered, and the final amount due. Use ringgit and state the currency if you also sell abroad.
+
+### State how to pay and by when
+Include the due date, accepted payment methods, and bank details. Our guide on accepting digital payments in Malaysia explains the options you can offer.
+
+## 2. Follow the quotation, invoice, and receipt flow
+
+### Start with a written quotation
+A quotation sets the price and scope before work begins. Our guide on quotations, proposals, and written estimates explains how to write one that protects both sides.
+
+### Issue the invoice when you deliver
+Invoice when the goods are delivered or the work is done, or at the agreed stages, so the invoice matches what the customer actually received.
+
+### Send a receipt when you are paid
+A receipt confirms that payment arrived. Keep it separate from the invoice, and match it to the invoice number.
+
+### Keep the three linked
+Quote, invoice, and receipt should refer to each other by number so one search shows the whole story.
+
+### Use credit notes for corrections
+If you must reduce or cancel an invoice, issue a credit note that refers to it instead of overwriting the original.
+
+## 3. Number and store your records
+
+### Use a simple numbering system
+Run numbers in sequence, for example INV-2026-001, and never reuse a number. Gaps and duplicates raise questions later.
+
+### Keep records you can find
+File every invoice and receipt where you can find it in under a minute. A shared folder with one sub-folder per month works well for a small team.
+
+### Record every sale
+Enter each invoice into a simple sheet or accounting tool, with date, customer, amount, due date, and status. Our guide on choosing accounting software for your Malaysian SME explains what to look for.
+
+### Keep records for the required period
+Business records generally must be kept for a number of years, and the period depends on the rules that apply. Confirm the current requirement with the relevant authority rather than guessing.
+
+### Back up what you keep
+Store copies in a second place, such as a cloud folder, so a lost laptop does not mean lost records.
+
+## 4. Set and state clear payment terms
+
+### Decide your standard terms
+Choose terms you can live with, such as payment on delivery, seven days, or thirty days. Shorter terms help cash flow, especially for small suppliers.
+
+### Put terms on every document
+State the terms on the quotation, the invoice, and any contract, so nobody can say they did not know.
+
+### Match terms to the customer
+A new customer may pay upfront or by deposit, while a long-standing customer may get longer terms. Decide this before you invoice, not after.
+
+### Explain consequences kindly
+If you charge for late payment, say so in advance and keep it reasonable. Check that any charge you plan is allowed and that you can apply it fairly.
+
+### Agree terms before work starts
+It is much easier to agree on payment dates at the start than to argue about them when the work is finished.
+
+## 5. Handle deposits and progress billing
+
+### Take a deposit for larger jobs
+A deposit shows commitment and helps you cover costs. State the amount, what it covers, and whether it is refundable.
+
+### Link payments to milestones
+For long projects, bill at stages such as signing, delivery of a draft, and completion. Our guide on collecting late payments explains why smaller, earlier payments reduce risk.
+
+### Show the deposit on the final invoice
+Deduct what has been paid and show the balance, so the customer sees exactly what remains.
+
+### Give a receipt for every payment
+Each deposit or stage payment deserves a receipt that refers to the job and the invoice number.
+
+### Write down changes
+If the scope changes, record the new price and timing in writing before you continue.
+
+## 6. Include tax details correctly
+
+### Know whether you must register
+Registration for sales and service tax depends on the type of business and its turnover. Confirm the current rules and thresholds with the Royal Malaysian Customs Department before you assume you are in or out.
+
+### Show tax separately if registered
+Registered businesses must show tax details on invoices as the rules require. Use the format and the wording your adviser or the authority recommends.
+
+### Do not charge tax if you are not registered
+Charging tax you are not entitled to collect creates problems for you and your customer. Check with an accountant if you are unsure.
+
+### Keep tax records together
+Keep invoices, receipts, and tax calculations in one place so filing is easier.
+
+### Keep up with rule changes
+Tax rates and thresholds change, so review your invoice template each year or whenever you hear of a change.
+
+## 7. Send on time and follow up politely
+
+### Invoice promptly
+Send the invoice the same day or the next working day. Late invoices mean late payment.
+
+### Send to the right person
+Ask who handles accounts payable, and send the invoice to them, with the job or purchase order number if the customer uses one.
+
+### Check that it arrived
+A short message such as "I have sent invoice 1234 for your records" avoids the excuse that it was never received.
+
+### Use friendly reminders
+Send a reminder a few days before the due date, on the due date, and shortly after. Keep it polite and include the invoice again.
+
+### Use the format the customer prefers
+Some customers want a PDF by email, others a message on chat, and larger firms may use a portal. Ask once, note the answer, and use the same format every time so your invoice is never lost in the wrong inbox.
+
+### Escalate in steps
+If reminders fail, call, then send a firmer written notice, and consider our guide on collecting late payments in Malaysia before taking further action.
+
+> An invoice that is clear, numbered, and sent on time gets paid faster than a perfect one sent next month.
+
+## 8. Resolve disputes and know when to upgrade
+
+### Listen first
+If a customer disputes an invoice, ask what exactly is wrong and look at the quotation, messages, and delivery records before replying.
+
+### Fix genuine errors quickly
+If you made a mistake, correct it with a credit note and a new invoice, and thank the customer for pointing it out.
+
+### Stand firm politely on the agreed price
+If the invoice matches what was agreed, explain with the paperwork. A written trail ends most disputes.
+
+### Watch e-invoicing requirements
+Malaysia's e-invoicing rollout has applied in phases by business size, and thresholds have been revised, so confirm whether and when your business must comply. Our guide on e-invoicing in Malaysia explains the background.
+
+### Move to software when it makes sense
+If you spend hours each month on invoices, chase many payments, or must follow e-invoicing, accounting or invoicing software can save time and errors. You can [browse the directory](/en) to find accountants and software providers near you, and [create a free business listing](/en/signup) so customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with invoicing
+
+- **Sending vague or unnumbered invoices.** They delay payment and cause disputes, so number every invoice and describe each item.
+- **Leaving payment terms unstated.** Customers pay when it suits them, so put the due date and payment details on every document.
+- **Invoicing late.** A late invoice is a late payment, so send it the day you deliver.
+
+## Where to start
+
+- **This week:** Create one invoice template with your details, a numbering scheme, payment terms, and bank details.
+- **Next:** Set up a simple record sheet and a folder system for invoices and receipts.
+- **Then:** Confirm with an accountant or the relevant authority whether tax or e-invoicing rules apply to you.
+- **Every month:** Review unpaid invoices, send reminders, and file everything.
+
+Clear invoices rarely feel like a competitive advantage, yet they shorten the time between doing the work and getting paid. A tidy, consistent routine protects your cash and your customer relationships at once.`,
+    faqs: [
+      {
+        question: "What should a clear invoice include?",
+        answer:
+          "Your business and customer details, a unique invoice number, the issue date, a description of each item with quantity and price, the total, the due date, and how to pay. If you are registered for tax, show the tax details as the rules require.",
+      },
+      {
+        question: "What is the difference between a quotation, an invoice, and a receipt?",
+        answer:
+          "A quotation sets the price and scope before work starts, an invoice requests payment for what was delivered, and a receipt confirms that payment arrived. Linking all three by number keeps your records clear.",
+      },
+      {
+        question: "How should I number my invoices?",
+        answer:
+          "Use a simple running sequence such as INV-2026-001, never reuse a number, and keep credit notes in the same system. Gaps and duplicates raise questions later.",
+      },
+      {
+        question: "What payment terms should I use?",
+        answer:
+          "Choose terms you can live with, such as payment on delivery, seven days, or thirty days, and state them on every quotation and invoice. Shorter terms help cash flow, and new customers may be asked to pay a deposit.",
+      },
+      {
+        question: "Should I take a deposit?",
+        answer:
+          "For larger or custom jobs, usually yes. State the amount, what it covers, and whether it is refundable, give a receipt, and deduct it on the final invoice so the balance is clear.",
+      },
+      {
+        question: "Do I have to charge tax on my invoices?",
+        answer:
+          "It depends on whether your business must register and what you sell. Rules and thresholds for sales and service tax change, so confirm with the Royal Malaysian Customs Department or an accountant, and never charge tax you are not entitled to collect.",
+      },
+      {
+        question: "How long should I keep invoices and records?",
+        answer:
+          "Business records generally must be kept for a number of years, and the exact period depends on the rules that apply. Confirm the current requirement with the relevant authority, and keep a backup copy in a second place.",
+      },
+      {
+        question: "When should I move to invoicing software or e-invoicing?",
+        answer:
+          "Consider software when invoicing takes hours each month, you chase many payments, or the e-invoicing rules apply to your business. Thresholds and dates have been revised, so confirm whether and when you must comply.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "小企业开发票基础：为马来西亚中小企业提供清晰的发票、收据和付款条款",
+        excerpt:
+          "清晰的发票能证明您卖了什么、双方约定了什么以及何时付款。本指南帮助马来西亚中小企业写出完整的发票，遵循报价单、发票和收据的流程，妥善保存记录，设定付款条款，处理订金和税务信息，发送提醒，并知道何时适合使用电子发票软件。",
+        body: `发票不只是一份收款请求。它是证明您卖了什么、双方约定了什么、何时付款的文件，也是客户、会计师和任何税务人员首先会查看的东西。
+
+许多小企业因含糊的发票、缺失的编号和不清楚的条款而损失时间和现金。一套简单而一致的系统就能解决大部分问题，无论您每月开五张发票还是五百张。
+
+本文仅为一般信息，并非法律或税务意见。马来西亚的税务规则、注册门槛和电子发票要求已多次修订，将来也可能再变动，因此请向内陆税收局、皇家关税局或合资格的会计师确认适用于您业务的规定。
+
+## 1. 了解清晰的发票包含什么
+
+### 标明双方身份
+写明您的企业名称、注册号码（如有）、地址和联系方式，以及客户的名称和地址。正确的名称可避免客户财务部门处理付款时出现延误。
+
+### 给它编号并注明日期
+每张发票都需要一个唯一编号和开具日期。这两项细节让发票便于查找、讨论和记录。
+
+### 描述所售内容
+用平实的话列出每项产品或服务，并写明数量、单价和小计。“网站设计，3 个页面”比“服务”更好。
+
+### 清楚显示总额
+显示小计、任何折扣、已注册时的任何税款，以及最终应付金额。使用令吉，如果您也向海外销售，请注明币种。
+
+### 说明付款方式和期限
+包含到期日、接受的付款方式和银行资料。我们关于在马来西亚接受数字支付的指南介绍了您可以提供的选择。
+
+## 2. 遵循报价单、发票和收据的流程
+
+### 从书面报价单开始
+报价单在工作开始前就确定价格和范围。我们关于报价单、提案和书面估价的指南介绍了如何写出保护双方的报价单。
+
+### 在交付时开具发票
+在货物交付、工作完成或在约定的阶段开具发票，让发票与客户实际收到的内容相符。
+
+### 收到付款时发出收据
+收据确认付款已到账。请把它与发票分开，并按发票编号配对。
+
+### 让三者互相关联
+报价单、发票和收据应通过编号互相引用，这样一次搜索就能看到整个经过。
+
+### 用贷项通知单更正
+如果必须减少或取消发票，请开具一张引用原发票的贷项通知单，而不是覆盖原件。
+
+## 3. 为记录编号并妥善保存
+
+### 使用简单的编号系统
+按顺序编号，例如 INV-2026-001，并且绝不重复使用编号。缺号和重号日后会引起疑问。
+
+### 保存可以找到的记录
+把每张发票和收据存放在一分钟内能找到的地方。对小团队来说，一个共享文件夹加上每月一个子文件夹很好用。
+
+### 记录每一笔销售
+把每张发票录入简单的表格或会计工具，包括日期、客户、金额、到期日和状态。我们关于为您的马来西亚中小企业选择会计软件的指南介绍了该看什么。
+
+### 按规定期限保存记录
+企业记录通常需要保存若干年，具体期限取决于适用的规则。请向相关机构确认当前的要求，而不是猜测。
+
+### 备份您保存的内容
+把副本存放在第二个地方，例如云端文件夹，这样丢了笔记本电脑也不会丢失记录。
+
+## 4. 设定并写明清晰的付款条款
+
+### 确定您的标准条款
+选择您能接受的条款，例如交货时付款、七天或三十天。较短的条款有助于现金流，尤其对小供应商。
+
+### 把条款写在每份文件上
+在报价单、发票和任何合同上写明条款，这样没有人能说不知道。
+
+### 让条款配合客户
+新客户可能需要预付或付订金，而长期客户可以获得较长的期限。请在开发票之前而不是之后决定这一点。
+
+### 友善地说明后果
+如果您对逾期付款收费，请事先说明并保持合理。确认您计划的收费是被允许的，并且您能公平地执行。
+
+### 在工作开始前约定条款
+在一开始就约定付款日期，比在工作完成后争论容易得多。
+
+## 5. 处理订金和分期开账
+
+### 较大的工作收取订金
+订金体现承诺，并帮助您支付成本。请说明金额、涵盖的内容，以及是否可退还。
+
+### 把付款与里程碑挂钩
+对于长期项目，在签约、交付初稿和完工等阶段开账。我们关于追讨逾期付款的指南解释了为什么较小、较早的付款能降低风险。
+
+### 在最终发票上显示订金
+扣除已付金额并显示余额，让客户清楚看到还剩多少。
+
+### 为每笔付款开具收据
+每笔订金或阶段付款都应有一张收据，注明工作内容和发票编号。
+
+### 把变更写下来
+如果范围改变，请在继续之前以书面记录新的价格和时间。
+
+## 6. 正确填写税务信息
+
+### 了解您是否必须注册
+销售税和服务税的注册取决于业务类型及营业额。在假设自己需要或不需要注册之前，请向皇家关税局确认当前的规则和门槛。
+
+### 已注册时单独显示税款
+已注册的企业必须按规定在发票上显示税务信息。请使用您的顾问或相关机构推荐的格式和措辞。
+
+### 未注册就不要收税
+收取您无权收取的税款会给您和您的客户带来麻烦。如果不确定，请咨询会计师。
+
+### 把税务记录放在一起
+把发票、收据和税款计算放在同一个地方，报税会更容易。
+
+### 跟上规则的变化
+税率和门槛会变动，所以每年或一听到变动就检视您的发票模板。
+
+## 7. 按时发送并礼貌跟进
+
+### 及时开发票
+当天或下一个工作日发送发票。发票迟了，付款就会迟。
+
+### 发给正确的人
+询问谁负责应付账款，并把发票发给他们；如果客户使用订单编号，请一并附上。
+
+### 确认已送达
+一条简短的信息，例如“我已发送第 1234 号发票供您存档”，可以避免对方说从未收到。
+
+### 用友善的提醒
+在到期日前几天、到期日当天以及稍后各发一次提醒。保持礼貌，并再次附上发票。
+
+### 分步骤升级
+如果提醒无效，先打电话，再发出措辞较坚定的书面通知，并在采取进一步行动前参考我们关于在马来西亚追讨逾期付款的指南。
+
+### 使用客户偏好的格式
+有些客户要电子邮件的 PDF，有些要聊天信息，较大的公司可能使用门户网站。问一次，记下答案，每次都使用同一种格式，这样您的发票就不会丢失在错误的收件箱里。
+
+> 一张清晰、有编号且按时发出的发票，比下个月才发出的完美发票更快获得付款。
+
+## 8. 解决争议并知道何时升级
+
+### 先倾听
+如果客户对发票有异议，请先问清楚究竟哪里有问题，并在回复之前查看报价单、信息和交付记录。
+
+### 迅速纠正真正的错误
+如果是您出错了，请用贷项通知单和新发票更正，并感谢客户指出。
+
+### 礼貌地坚持约定的价格
+如果发票与约定相符，请用文件来说明。书面记录能终结大多数争议。
+
+### 留意电子发票的要求
+马来西亚的电子发票按企业规模分阶段推行，门槛也曾调整，因此请确认您的企业是否以及何时必须遵守。我们关于马来西亚电子发票的指南介绍了背景。
+
+### 适当时转用软件
+如果您每月花数小时处理发票、追讨许多款项，或必须遵守电子发票规定，会计或开票软件可以节省时间并减少错误。您可以[浏览名录](/zh)寻找附近的会计师和软件服务商，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在开发票时常犯的错误
+
+- **发出含糊或没有编号的发票。** 它们会延误付款并引起争议，所以请为每张发票编号并描述每个项目。
+- **没有写明付款条款。** 客户会在方便时才付款，所以请把到期日和付款资料写在每份文件上。
+- **太晚开发票。** 发票迟，付款就迟，所以请在交付当天发出。
+
+## 从哪里开始
+
+- **本周：**制作一个发票模板，包含您的资料、编号方案、付款条款和银行资料。
+- **接下来：**建立简单的记录表和发票与收据的文件夹系统。
+- **然后：**向会计师或相关机构确认税务或电子发票规定是否适用于您。
+- **每个月：**检视未付发票，发送提醒，并把所有文件归档。
+
+清晰的发票很少让人觉得是竞争优势，但它缩短了从完成工作到收到款项的时间。整洁而一致的流程同时保护您的现金和客户关系。`,
+        faqs: [
+          {
+            question: "一张清晰的发票应该包含什么？",
+            answer:
+              "您和客户的资料、唯一的发票编号、开具日期、每个项目的描述及数量和价格、总额、到期日以及付款方式。如果您已注册税务，请按规定显示税务信息。",
+          },
+          {
+            question: "报价单、发票和收据有什么区别？",
+            answer:
+              "报价单在工作开始前确定价格和范围，发票为已交付的内容请求付款，收据确认款项已收到。通过编号把三者联系起来，能让记录清晰。",
+          },
+          {
+            question: "我应该如何为发票编号？",
+            answer:
+              "使用简单的顺序编号，例如 INV-2026-001，绝不重复使用编号，并把贷项通知单放在同一系统中。缺号和重号日后会引起疑问。",
+          },
+          {
+            question: "我应该使用什么付款条款？",
+            answer:
+              "选择您能接受的条款，例如交货时付款、七天或三十天，并在每份报价单和发票上写明。较短的条款有助于现金流，新客户可能需要支付订金。",
+          },
+          {
+            question: "我应该收取订金吗？",
+            answer:
+              "对较大或定制的工作，通常应该。请说明金额、涵盖的内容以及是否可退还，开具收据，并在最终发票上扣除，让余额一目了然。",
+          },
+          {
+            question: "我的发票上必须收税吗？",
+            answer:
+              "这取决于您的企业是否必须注册以及您销售的内容。销售税和服务税的规则与门槛会变动，因此请向皇家关税局或会计师确认，切勿收取您无权收取的税款。",
+          },
+          {
+            question: "发票和记录应该保存多久？",
+            answer:
+              "企业记录通常需要保存若干年，具体期限取决于适用的规则。请向相关机构确认当前的要求，并把备份副本存放在第二个地方。",
+          },
+          {
+            question: "我什么时候应该转用开票软件或电子发票？",
+            answer:
+              "当开票每月需要数小时、您要追讨许多款项，或电子发票规定适用于您的业务时，可以考虑使用软件。门槛和日期曾被调整，因此请确认您是否以及何时必须遵守。",
+          },
+        ],
+      },
+      ms: {
+        title: "Asas Pengeluaran Invois untuk Perniagaan Kecil: Invois, Resit dan Terma Bayaran yang Jelas untuk PKS Malaysia",
+        excerpt:
+          "Invois yang jelas membuktikan apa yang anda jual, apa yang dipersetujui dan bila bayaran perlu dibuat. Panduan ini membantu PKS Malaysia menulis invois yang lengkap, mengikuti aliran sebut harga, invois dan resit, menyimpan rekod dengan kemas, menetapkan terma bayaran, mengendalikan deposit dan butiran cukai, menghantar peringatan, dan mengetahui bila perisian e-invois sesuai.",
+        body: `Invois lebih daripada permintaan wang. Ia dokumen yang membuktikan apa yang anda jual, apa yang dipersetujui dan bila bayaran perlu dibuat, dan ia perkara pertama yang akan dicari oleh pelanggan, akauntan dan mana-mana pegawai cukai.
+
+Ramai perniagaan kecil kehilangan masa dan wang tunai kerana invois yang kabur, nombor yang hilang dan terma yang tidak jelas. Sistem yang mudah dan konsisten menyelesaikan kebanyakannya, sama ada anda mengeluarkan invois kepada lima pelanggan sebulan atau lima ratus.
+
+Ini maklumat umum, bukan nasihat undang-undang atau cukai. Peraturan cukai, ambang pendaftaran dan keperluan e-invois di Malaysia telah disemak lebih daripada sekali dan boleh berubah lagi, jadi sahkan apa yang terpakai kepada perniagaan anda dengan Lembaga Hasil Dalam Negeri, Jabatan Kastam Diraja Malaysia atau akauntan yang layak.
+
+## 1. Ketahui apa yang terkandung dalam invois yang jelas
+
+### Kenal pasti kedua-dua pihak
+Tunjukkan nama perniagaan anda, nombor pendaftaran jika ada, alamat dan butiran hubungan, serta nama dan alamat pelanggan. Nama yang betul mengelakkan kelewatan apabila pasukan akaun pelanggan memproses bayaran.
+
+### Beri nombor dan tarikh
+Setiap invois memerlukan nombor unik dan tarikh dikeluarkan. Dua butiran ini memudahkan invois dicari, dibincangkan dan direkodkan.
+
+### Huraikan apa yang dijual
+Senaraikan setiap barang atau perkhidmatan dengan kata-kata mudah, beserta kuantiti, harga seunit dan jumlah baris. "Reka bentuk laman web, 3 halaman" lebih baik daripada "perkhidmatan".
+
+### Tunjukkan jumlah dengan jelas
+Tunjukkan jumlah kecil, sebarang diskaun, sebarang cukai jika anda berdaftar, dan jumlah akhir yang perlu dibayar. Gunakan ringgit dan nyatakan mata wang jika anda juga menjual ke luar negara.
+
+### Nyatakan cara dan tarikh bayaran
+Sertakan tarikh akhir, kaedah bayaran yang diterima dan butiran bank. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan pilihan yang boleh anda tawarkan.
+
+## 2. Ikuti aliran sebut harga, invois dan resit
+
+### Mulakan dengan sebut harga bertulis
+Sebut harga menetapkan harga dan skop sebelum kerja bermula. Panduan kami tentang sebut harga, cadangan dan anggaran bertulis menerangkan cara menulis yang melindungi kedua-dua pihak.
+
+### Keluarkan invois semasa menghantar
+Keluarkan invois apabila barang dihantar atau kerja siap, atau pada peringkat yang dipersetujui, supaya invois sepadan dengan apa yang pelanggan terima sebenarnya.
+
+### Hantar resit apabila anda dibayar
+Resit mengesahkan bayaran telah diterima. Asingkan ia daripada invois dan padankan dengan nombor invois.
+
+### Pastikan ketiga-tiganya berkaitan
+Sebut harga, invois dan resit patut merujuk antara satu sama lain melalui nombor supaya satu carian menunjukkan keseluruhan kisahnya.
+
+### Gunakan nota kredit untuk pembetulan
+Jika anda perlu mengurangkan atau membatalkan invois, keluarkan nota kredit yang merujuknya dan bukannya menulis ganti yang asal.
+
+## 3. Nomborkan dan simpan rekod anda
+
+### Gunakan sistem penomboran yang mudah
+Jalankan nombor mengikut urutan, contohnya INV-2026-001, dan jangan sekali-kali guna semula nombor. Jurang dan pendua menimbulkan soalan kemudian.
+
+### Simpan rekod yang boleh dijumpai
+Failkan setiap invois dan resit di tempat yang boleh anda temui dalam masa kurang seminit. Folder kongsi dengan satu subfolder bagi setiap bulan berfungsi baik untuk pasukan kecil.
+
+### Rekodkan setiap jualan
+Masukkan setiap invois ke dalam hamparan atau alat perakaunan yang mudah, dengan tarikh, pelanggan, jumlah, tarikh akhir dan status. Panduan kami tentang memilih perisian perakaunan untuk PKS Malaysia anda menerangkan apa yang perlu dicari.
+
+### Simpan rekod untuk tempoh yang dikehendaki
+Rekod perniagaan biasanya mesti disimpan selama beberapa tahun, dan tempohnya bergantung pada peraturan yang terpakai. Sahkan keperluan semasa dengan pihak berkuasa berkaitan dan jangan meneka.
+
+### Sandarkan apa yang anda simpan
+Simpan salinan di tempat kedua, seperti folder awan, supaya komputer riba yang hilang tidak bermakna rekod hilang.
+
+## 4. Tetapkan dan nyatakan terma bayaran yang jelas
+
+### Tentukan terma standard anda
+Pilih terma yang boleh anda terima, seperti bayaran semasa penghantaran, tujuh hari atau tiga puluh hari. Terma yang lebih pendek membantu aliran tunai, terutamanya bagi pembekal kecil.
+
+### Letakkan terma pada setiap dokumen
+Nyatakan terma pada sebut harga, invois dan sebarang kontrak, supaya tiada sesiapa boleh berkata mereka tidak tahu.
+
+### Padankan terma dengan pelanggan
+Pelanggan baharu mungkin membayar dahulu atau membayar deposit, manakala pelanggan lama mungkin mendapat terma lebih panjang. Putuskan ini sebelum anda mengeluarkan invois, bukan selepas itu.
+
+### Terangkan akibat dengan baik
+Jika anda mengenakan caj untuk bayaran lewat, nyatakan terlebih dahulu dan pastikan ia munasabah. Semak bahawa sebarang caj yang anda rancang dibenarkan dan anda boleh melaksanakannya dengan adil.
+
+### Setujui terma sebelum kerja bermula
+Jauh lebih mudah bersetuju tentang tarikh bayaran pada awalnya daripada bertikai tentangnya selepas kerja siap.
+
+## 5. Uruskan deposit dan pengebilan berperingkat
+
+### Ambil deposit untuk kerja yang lebih besar
+Deposit menunjukkan komitmen dan membantu anda menampung kos. Nyatakan jumlahnya, apa yang diliputi dan sama ada ia boleh dikembalikan.
+
+### Kaitkan bayaran dengan pencapaian
+Untuk projek panjang, bil pada peringkat seperti menandatangani, menghantar draf dan siap. Panduan kami tentang mengutip bayaran lewat menerangkan mengapa bayaran yang lebih kecil dan awal mengurangkan risiko.
+
+### Tunjukkan deposit pada invois akhir
+Tolak apa yang telah dibayar dan tunjukkan baki, supaya pelanggan melihat dengan tepat apa yang tinggal.
+
+### Beri resit untuk setiap bayaran
+Setiap deposit atau bayaran peringkat patut mendapat resit yang merujuk kerja dan nombor invois.
+
+### Tulis perubahan
+Jika skop berubah, rekodkan harga dan masa baharu secara bertulis sebelum anda meneruskan.
+
+## 6. Sertakan butiran cukai dengan betul
+
+### Ketahui sama ada anda mesti berdaftar
+Pendaftaran cukai jualan dan cukai perkhidmatan bergantung pada jenis perniagaan dan perolehannya. Sahkan peraturan dan ambang semasa dengan Jabatan Kastam Diraja Malaysia sebelum anda menganggap anda terlibat atau tidak.
+
+### Tunjukkan cukai secara berasingan jika berdaftar
+Perniagaan berdaftar mesti menunjukkan butiran cukai pada invois seperti yang dikehendaki peraturan. Gunakan format dan perkataan yang disyorkan penasihat atau pihak berkuasa anda.
+
+### Jangan kenakan cukai jika anda tidak berdaftar
+Mengenakan cukai yang anda tidak berhak kutip menimbulkan masalah kepada anda dan pelanggan anda. Semak dengan akauntan jika anda tidak pasti.
+
+### Simpan rekod cukai bersama
+Simpan invois, resit dan pengiraan cukai di satu tempat supaya pemfailan lebih mudah.
+
+### Ikuti perubahan peraturan
+Kadar dan ambang cukai berubah, jadi semak templat invois anda setiap tahun atau apabila anda mendengar tentang perubahan.
+
+## 7. Hantar tepat pada masanya dan susul dengan sopan
+
+### Keluarkan invois dengan segera
+Hantar invois pada hari yang sama atau hari bekerja berikutnya. Invois lewat bermakna bayaran lewat.
+
+### Hantar kepada orang yang betul
+Tanya siapa yang mengendalikan akaun belum bayar, dan hantar invois kepada mereka, dengan nombor kerja atau pesanan belian jika pelanggan menggunakannya.
+
+### Semak ia telah sampai
+Mesej ringkas seperti "Saya telah menghantar invois 1234 untuk rekod anda" mengelakkan alasan bahawa ia tidak pernah diterima.
+
+### Gunakan peringatan mesra
+Hantar peringatan beberapa hari sebelum tarikh akhir, pada tarikh akhir dan sejurus selepasnya. Kekalkan kesopanan dan sertakan invois sekali lagi.
+
+### Tingkatkan secara berperingkat
+Jika peringatan gagal, telefon, kemudian hantar notis bertulis yang lebih tegas, dan rujuk panduan kami tentang mengutip bayaran lewat di Malaysia sebelum mengambil tindakan lanjut.
+
+### Gunakan format pilihan pelanggan
+Sesetengah pelanggan mahu PDF melalui e-mel, yang lain mesej sembang, dan firma besar mungkin menggunakan portal. Tanya sekali, catat jawapannya dan gunakan format yang sama setiap kali supaya invois anda tidak hilang dalam peti masuk yang salah.
+
+> Invois yang jelas, bernombor dan dihantar tepat pada masanya dibayar lebih cepat daripada yang sempurna tetapi dihantar bulan depan.
+
+## 8. Selesaikan pertikaian dan ketahui bila hendak menaik taraf
+
+### Dengar dahulu
+Jika pelanggan mempertikaikan invois, tanya apa sebenarnya yang salah dan lihat sebut harga, mesej dan rekod penghantaran sebelum membalas.
+
+### Betulkan kesilapan sebenar dengan cepat
+Jika anda membuat kesilapan, betulkan dengan nota kredit dan invois baharu, dan berterima kasih kepada pelanggan kerana menunjukkannya.
+
+### Tegas dengan sopan pada harga yang dipersetujui
+Jika invois sepadan dengan apa yang dipersetujui, terangkan dengan dokumen. Jejak bertulis menamatkan kebanyakan pertikaian.
+
+### Perhatikan keperluan e-invois
+Pelaksanaan e-invois Malaysia dijalankan secara berfasa mengikut saiz perniagaan, dan ambang telah disemak, jadi sahkan sama ada dan bila perniagaan anda mesti mematuhinya. Panduan kami tentang e-invois di Malaysia menerangkan latar belakangnya.
+
+### Beralih kepada perisian apabila sesuai
+Jika anda menghabiskan berjam-jam setiap bulan untuk invois, mengejar banyak bayaran, atau mesti mengikuti e-invois, perisian perakaunan atau invois boleh menjimatkan masa dan kesilapan. Anda boleh [layari direktori](/ms) untuk mencari akauntan dan pembekal perisian berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dalam pengeluaran invois
+
+- **Menghantar invois yang kabur atau tidak bernombor.** Ia melambatkan bayaran dan menyebabkan pertikaian, jadi nomborkan setiap invois dan huraikan setiap barang.
+- **Tidak menyatakan terma bayaran.** Pelanggan membayar apabila sesuai dengan mereka, jadi letakkan tarikh akhir dan butiran bayaran pada setiap dokumen.
+- **Mengeluarkan invois lewat.** Invois lewat ialah bayaran lewat, jadi hantar pada hari anda menghantar barang.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Cipta satu templat invois dengan butiran anda, skim penomboran, terma bayaran dan butiran bank.
+- **Seterusnya:** Sediakan hamparan rekod yang mudah dan sistem folder untuk invois dan resit.
+- **Kemudian:** Sahkan dengan akauntan atau pihak berkuasa berkaitan sama ada peraturan cukai atau e-invois terpakai kepada anda.
+- **Setiap bulan:** Semak invois yang belum dibayar, hantar peringatan dan failkan semuanya.
+
+Invois yang jelas jarang terasa seperti kelebihan daya saing, namun ia memendekkan masa antara menyiapkan kerja dan menerima bayaran. Rutin yang kemas dan konsisten melindungi wang tunai dan hubungan pelanggan anda serentak.`,
+        faqs: [
+          {
+            question: "Apakah yang patut ada dalam invois yang jelas?",
+            answer:
+              "Butiran perniagaan dan pelanggan anda, nombor invois yang unik, tarikh dikeluarkan, huraian setiap barang dengan kuantiti dan harga, jumlah, tarikh akhir dan cara bayaran. Jika anda berdaftar untuk cukai, tunjukkan butiran cukai seperti yang dikehendaki peraturan.",
+          },
+          {
+            question: "Apakah perbezaan antara sebut harga, invois dan resit?",
+            answer:
+              "Sebut harga menetapkan harga dan skop sebelum kerja bermula, invois meminta bayaran untuk apa yang dihantar, dan resit mengesahkan bayaran telah diterima. Mengaitkan ketiga-tiganya melalui nombor memastikan rekod anda jelas.",
+          },
+          {
+            question: "Bagaimana saya patut menomborkan invois?",
+            answer:
+              "Gunakan urutan berjalan yang mudah seperti INV-2026-001, jangan guna semula nombor, dan simpan nota kredit dalam sistem yang sama. Jurang dan pendua menimbulkan soalan kemudian.",
+          },
+          {
+            question: "Apakah terma bayaran yang patut saya gunakan?",
+            answer:
+              "Pilih terma yang boleh anda terima, seperti bayaran semasa penghantaran, tujuh hari atau tiga puluh hari, dan nyatakan pada setiap sebut harga dan invois. Terma yang lebih pendek membantu aliran tunai, dan pelanggan baharu mungkin diminta membayar deposit.",
+          },
+          {
+            question: "Patutkah saya mengambil deposit?",
+            answer:
+              "Untuk kerja yang lebih besar atau khas, biasanya ya. Nyatakan jumlahnya, apa yang diliputi dan sama ada ia boleh dikembalikan, beri resit, dan tolak pada invois akhir supaya baki jelas.",
+          },
+          {
+            question: "Adakah saya perlu mengenakan cukai pada invois saya?",
+            answer:
+              "Ia bergantung pada sama ada perniagaan anda mesti berdaftar dan apa yang anda jual. Peraturan dan ambang cukai jualan dan cukai perkhidmatan berubah, jadi sahkan dengan Jabatan Kastam Diraja Malaysia atau akauntan, dan jangan sekali-kali mengenakan cukai yang anda tidak berhak kutip.",
+          },
+          {
+            question: "Berapa lama saya patut menyimpan invois dan rekod?",
+            answer:
+              "Rekod perniagaan biasanya mesti disimpan selama beberapa tahun, dan tempoh tepatnya bergantung pada peraturan yang terpakai. Sahkan keperluan semasa dengan pihak berkuasa berkaitan, dan simpan salinan sandaran di tempat kedua.",
+          },
+          {
+            question: "Bilakah saya patut beralih kepada perisian invois atau e-invois?",
+            answer:
+              "Pertimbangkan perisian apabila pengeluaran invois mengambil masa berjam-jam setiap bulan, anda mengejar banyak bayaran, atau peraturan e-invois terpakai kepada perniagaan anda. Ambang dan tarikh telah disemak, jadi sahkan sama ada dan bila anda mesti mematuhinya.",
+          },
+        ],
+      },
+    },
+  },
 ];

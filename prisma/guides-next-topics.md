@@ -15,17 +15,18 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Email and Messaging Marketing: Building a Consent-Based List and Sending Campaigns That Work for Malaysian SMEs**
-   — Why owning your contact list matters, collecting contacts with clear
-   consent and PDPA awareness (to hedge, confirm current rules), choosing
-   email versus chat broadcasts, simple welcome and promotion sequences,
-   writing subject lines and calls to action, timing and frequency, unsub-
-   scribe handling, measuring opens and sales honestly, and avoiding spam
-   complaints.
+1. **Standard Operating Procedures and Checklists: Making Your Malaysian SME Run the Same Way Every Time**
+   — Why written routines matter, choosing which tasks to document first,
+   writing short step-by-step procedures and checklists in plain language,
+   opening and closing routines, using photos or short videos, training new
+   staff with them, assigning an owner for each procedure, reviewing and
+   updating after mistakes, keeping them easy to find in a shared folder,
+   and avoiding procedures that nobody follows.
 
-2. **Invoicing Basics for Small Businesses: Clear Invoices, Receipts, and Payment Terms for Malaysian SMEs**
-   — What a clear invoice contains, quotation to invoice to receipt flow,
-   numbering and records, setting and stating payment terms, deposits and
-   progress billing, including tax details when registered (to hedge,
-   confirm current rules), sending on time, reminders without friction,
-   handling disputes, and when to move to e-invoicing software.
+2. **Appointments, Bookings, and Reducing No-Shows for Service Businesses in Malaysia**
+   — Why missed appointments cost money, choosing a booking method (chat,
+   calendar, or booking tool), clear opening hours and slot lengths,
+   confirmation and reminder messages, deposits or cancellation terms
+   (to hedge, keep them clear and fair), managing waitlists and late
+   arrivals, handling walk-ins, recording customer preferences with consent,
+   and reviewing no-show patterns.
