@@ -23,11 +23,11 @@ Routine prompt for the full process). Each daily cycle:
    reading comments and scores honestly, closing the loop with customers,
    and turning findings into small, visible changes.
 
-2. **Getting Found Locally: Google Business Profile, Maps, and Local Search for Malaysian SMEs**
-   — Why local search matters, claiming and verifying a business profile,
-   accurate name, address, hours and categories, choosing photos, adding
-   services and products, asking for reviews fairly and replying to them,
-   keeping details consistent across listings, handling temporary closures
-   and festive hours, using posts and messages, and tracking calls and
-   direction requests (to hedge, platform features change, so check the
-   current options).
+2. **Buying and Maintaining Business Equipment: Lease or Buy, Servicing, and Replacement Planning for Malaysian SMEs**
+   — Why equipment decisions affect cash flow, listing what you really need,
+   comparing buying new, second-hand, leasing and renting, working out total
+   cost over the equipment's life, checking warranties and after-sales
+   support, scheduling servicing and keeping a simple equipment register,
+   training staff to use it properly, planning for breakdowns with backups,
+   insurance and records (to hedge, confirm tax treatment with an adviser),
+   and knowing when to repair, replace or sell.
