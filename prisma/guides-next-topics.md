@@ -15,18 +15,19 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Standard Operating Procedures and Checklists: Making Your Malaysian SME Run the Same Way Every Time**
-   — Why written routines matter, choosing which tasks to document first,
-   writing short step-by-step procedures and checklists in plain language,
-   opening and closing routines, using photos or short videos, training new
-   staff with them, assigning an owner for each procedure, reviewing and
-   updating after mistakes, keeping them easy to find in a shared folder,
-   and avoiding procedures that nobody follows.
+1. **Collecting Customer Feedback and Running Simple Surveys for Malaysian SMEs**
+   — Why feedback beats guessing, choosing what to ask, short in-person
+   and chat questions, simple online forms, timing the ask after a purchase
+   or visit, keeping surveys short and in the customer's language, using
+   consent and protecting personal data (to hedge, confirm current rules),
+   reading comments and scores honestly, closing the loop with customers,
+   and turning findings into small, visible changes.
 
-2. **Appointments, Bookings, and Reducing No-Shows for Service Businesses in Malaysia**
-   — Why missed appointments cost money, choosing a booking method (chat,
-   calendar, or booking tool), clear opening hours and slot lengths,
-   confirmation and reminder messages, deposits or cancellation terms
-   (to hedge, keep them clear and fair), managing waitlists and late
-   arrivals, handling walk-ins, recording customer preferences with consent,
-   and reviewing no-show patterns.
+2. **Buying and Maintaining Business Equipment: Lease or Buy, Servicing, and Replacement Planning for Malaysian SMEs**
+   — Why equipment decisions affect cash flow, listing what you really need,
+   comparing buying new, second-hand, leasing and renting, working out total
+   cost over the equipment's life, checking warranties and after-sales
+   support, scheduling servicing and keeping a simple equipment register,
+   training staff to use it properly, planning for breakdowns with backups,
+   insurance and records (to hedge, confirm tax treatment with an adviser),
+   and knowing when to repair, replace or sell.

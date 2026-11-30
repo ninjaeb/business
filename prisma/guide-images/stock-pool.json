@@ -1703,6 +1703,50 @@
       ],
       "description": "Asian woman multitasking with a laptop and smartphone",
       "usedBy": "email-and-messaging-marketing-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 7653605,
+      "tags": [
+        "operations",
+        "checklist",
+        "office",
+        "asian"
+      ],
+      "description": "Asian woman in an office writing on a clipboard",
+      "usedBy": "standard-operating-procedures-and-checklists-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 8519079,
+      "tags": [
+        "operations",
+        "team",
+        "laptop",
+        "notes"
+      ],
+      "description": "Colleagues brainstorming with laptops and notes in an office",
+      "usedBy": "standard-operating-procedures-and-checklists-for-malaysian-smes-team.webp"
+    },
+    {
+      "id": 4269266,
+      "tags": [
+        "service",
+        "reception",
+        "tablet",
+        "booking"
+      ],
+      "description": "Receptionist using a tablet at an office reception desk",
+      "usedBy": "appointments-bookings-and-no-shows-for-malaysian-service-businesses-cover.webp"
+    },
+    {
+      "id": 3992861,
+      "tags": [
+        "service",
+        "salon",
+        "consultation",
+        "customer"
+      ],
+      "description": "Two women in a hair consultation at a salon",
+      "usedBy": "appointments-bookings-and-no-shows-for-malaysian-service-businesses-consult.webp"
     }
   ]
 }
