@@ -15,18 +15,19 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Standard Operating Procedures and Checklists: Making Your Malaysian SME Run the Same Way Every Time**
-   — Why written routines matter, choosing which tasks to document first,
-   writing short step-by-step procedures and checklists in plain language,
-   opening and closing routines, using photos or short videos, training new
-   staff with them, assigning an owner for each procedure, reviewing and
-   updating after mistakes, keeping them easy to find in a shared folder,
-   and avoiding procedures that nobody follows.
+1. **Collecting Customer Feedback and Running Simple Surveys for Malaysian SMEs**
+   — Why feedback beats guessing, choosing what to ask, short in-person
+   and chat questions, simple online forms, timing the ask after a purchase
+   or visit, keeping surveys short and in the customer's language, using
+   consent and protecting personal data (to hedge, confirm current rules),
+   reading comments and scores honestly, closing the loop with customers,
+   and turning findings into small, visible changes.
 
-2. **Appointments, Bookings, and Reducing No-Shows for Service Businesses in Malaysia**
-   — Why missed appointments cost money, choosing a booking method (chat,
-   calendar, or booking tool), clear opening hours and slot lengths,
-   confirmation and reminder messages, deposits or cancellation terms
-   (to hedge, keep them clear and fair), managing waitlists and late
-   arrivals, handling walk-ins, recording customer preferences with consent,
-   and reviewing no-show patterns.
+2. **Getting Found Locally: Google Business Profile, Maps, and Local Search for Malaysian SMEs**
+   — Why local search matters, claiming and verifying a business profile,
+   accurate name, address, hours and categories, choosing photos, adding
+   services and products, asking for reviews fairly and replying to them,
+   keeping details consistent across listings, handling temporary closures
+   and festive hours, using posts and messages, and tracking calls and
+   direction requests (to hedge, platform features change, so check the
+   current options).
