@@ -1747,6 +1747,48 @@
       ],
       "description": "Two women in a hair consultation at a salon",
       "usedBy": "appointments-bookings-and-no-shows-for-malaysian-service-businesses-consult.webp"
+    },
+    {
+      "id": 7147614,
+      "tags": [
+        "equipment",
+        "tailor",
+        "workshop",
+        "asian"
+      ],
+      "description": "Asian female tailor sewing textile in a light workshop beside a mannequin",
+      "usedBy": "buying-and-maintaining-business-equipment-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 5973830,
+      "tags": [
+        "equipment",
+        "workshop",
+        "craftsman",
+        "asian"
+      ],
+      "description": "Asian craftsman sharpening a tool on a grinder in a bright workroom",
+      "usedBy": "buying-and-maintaining-business-equipment-for-malaysian-smes-grinder.webp"
+    },
+    {
+      "id": 8101976,
+      "tags": [
+        "feedback",
+        "office",
+        "tablet"
+      ],
+      "description": "Cheerful businesswoman with a tablet in a modern office",
+      "usedBy": "collecting-customer-feedback-and-surveys-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 4349917,
+      "tags": [
+        "feedback",
+        "cafe",
+        "staff"
+      ],
+      "description": "Two baristas in aprons laughing together in a modern cafe",
+      "usedBy": "collecting-customer-feedback-and-surveys-for-malaysian-smes-baristas.webp"
     }
   ]
 }
