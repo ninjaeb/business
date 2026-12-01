@@ -24,10 +24,11 @@ Routine prompt for the full process). Each daily cycle:
    claims (to hedge, courier terms vary, so read the current ones), and
    reviewing courier performance.
 
-2. **Tracking Leads, Follow-Ups, and Repeat Orders with a Simple Customer List or CRM for Malaysian SMEs**
-   — Why unrecorded enquiries are lost sales, what to record for each
-   contact, choosing between a spreadsheet and a simple CRM tool, capturing
-   leads from chat, calls and walk-ins, setting follow-up reminders,
-   stages from enquiry to repeat customer, keeping notes useful and
-   respectful, protecting personal data (to hedge, confirm current rules),
-   and reviewing which sources bring paying customers.
+2. **Wholesale and Bulk Orders for Malaysian SMEs: Pricing Tiers, Minimum Order Quantities, and Terms for Trade Customers**
+   — When selling wholesale makes sense, separating retail and trade
+   prices, working out margins at volume, setting minimum order quantities
+   and tiered discounts, trade terms such as deposits and credit
+   (to hedge, keep terms clear and confirm with an adviser), sample and
+   trial orders, production and stock planning for large orders, packing
+   and delivery for bulk, finding and keeping trade customers, and
+   avoiding over-commitment.
