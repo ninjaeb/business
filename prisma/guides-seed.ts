@@ -54183,4 +54183,1278 @@ Kurang ketidakhadiran jarang datang daripada satu helah bijak. Ia datang daripad
       },
     },
   },
+  {
+    slug: "collecting-customer-feedback-and-surveys-for-malaysian-smes",
+    title: "Collecting Customer Feedback and Running Simple Surveys for Malaysian SMEs",
+    seoTitle: "Customer Feedback and Simple Surveys for Malaysian SMEs",
+    seoDescription:
+      "Learn what to ask, when to ask and how to read the answers: short surveys, chat and QR forms, data care, and turning feedback into small, visible changes.",
+    coverImage: {
+      file: "collecting-customer-feedback-and-surveys-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling young woman in a green plaid blazer holding a dark green tablet against her chest in a bright office with a brick wall, with a colleague holding a notebook blurred in the background",
+      altTranslations: {
+        zh: "一位身穿绿色格子西装外套的微笑年轻女士，把深绿色平板电脑抱在胸前，站在有砖墙的明亮办公室里，背景中一位拿着笔记本的同事处于虚化状态",
+        ms: "Seorang wanita muda tersenyum berblazer kotak-kotak hijau memeluk tablet hijau tua di dadanya di pejabat terang berdinding bata, dengan seorang rakan sekerja memegang buku nota yang kabur di latar belakang",
+      },
+    },
+    contentImages: {
+      listening: {
+        file: "collecting-customer-feedback-and-surveys-for-malaysian-smes-baristas.webp",
+        mimeType: "image/webp",
+        alt: "Two smiling baristas in grey-green aprons laughing together beside an espresso machine at a wooden counter, one in a striped beanie holding a portafilter, with a plant behind them",
+        altTranslations: {
+          zh: "两位身穿灰绿色围裙的微笑咖啡师在木质柜台旁的咖啡机边一起大笑，其中一位戴着条纹针织帽、手持咖啡手柄，身后有一盆植物",
+          ms: "Dua barista tersenyum berapron kelabu-hijau ketawa bersama di sebelah mesin espreso di kaunter kayu, seorang berkupiah berjalur memegang portafilter, dengan pokok di belakang mereka",
+        },
+        after: "Ask one short question while the visit is still fresh in the customer's mind.",
+        afterTranslations: {
+          zh: "请在顾客对这次到访记忆犹新时，问一个简短的问题。",
+          ms: "Tanya satu soalan ringkas semasa lawatan itu masih segar dalam ingatan pelanggan.",
+        },
+      },
+    },
+    excerpt:
+      "Unhappy customers rarely complain, they simply stop coming. This guide helps Malaysian SMEs decide what to ask, collect feedback in person, by chat and with simple forms, protect personal data, read results honestly, and turn answers into small changes customers can see.",
+    body: `Most small business owners think they know what customers want, until a customer quietly stops coming. By then the reason is hard to learn, because unhappy people rarely complain. They simply go elsewhere.
+
+Asking for feedback on purpose, with a few short questions at the right time, tells you what to keep, what to fix, and what customers would happily pay for. You do not need expensive software, only a habit and a way to act on what you hear.
+
+This is general information, not legal advice. Customer feedback often involves names, phone numbers, or email addresses, and Malaysian personal data rules have been amended in recent years, so confirm the current requirements with the Personal Data Protection Department or a qualified adviser before you collect or store such details.
+
+## 1. Understand why feedback beats guessing
+
+### Silence is not satisfaction
+Most unhappy customers never complain. They leave. Asking gives them an easy way to tell you, and gives you a chance to put things right.
+
+### Customers see what you cannot
+You are too close to your own business to notice a confusing menu, a slow checkout, or an unclear price. Fresh eyes spot these quickly.
+
+### Feedback guides decisions
+Before you add a service, change a price, or move your hours, a few honest answers can save you from an expensive mistake. Our guide on understanding your customers and market research explains how to go further.
+
+### Asking builds loyalty
+People who are asked for their opinion and see you act on it feel valued, and they come back. Our guide on building customer loyalty and repeat business explains why this matters.
+
+## 2. Decide what you really want to know
+
+### Start with one clear question
+Choose the decision the feedback will help you make, such as "should we open on Sundays?" or "why do some customers not return?". A focused goal gives you useful answers.
+
+### Cover the main moments
+Think about the main steps a customer takes: finding you, ordering or booking, receiving the product or service, paying, and after-sales help. Pick the step you worry about most.
+
+### Mix scores and open comments
+A simple score, such as one to five, shows trends, while an open question such as "what is one thing we could do better?" shows reasons. Together they are far more useful than either alone.
+
+### Ask about what you can change
+Avoid questions about things you cannot or will not change, because they raise expectations you cannot meet.
+
+### Keep it to three to five questions
+Short surveys get answered. Every extra question loses people.
+
+## 3. Collect feedback face to face and in chat
+
+### Ask in person
+A friendly "was everything all right today?" at the counter or the end of a service costs nothing and often draws the most honest answers. Train your team to listen, not defend.
+
+### Use chat for quick checks
+If you already talk to customers on WhatsApp, a short message after delivery works well. Our guide on serving customers on WhatsApp explains how to keep it polite and brief.
+
+### Keep a small notebook
+Staff can note comments they hear during the day, both praise and complaints. A weekly look at these notes often shows patterns.
+
+### Watch behaviour as well as words
+Dishes left uneaten, items put back on the shelf, and questions asked again and again are feedback too.
+
+### Make it easy to be honest
+Smile, say thanks, and never argue with a comment. People stop telling you the truth if they feel judged.
+
+## 4. Use simple online forms
+
+### Choose a basic form tool
+A free or low-cost form tool is enough to start. Check how it stores answers, who can see them, and whether it suits your customers' devices.
+
+### Share it where customers already are
+Add a link or QR code to receipts, packaging, your chat replies, or your counter. Our guide on accepting digital payments in Malaysia explains how QR habits can work in your favour.
+
+### Make it mobile friendly
+Most customers will answer on a phone, so keep it short, with big buttons and no required typing.
+
+### Offer a choice of language
+Offer the form in the languages your customers use. Our guide on serving a multicultural market and tourists explains how.
+
+### Let people stay anonymous when you can
+Many people answer more honestly without a name. Ask for contact details only if you plan to follow up and have their permission.
+
+## 5. Time and word your questions well
+
+### Ask at the right moment
+Ask one short question while the visit is still fresh in the customer's mind. A message a few hours after a meal or a day after a delivery usually gets better answers than one a week later.
+
+### Use neutral wording
+"How was your experience?" is better than "Did you enjoy our excellent service?". Leading questions give flattering answers and teach you nothing.
+
+### Avoid asking two things at once
+"Was the food tasty and the service quick?" cannot be answered if one was good and one was not. Split it into two questions.
+
+### Say how long it will take
+"This takes one minute" respects people's time and raises response rates.
+
+### Do not over-ask
+Asking every customer after every visit becomes annoying. Ask a sample, or ask regular customers less often.
+
+> Feedback is only worth collecting if customers can see that you listened, so pick one change from each round and tell them about it.
+
+## 6. Protect personal data and stay fair
+
+### Collect only what you need
+If you only need a score and a comment, do not ask for an address or identity card number. Never ask for sensitive details in a survey.
+
+### Say what you will do with the answers
+A short line such as "we use your answers to improve our service, and we will not share your details" builds trust. Confirm current rules on consent and notices.
+
+### Keep the data safe
+Use a password-protected tool, limit who can see answers, and delete contact details you no longer need. Our guide on cybersecurity for Malaysian small businesses explains basic protection.
+
+### Do not buy or trade for reviews
+Offering a small thank-you for completing a survey is fine, but paying for positive reviews or hiding negative ones can mislead customers and breach platform rules and consumer rules.
+
+### Respect opt-outs
+If someone asks not to be contacted again, record it and stop.
+
+## 7. Read the results honestly
+
+### Look for patterns, not single comments
+One angry comment may be a bad day, while the same complaint from five people is a real problem. Group comments into themes.
+
+### Watch the scores over time
+Track the average score and the share of low scores each month. A trend tells you more than a single result.
+
+### Beware of small samples
+Ten answers do not describe a hundred customers. Treat small numbers as clues, not proof.
+
+### Include the quiet customers
+Remember that people who answer surveys are not everyone. Compare what they say with your sales, repeat visits, and returns.
+
+### Separate what is fixable
+Sort feedback into quick fixes, bigger projects, and things you will not change. Be honest about each category.
+
+## 8. Close the loop and make small changes
+
+### Thank people promptly
+A short thank-you, and a personal reply to detailed comments, shows that someone read them.
+
+### Fix problems quickly and quietly
+If someone reports a real problem, put it right, and let them know. Our guide on customer complaints, refunds, and consumer rights in Malaysia explains how to handle the harder cases.
+
+### Pick one or two changes each month
+A small change you actually make beats a long list you never start. Choose by how often the issue appears and how easy it is to fix.
+
+### Tell customers what changed
+A note on the counter or a chat message saying "you told us the queue was slow, so we added a second till" proves you listen. You can [browse the directory](/en) to find business advisers and survey tools near you, and [create a free business listing](/en/signup) so that customers can find your business and share their experience.
+
+### Review the process every quarter
+Check which questions were useful, drop those that were not, and refresh your survey so people do not tire of it.
+
+## Common mistakes Malaysian SMEs make with customer feedback
+
+- **Asking too many questions.** Long surveys go unanswered, so keep to three to five and respect people's time.
+- **Collecting feedback and doing nothing.** People stop answering when nothing changes, so act on one thing each round and tell them.
+- **Taking personal data you do not need.** It adds risk and puts people off, so ask only for what you will use and keep it secure.
+
+## Where to start
+
+- **This week:** Choose one decision you want feedback for and write three to five questions.
+- **Next:** Ask customers in person and by chat, and keep a notebook of what you hear.
+- **Then:** Set up a short online form with a QR code, in the languages your customers use.
+- **Every month:** Review the results, make one or two small changes, and tell customers what you did.
+
+Feedback does not need to be fancy. A habit of asking, listening, and visibly acting will tell you more about your customers than any guess, and it shows them that their opinion matters.`,
+    faqs: [
+      {
+        question: "Why should I ask customers for feedback?",
+        answer:
+          "Most unhappy customers never complain, they just leave. Asking gives them an easy way to tell you, shows you problems you cannot see yourself, and helps you decide what to change before spending money.",
+      },
+      {
+        question: "How many questions should a survey have?",
+        answer:
+          "Aim for three to five. Short surveys get answered, and every extra question loses people. Combine a simple score with one open question such as what is one thing we could do better.",
+      },
+      {
+        question: "When is the best time to ask?",
+        answer:
+          "Soon after the experience, while it is fresh, such as a few hours after a meal or a day after a delivery. Ask a sample of customers rather than everyone after every visit.",
+      },
+      {
+        question: "What is the easiest way to collect feedback?",
+        answer:
+          "Start with a friendly question at the counter or in a chat message after delivery, then add a short online form with a QR code. Keep a small notebook for comments staff hear during the day.",
+      },
+      {
+        question: "How do I handle personal data in surveys?",
+        answer:
+          "Collect only what you need, say how you will use it, store it securely, and delete what you no longer need. Personal data rules in Malaysia have been amended, so confirm the current requirements with the authority or an adviser.",
+      },
+      {
+        question: "Can I offer a reward for completing a survey?",
+        answer:
+          "A small thank-you is usually fine, but do not pay for positive reviews or hide negative ones, as that can mislead customers and breach platform and consumer rules.",
+      },
+      {
+        question: "How do I read the results fairly?",
+        answer:
+          "Look for patterns rather than single comments, track scores over time, treat small samples as clues, and compare what respondents say with your sales and repeat visits.",
+      },
+      {
+        question: "What should I do after collecting feedback?",
+        answer:
+          "Thank people, fix real problems quickly, choose one or two changes each month, and tell customers what changed. Customers stop answering when they see nothing happen.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "收集客户反馈并开展简单调查：马来西亚中小企业指南",
+        excerpt:
+          "不满的顾客很少抱怨，他们只是不再光顾。本指南帮助马来西亚中小企业决定该问什么，当面、通过聊天和简单表单收集反馈，保护个人数据，诚实地解读结果，并把答案转化为顾客看得到的小改变。",
+        body: `大多数小企业主以为自己知道顾客想要什么，直到有顾客悄悄不再光顾。到那时，原因已很难了解，因为不满的人很少抱怨，他们只是转身去了别处。
+
+有意识地索取反馈，在合适的时间提出几个简短的问题，就能告诉您该保留什么、该修正什么，以及顾客乐意付费买什么。您不需要昂贵的软件，只需要一个习惯，以及根据所听到的内容采取行动的方法。
+
+本文仅为一般信息，并非法律意见。顾客反馈往往涉及姓名、电话号码或电子邮件地址，而马来西亚的个人数据规则近年已有修订，因此在收集或保存这些资料之前，请向个人数据保护局或合资格的顾问确认当前要求。
+
+## 1. 了解为什么反馈胜过猜测
+
+### 沉默不等于满意
+大多数不满的顾客从不抱怨，他们直接离开。主动询问给了他们一个轻松告诉您的方式，也给了您纠正问题的机会。
+
+### 顾客看得到您看不到的东西
+您离自己的生意太近，注意不到令人困惑的菜单、缓慢的结账或不清楚的价格。新的眼光能很快发现这些问题。
+
+### 反馈引导决策
+在增加服务、调整价格或更改营业时间之前，几个诚实的答案可以让您避免代价高昂的错误。我们关于了解客户和市场调研的指南介绍了如何更进一步。
+
+### 询问建立忠诚度
+被征求意见并看到您采取行动的人会感到被重视，也会再次光顾。我们关于建立客户忠诚度和回头生意的指南解释了为什么这很重要。
+
+## 2. 确定您真正想知道什么
+
+### 从一个清晰的问题开始
+选择反馈将帮助您做出的决定，例如“我们应该在星期日营业吗？”或“为什么有些顾客不再回来？”。聚焦的目标会带来有用的答案。
+
+### 涵盖主要环节
+想一想顾客经历的主要步骤：找到您、下单或预约、收到产品或服务、付款以及售后协助。选择您最担心的那一步。
+
+### 结合评分和开放式意见
+简单的评分，例如一到五分，显示趋势，而“我们有哪一点可以做得更好？”这样的开放式问题则显示原因。两者结合远比单独使用更有用。
+
+### 询问您能改变的事
+避免询问您无法或不愿改变的事，因为这会引起您无法满足的期望。
+
+### 控制在三到五个问题
+简短的调查才会有人回答。每多一个问题就会流失一些人。
+
+## 3. 当面和通过聊天收集反馈
+
+### 当面询问
+在柜台或服务结束时友善地问一句“今天一切都好吗？”不花分文，往往能得到最诚实的回答。请训练您的团队倾听，而不是辩解。
+
+### 用聊天快速确认
+如果您已经通过 WhatsApp 与顾客交流，送货后发一条简短的信息效果很好。我们关于在 WhatsApp 上服务客户的指南介绍了如何保持礼貌和简洁。
+
+### 准备一本小笔记本
+员工可以记下白天听到的意见，包括赞美和投诉。每周查看这些笔记，往往能发现规律。
+
+### 既看言语也看行为
+没吃完的菜、被放回货架的商品，以及一再被问的问题，也都是反馈。
+
+### 让人容易说真话
+微笑，说谢谢，永远不要与意见争辩。如果人们觉得被评判，就会不再对您说真话。
+
+## 4. 使用简单的线上表单
+
+### 选择基本的表单工具
+免费或低成本的表单工具就足以起步。请查看它如何存储答案、谁能看到，以及是否适合您顾客的设备。
+
+### 放在顾客已经在的地方
+在收据、包装、聊天回复或柜台上加上链接或二维码。我们关于在马来西亚接受数字支付的指南解释了二维码习惯如何对您有利。
+
+### 让它适合手机
+大多数顾客会用手机回答，所以请保持简短，使用大按钮，并避免必须打字。
+
+### 提供语言选择
+用您的顾客所使用的语言提供表单。我们关于服务多元文化市场和游客的指南介绍了方法。
+
+### 尽可能允许匿名
+许多人在不留名时回答得更诚实。只有在您打算跟进并且获得许可时，才索取联系方式。
+
+## 5. 把握提问的时机和措辞
+
+### 在合适的时刻询问
+请在顾客对这次到访记忆犹新时，问一个简短的问题。用餐后几小时或送货后一天发出的信息，通常比一周后得到更好的答案。
+
+### 使用中立的措辞
+“您的体验如何？”比“您喜欢我们出色的服务吗？”更好。引导性的问题只会得到恭维的答案，什么也教不了您。
+
+### 避免一次问两件事
+“食物好吃而且服务迅速吗？”如果一项好一项不好，就无法回答。请拆成两个问题。
+
+### 说明需要多长时间
+“这只需要一分钟”尊重人们的时间，也能提高回复率。
+
+### 不要问得太多
+在每次到访后询问每位顾客会令人厌烦。请抽样询问，或对熟客少问一些。
+
+> 只有当顾客看得到您确实听取了意见，反馈才值得收集，所以每一轮选一项改变，并告诉他们。
+
+## 6. 保护个人数据并保持公平
+
+### 只收集您需要的
+如果您只需要一个评分和一条意见，就不要索取地址或身份证号码。切勿在调查中索取敏感资料。
+
+### 说明您将如何使用答案
+一句简短的话，例如“我们用您的答案来改善服务，不会分享您的资料”，能建立信任。请确认当前关于同意和通知的规则。
+
+### 确保数据安全
+使用有密码保护的工具，限制谁能查看答案，并删除不再需要的联系方式。我们关于马来西亚小企业网络安全的指南解释了基本防护。
+
+### 不要买卖评价
+为完成调查而提供小小的谢礼是可以的，但付费换取好评或隐藏差评可能误导顾客，并违反平台规则和消费者规则。
+
+### 尊重退出请求
+如果有人要求不要再联系，请记录下来并停止。
+
+## 7. 诚实地解读结果
+
+### 寻找规律，而不是单一意见
+一条愤怒的意见可能只是糟糕的一天，而五个人提出同样的投诉则是真正的问题。把意见按主题分组。
+
+### 观察分数随时间的变化
+每月追踪平均分和低分的比例。趋势比单一结果能告诉您更多。
+
+### 提防小样本
+十个答案无法代表一百位顾客。把小数字当作线索，而不是证据。
+
+### 把沉默的顾客也考虑进去
+请记住，回答调查的人并不代表所有人。把他们所说的与您的销售、回头次数和退货进行比较。
+
+### 区分可以修正的事项
+把反馈分为快速修正、较大的项目和您不会改变的事。对每一类都要诚实。
+
+## 8. 形成闭环并做出小改变
+
+### 及时致谢
+一句简短的感谢，以及对详细意见的亲自回复，表明有人读过它们。
+
+### 迅速而低调地解决问题
+如果有人反映了真正的问题，请改正，并让他们知道。我们关于马来西亚客户投诉、退款和消费者权益的指南解释了如何处理较困难的情况。
+
+### 每月选择一两项改变
+一项您真正做到的小改变，胜过一张永远不会开始的长清单。根据问题出现的频率和解决的难易程度来选择。
+
+### 告诉顾客改变了什么
+柜台上的一张便条或一条聊天信息，写着“您告诉我们排队太慢，所以我们增加了第二个收银台”，证明您在倾听。您可以[浏览名录](/zh)寻找附近的商业顾问和调查工具，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业并分享他们的体验。
+
+### 每季度检视流程
+检查哪些问题有用，删除没用的，并更新调查，免得人们厌倦。
+
+## 马来西亚中小企业在客户反馈方面常犯的错误
+
+- **问得太多。** 冗长的调查没人回答，所以请控制在三到五个问题，并尊重人们的时间。
+- **收集了反馈却什么也不做。** 当什么都没有改变时，人们就不再回答，所以每一轮针对一件事采取行动，并告诉他们。
+- **收集不需要的个人数据。** 这会增加风险并让人反感，所以只索取您会用到的内容，并确保安全。
+
+## 从哪里开始
+
+- **本周：**选择一项您想要反馈的决定，并写下三到五个问题。
+- **接下来：**当面和通过聊天询问顾客，并用笔记本记录您听到的内容。
+- **然后：**用您顾客所使用的语言，建立一份附带二维码的简短线上表单。
+- **每个月：**检视结果，做出一两项小改变，并告诉顾客您做了什么。
+
+反馈不需要花哨。询问、倾听并明显采取行动的习惯，比任何猜测都更能告诉您顾客的想法，也让他们知道他们的意见很重要。`,
+        faqs: [
+          {
+            question: "我为什么要向顾客征求反馈？",
+            answer:
+              "大多数不满的顾客从不抱怨，他们直接离开。主动询问给了他们一个轻松告诉您的方式，让您看到自己看不到的问题，并帮助您在花钱之前决定该改变什么。",
+          },
+          {
+            question: "一份调查应该有多少个问题？",
+            answer:
+              "目标是三到五个。简短的调查才会有人回答，每多一个问题就会流失一些人。把简单的评分与一个开放式问题结合，例如我们有哪一点可以做得更好。",
+          },
+          {
+            question: "什么时候询问最好？",
+            answer:
+              "在体验之后不久、记忆犹新时，例如用餐后几小时或送货后一天。请抽样询问一部分顾客，而不是每次到访后询问所有人。",
+          },
+          {
+            question: "收集反馈最简单的方法是什么？",
+            answer:
+              "先在柜台或送货后的聊天信息中友善地问一句，再加上一份附带二维码的简短线上表单。准备一本小笔记本，记录员工白天听到的意见。",
+          },
+          {
+            question: "我该如何在调查中处理个人数据？",
+            answer:
+              "只收集您需要的内容，说明您将如何使用，安全存放，并删除不再需要的资料。马来西亚的个人数据规则已有修订，因此请向相关机构或顾问确认当前要求。",
+          },
+          {
+            question: "我可以为完成调查提供奖励吗？",
+            answer:
+              "小小的谢礼通常没问题，但不要付费换取好评或隐藏差评，因为这可能误导顾客，并违反平台和消费者规则。",
+          },
+          {
+            question: "我该如何公平地解读结果？",
+            answer:
+              "寻找规律而不是单一意见，追踪分数随时间的变化，把小样本当作线索，并把受访者所说的与您的销售和回头次数进行比较。",
+          },
+          {
+            question: "收集反馈之后我该做什么？",
+            answer:
+              "感谢大家，迅速纠正真正的问题，每月选择一两项改变，并告诉顾客改变了什么。当顾客看到什么都没发生，就会停止回答。",
+          },
+        ],
+      },
+      ms: {
+        title: "Mengumpul Maklum Balas Pelanggan dan Menjalankan Tinjauan Mudah untuk PKS Malaysia",
+        excerpt:
+          "Pelanggan yang tidak puas hati jarang mengadu, mereka hanya berhenti datang. Panduan ini membantu PKS Malaysia memutuskan apa yang hendak ditanya, mengumpul maklum balas secara bersemuka, melalui sembang dan borang mudah, melindungi data peribadi, membaca keputusan dengan jujur, dan menukar jawapan kepada perubahan kecil yang dapat dilihat pelanggan.",
+        body: `Kebanyakan pemilik perniagaan kecil menyangka mereka tahu apa yang pelanggan mahu, sehinggalah seorang pelanggan senyap-senyap berhenti datang. Pada ketika itu, puncanya sukar diketahui, kerana orang yang tidak puas hati jarang mengadu. Mereka hanya pergi ke tempat lain.
+
+Meminta maklum balas dengan sengaja, dengan beberapa soalan ringkas pada masa yang tepat, memberitahu anda apa yang perlu dikekalkan, apa yang perlu dibaiki, dan apa yang pelanggan sanggup bayar. Anda tidak memerlukan perisian mahal, hanya satu tabiat dan cara untuk bertindak atas apa yang anda dengar.
+
+Ini maklumat umum, bukan nasihat undang-undang. Maklum balas pelanggan sering melibatkan nama, nombor telefon atau alamat e-mel, dan peraturan data peribadi Malaysia telah dipinda sejak kebelakangan ini, jadi sahkan keperluan semasa dengan Jabatan Perlindungan Data Peribadi atau penasihat yang layak sebelum anda mengumpul atau menyimpan butiran sedemikian.
+
+## 1. Fahami mengapa maklum balas mengatasi andaian
+
+### Senyap bukan kepuasan
+Kebanyakan pelanggan yang tidak puas hati tidak pernah mengadu. Mereka pergi. Bertanya memberi mereka cara mudah untuk memberitahu anda, dan memberi anda peluang untuk memperbetulkan keadaan.
+
+### Pelanggan melihat apa yang anda tidak nampak
+Anda terlalu dekat dengan perniagaan sendiri untuk perasan menu yang mengelirukan, pembayaran yang perlahan atau harga yang tidak jelas. Pandangan baharu mengesannya dengan cepat.
+
+### Maklum balas memandu keputusan
+Sebelum anda menambah perkhidmatan, menukar harga atau mengalihkan waktu operasi, beberapa jawapan jujur boleh menyelamatkan anda daripada kesilapan yang mahal. Panduan kami tentang memahami pelanggan dan penyelidikan pasaran menerangkan cara untuk melangkah lebih jauh.
+
+### Bertanya membina kesetiaan
+Orang yang diminta pendapat dan melihat anda bertindak berasa dihargai, dan mereka kembali. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan mengapa ini penting.
+
+## 2. Tentukan apa yang sebenarnya anda mahu tahu
+
+### Mulakan dengan satu soalan yang jelas
+Pilih keputusan yang akan dibantu oleh maklum balas itu, seperti "patutkah kita buka pada hari Ahad?" atau "mengapa sesetengah pelanggan tidak kembali?". Matlamat yang tertumpu memberi jawapan yang berguna.
+
+### Liputi detik utama
+Fikirkan langkah utama yang diambil pelanggan: mencari anda, memesan atau menempah, menerima produk atau perkhidmatan, membayar dan bantuan selepas jualan. Pilih langkah yang paling anda bimbangkan.
+
+### Gabungkan skor dan komen terbuka
+Skor mudah, seperti satu hingga lima, menunjukkan aliran, manakala soalan terbuka seperti "apakah satu perkara yang boleh kami lakukan dengan lebih baik?" menunjukkan sebab. Bersama-sama, ia jauh lebih berguna daripada satu sahaja.
+
+### Tanya tentang apa yang boleh anda ubah
+Elakkan soalan tentang perkara yang tidak boleh atau tidak akan anda ubah, kerana ia menimbulkan jangkaan yang tidak dapat anda penuhi.
+
+### Hadkan kepada tiga hingga lima soalan
+Tinjauan pendek mendapat jawapan. Setiap soalan tambahan menghilangkan orang.
+
+## 3. Kumpulkan maklum balas secara bersemuka dan dalam sembang
+
+### Tanya secara peribadi
+"Semuanya baik hari ini?" yang mesra di kaunter atau di akhir perkhidmatan tidak memerlukan kos dan sering menarik jawapan paling jujur. Latih pasukan anda untuk mendengar, bukan membela diri.
+
+### Gunakan sembang untuk semakan pantas
+Jika anda sudah berbual dengan pelanggan di WhatsApp, mesej ringkas selepas penghantaran berfungsi dengan baik. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara mengekalkannya sopan dan ringkas.
+
+### Simpan buku nota kecil
+Kakitangan boleh mencatat komen yang didengar sepanjang hari, sama ada pujian atau aduan. Melihat catatan ini setiap minggu sering menunjukkan corak.
+
+### Perhatikan tingkah laku selain kata-kata
+Hidangan yang tidak dihabiskan, barang yang diletakkan semula di rak dan soalan yang ditanya berulang kali juga ialah maklum balas.
+
+### Permudahkan orang untuk jujur
+Senyum, ucap terima kasih dan jangan sekali-kali berbalah dengan komen. Orang berhenti memberitahu anda kebenaran jika mereka rasa dihakimi.
+
+## 4. Gunakan borang dalam talian yang mudah
+
+### Pilih alat borang asas
+Alat borang percuma atau berkos rendah sudah memadai untuk bermula. Semak bagaimana ia menyimpan jawapan, siapa yang boleh melihatnya, dan sama ada ia sesuai dengan peranti pelanggan anda.
+
+### Kongsikan di tempat pelanggan sudah berada
+Tambah pautan atau kod QR pada resit, bungkusan, balasan sembang atau kaunter anda. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan bagaimana tabiat QR boleh memberi manfaat kepada anda.
+
+### Jadikan ia mesra telefon
+Kebanyakan pelanggan akan menjawab di telefon, jadi pastikan ia ringkas, dengan butang besar dan tanpa taipan yang wajib.
+
+### Tawarkan pilihan bahasa
+Tawarkan borang dalam bahasa yang digunakan pelanggan anda. Panduan kami tentang melayani pasaran pelbagai budaya dan pelancong menerangkan caranya.
+
+### Biarkan orang kekal tanpa nama apabila boleh
+Ramai orang menjawab dengan lebih jujur tanpa nama. Minta butiran hubungan hanya jika anda merancang membuat susulan dan mempunyai kebenaran mereka.
+
+## 5. Tentukan masa dan perkataan soalan dengan baik
+
+### Tanya pada saat yang tepat
+Tanya satu soalan ringkas semasa lawatan itu masih segar dalam ingatan pelanggan. Mesej beberapa jam selepas makan atau sehari selepas penghantaran biasanya mendapat jawapan lebih baik daripada seminggu kemudian.
+
+### Gunakan perkataan neutral
+"Bagaimana pengalaman anda?" lebih baik daripada "Adakah anda menikmati perkhidmatan cemerlang kami?". Soalan yang memimpin memberi jawapan yang menyanjung dan tidak mengajar anda apa-apa.
+
+### Elakkan bertanya dua perkara serentak
+"Adakah makanan sedap dan perkhidmatan pantas?" tidak boleh dijawab jika satu baik dan satu tidak. Pecahkan kepada dua soalan.
+
+### Nyatakan berapa lama ia mengambil masa
+"Ini mengambil masa satu minit" menghormati masa orang dan meningkatkan kadar jawapan.
+
+### Jangan terlalu banyak bertanya
+Bertanya kepada setiap pelanggan selepas setiap lawatan menjadi menjengkelkan. Tanya sampel, atau tanya pelanggan tetap dengan kurang kerap.
+
+> Maklum balas hanya berbaloi dikumpul jika pelanggan dapat melihat bahawa anda mendengar, jadi pilih satu perubahan daripada setiap pusingan dan beritahu mereka.
+
+## 6. Lindungi data peribadi dan kekal adil
+
+### Kumpulkan hanya apa yang anda perlukan
+Jika anda hanya memerlukan skor dan komen, jangan minta alamat atau nombor kad pengenalan. Jangan sekali-kali meminta butiran sensitif dalam tinjauan.
+
+### Nyatakan apa yang akan anda lakukan dengan jawapan
+Satu baris ringkas seperti "kami menggunakan jawapan anda untuk memperbaiki perkhidmatan kami, dan kami tidak akan berkongsi butiran anda" membina kepercayaan. Sahkan peraturan semasa tentang persetujuan dan notis.
+
+### Pastikan data selamat
+Gunakan alat yang dilindungi kata laluan, hadkan siapa yang boleh melihat jawapan, dan padam butiran hubungan yang tidak lagi diperlukan. Panduan kami tentang keselamatan siber untuk perniagaan kecil Malaysia menerangkan perlindungan asas.
+
+### Jangan beli atau tukar ulasan
+Menawarkan ucapan terima kasih kecil kerana melengkapkan tinjauan tidak mengapa, tetapi membayar untuk ulasan positif atau menyembunyikan yang negatif boleh mengelirukan pelanggan dan melanggar peraturan platform dan peraturan pengguna.
+
+### Hormati pilihan keluar
+Jika seseorang meminta supaya tidak dihubungi lagi, rekodkan dan berhenti.
+
+## 7. Baca keputusan dengan jujur
+
+### Cari corak, bukan komen tunggal
+Satu komen marah mungkin hari yang buruk, manakala aduan yang sama daripada lima orang ialah masalah sebenar. Kumpulkan komen kepada tema.
+
+### Perhatikan skor dari semasa ke semasa
+Jejaki skor purata dan kadar skor rendah setiap bulan. Aliran memberitahu anda lebih banyak daripada satu keputusan.
+
+### Berhati-hati dengan sampel kecil
+Sepuluh jawapan tidak menggambarkan seratus pelanggan. Anggap angka kecil sebagai petunjuk, bukan bukti.
+
+### Sertakan pelanggan yang senyap
+Ingat bahawa orang yang menjawab tinjauan bukan semua orang. Bandingkan apa yang mereka katakan dengan jualan, lawatan berulang dan pemulangan anda.
+
+### Asingkan apa yang boleh dibaiki
+Susun maklum balas kepada pembetulan pantas, projek lebih besar dan perkara yang tidak akan anda ubah. Jujurlah tentang setiap kategori.
+
+## 8. Tutup kitaran dan buat perubahan kecil
+
+### Berterima kasih dengan segera
+Ucapan terima kasih ringkas, dan balasan peribadi kepada komen terperinci, menunjukkan seseorang telah membacanya.
+
+### Betulkan masalah dengan cepat dan tenang
+Jika seseorang melaporkan masalah sebenar, betulkan dan beritahu mereka. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna di Malaysia menerangkan cara mengendalikan kes yang lebih sukar.
+
+### Pilih satu atau dua perubahan setiap bulan
+Perubahan kecil yang benar-benar anda buat mengatasi senarai panjang yang tidak pernah dimulakan. Pilih mengikut kekerapan isu itu muncul dan betapa mudah ia dibaiki.
+
+### Beritahu pelanggan apa yang berubah
+Nota di kaunter atau mesej sembang yang berbunyi "anda memberitahu kami barisan perlahan, jadi kami menambah kaunter kedua" membuktikan anda mendengar. Anda boleh [layari direktori](/ms) untuk mencari penasihat perniagaan dan alat tinjauan berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan anda dan berkongsi pengalaman mereka.
+
+### Semak proses setiap suku tahun
+Semak soalan mana yang berguna, gugurkan yang tidak, dan segarkan tinjauan anda supaya orang tidak jemu.
+
+## Kesilapan biasa PKS Malaysia dengan maklum balas pelanggan
+
+- **Bertanya terlalu banyak soalan.** Tinjauan panjang tidak dijawab, jadi kekal pada tiga hingga lima soalan dan hormati masa orang.
+- **Mengumpul maklum balas dan tidak berbuat apa-apa.** Orang berhenti menjawab apabila tiada apa yang berubah, jadi bertindak atas satu perkara setiap pusingan dan beritahu mereka.
+- **Mengambil data peribadi yang tidak diperlukan.** Ia menambah risiko dan menyebabkan orang tidak selesa, jadi minta hanya apa yang akan anda gunakan dan pastikan ia selamat.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Pilih satu keputusan yang anda mahu maklum balas dan tulis tiga hingga lima soalan.
+- **Seterusnya:** Tanya pelanggan secara peribadi dan melalui sembang, dan simpan buku nota tentang apa yang anda dengar.
+- **Kemudian:** Sediakan borang dalam talian yang ringkas dengan kod QR, dalam bahasa yang digunakan pelanggan anda.
+- **Setiap bulan:** Semak keputusan, buat satu atau dua perubahan kecil, dan beritahu pelanggan apa yang anda lakukan.
+
+Maklum balas tidak perlu mewah. Tabiat bertanya, mendengar dan bertindak secara nyata akan memberitahu anda lebih banyak tentang pelanggan berbanding sebarang andaian, dan ia menunjukkan kepada mereka bahawa pendapat mereka penting.`,
+        faqs: [
+          {
+            question: "Mengapa saya patut meminta maklum balas pelanggan?",
+            answer:
+              "Kebanyakan pelanggan yang tidak puas hati tidak pernah mengadu, mereka hanya pergi. Bertanya memberi mereka cara mudah untuk memberitahu anda, menunjukkan masalah yang anda tidak nampak sendiri, dan membantu anda memutuskan apa yang hendak diubah sebelum membelanjakan wang.",
+          },
+          {
+            question: "Berapa banyak soalan yang patut ada dalam tinjauan?",
+            answer:
+              "Sasarkan tiga hingga lima. Tinjauan pendek mendapat jawapan, dan setiap soalan tambahan menghilangkan orang. Gabungkan skor mudah dengan satu soalan terbuka seperti apakah satu perkara yang boleh kami lakukan dengan lebih baik.",
+          },
+          {
+            question: "Bilakah masa terbaik untuk bertanya?",
+            answer:
+              "Tidak lama selepas pengalaman itu, semasa ia masih segar, seperti beberapa jam selepas makan atau sehari selepas penghantaran. Tanya sampel pelanggan dan bukannya semua orang selepas setiap lawatan.",
+          },
+          {
+            question: "Apakah cara paling mudah untuk mengumpul maklum balas?",
+            answer:
+              "Mulakan dengan soalan mesra di kaunter atau mesej sembang selepas penghantaran, kemudian tambah borang dalam talian yang ringkas dengan kod QR. Simpan buku nota kecil untuk komen yang didengar kakitangan sepanjang hari.",
+          },
+          {
+            question: "Bagaimana saya mengendalikan data peribadi dalam tinjauan?",
+            answer:
+              "Kumpulkan hanya apa yang anda perlukan, nyatakan bagaimana anda akan menggunakannya, simpan dengan selamat, dan padam apa yang tidak lagi diperlukan. Peraturan data peribadi di Malaysia telah dipinda, jadi sahkan keperluan semasa dengan pihak berkuasa atau penasihat.",
+          },
+          {
+            question: "Bolehkah saya menawarkan ganjaran untuk melengkapkan tinjauan?",
+            answer:
+              "Ucapan terima kasih kecil biasanya tidak mengapa, tetapi jangan membayar untuk ulasan positif atau menyembunyikan yang negatif, kerana itu boleh mengelirukan pelanggan dan melanggar peraturan platform dan pengguna.",
+          },
+          {
+            question: "Bagaimana saya membaca keputusan dengan adil?",
+            answer:
+              "Cari corak dan bukannya komen tunggal, jejaki skor dari semasa ke semasa, anggap sampel kecil sebagai petunjuk, dan bandingkan apa yang dikatakan responden dengan jualan dan lawatan berulang anda.",
+          },
+          {
+            question: "Apakah yang patut saya lakukan selepas mengumpul maklum balas?",
+            answer:
+              "Ucap terima kasih, betulkan masalah sebenar dengan cepat, pilih satu atau dua perubahan setiap bulan, dan beritahu pelanggan apa yang berubah. Pelanggan berhenti menjawab apabila mereka melihat tiada apa yang berlaku.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "buying-and-maintaining-business-equipment-for-malaysian-smes",
+    title: "Buying and Maintaining Business Equipment: Lease or Buy, Servicing, and Replacement Planning for Malaysian SMEs",
+    seoTitle: "Buying and Maintaining Equipment for Malaysian SMEs",
+    seoDescription:
+      "Choose equipment wisely: compare buying, second-hand, leasing and renting, count total cost, check warranties, plan servicing and know when to replace.",
+    coverImage: {
+      file: "buying-and-maintaining-business-equipment-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A close view of a woman with a dark fringe and a patterned scarf concentrating as she guides cream fabric through a grey sewing machine, with a mannequin blurred behind her",
+      altTranslations: {
+        zh: "一位留着深色刘海、围着花纹围巾的女士专注地引导米色布料穿过灰色缝纫机的特写，身后是虚化的人台",
+        ms: "Gambar dekat seorang wanita berjuntai gelap dan berskarf bercorak yang menumpukan perhatian sambil membimbing kain krim melalui mesin jahit kelabu, dengan patung peraga yang kabur di belakangnya",
+      },
+    },
+    contentImages: {
+      grinder: {
+        file: "buying-and-maintaining-business-equipment-for-malaysian-smes-grinder.webp",
+        mimeType: "image/webp",
+        alt: "A man in glasses and a black t-shirt leaning over a bench grinder to sharpen a tool in a bright woodworking workshop with timber boards and hand tools on the walls",
+        altTranslations: {
+          zh: "一位戴眼镜、身穿黑色T恤的男士俯身在台式砂轮机上打磨工具，所在的明亮木工作坊里，墙上挂着木板和手工具",
+          ms: "Seorang lelaki berkaca mata dan berbaju-T hitam membongkok di atas pengisar bangku untuk mengasah alat di bengkel kayu yang terang dengan papan kayu dan alatan tangan di dinding",
+        },
+        after: "Sharpen, oil, clean, and check tools on a schedule, not only when they fail.",
+        afterTranslations: {
+          zh: "按计划而不是只在故障时才对工具进行打磨、上油、清洁和检查。",
+          ms: "Asah, minyak, bersihkan dan periksa alatan mengikut jadual, bukan hanya apabila ia rosak.",
+        },
+      },
+    },
+    excerpt:
+      "Equipment is often a small business's biggest purchase after premises, and poor choices drain cash and stall orders. This guide helps Malaysian SMEs list what they really need, compare buying, second-hand, leasing and renting, count total cost, check warranties, schedule servicing and plan replacements.",
+    body: `Whether it is an oven, a sewing machine, a laptop, or a delivery van, equipment is often the biggest single purchase a small business makes after its premises. A good choice quietly earns money for years. A poor one drains cash, stalls orders, and leaves you scrambling on your busiest day.
+
+Most owners buy in a hurry, when something breaks or a big order arrives, and then neglect servicing until a breakdown forces the issue. A calmer routine of planning, choosing, maintaining, and replacing costs less and stresses everyone less.
+
+This is general information, not financial, tax, or legal advice. Tax treatment of equipment, financing terms, and safety rules can change and differ by case, so confirm the details with an accountant, the relevant authority, or your financier before you commit.
+
+## 1. Understand how equipment affects your cash flow
+
+### Equipment is a cash decision first
+A machine that costs a lot upfront can strain your bank balance for months, even if it pays for itself later. Our guide on managing cash flow explains how to protect your cushion.
+
+### Count the whole cost, not only the price
+Add delivery, installation, training, consumables, electricity, servicing, and insurance. The sticker price is often only part of what you will spend.
+
+### Link equipment to revenue
+Ask what the equipment will let you sell, save, or do faster, and by roughly how much. A purchase with no clear link to income is a warning sign.
+
+### Avoid buying to feel professional
+Owners sometimes buy a bigger machine than they need because it feels like progress. Match capacity to real demand, with room to grow, not to your hopes.
+
+## 2. List what you really need
+
+### Separate needs from wants
+Write two lists: equipment without which you cannot serve customers, and equipment that would be nice to have. Buy from the first list first.
+
+### Describe the job in plain terms
+How many items per hour, how big, how often, how long a day? Clear numbers make it easy to compare options and to talk to suppliers.
+
+### Ask the people who use it
+Staff who work with the equipment every day know what slows them down. Ask them what features matter most.
+
+### Check space, power, and access
+Measure the room, the doorway, and the floor, and confirm the power supply and ventilation. A machine that does not fit or trips the supply is a costly mistake.
+
+### Check any rules that apply
+Some equipment needs approvals, safety checks, or licences. Confirm with the relevant authority before you buy. Our guide on business licences and permits in Malaysia explains the wider picture.
+
+## 3. Compare buying new, second-hand, leasing, and renting
+
+### Buying new
+New equipment usually comes with a warranty, current features, and support, but it costs the most upfront and loses value quickly.
+
+### Buying second-hand
+Used equipment can save a lot, especially for basic tools. Inspect it, ask about its history, test it under load, and check that spare parts are still available.
+
+### Leasing or hire purchase
+Spreading payments eases cash flow but adds interest and commitments. Read the terms carefully, including what happens if you stop paying. Our guide on managing business debt and loan repayments explains how to keep repayments safe.
+
+### Renting for short needs
+For one-off jobs or seasonal peaks, renting can beat owning. Compare the rental total with the cost of buying and selling again.
+
+### Look for support schemes
+Some grants or financing schemes for small businesses cover equipment, but conditions and availability change. Our guide on SME grants and funding in Malaysia explains how to check what is current.
+
+## 4. Work out the total cost over the equipment's life
+
+### Estimate how long it will last
+Ask suppliers and other owners how many years of normal use to expect, and be cautious about optimistic claims.
+
+### Add up the yearly running costs
+Include power, supplies, servicing, repairs, insurance, and any licences. Divide the total by the units you expect to produce or the hours you expect to use.
+
+### Compare options on cost per year
+A cheaper machine that fails after two years can cost more than a dearer one that lasts six. Compare the cost per year of use, not only the purchase price.
+
+### Think about resale value
+Well-known brands and well-kept machines often sell for more later, which lowers your true cost.
+
+### Plan the funding
+Decide whether to pay from savings, borrow, or lease, and check that your cash flow forecast still works after the first payments.
+
+## 5. Check warranties and after-sales support
+
+### Read the warranty carefully
+Check what is covered, for how long, who pays for parts and labour, and what voids it, such as using the wrong supplies or skipping servicing.
+
+### Ask about local support
+Find out where the technicians are, how quickly they respond, and whether spare parts are kept in Malaysia. A great machine that takes a month to repair can sink a small business.
+
+### Check the supplier's reputation
+Ask other owners, read reviews, and favour suppliers who stand behind what they sell. Our guide on managing supplier relationships and negotiating better terms explains how to deal with them.
+
+### Get everything in writing
+Ask for a written quotation, the warranty, delivery dates, and installation terms. Our guide on contracts and terms for small businesses explains what to look for.
+
+### Keep the paperwork
+Store the invoice, warranty card, and manuals together. You will need them if something goes wrong.
+
+## 6. Schedule servicing and keep a simple equipment register
+
+### Service on a schedule
+Sharpen, oil, clean, and check tools on a schedule, not only when they fail. Use the maker's guidance as a starting point, and adjust it to how hard you use the equipment.
+
+### Keep a simple register
+List each item with its purchase date, price, supplier, warranty end date, service dates, and where the manual is. A single sheet is enough.
+
+### Record faults and repairs
+Note every breakdown and what it cost. Patterns reveal machines that are reaching the end of their useful life.
+
+### Use daily checks
+A quick look at the start of each day, such as cleanliness, leaks, odd noises, and safety guards, catches small problems before they grow.
+
+### Ask a qualified person for the risky checks
+Electrical, gas, pressure, and lifting equipment may need qualified inspection under current rules. Confirm what applies to you.
+
+## 7. Train staff and plan for breakdowns
+
+### Train everyone who uses the equipment
+Show the correct way to start, use, clean, and shut down, and let each person practise while you watch. Our guide on standard operating procedures and checklists explains how to write simple instructions.
+
+### Post short instructions near the machine
+A simple card with the key steps and safety rules helps people remember. Include who to call if something goes wrong.
+
+### Keep critical spares
+For equipment you cannot work without, keep a few cheap wear parts or consumables on hand so a small failure does not stop you.
+
+### Have a backup plan
+Know where you could borrow, rent, or outsource if a key machine fails. Our guide on business continuity planning for Malaysian SMEs explains how to prepare.
+
+### Check your insurance
+Ask whether your insurance covers theft, fire, or breakdown of equipment, and what it excludes. Our guide on business insurance for Malaysian SMEs explains the options.
+
+> The cheapest machine is rarely the one with the lowest price: it is the one that keeps working, gets serviced on time, and fits the job you actually have.
+
+## 8. Know when to repair, replace, or sell
+
+### Compare repair cost with replacement cost
+If a repair costs a large share of a new machine, or repairs are becoming frequent, replacement may be cheaper over time.
+
+### Watch the warning signs
+Rising repair bills, longer downtime, falling quality, and parts that are no longer available all suggest the end is near.
+
+### Plan the replacement early
+Save a little each month toward the next machine, so replacement is a plan and not an emergency.
+
+### Sell or dispose of old equipment properly
+Sell working equipment, trade it in, or recycle it, and remove any stored data from computers and devices first. Keep records of the sale.
+
+### Keep your records tidy for your accountant
+Equipment purchases and disposals affect your accounts and tax, so keep invoices and registers organised and ask your accountant how to treat them. You can [browse the directory](/en) to find equipment suppliers, repair technicians, and advisers near you, and [create a free business listing](/en/signup) so customers can find your business and see that you are ready to serve them.
+
+## Common mistakes Malaysian SMEs make with business equipment
+
+- **Buying on price alone.** The cheapest machine can cost the most over time, so compare total cost per year and check support.
+- **Skipping servicing until something breaks.** Breakdowns come at the worst moment, so service on a schedule and keep a simple register.
+- **Having no backup plan.** One failed machine can stop the whole business, so keep key spares and know where you can borrow or rent.
+
+## Where to start
+
+- **This week:** List your equipment, and note purchase dates, warranties, and the next service for each item.
+- **Next:** Start a simple register and a daily check routine for your most important machine.
+- **Then:** Work out the total cost per year of anything you plan to buy, and compare buying, leasing, and renting.
+- **Every quarter:** Review repair costs and breakdowns, and decide what to service, repair, or replace.
+
+Good equipment decisions are rarely exciting. They are made calmly, in advance, with the total cost and the support in view, so that when a big order arrives your tools are ready and your cash is still in the bank.`,
+    faqs: [
+      {
+        question: "Should I buy new or second-hand equipment?",
+        answer:
+          "New equipment usually comes with a warranty and support but costs more and loses value quickly. Second-hand can save a lot if you inspect it, test it under load, and confirm that spare parts and servicing are still available.",
+      },
+      {
+        question: "Is leasing better than buying?",
+        answer:
+          "Leasing or hire purchase eases cash flow but adds interest and commitments. Compare the total cost over the equipment's life, read the terms carefully, and make sure repayments fit your cash flow forecast.",
+      },
+      {
+        question: "How do I work out the real cost of a machine?",
+        answer:
+          "Add the price, delivery, installation, training, supplies, power, servicing, insurance, and repairs, then divide by the years or units of use. Compare cost per year rather than only the purchase price.",
+      },
+      {
+        question: "What should I check in a warranty?",
+        answer:
+          "Check what is covered, for how long, who pays for parts and labour, what voids it, and whether technicians and spare parts are available locally. Keep the invoice and warranty card together.",
+      },
+      {
+        question: "How often should equipment be serviced?",
+        answer:
+          "Follow the maker's guidance as a starting point and adjust for how hard you use it. Service on a schedule, keep a simple register of dates and costs, and do a quick daily check.",
+      },
+      {
+        question: "How can I avoid a breakdown stopping my business?",
+        answer:
+          "Train staff to use the equipment correctly, keep a few critical spares, know where you could borrow, rent, or outsource, and check what your insurance covers.",
+      },
+      {
+        question: "When should I replace rather than repair?",
+        answer:
+          "When repair bills are a large share of a new machine's cost, breakdowns are frequent, downtime is long, or parts are no longer available. Save a little each month so replacement is planned, not an emergency.",
+      },
+      {
+        question: "How is equipment treated for tax?",
+        answer:
+          "Tax treatment of equipment purchases and disposals depends on your business and the current rules, which can change. Keep invoices and registers organised and confirm the treatment with an accountant or the relevant authority.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "购买与维护商业设备：马来西亚中小企业的租购选择、保养与更换规划",
+        excerpt:
+          "设备往往是小企业在店铺之后最大的一笔采购，糟糕的选择会消耗现金并耽误订单。本指南帮助马来西亚中小企业列出真正需要的东西，比较购买、二手、租赁和租用，计算总成本，检查保修，安排保养并规划更换。",
+        body: `无论是烤箱、缝纫机、笔记本电脑还是送货车，设备往往是小企业在店铺之后最大的一笔单项采购。好的选择会在多年里默默赚钱；糟糕的选择则会消耗现金、耽误订单，让您在最忙的一天手忙脚乱。
+
+大多数老板都是匆忙购买，在设备坏了或大订单到来时才下手，然后忽视保养，直到故障迫使他们面对。一套更从容的规划、选择、维护和更换的例行做法，花费更少，也让所有人压力更小。
+
+本文仅为一般信息，并非财务、税务或法律意见。设备的税务处理、融资条款和安全规则可能变动，也因个案而异，因此在作出承诺之前，请向会计师、相关机构或您的融资方确认细节。
+
+## 1. 了解设备如何影响您的现金流
+
+### 设备首先是现金决策
+一台前期花费很大的机器，即使日后能回本，也可能让您的银行余额紧张数月。我们关于管理现金流的指南解释了如何保护您的缓冲资金。
+
+### 计算全部成本，而不只是价格
+加上运送、安装、培训、耗材、电费、保养和保险。标价往往只是您将花费的一部分。
+
+### 把设备与收入联系起来
+问问设备能让您多卖什么、节省什么或做得更快，大约多少。一项与收入没有明确联系的采购是一个警示信号。
+
+### 不要为了显得专业而购买
+老板有时会因为觉得是进步，而买下比所需更大的机器。请让产能匹配真实的需求，并留有成长空间，而不是匹配您的期望。
+
+## 2. 列出您真正需要的东西
+
+### 区分需要与想要
+写两份清单：没有它就无法服务顾客的设备，以及有了更好的设备。先从第一份清单购买。
+
+### 用平实的话描述工作
+每小时多少件、多大、多频繁、每天多久？清晰的数字让您容易比较选项，也容易与供应商沟通。
+
+### 询问使用的人
+每天使用设备的员工知道什么拖慢了他们。问问他们哪些功能最重要。
+
+### 检查空间、电源和通道
+测量房间、门口和地板，并确认电源和通风。放不下或使电源跳闸的机器是一个代价高昂的错误。
+
+### 检查适用的规定
+有些设备需要批准、安全检查或执照。购买前请向相关机构确认。我们关于马来西亚营业执照和许可证的指南介绍了更全面的情况。
+
+## 3. 比较购买新品、二手、租赁和租用
+
+### 购买新品
+新设备通常附有保修、最新功能和支持，但前期花费最大，而且贬值很快。
+
+### 购买二手
+二手设备可以省下很多，尤其是基本工具。请检查它，询问它的历史，在负载下测试，并确认仍有零件可买。
+
+### 租赁或租购
+分期付款可以缓解现金流，但会增加利息和承诺。请仔细阅读条款，包括停止付款会怎样。我们关于管理企业债务和贷款还款的指南解释了如何保持还款安全。
+
+### 短期需要就租用
+对于一次性工作或季节性高峰，租用可能胜过拥有。请比较租金总额与购买后再转卖的成本。
+
+### 寻找扶持计划
+一些针对小企业的补助或融资计划涵盖设备，但条件和可用性会变动。我们关于马来西亚中小企业补助和资金的指南解释了如何查看当前的情况。
+
+## 4. 计算设备整个寿命周期的总成本
+
+### 估算它能用多久
+询问供应商和其他老板，正常使用能用多少年，并对过于乐观的说法保持谨慎。
+
+### 加总每年的运行成本
+包括电费、耗材、保养、维修、保险和任何执照。把总数除以您预期的产量或使用小时数。
+
+### 以每年成本比较选项
+一台两年后就坏的便宜机器，可能比一台能用六年的贵机器花费更多。请比较每年使用的成本，而不只是购买价格。
+
+### 考虑转售价值
+知名品牌和保养良好的机器日后往往卖得更好，这会降低您的真实成本。
+
+### 规划资金
+决定是用储蓄支付、借款还是租赁，并确认在最初几期付款后，您的现金流预测仍然可行。
+
+## 5. 检查保修和售后支持
+
+### 仔细阅读保修条款
+检查涵盖什么、期限多久、零件和人工费由谁支付，以及什么会使保修失效，例如使用错误的耗材或略过保养。
+
+### 询问本地支持
+了解技术人员在哪里、反应多快，以及零件是否存放在马来西亚。一台要花一个月才能修好的优质机器，可能拖垮一家小企业。
+
+### 查看供应商的声誉
+询问其他老板，阅读评价，并优先选择对其所售产品负责的供应商。我们关于管理供应商关系和争取更好条款的指南解释了如何与他们打交道。
+
+### 把一切写成书面
+索取书面报价、保修、交货日期和安装条款。我们关于小企业合约和条款的指南解释了该注意什么。
+
+### 保存文件
+把发票、保修卡和说明书放在一起。出问题时您会需要它们。
+
+## 6. 安排保养并保存一份简单的设备登记表
+
+### 按计划保养
+按计划而不是只在故障时才对工具进行打磨、上油、清洁和检查。以制造商的指引为起点，并根据您使用设备的强度来调整。
+
+### 保存一份简单的登记表
+列出每件设备的购买日期、价格、供应商、保修到期日、保养日期以及说明书的位置。一张表格就够了。
+
+### 记录故障和维修
+记下每一次故障及其费用。规律会揭示哪些机器已接近使用寿命的尽头。
+
+### 使用每日检查
+每天开始时快速看一眼，例如清洁度、漏水、异响和安全护罩，能在小问题变大之前发现它们。
+
+### 风险较高的检查请合资格的人员处理
+电气、燃气、压力和起重设备可能需要依据现行规定由合资格人员检验。请确认适用于您的规定。
+
+## 7. 培训员工并为故障做准备
+
+### 培训每一位使用设备的人
+示范正确的启动、使用、清洁和关闭方式，并让每个人在您的观察下练习。我们关于标准作业程序和检查清单的指南解释了如何编写简单的说明。
+
+### 在机器旁张贴简短说明
+一张写有关键步骤和安全规则的简单卡片，有助于人们记住。写上出问题时该联系谁。
+
+### 保留关键备件
+对于离了就无法工作的设备，备好几件便宜的易损件或耗材，让小故障不至于让您停摆。
+
+### 准备备用方案
+了解如果关键机器出故障，您可以向哪里借用、租用或外包。我们关于马来西亚中小企业业务持续计划的指南解释了如何准备。
+
+### 检查您的保险
+询问您的保险是否涵盖设备的盗窃、火灾或故障，以及排除了什么。我们关于马来西亚中小企业商业保险的指南解释了各种选择。
+
+> 最便宜的机器很少是标价最低的那一台：它是能持续运转、按时保养，并适合您实际工作的那一台。
+
+## 8. 知道何时维修、更换或出售
+
+### 比较维修成本与更换成本
+如果一次维修花掉新机器很大的比例，或维修越来越频繁，长远来看更换可能更便宜。
+
+### 留意警示信号
+维修账单上升、停机时间变长、质量下降以及零件不再供应，都表明寿命将尽。
+
+### 提早规划更换
+每月存一点钱用于下一台机器，让更换成为计划，而不是紧急情况。
+
+### 妥善出售或处置旧设备
+出售仍可使用的设备、以旧换新或回收，并先清除电脑和设备中存储的数据。保留销售记录。
+
+### 为您的会计师保持记录整齐
+设备的购买和处置会影响您的账目和税务，所以请把发票和登记表整理好，并询问会计师该如何处理。您可以[浏览名录](/zh)寻找附近的设备供应商、维修技术人员和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业，并看到您已准备好为他们服务。
+
+## 马来西亚中小企业在商业设备方面常犯的错误
+
+- **只看价格就购买。** 最便宜的机器长期来看可能花费最多，所以请比较每年的总成本并检查支持。
+- **坏了才保养。** 故障总在最糟的时刻出现，所以请按计划保养并保存一份简单的登记表。
+- **没有备用方案。** 一台机器故障就可能让整个企业停摆，所以请保留关键备件，并知道可以向哪里借用或租用。
+
+## 从哪里开始
+
+- **本周：**列出您的设备，并记下每件的购买日期、保修和下一次保养。
+- **接下来：**为您最重要的机器建立简单的登记表和每日检查流程。
+- **然后：**计算您打算购买的任何设备的每年总成本，并比较购买、租赁和租用。
+- **每个季度：**检视维修成本和故障，并决定该保养、维修还是更换什么。
+
+好的设备决策很少令人兴奋。它们是在从容、提前、看清总成本和支持的情况下做出的，这样当大订单到来时，您的工具已就绪，您的现金仍在银行里。`,
+        faqs: [
+          {
+            question: "我应该购买新设备还是二手设备？",
+            answer:
+              "新设备通常附有保修和支持，但花费更多且贬值很快。如果您检查过、在负载下测试过，并确认仍有零件和保养服务，二手设备可以省下很多。",
+          },
+          {
+            question: "租赁比购买更好吗？",
+            answer:
+              "租赁或租购可以缓解现金流，但会增加利息和承诺。请比较设备整个寿命周期的总成本，仔细阅读条款，并确保还款符合您的现金流预测。",
+          },
+          {
+            question: "我如何算出一台机器的真实成本？",
+            answer:
+              "把价格、运送、安装、培训、耗材、电费、保养、保险和维修相加，再除以使用的年数或单位数。请比较每年的成本，而不只是购买价格。",
+          },
+          {
+            question: "我应该在保修中检查什么？",
+            answer:
+              "检查涵盖什么、期限多久、零件和人工费由谁支付、什么会使保修失效，以及本地是否有技术人员和零件。把发票和保修卡放在一起。",
+          },
+          {
+            question: "设备应该多久保养一次？",
+            answer:
+              "以制造商的指引为起点，并根据您使用的强度调整。按计划保养，保存一份记录日期和费用的简单登记表，并进行快速的每日检查。",
+          },
+          {
+            question: "我如何避免设备故障让企业停摆？",
+            answer:
+              "培训员工正确使用设备，保留几件关键备件，知道可以向哪里借用、租用或外包，并确认您的保险涵盖什么。",
+          },
+          {
+            question: "什么时候应该更换而不是维修？",
+            answer:
+              "当维修账单占新机器成本的很大比例、故障频繁、停机时间长，或零件不再供应时。每月存一点钱，让更换成为计划，而不是紧急情况。",
+          },
+          {
+            question: "设备的税务如何处理？",
+            answer:
+              "设备购买和处置的税务处理取决于您的企业和当前的规定，而规定可能变动。请把发票和登记表整理好，并向会计师或相关机构确认处理方式。",
+          },
+        ],
+      },
+      ms: {
+        title: "Membeli dan Menyelenggara Peralatan Perniagaan: Pajak atau Beli, Servis dan Perancangan Penggantian untuk PKS Malaysia",
+        excerpt:
+          "Peralatan selalunya pembelian terbesar perniagaan kecil selepas premis, dan pilihan yang buruk menyedut wang tunai serta melambatkan pesanan. Panduan ini membantu PKS Malaysia menyenaraikan apa yang benar-benar diperlukan, membandingkan membeli, terpakai, memajak dan menyewa, mengira jumlah kos, menyemak waranti, menjadualkan servis dan merancang penggantian.",
+        body: `Sama ada ia ketuhar, mesin jahit, komputer riba atau van penghantaran, peralatan selalunya pembelian tunggal terbesar yang dibuat perniagaan kecil selepas premis. Pilihan yang baik senyap-senyap menjana wang selama bertahun-tahun. Pilihan yang buruk menyedut wang tunai, melambatkan pesanan dan membuat anda kelam-kabut pada hari tersibuk.
+
+Kebanyakan pemilik membeli dalam keadaan tergesa-gesa, apabila sesuatu rosak atau pesanan besar tiba, kemudian mengabaikan servis sehingga kerosakan memaksa mereka. Rutin yang lebih tenang untuk merancang, memilih, menyelenggara dan menggantikan menelan kos lebih rendah dan menekan semua orang dengan kurang.
+
+Ini maklumat umum, bukan nasihat kewangan, cukai atau undang-undang. Layanan cukai bagi peralatan, terma pembiayaan dan peraturan keselamatan boleh berubah dan berbeza mengikut kes, jadi sahkan butirannya dengan akauntan, pihak berkuasa berkaitan atau pembiaya anda sebelum anda membuat komitmen.
+
+## 1. Fahami bagaimana peralatan menjejaskan aliran tunai anda
+
+### Peralatan ialah keputusan tunai dahulu
+Mesin yang mahal di awal boleh menekan baki bank anda selama berbulan-bulan, walaupun ia akan membayar dirinya kemudian. Panduan kami tentang menguruskan aliran tunai menerangkan cara melindungi simpanan penampan anda.
+
+### Kira seluruh kos, bukan harga sahaja
+Tambah penghantaran, pemasangan, latihan, bahan guna habis, elektrik, servis dan insurans. Harga yang tertera selalunya hanya sebahagian daripada apa yang akan anda belanjakan.
+
+### Kaitkan peralatan dengan hasil
+Tanya apa yang peralatan itu akan membolehkan anda jual, jimat atau lakukan dengan lebih pantas, dan kira-kira berapa banyak. Pembelian tanpa kaitan jelas dengan pendapatan ialah tanda amaran.
+
+### Elakkan membeli untuk rasa profesional
+Pemilik kadangkala membeli mesin lebih besar daripada keperluan kerana ia terasa seperti kemajuan. Padankan kapasiti dengan permintaan sebenar, dengan ruang untuk berkembang, bukan dengan harapan anda.
+
+## 2. Senaraikan apa yang anda benar-benar perlukan
+
+### Asingkan keperluan daripada kehendak
+Tulis dua senarai: peralatan yang tanpanya anda tidak boleh melayani pelanggan, dan peralatan yang baik jika ada. Beli daripada senarai pertama dahulu.
+
+### Huraikan kerja dengan kata-kata mudah
+Berapa banyak item sejam, sebesar mana, seberapa kerap, berapa lama sehari? Angka yang jelas memudahkan perbandingan pilihan dan perbualan dengan pembekal.
+
+### Tanya orang yang menggunakannya
+Kakitangan yang bekerja dengan peralatan setiap hari tahu apa yang memperlahankan mereka. Tanya mereka ciri mana yang paling penting.
+
+### Semak ruang, kuasa dan akses
+Ukur bilik, pintu dan lantai, dan sahkan bekalan kuasa dan pengudaraan. Mesin yang tidak muat atau menyebabkan bekalan terputus ialah kesilapan yang mahal.
+
+### Semak sebarang peraturan yang terpakai
+Sesetengah peralatan memerlukan kelulusan, pemeriksaan keselamatan atau lesen. Sahkan dengan pihak berkuasa berkaitan sebelum anda membeli. Panduan kami tentang lesen dan permit perniagaan di Malaysia menerangkan gambaran yang lebih luas.
+
+## 3. Bandingkan membeli baharu, terpakai, pajakan dan sewaan
+
+### Membeli baharu
+Peralatan baharu biasanya disertakan waranti, ciri terkini dan sokongan, tetapi kosnya paling tinggi di awal dan nilainya cepat menurun.
+
+### Membeli terpakai
+Peralatan terpakai boleh menjimatkan banyak, terutamanya untuk alatan asas. Periksa, tanya sejarahnya, uji di bawah beban, dan semak bahawa alat ganti masih ada.
+
+### Pajakan atau sewa beli
+Mengagihkan bayaran meringankan aliran tunai tetapi menambah faedah dan komitmen. Baca terma dengan teliti, termasuk apa yang berlaku jika anda berhenti membayar. Panduan kami tentang menguruskan hutang perniagaan dan bayaran balik pinjaman menerangkan cara memastikan bayaran balik selamat.
+
+### Sewa untuk keperluan singkat
+Untuk kerja sekali sahaja atau kemuncak bermusim, menyewa boleh mengatasi memiliki. Bandingkan jumlah sewa dengan kos membeli dan menjual semula.
+
+### Cari skim sokongan
+Sesetengah geran atau skim pembiayaan untuk perniagaan kecil meliputi peralatan, tetapi syarat dan ketersediaan berubah. Panduan kami tentang geran dan pembiayaan PKS di Malaysia menerangkan cara menyemak apa yang terkini.
+
+## 4. Kira jumlah kos sepanjang hayat peralatan
+
+### Anggarkan berapa lama ia akan bertahan
+Tanya pembekal dan pemilik lain berapa tahun penggunaan biasa yang dijangka, dan berhati-hati dengan dakwaan yang terlalu optimistik.
+
+### Jumlahkan kos operasi tahunan
+Sertakan kuasa, bekalan, servis, pembaikan, insurans dan sebarang lesen. Bahagikan jumlahnya dengan unit yang anda jangka hasilkan atau jam yang anda jangka gunakan.
+
+### Bandingkan pilihan mengikut kos setahun
+Mesin lebih murah yang rosak selepas dua tahun boleh menelan kos lebih tinggi daripada yang lebih mahal yang bertahan enam tahun. Bandingkan kos bagi setahun penggunaan, bukan hanya harga belian.
+
+### Fikirkan nilai jualan semula
+Jenama terkenal dan mesin yang dijaga baik sering dijual dengan harga lebih tinggi kemudian, yang merendahkan kos sebenar anda.
+
+### Rancang pembiayaan
+Putuskan sama ada hendak membayar daripada simpanan, meminjam atau memajak, dan semak bahawa ramalan aliran tunai anda masih berfungsi selepas bayaran pertama.
+
+## 5. Semak waranti dan sokongan selepas jualan
+
+### Baca waranti dengan teliti
+Semak apa yang dilindungi, untuk berapa lama, siapa yang membayar alat ganti dan upah, dan apa yang membatalkannya, seperti menggunakan bekalan yang salah atau melangkau servis.
+
+### Tanya tentang sokongan tempatan
+Ketahui di mana juruteknik berada, betapa cepat mereka bertindak, dan sama ada alat ganti disimpan di Malaysia. Mesin hebat yang mengambil masa sebulan untuk dibaiki boleh menenggelamkan perniagaan kecil.
+
+### Semak reputasi pembekal
+Tanya pemilik lain, baca ulasan, dan pilih pembekal yang menyokong apa yang mereka jual. Panduan kami tentang menguruskan hubungan pembekal dan merundingkan terma yang lebih baik menerangkan cara berurusan dengan mereka.
+
+### Dapatkan semuanya secara bertulis
+Minta sebut harga bertulis, waranti, tarikh penghantaran dan terma pemasangan. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan apa yang perlu dicari.
+
+### Simpan dokumen
+Simpan invois, kad waranti dan manual bersama. Anda akan memerlukannya jika sesuatu berlaku silap.
+
+## 6. Jadualkan servis dan simpan daftar peralatan yang mudah
+
+### Servis mengikut jadual
+Asah, minyak, bersihkan dan periksa alatan mengikut jadual, bukan hanya apabila ia rosak. Gunakan panduan pembuat sebagai titik permulaan, dan laraskan mengikut betapa kerasnya anda menggunakan peralatan itu.
+
+### Simpan daftar yang mudah
+Senaraikan setiap item dengan tarikh belian, harga, pembekal, tarikh tamat waranti, tarikh servis dan di mana manual berada. Satu helaian sudah memadai.
+
+### Rekodkan kerosakan dan pembaikan
+Catat setiap kerosakan dan kosnya. Corak mendedahkan mesin yang menghampiri penghujung hayat berguna.
+
+### Gunakan semakan harian
+Pandangan pantas pada awal setiap hari, seperti kebersihan, kebocoran, bunyi pelik dan pengawal keselamatan, mengesan masalah kecil sebelum ia membesar.
+
+### Minta orang yang layak untuk semakan berisiko
+Peralatan elektrik, gas, tekanan dan pengangkat mungkin memerlukan pemeriksaan layak di bawah peraturan semasa. Sahkan apa yang terpakai kepada anda.
+
+## 7. Latih kakitangan dan rancang untuk kerosakan
+
+### Latih semua orang yang menggunakan peralatan
+Tunjukkan cara yang betul untuk memulakan, menggunakan, membersihkan dan mematikan, dan biarkan setiap orang berlatih sementara anda memerhati. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara menulis arahan yang mudah.
+
+### Tampal arahan ringkas berhampiran mesin
+Kad mudah dengan langkah utama dan peraturan keselamatan membantu orang mengingat. Sertakan siapa yang perlu dihubungi jika sesuatu berlaku silap.
+
+### Simpan alat ganti kritikal
+Untuk peralatan yang tanpanya anda tidak boleh bekerja, simpan beberapa bahagian haus atau bahan guna habis yang murah supaya kegagalan kecil tidak menghentikan anda.
+
+### Sediakan pelan sandaran
+Ketahui di mana anda boleh meminjam, menyewa atau menyumber luar jika mesin utama rosak. Panduan kami tentang perancangan kesinambungan perniagaan untuk PKS Malaysia menerangkan cara bersedia.
+
+### Semak insurans anda
+Tanya sama ada insurans anda meliputi kecurian, kebakaran atau kerosakan peralatan, dan apa yang dikecualikan. Panduan kami tentang insurans perniagaan untuk PKS Malaysia menerangkan pilihannya.
+
+> Mesin termurah jarang yang berharga paling rendah: ia ialah yang terus berfungsi, diservis tepat pada masanya, dan sesuai dengan kerja yang anda benar-benar ada.
+
+## 8. Ketahui bila hendak membaiki, menggantikan atau menjual
+
+### Bandingkan kos pembaikan dengan kos penggantian
+Jika pembaikan menelan sebahagian besar kos mesin baharu, atau pembaikan semakin kerap, penggantian mungkin lebih murah dalam jangka panjang.
+
+### Perhatikan tanda amaran
+Bil pembaikan yang meningkat, masa henti yang lebih lama, kualiti yang menurun dan alat ganti yang tidak lagi ada semuanya menunjukkan penghujung hampir tiba.
+
+### Rancang penggantian lebih awal
+Simpan sedikit setiap bulan untuk mesin seterusnya, supaya penggantian ialah rancangan dan bukan kecemasan.
+
+### Jual atau lupuskan peralatan lama dengan betul
+Jual peralatan yang masih berfungsi, tukar tambah atau kitar semula, dan alih keluar sebarang data yang disimpan daripada komputer dan peranti terlebih dahulu. Simpan rekod jualan.
+
+### Pastikan rekod anda kemas untuk akauntan anda
+Pembelian dan pelupusan peralatan menjejaskan akaun dan cukai anda, jadi pastikan invois dan daftar teratur dan tanya akauntan anda cara melayannya. Anda boleh [layari direktori](/ms) untuk mencari pembekal peralatan, juruteknik pembaikan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan anda dan melihat bahawa anda bersedia melayani mereka.
+
+## Kesilapan biasa PKS Malaysia dengan peralatan perniagaan
+
+- **Membeli berdasarkan harga sahaja.** Mesin termurah boleh menelan kos paling tinggi dari semasa ke semasa, jadi bandingkan jumlah kos setahun dan semak sokongan.
+- **Melangkau servis sehingga sesuatu rosak.** Kerosakan datang pada saat terburuk, jadi servis mengikut jadual dan simpan daftar yang mudah.
+- **Tidak mempunyai pelan sandaran.** Satu mesin yang gagal boleh menghentikan seluruh perniagaan, jadi simpan alat ganti utama dan ketahui di mana anda boleh meminjam atau menyewa.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Senaraikan peralatan anda, dan catat tarikh belian, waranti dan servis seterusnya bagi setiap item.
+- **Seterusnya:** Mulakan daftar yang mudah dan rutin semakan harian untuk mesin paling penting anda.
+- **Kemudian:** Kira jumlah kos setahun bagi apa-apa yang anda rancang beli, dan bandingkan membeli, memajak dan menyewa.
+- **Setiap suku tahun:** Semak kos pembaikan dan kerosakan, dan putuskan apa yang hendak diservis, dibaiki atau digantikan.
+
+Keputusan peralatan yang baik jarang menarik. Ia dibuat dengan tenang, lebih awal, dengan jumlah kos dan sokongan di depan mata, supaya apabila pesanan besar tiba alatan anda sedia dan wang tunai anda masih ada di bank.`,
+        faqs: [
+          {
+            question: "Patutkah saya membeli peralatan baharu atau terpakai?",
+            answer:
+              "Peralatan baharu biasanya disertakan waranti dan sokongan tetapi kosnya lebih tinggi dan nilainya cepat menurun. Terpakai boleh menjimatkan banyak jika anda memeriksanya, mengujinya di bawah beban, dan mengesahkan alat ganti dan servis masih ada.",
+          },
+          {
+            question: "Adakah memajak lebih baik daripada membeli?",
+            answer:
+              "Pajakan atau sewa beli meringankan aliran tunai tetapi menambah faedah dan komitmen. Bandingkan jumlah kos sepanjang hayat peralatan, baca terma dengan teliti, dan pastikan bayaran balik sesuai dengan ramalan aliran tunai anda.",
+          },
+          {
+            question: "Bagaimana saya mengira kos sebenar sebuah mesin?",
+            answer:
+              "Tambah harga, penghantaran, pemasangan, latihan, bekalan, kuasa, servis, insurans dan pembaikan, kemudian bahagikan dengan tahun atau unit penggunaan. Bandingkan kos setahun dan bukan hanya harga belian.",
+          },
+          {
+            question: "Apakah yang patut saya semak dalam waranti?",
+            answer:
+              "Semak apa yang dilindungi, untuk berapa lama, siapa yang membayar alat ganti dan upah, apa yang membatalkannya, dan sama ada juruteknik dan alat ganti ada di tempatan. Simpan invois dan kad waranti bersama.",
+          },
+          {
+            question: "Berapa kerap peralatan patut diservis?",
+            answer:
+              "Ikut panduan pembuat sebagai titik permulaan dan laraskan mengikut betapa kerasnya anda menggunakannya. Servis mengikut jadual, simpan daftar mudah tarikh dan kos, dan lakukan semakan harian yang pantas.",
+          },
+          {
+            question: "Bagaimana saya mengelakkan kerosakan menghentikan perniagaan saya?",
+            answer:
+              "Latih kakitangan menggunakan peralatan dengan betul, simpan beberapa alat ganti kritikal, ketahui di mana anda boleh meminjam, menyewa atau menyumber luar, dan semak apa yang dilindungi insurans anda.",
+          },
+          {
+            question: "Bilakah saya patut menggantikan dan bukannya membaiki?",
+            answer:
+              "Apabila bil pembaikan ialah sebahagian besar kos mesin baharu, kerosakan kerap, masa henti panjang, atau alat ganti tidak lagi ada. Simpan sedikit setiap bulan supaya penggantian dirancang, bukan kecemasan.",
+          },
+          {
+            question: "Bagaimanakah peralatan dilayan untuk cukai?",
+            answer:
+              "Layanan cukai bagi pembelian dan pelupusan peralatan bergantung pada perniagaan anda dan peraturan semasa, yang boleh berubah. Pastikan invois dan daftar teratur dan sahkan layanannya dengan akauntan atau pihak berkuasa berkaitan.",
+          },
+        ],
+      },
+    },
+  },
 ];

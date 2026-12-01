@@ -15,19 +15,19 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Collecting Customer Feedback and Running Simple Surveys for Malaysian SMEs**
-   — Why feedback beats guessing, choosing what to ask, short in-person
-   and chat questions, simple online forms, timing the ask after a purchase
-   or visit, keeping surveys short and in the customer's language, using
-   consent and protecting personal data (to hedge, confirm current rules),
-   reading comments and scores honestly, closing the loop with customers,
-   and turning findings into small, visible changes.
+1. **Delivery and Courier Management for Malaysian SMEs: Choosing Couriers, Costing Shipping, Tracking Parcels, and Handling Late or Lost Orders**
+   — Why delivery shapes customer trust, comparing own delivery, couriers
+   and on-demand riders, getting rate quotes and understanding weight and
+   size rules, packing to prevent damage, setting delivery times and
+   shipping fees customers understand, tracking and proactive updates,
+   cash-on-delivery risks, handling late, damaged or lost parcels and
+   claims (to hedge, courier terms vary, so read the current ones), and
+   reviewing courier performance.
 
-2. **Buying and Maintaining Business Equipment: Lease or Buy, Servicing, and Replacement Planning for Malaysian SMEs**
-   — Why equipment decisions affect cash flow, listing what you really need,
-   comparing buying new, second-hand, leasing and renting, working out total
-   cost over the equipment's life, checking warranties and after-sales
-   support, scheduling servicing and keeping a simple equipment register,
-   training staff to use it properly, planning for breakdowns with backups,
-   insurance and records (to hedge, confirm tax treatment with an adviser),
-   and knowing when to repair, replace or sell.
+2. **Tracking Leads, Follow-Ups, and Repeat Orders with a Simple Customer List or CRM for Malaysian SMEs**
+   — Why unrecorded enquiries are lost sales, what to record for each
+   contact, choosing between a spreadsheet and a simple CRM tool, capturing
+   leads from chat, calls and walk-ins, setting follow-up reminders,
+   stages from enquiry to repeat customer, keeping notes useful and
+   respectful, protecting personal data (to hedge, confirm current rules),
+   and reviewing which sources bring paying customers.
