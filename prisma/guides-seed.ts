@@ -55457,4 +55457,1305 @@ Keputusan peralatan yang baik jarang menarik. Ia dibuat dengan tenang, lebih awa
       },
     },
   },
+  {
+    slug: "wholesale-and-bulk-orders-for-malaysian-smes",
+    title: "Wholesale and Bulk Orders for Malaysian SMEs: Pricing Tiers, Minimum Order Quantities, and Terms for Trade Customers",
+    seoTitle: "Wholesale and Bulk Orders for Malaysian SMEs",
+    seoDescription:
+      "Sell wholesale with confidence: set trade prices, work out margins at volume, use minimum orders and tiers, agree clear terms and deliver on time.",
+    coverImage: {
+      file: "wholesale-and-bulk-orders-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with her hair tied back wrapping a blue mug in yellow tissue paper at a white work table covered in shredded paper filler, with more blue mugs and a paper gift bag on a table beside her",
+      altTranslations: {
+        zh: "一位扎着头发的女士在铺满碎纸填充物的白色工作台前，用黄色薄纸包裹蓝色马克杯，旁边的桌上还有更多蓝色马克杯和一只纸质礼品袋",
+        ms: "Seorang wanita berambut diikat membungkus cawan biru dengan kertas tisu kuning di meja kerja putih yang dipenuhi isian kertas carik, dengan lebih banyak cawan biru dan beg hadiah kertas di atas meja di sebelahnya",
+      },
+    },
+    contentImages: {
+      packing: {
+        file: "wholesale-and-bulk-orders-for-malaysian-smes-packing.webp",
+        mimeType: "image/webp",
+        alt: "A woman seated at a wooden table taping up a cardboard box with a barcode label, next to a clipboard with a tally sheet, a laptop and a roll of tape, with other boxes behind her",
+        altTranslations: {
+          zh: "一位女士坐在木桌旁封装一个贴有条码标签的纸箱，旁边有一块夹着统计表的写字板、一台笔记本电脑和一卷胶带，身后还有其他纸箱",
+          ms: "Seorang wanita duduk di meja kayu menutup kotak kadbod berlabel kod bar dengan pita pelekat, bersebelahan papan klip dengan helaian kiraan, komputer riba dan segulung pita pelekat, dengan kotak lain di belakangnya",
+        },
+        after: "Pack bulk orders in a fixed routine with a checklist and a count at the end.",
+        afterTranslations: {
+          zh: "按固定流程、配合检查清单，并在最后清点数量来包装大宗订单。",
+          ms: "Bungkus pesanan pukal dengan rutin tetap, senarai semak dan kiraan di penghujungnya.",
+        },
+      },
+    },
+    excerpt:
+      "Wholesale and bulk orders can lift sales and steady cash flow, but they also bring thinner margins and bigger risks. This guide helps Malaysian SMEs set trade prices, work out margins at volume, use minimum orders and tiers, agree clear terms, and plan stock and delivery for large orders.",
+    body: `Selling one item to one customer feels very different from selling a hundred items to one customer. Wholesale and bulk orders can lift sales, steady your cash flow, and make production more efficient, but they also bring thinner margins, bigger risks, and more pressure on stock and cash.
+
+Many small businesses accept a large order in excitement, only to discover that the price was too low, the deposit too small, or the deadline impossible. A clear approach to pricing, minimums, and terms lets you say yes with confidence, or say no politely.
+
+This is general information, not financial, tax, or legal advice. Trade terms, credit, and tax treatment depend on your business and the contract, and rules can change, so confirm important details with an accountant, an adviser, or the relevant authority before you commit.
+
+## 1. Decide when selling wholesale makes sense
+
+### Match it to your capacity
+Wholesale only helps if you can reliably make or supply more. Check your production, stock, staff, and cash before chasing bigger orders.
+
+### Weigh volume against margin
+A trade customer buys more but pays less per item. Make sure the extra volume still leaves a profit after costs. Our guide on pricing products and services in Malaysia explains how to work this out.
+
+### Consider who buys wholesale
+Typical trade buyers include shops, cafes, offices, event organisers, and resellers. Our guide on becoming a reseller, agent, or dropshipper explains the other side of this relationship.
+
+### Protect your retail brand
+Decide whether trade customers may resell at any price, or whether you want to protect your image. Clear expectations avoid friction later.
+
+## 2. Separate retail and trade prices
+
+### Build a trade price list
+Keep a separate price list for trade customers, with clear unit prices, pack sizes, and any discounts. Avoid quoting from memory.
+
+### Start from your true cost
+Include materials, labour, packaging, delivery, payment fees, and your overheads. Then add the margin you need, not the margin you hope for.
+
+### Check the gap with retail
+Trade prices should be lower than retail but not so low that you lose money or upset your own retail customers.
+
+### Show prices clearly
+State whether prices include or exclude any tax, delivery, and packaging, so a buyer can compare fairly.
+
+### Review prices regularly
+Costs change, so revisit trade prices every few months. Our guide on raising prices without losing customers explains how to communicate a change.
+
+## 3. Work out margins at volume
+
+### Calculate profit per order
+For a typical bulk order, add up all your costs and compare them with the income. A bigger order should not mean a smaller profit.
+
+### Include the hidden costs
+Extra labour, overtime, special packaging, delivery, and the cost of tying up cash all reduce the profit on bulk orders.
+
+### Model a few scenarios
+Test a small, medium, and large order. You may find that one size is best for you, and that tells you where to set your minimum.
+
+### Know your break-even point
+Work out the smallest order that makes a worthwhile profit. Our guide on managing cash flow explains how to protect your cash while you grow.
+
+### Account for seasonal swings
+Some trade orders arrive in bursts, such as before festive seasons. Plan stock and staff early so a busy period adds profit and not stress. Our guide on planning for festive peaks and slow seasons explains how.
+
+### Beware of one huge customer
+A single buyer who takes most of your output can set the terms. Aim to keep your sales spread across several customers.
+
+## 4. Set minimum orders and tiered discounts
+
+### Set a minimum order quantity
+A minimum, by value or by number of units, protects you from tiny orders that cost more to handle than they earn. Choose it from your break-even calculation.
+
+### Offer simple tiers
+Two or three tiers, such as 10, 50, and 100 units, are easier to explain than a long table. Keep the discount at each tier smaller than the saving you actually make.
+
+### Explain the reason
+Tell buyers why the minimum exists, such as the cost of preparing a production run. Reasonable customers understand.
+
+### Be consistent
+Apply the same rules to similar customers, so nobody feels treated unfairly. Write the rules down.
+
+### Allow exceptions only on purpose
+If you make an exception, such as for a valued customer or a first order, note why and do not let it become the new rule.
+
+## 5. Agree clear trade terms
+
+### Put terms in writing
+State the price, quantity, delivery date, payment terms, and what happens if something goes wrong. Our guide on contracts and terms for small businesses explains what to include, and our guide on quotations, proposals, and written estimates explains how to present them.
+
+### Ask for a deposit on larger orders
+A deposit shows commitment and helps you buy materials. State the amount, what it covers, and whether it is refundable.
+
+### Be careful with credit
+Giving trade customers time to pay is common, but it strains your cash. Start new customers on short terms or part payment. Our guide on collecting late payments in Malaysia explains how to reduce the risk.
+
+### Invoice and follow up promptly
+Send an invoice on delivery and remind politely before the due date. Our guide on invoicing basics explains how to keep this tidy.
+
+### Check with an adviser if unsure
+If a deal is large or unusual, ask an accountant or adviser to review the terms before you sign.
+
+## 6. Offer samples and trial orders
+
+### Use a sample to start the relationship
+A small sample or trial order lets a buyer check quality before committing. Decide whether you charge for it, and say so.
+
+### Treat trial orders seriously
+A trial order is often an audition for a larger one. Deliver on time and to the standard you promised.
+
+### Ask for feedback
+After a trial, ask what the buyer thought and what would help them reorder. Our guide on collecting customer feedback explains how to ask well.
+
+### Keep samples under control
+Track what you send, to whom, and what came of it, so free samples do not quietly eat your margin.
+
+### Set a path from trial to regular orders
+Explain how a customer moves from a trial to your standard terms, including pricing tiers and any account setup.
+
+## 7. Plan production, stock, and delivery for large orders
+
+### Check you can deliver
+Before accepting, check materials, staff time, equipment, and your calendar. Our guide on managing inventory and stock explains how to plan ahead.
+
+### Give a realistic delivery date
+Add a buffer for delays, and never promise a date that depends on everything going right. A late bulk order can cost you the customer.
+
+### Pack for bulk
+Pack bulk orders in a fixed routine with a checklist and a count at the end. Label cartons clearly, protect fragile items, and photograph the packed order before it leaves.
+
+### Arrange delivery early
+Choose a courier or your own transport, and agree who pays and who is responsible for damage. Our guide on running deliveries explains the options.
+
+### Keep records of every order
+Note quantities, dates, and any problems, so you can handle questions quickly.
+
+> A big order is only a good order if the price covers the cost, the terms protect your cash, and you can deliver it on time without breaking your promises to other customers.
+
+## 8. Find and keep trade customers, and avoid over-commitment
+
+### Find buyers where they already look
+Approach local shops, cafes, offices, and event organisers, and join trade networks. Our guide on building business networks and partnerships explains how.
+
+### Make it easy to order
+Share a clear trade price list, minimums, and ordering steps, and answer enquiries quickly. Our guide on winning corporate customers explains how to approach larger buyers.
+
+### Keep in touch
+Check in after delivery, share new products, and thank regular buyers. Repeat trade customers are the most valuable.
+
+### Know when to say no
+Turn down or renegotiate orders that are too large, too cheap, or too fast. A polite refusal costs less than a failed delivery.
+
+### Review each customer regularly
+Look at sales, margin, and payment speed per customer, and adjust terms accordingly. You can [browse the directory](/en) to find suppliers, couriers, and advisers near you, and [create a free business listing](/en/signup) so that trade buyers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with wholesale and bulk orders
+
+- **Discounting too far.** A bulk price below your true cost loses money on every order, so work out your margin at volume first.
+- **Giving long credit to new customers.** It strains your cash and raises the risk, so use deposits and short terms until trust builds.
+- **Promising a date you cannot meet.** A late bulk order can cost you the customer, so check capacity and add a buffer.
+
+## Where to start
+
+- **This week:** Work out your true cost per unit and your break-even order size.
+- **Next:** Write a simple trade price list with a minimum order and two or three tiers.
+- **Then:** Draft standard trade terms, including a deposit and payment period, and have an adviser review them.
+- **Every quarter:** Review margin, payment speed, and delivery performance for each trade customer.
+
+Wholesale can be a steady source of sales when it is planned with care. Know your numbers, put terms in writing, and grow at a pace your stock, cash, and team can support.`,
+    faqs: [
+      {
+        question: "When does selling wholesale make sense for a small business?",
+        answer:
+          "When you can reliably make or supply more, the extra volume still leaves a profit after all costs, and you can fund the stock and wait for payment. Check production, stock, staff, and cash before chasing bigger orders.",
+      },
+      {
+        question: "How should I set trade prices?",
+        answer:
+          "Start from your true cost per unit, including materials, labour, packaging, delivery, payment fees, and overheads, then add the margin you need. Keep trade prices below retail but high enough to protect your profit, and review them every few months.",
+      },
+      {
+        question: "What is a minimum order quantity and why use one?",
+        answer:
+          "It is the smallest order you will accept, by value or units. It protects you from tiny orders that cost more to handle than they earn, and it should be based on your break-even calculation.",
+      },
+      {
+        question: "How do tiered discounts work?",
+        answer:
+          "Offer two or three quantity levels, such as 10, 50, and 100 units, with a lower unit price at each level. Keep each discount smaller than the saving you actually make so volume still leaves a profit.",
+      },
+      {
+        question: "Should I give trade customers credit?",
+        answer:
+          "Credit is common but strains cash flow. Start new customers on deposits, part payment, or short terms, put the terms in writing, invoice on delivery, and follow up politely. Confirm contract and credit terms with an adviser for large deals.",
+      },
+      {
+        question: "Should I offer samples or trial orders?",
+        answer:
+          "Yes, a small sample or trial order lets a buyer check quality before committing. Decide whether you charge, track what you send, and treat trial orders seriously, since they are often an audition for larger ones.",
+      },
+      {
+        question: "How do I avoid over-committing on a big order?",
+        answer:
+          "Check materials, staff time, equipment, and cash before accepting, give a realistic delivery date with a buffer, and be ready to renegotiate or politely decline orders that are too large, too cheap, or too fast.",
+      },
+      {
+        question: "How can I find trade customers?",
+        answer:
+          "Approach local shops, cafes, offices, and event organisers, join trade networks, share a clear trade price list with minimums and ordering steps, and keep in touch with buyers after delivery.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "批发与大宗订单：马来西亚中小企业的价格阶梯、最低订购量与批发客户条款",
+        excerpt:
+          "批发和大宗订单可以提升销售并稳定现金流，但也带来更薄的利润和更大的风险。本指南帮助马来西亚中小企业设定批发价，计算大批量下的利润，使用最低订购量和价格阶梯，约定清晰的条款，并为大订单规划库存和交付。",
+        body: `向一位顾客卖一件商品，与向一位顾客卖一百件商品，感觉截然不同。批发和大宗订单可以提升销售、稳定现金流并让生产更有效率，但也带来更薄的利润、更大的风险，以及对库存和现金更大的压力。
+
+许多小企业在兴奋中接下大订单，却发现价格太低、订金太少或交期不可能做到。对定价、最低订购量和条款有清晰的做法，能让您自信地说好，或礼貌地说不。
+
+本文仅为一般信息，并非财务、税务或法律意见。批发条款、赊账和税务处理取决于您的企业和合约，规定也可能变动，因此在作出承诺之前，请向会计师、顾问或相关机构确认重要细节。
+
+## 1. 决定何时适合做批发
+
+### 让它配合您的产能
+只有在您能可靠地生产或供应更多时，批发才有帮助。在追逐更大订单之前，请检查您的生产、库存、人手和现金。
+
+### 权衡销量与利润
+批发客户买得更多，但每件付得更少。请确保额外的销量在扣除成本后仍有利润。我们关于马来西亚产品和服务定价的指南解释了如何计算。
+
+### 想想谁会批发购买
+典型的批发买家包括商店、咖啡馆、办公室、活动主办方和经销商。我们关于成为经销商、代理或代发货商的指南解释了这种关系的另一面。
+
+### 保护您的零售品牌
+决定批发客户是否可以任意定价转售，还是您想保护自己的形象。清楚的期望可以避免日后摩擦。
+
+## 2. 区分零售价和批发价
+
+### 建立批发价目表
+为批发客户保留一份独立的价目表，写明清晰的单价、包装规格和任何折扣。避免凭记忆报价。
+
+### 从真实成本出发
+包括材料、人工、包装、运送、付款费用和您的日常开销。然后加上您需要的利润，而不是您期望的利润。
+
+### 检查与零售的差距
+批发价应低于零售价，但不要低到让您亏本或惹恼自己的零售顾客。
+
+### 清楚显示价格
+说明价格是否含税、运送和包装，让买家可以公平比较。
+
+### 定期检视价格
+成本会变，所以每隔几个月就重新检视批发价。我们关于涨价而不流失客户的指南解释了如何沟通变动。
+
+## 3. 计算大批量下的利润
+
+### 计算每张订单的利润
+针对典型的大宗订单，把所有成本加起来并与收入比较。更大的订单不应意味着更少的利润。
+
+### 包含隐藏成本
+额外的人工、加班、特殊包装、运送以及占用现金的成本，都会减少大宗订单的利润。
+
+### 模拟几种情景
+测试小、中、大订单。您可能会发现某个规模最适合您，这也告诉您该把最低订购量设在哪里。
+
+### 了解您的盈亏平衡点
+算出能带来像样利润的最小订单。我们关于管理现金流的指南解释了如何在成长的同时保护现金。
+
+### 考虑季节性波动
+有些批发订单会集中出现，例如节庆前。请提早规划库存和人手，让忙碌期带来利润而不是压力。我们关于规划节庆高峰和淡季的指南解释了方法。
+
+### 提防一位庞大的客户
+一位买走您大部分产出的买家，可以左右条款。请努力把销售分散在多位客户之间。
+
+## 4. 设定最低订购量和阶梯折扣
+
+### 设定最低订购量
+以金额或数量设定的最低订购量，能保护您免受那些处理成本高于收入的小订单。请根据您的盈亏平衡计算来选择。
+
+### 提供简单的阶梯
+两三个阶梯，例如 10、50 和 100 件，比一长串表格更容易说明。每个阶梯的折扣应小于您实际节省的成本。
+
+### 解释原因
+告诉买家为什么有最低订购量，例如准备一次生产批次的成本。讲理的客户会明白。
+
+### 保持一致
+对类似的客户适用相同的规则，让没人觉得被不公平对待。把规则写下来。
+
+### 只在有意的情况下允许例外
+如果您破例，例如对重要客户或首次订单，请记下原因，不要让它变成新的规则。
+
+## 5. 约定清晰的批发条款
+
+### 把条款写成书面
+写明价格、数量、交货日期、付款条款以及出问题时会怎样。我们关于小企业合约和条款的指南解释了该包含什么，而我们关于报价单、提案和书面估价的指南解释了如何呈现。
+
+### 对较大订单收取订金
+订金体现承诺，也帮助您采购材料。请说明金额、涵盖的内容以及是否可退还。
+
+### 谨慎对待赊账
+给批发客户付款的时间很常见，但会让您的现金吃紧。对新客户先从短期限或部分付款开始。我们关于在马来西亚追讨逾期付款的指南解释了如何降低风险。
+
+### 及时开发票并跟进
+交货时发出发票，并在到期日前礼貌地提醒。我们关于开发票基础的指南解释了如何保持整洁。
+
+### 不确定时请教顾问
+如果交易很大或不寻常，请在签署前请会计师或顾问审阅条款。
+
+## 6. 提供样品和试订单
+
+### 用样品开启关系
+小样品或试订单让买家在承诺前检查品质。请决定是否收费，并说明。
+
+### 认真对待试订单
+试订单往往是更大订单的试镜。请按时并按您承诺的标准交货。
+
+### 征求反馈
+试订之后，询问买家的想法以及什么能帮助他们再订货。我们关于收集客户反馈的指南解释了如何问得好。
+
+### 控制好样品
+记录您寄出了什么、寄给谁，以及结果如何，避免免费样品悄悄吞噬您的利润。
+
+### 设定从试订到常规订单的路径
+说明客户如何从试订转为您的标准条款，包括价格阶梯和任何开户设置。
+
+## 7. 为大订单规划生产、库存和交付
+
+### 检查您是否能交付
+在接单之前，检查材料、人手时间、设备和您的日程。我们关于管理库存和存货的指南解释了如何提前规划。
+
+### 给出现实的交货日期
+为延误留出缓冲，绝不要承诺一个需要一切顺利才能达到的日期。延误的大宗订单可能让您失去客户。
+
+### 为大宗订单包装
+按固定流程、配合检查清单，并在最后清点数量来包装大宗订单。清楚标示纸箱，保护易碎品，并在发货前为已包装的订单拍照。
+
+### 提早安排运送
+选择快递或自己的运输，并约定由谁付费、谁负责损坏。我们关于经营送货服务的指南解释了各种选择。
+
+### 保存每张订单的记录
+记下数量、日期和任何问题，这样您能迅速应对询问。
+
+> 只有当价格涵盖成本、条款保护现金，并且您能按时交付而不违背对其他顾客的承诺时，大订单才是好订单。
+
+## 8. 寻找并维系批发客户，避免过度承诺
+
+### 在买家已经在找的地方寻找他们
+接触本地商店、咖啡馆、办公室和活动主办方，并加入行业网络。我们关于建立商业人脉和合作关系的指南解释了方法。
+
+### 让下单变得容易
+分享清晰的批发价目表、最低订购量和下单步骤，并迅速回复询问。我们关于争取企业客户的指南解释了如何接触较大的买家。
+
+### 保持联系
+交货后跟进，分享新产品，并感谢常客。回头的批发客户最有价值。
+
+### 知道何时说不
+对过大、过便宜或过急的订单，应拒绝或重新协商。礼貌的拒绝，比一次失败的交付成本更低。
+
+### 定期检视每位客户
+查看每位客户的销售、利润和付款速度，并相应调整条款。您可以[浏览名录](/zh)寻找附近的供应商、快递公司和顾问，并[创建免费商家列表](/zh/signup)，让批发买家可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在批发和大宗订单方面常犯的错误
+
+- **折扣打得太低。** 低于真实成本的大宗价格每张订单都亏钱，所以请先算出大批量下的利润。
+- **给新客户太长的赊账期。** 这会让现金吃紧并提高风险，所以在建立信任之前，请使用订金和短期限。
+- **承诺无法兑现的日期。** 延误的大宗订单可能让您失去客户，所以请检查产能并留出缓冲。
+
+## 从哪里开始
+
+- **本周：**算出每单位的真实成本和盈亏平衡的订单规模。
+- **接下来：**写一份简单的批发价目表，包含最低订购量和两三个阶梯。
+- **然后：**草拟标准批发条款，包括订金和付款期限，并请顾问审阅。
+- **每个季度：**检视每位批发客户的利润、付款速度和交付表现。
+
+只要用心规划，批发可以成为稳定的销售来源。了解您的数字，把条款写成书面，并以您的库存、现金和团队能够支持的速度成长。`,
+        faqs: [
+          {
+            question: "小企业什么时候适合做批发？",
+            answer:
+              "当您能可靠地生产或供应更多、额外的销量在扣除所有成本后仍有利润，并且您能为库存筹措资金并等待付款时。在追逐更大订单之前，请检查您的生产、库存、人手和现金。",
+          },
+          {
+            question: "我应该如何设定批发价？",
+            answer:
+              "从每单位的真实成本出发，包括材料、人工、包装、运送、付款费用和日常开销，再加上您需要的利润。批发价应低于零售价，但要高到足以保护您的利润，并每隔几个月检视一次。",
+          },
+          {
+            question: "什么是最低订购量，为什么要用它？",
+            answer:
+              "它是您愿意接受的最小订单，以金额或数量计算。它保护您免受那些处理成本高于收入的小订单，并应根据您的盈亏平衡计算来设定。",
+          },
+          {
+            question: "阶梯折扣是如何运作的？",
+            answer:
+              "提供两三个数量级别，例如 10、50 和 100 件，每个级别单价更低。让每个折扣都小于您实际节省的成本，这样销量仍然有利润。",
+          },
+          {
+            question: "我应该给批发客户赊账吗？",
+            answer:
+              "赊账很常见，但会让现金流吃紧。对新客户先从订金、部分付款或短期限开始，把条款写成书面，交货时开发票，并礼貌地跟进。大宗交易的合约和赊账条款，请向顾问确认。",
+          },
+          {
+            question: "我应该提供样品或试订单吗？",
+            answer:
+              "应该，小样品或试订单让买家在承诺前检查品质。请决定是否收费，记录寄出的样品，并认真对待试订单，因为它们往往是更大订单的试镜。",
+          },
+          {
+            question: "我如何避免对大订单过度承诺？",
+            answer:
+              "接单前检查材料、人手时间、设备和现金，给出留有缓冲的现实交货日期，并准备好对过大、过便宜或过急的订单重新协商或礼貌拒绝。",
+          },
+          {
+            question: "我如何寻找批发客户？",
+            answer:
+              "接触本地商店、咖啡馆、办公室和活动主办方，加入行业网络，分享清晰的批发价目表以及最低订购量和下单步骤，并在交货后与买家保持联系。",
+          },
+        ],
+      },
+      ms: {
+        title: "Jualan Borong dan Pesanan Pukal untuk PKS Malaysia: Peringkat Harga, Kuantiti Pesanan Minimum dan Terma untuk Pelanggan Perdagangan",
+        excerpt:
+          "Jualan borong dan pesanan pukal boleh meningkatkan jualan dan menstabilkan aliran tunai, tetapi ia juga membawa margin lebih nipis dan risiko lebih besar. Panduan ini membantu PKS Malaysia menetapkan harga borong, mengira margin pada kuantiti besar, menggunakan pesanan minimum dan peringkat, bersetuju terma yang jelas, serta merancang stok dan penghantaran untuk pesanan besar.",
+        body: `Menjual satu barang kepada seorang pelanggan terasa sangat berbeza daripada menjual seratus barang kepada seorang pelanggan. Pesanan borong dan pukal boleh meningkatkan jualan, menstabilkan aliran tunai dan menjadikan pengeluaran lebih cekap, tetapi ia juga membawa margin yang lebih nipis, risiko yang lebih besar dan tekanan yang lebih tinggi pada stok dan wang tunai.
+
+Ramai perniagaan kecil menerima pesanan besar dengan teruja, kemudian mendapati harga terlalu rendah, deposit terlalu kecil atau tarikh akhir mustahil dicapai. Pendekatan yang jelas terhadap harga, kuantiti minimum dan terma membolehkan anda berkata ya dengan yakin, atau berkata tidak dengan sopan.
+
+Ini maklumat umum, bukan nasihat kewangan, cukai atau undang-undang. Terma perdagangan, kredit dan layanan cukai bergantung pada perniagaan anda dan kontrak, dan peraturan boleh berubah, jadi sahkan butiran penting dengan akauntan, penasihat atau pihak berkuasa berkaitan sebelum anda membuat komitmen.
+
+## 1. Putuskan bila menjual borong masuk akal
+
+### Padankan dengan kapasiti anda
+Jualan borong hanya membantu jika anda boleh menghasilkan atau membekal lebih banyak dengan boleh dipercayai. Semak pengeluaran, stok, kakitangan dan wang tunai anda sebelum mengejar pesanan yang lebih besar.
+
+### Timbang isi padu dengan margin
+Pelanggan borong membeli lebih banyak tetapi membayar kurang bagi setiap barang. Pastikan isi padu tambahan masih meninggalkan keuntungan selepas kos. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara mengiranya.
+
+### Fikirkan siapa yang membeli borong
+Pembeli perdagangan biasa termasuk kedai, kafe, pejabat, penganjur acara dan penjual semula. Panduan kami tentang menjadi penjual semula, ejen atau dropshipper menerangkan sisi lain hubungan ini.
+
+### Lindungi jenama runcit anda
+Putuskan sama ada pelanggan borong boleh menjual semula pada sebarang harga, atau anda mahu melindungi imej anda. Jangkaan yang jelas mengelakkan geseran kemudian.
+
+## 2. Asingkan harga runcit dan harga borong
+
+### Bina senarai harga borong
+Simpan senarai harga berasingan untuk pelanggan borong, dengan harga seunit, saiz pek dan sebarang diskaun yang jelas. Elakkan memetik harga daripada ingatan.
+
+### Mulakan daripada kos sebenar anda
+Sertakan bahan, upah, pembungkusan, penghantaran, yuran pembayaran dan overhed anda. Kemudian tambah margin yang anda perlukan, bukan margin yang anda harapkan.
+
+### Semak jurang dengan harga runcit
+Harga borong patut lebih rendah daripada runcit tetapi tidak serendah itu sehingga anda rugi atau menyakitkan hati pelanggan runcit anda sendiri.
+
+### Tunjukkan harga dengan jelas
+Nyatakan sama ada harga termasuk atau tidak termasuk sebarang cukai, penghantaran dan pembungkusan, supaya pembeli dapat membandingkan dengan adil.
+
+### Semak harga secara berkala
+Kos berubah, jadi semak semula harga borong setiap beberapa bulan. Panduan kami tentang menaikkan harga tanpa kehilangan pelanggan menerangkan cara menyampaikan perubahan.
+
+## 3. Kira margin pada kuantiti besar
+
+### Kira keuntungan bagi setiap pesanan
+Untuk pesanan pukal biasa, jumlahkan semua kos anda dan bandingkan dengan pendapatan. Pesanan yang lebih besar tidak patut bermakna keuntungan yang lebih kecil.
+
+### Sertakan kos tersembunyi
+Upah tambahan, kerja lebih masa, pembungkusan khas, penghantaran dan kos mengikat wang tunai semuanya mengurangkan keuntungan pada pesanan pukal.
+
+### Modelkan beberapa senario
+Uji pesanan kecil, sederhana dan besar. Anda mungkin mendapati satu saiz paling sesuai untuk anda, dan itu memberitahu anda di mana hendak menetapkan minimum.
+
+### Ketahui titik pulang modal anda
+Kira pesanan terkecil yang memberi keuntungan berbaloi. Panduan kami tentang menguruskan aliran tunai menerangkan cara melindungi wang tunai anda semasa berkembang.
+
+### Ambil kira turun naik bermusim
+Sesetengah pesanan borong tiba secara berkelompok, seperti sebelum musim perayaan. Rancang stok dan kakitangan lebih awal supaya tempoh sibuk menambah keuntungan dan bukan tekanan. Panduan kami tentang merancang kemuncak perayaan dan musim lengang menerangkan caranya.
+
+### Berhati-hati dengan seorang pelanggan yang besar
+Seorang pembeli yang mengambil kebanyakan pengeluaran anda boleh menetapkan terma. Cuba sebarkan jualan anda kepada beberapa pelanggan.
+
+## 4. Tetapkan pesanan minimum dan diskaun berperingkat
+
+### Tetapkan kuantiti pesanan minimum
+Minimum, mengikut nilai atau bilangan unit, melindungi anda daripada pesanan kecil yang kos mengendalikannya lebih tinggi daripada pendapatannya. Pilihnya daripada pengiraan pulang modal anda.
+
+### Tawarkan peringkat yang mudah
+Dua atau tiga peringkat, seperti 10, 50 dan 100 unit, lebih mudah diterangkan daripada jadual panjang. Pastikan diskaun pada setiap peringkat lebih kecil daripada penjimatan yang sebenarnya anda peroleh.
+
+### Terangkan sebabnya
+Beritahu pembeli mengapa minimum itu wujud, seperti kos menyediakan satu pusingan pengeluaran. Pelanggan yang munasabah akan faham.
+
+### Bersikap konsisten
+Laksanakan peraturan yang sama kepada pelanggan yang serupa, supaya tiada sesiapa rasa dilayan secara tidak adil. Tulis peraturan itu.
+
+### Benarkan pengecualian hanya dengan sengaja
+Jika anda membuat pengecualian, seperti untuk pelanggan yang dihargai atau pesanan pertama, catat sebabnya dan jangan biarkan ia menjadi peraturan baharu.
+
+## 5. Setujui terma perdagangan yang jelas
+
+### Letakkan terma secara bertulis
+Nyatakan harga, kuantiti, tarikh penghantaran, terma bayaran dan apa yang berlaku jika sesuatu berlaku silap. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan apa yang perlu disertakan, dan panduan kami tentang sebut harga, cadangan dan anggaran bertulis menerangkan cara mempersembahkannya.
+
+### Minta deposit untuk pesanan yang lebih besar
+Deposit menunjukkan komitmen dan membantu anda membeli bahan. Nyatakan jumlahnya, apa yang diliputi dan sama ada ia boleh dikembalikan.
+
+### Berhati-hati dengan kredit
+Memberi pelanggan borong masa untuk membayar adalah biasa, tetapi ia menekan wang tunai anda. Mulakan pelanggan baharu dengan terma pendek atau bayaran separa. Panduan kami tentang mengutip bayaran lewat di Malaysia menerangkan cara mengurangkan risiko.
+
+### Keluarkan invois dan susul dengan segera
+Hantar invois semasa penghantaran dan ingatkan dengan sopan sebelum tarikh akhir. Panduan kami tentang asas pengeluaran invois menerangkan cara mengekalkannya kemas.
+
+### Semak dengan penasihat jika tidak pasti
+Jika sesuatu perjanjian besar atau luar biasa, minta akauntan atau penasihat menyemak terma sebelum anda menandatangani.
+
+## 6. Tawarkan sampel dan pesanan percubaan
+
+### Gunakan sampel untuk memulakan hubungan
+Sampel kecil atau pesanan percubaan membolehkan pembeli menyemak kualiti sebelum membuat komitmen. Putuskan sama ada anda mengenakan bayaran dan nyatakannya.
+
+### Layan pesanan percubaan dengan serius
+Pesanan percubaan selalunya uji bakat untuk yang lebih besar. Hantar tepat pada masanya dan mengikut piawaian yang anda janjikan.
+
+### Minta maklum balas
+Selepas percubaan, tanya apa pendapat pembeli dan apa yang akan membantu mereka memesan semula. Panduan kami tentang mengumpul maklum balas pelanggan menerangkan cara bertanya dengan baik.
+
+### Kawal sampel
+Jejaki apa yang anda hantar, kepada siapa, dan apa hasilnya, supaya sampel percuma tidak senyap-senyap memakan margin anda.
+
+### Tetapkan laluan daripada percubaan kepada pesanan tetap
+Terangkan bagaimana pelanggan beralih daripada percubaan kepada terma standard anda, termasuk peringkat harga dan sebarang persediaan akaun.
+
+## 7. Rancang pengeluaran, stok dan penghantaran untuk pesanan besar
+
+### Semak anda boleh menghantar
+Sebelum menerima, semak bahan, masa kakitangan, peralatan dan kalendar anda. Panduan kami tentang menguruskan inventori dan stok menerangkan cara merancang lebih awal.
+
+### Beri tarikh penghantaran yang realistik
+Tambah penampan untuk kelewatan, dan jangan sekali-kali menjanjikan tarikh yang bergantung pada semuanya berjalan lancar. Pesanan pukal yang lewat boleh menyebabkan anda kehilangan pelanggan.
+
+### Bungkus untuk pukal
+Bungkus pesanan pukal dengan rutin tetap, senarai semak dan kiraan di penghujungnya. Labelkan karton dengan jelas, lindungi barang mudah pecah, dan ambil gambar pesanan yang dibungkus sebelum ia keluar.
+
+### Atur penghantaran lebih awal
+Pilih kurier atau pengangkutan sendiri, dan setujui siapa yang membayar dan siapa yang bertanggungjawab ke atas kerosakan. Panduan kami tentang menjalankan penghantaran menerangkan pilihannya.
+
+### Simpan rekod setiap pesanan
+Catat kuantiti, tarikh dan sebarang masalah, supaya anda dapat mengendalikan pertanyaan dengan cepat.
+
+> Pesanan besar hanya pesanan yang baik jika harga menampung kos, terma melindungi wang tunai anda, dan anda boleh menghantarnya tepat pada masanya tanpa mungkir janji kepada pelanggan lain.
+
+## 8. Cari dan kekalkan pelanggan borong, dan elakkan komitmen berlebihan
+
+### Cari pembeli di tempat mereka sudah mencari
+Dekati kedai tempatan, kafe, pejabat dan penganjur acara, dan sertai rangkaian perdagangan. Panduan kami tentang membina rangkaian dan perkongsian perniagaan menerangkan caranya.
+
+### Permudahkan pemesanan
+Kongsikan senarai harga borong yang jelas, minimum dan langkah pemesanan, dan jawab pertanyaan dengan cepat. Panduan kami tentang memenangi pelanggan korporat menerangkan cara mendekati pembeli yang lebih besar.
+
+### Kekal berhubung
+Semak selepas penghantaran, kongsi produk baharu dan ucap terima kasih kepada pembeli tetap. Pelanggan borong yang berulang paling bernilai.
+
+### Tahu bila hendak berkata tidak
+Tolak atau runding semula pesanan yang terlalu besar, terlalu murah atau terlalu cepat. Penolakan yang sopan menelan kos lebih rendah daripada penghantaran yang gagal.
+
+### Semak setiap pelanggan secara berkala
+Lihat jualan, margin dan kelajuan pembayaran bagi setiap pelanggan, dan laraskan terma sewajarnya. Anda boleh [layari direktori](/ms) untuk mencari pembekal, kurier dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pembeli borong dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan jualan borong dan pesanan pukal
+
+- **Memberi diskaun terlalu jauh.** Harga pukal di bawah kos sebenar anda merugikan setiap pesanan, jadi kira margin anda pada kuantiti besar dahulu.
+- **Memberi kredit panjang kepada pelanggan baharu.** Ia menekan wang tunai dan meningkatkan risiko, jadi gunakan deposit dan terma pendek sehingga kepercayaan terbina.
+- **Menjanjikan tarikh yang tidak dapat dipenuhi.** Pesanan pukal yang lewat boleh menyebabkan anda kehilangan pelanggan, jadi semak kapasiti dan tambah penampan.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Kira kos sebenar seunit dan saiz pesanan pulang modal anda.
+- **Seterusnya:** Tulis senarai harga borong yang mudah dengan pesanan minimum dan dua atau tiga peringkat.
+- **Kemudian:** Draf terma perdagangan standard, termasuk deposit dan tempoh bayaran, dan minta penasihat menyemaknya.
+- **Setiap suku tahun:** Semak margin, kelajuan pembayaran dan prestasi penghantaran bagi setiap pelanggan borong.
+
+Jualan borong boleh menjadi sumber jualan yang stabil apabila dirancang dengan teliti. Ketahui angka anda, letakkan terma secara bertulis, dan berkembang pada kadar yang boleh disokong oleh stok, wang tunai dan pasukan anda.`,
+        faqs: [
+          {
+            question: "Bilakah menjual borong masuk akal untuk perniagaan kecil?",
+            answer:
+              "Apabila anda boleh menghasilkan atau membekal lebih banyak dengan boleh dipercayai, isi padu tambahan masih meninggalkan keuntungan selepas semua kos, dan anda boleh membiayai stok serta menunggu bayaran. Semak pengeluaran, stok, kakitangan dan wang tunai sebelum mengejar pesanan lebih besar.",
+          },
+          {
+            question: "Bagaimana saya patut menetapkan harga borong?",
+            answer:
+              "Mulakan daripada kos sebenar seunit, termasuk bahan, upah, pembungkusan, penghantaran, yuran pembayaran dan overhed, kemudian tambah margin yang anda perlukan. Kekalkan harga borong di bawah runcit tetapi cukup tinggi untuk melindungi keuntungan anda, dan semaknya setiap beberapa bulan.",
+          },
+          {
+            question: "Apakah kuantiti pesanan minimum dan mengapa menggunakannya?",
+            answer:
+              "Ia pesanan terkecil yang anda terima, mengikut nilai atau unit. Ia melindungi anda daripada pesanan kecil yang kos mengendalikannya lebih tinggi daripada pendapatannya, dan ia patut berdasarkan pengiraan pulang modal anda.",
+          },
+          {
+            question: "Bagaimana diskaun berperingkat berfungsi?",
+            answer:
+              "Tawarkan dua atau tiga tahap kuantiti, seperti 10, 50 dan 100 unit, dengan harga seunit lebih rendah pada setiap tahap. Pastikan setiap diskaun lebih kecil daripada penjimatan yang sebenarnya anda peroleh supaya isi padu masih meninggalkan keuntungan.",
+          },
+          {
+            question: "Patutkah saya memberi kredit kepada pelanggan borong?",
+            answer:
+              "Kredit adalah biasa tetapi menekan aliran tunai. Mulakan pelanggan baharu dengan deposit, bayaran separa atau terma pendek, letakkan terma secara bertulis, keluarkan invois semasa penghantaran, dan susul dengan sopan. Sahkan kontrak dan terma kredit dengan penasihat untuk perjanjian besar.",
+          },
+          {
+            question: "Patutkah saya menawarkan sampel atau pesanan percubaan?",
+            answer:
+              "Ya, sampel kecil atau pesanan percubaan membolehkan pembeli menyemak kualiti sebelum membuat komitmen. Putuskan sama ada anda mengenakan bayaran, jejaki apa yang anda hantar, dan layan pesanan percubaan dengan serius, kerana ia selalunya uji bakat untuk yang lebih besar.",
+          },
+          {
+            question: "Bagaimana saya mengelakkan komitmen berlebihan pada pesanan besar?",
+            answer:
+              "Semak bahan, masa kakitangan, peralatan dan wang tunai sebelum menerima, beri tarikh penghantaran yang realistik dengan penampan, dan bersedia merunding semula atau menolak dengan sopan pesanan yang terlalu besar, terlalu murah atau terlalu cepat.",
+          },
+          {
+            question: "Bagaimana saya boleh mencari pelanggan borong?",
+            answer:
+              "Dekati kedai tempatan, kafe, pejabat dan penganjur acara, sertai rangkaian perdagangan, kongsi senarai harga borong yang jelas dengan minimum dan langkah pemesanan, dan kekal berhubung dengan pembeli selepas penghantaran.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "working-with-professional-advisers-for-malaysian-smes",
+    title: "Working with Accountants, Lawyers, and Other Professional Advisers: How Malaysian SMEs Can Choose Well and Get Value",
+    seoTitle: "Working with Professional Advisers: Malaysian SMEs",
+    seoDescription:
+      "Choose and work well with accountants, lawyers and advisers: check credentials, compare fees, prepare for meetings and review the value you get.",
+    coverImage: {
+      file: "working-with-professional-advisers-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman in a houndstooth blazer with her hair in a bun seen in profile, seated in a meeting room with water bottles and a blue folder on the table and a wall screen behind her",
+      altTranslations: {
+        zh: "一位身穿千鸟格西装外套、盘着发髻的女士侧坐在会议室里，桌上放着水瓶和蓝色文件夹，身后是一块墙面屏幕",
+        ms: "Seorang wanita berblazer houndstooth dengan rambut disanggul kelihatan dari sisi, duduk di bilik mesyuarat dengan botol air dan fail biru di atas meja serta skrin dinding di belakangnya",
+      },
+    },
+    contentImages: {
+      meeting: {
+        file: "working-with-professional-advisers-for-malaysian-smes-meeting.webp",
+        mimeType: "image/webp",
+        alt: "A smiling man in a striped shirt standing and writing in a small notebook while a seated bearded man in a navy turban and glasses gestures with a pen, with a laptop, a grey mug and orange acoustic tiles on the table",
+        altTranslations: {
+          zh: "一位身穿条纹衬衫的微笑男士站着在小笔记本上书写，而一位坐着、留着胡子、戴深蓝色头巾和眼镜的男士拿着笔比划，桌上有笔记本电脑、灰色马克杯和橙色吸音板",
+          ms: "Seorang lelaki tersenyum berbaju belang berdiri sambil menulis dalam buku nota kecil manakala seorang lelaki berjanggut berserban biru laut dan berkaca mata yang duduk menggerakkan pen, dengan komputer riba, mug kelabu dan jubin akustik oren di atas meja",
+        },
+        after: "Bring your numbers, your questions, and a notebook to every meeting.",
+        afterTranslations: {
+          zh: "每次会面都请带上您的数字、您的问题和一本笔记本。",
+          ms: "Bawa angka anda, soalan anda dan buku nota pada setiap mesyuarat.",
+        },
+      },
+    },
+    excerpt:
+      "A good adviser can save a small business far more than they cost, yet many owners only call in a crisis. This guide helps Malaysian SMEs decide which advisers they need, check credentials, compare fees and scope, prepare for meetings, work together well, and review the value they receive.",
+    body: `Running a small business means making decisions about tax, contracts, insurance, staff, and money, often without being an expert in any of them. A good professional adviser, such as an accountant, a lawyer, a company secretary, or an insurance agent, can save you far more than they cost, and help you avoid mistakes that are expensive to fix.
+
+Yet many owners only call an adviser in a crisis, pick one by chance, or never learn how to get the most from the relationship. A little preparation makes advisers cheaper, faster, and far more useful.
+
+This is general information, not professional advice. Qualifications, registration requirements, fees, and the services each profession may provide differ and can change, so confirm an adviser's credentials with the relevant professional body or regulator before you hire them.
+
+## 1. Know which advisers a small business may need
+
+### Accountant or bookkeeper
+They help with records, financial statements, budgeting, and tax. Our guide on bookkeeping and accounting basics explains what to keep in-house and what to hand over.
+
+### Lawyer
+A lawyer helps with contracts, disputes, leases, shareholder arrangements, and licensing questions. Our guide on contracts and terms for small businesses explains when a lawyer's review is worth it.
+
+### Company secretary or registration helper
+If your business is a company, filings and records must be kept up to date. Our guide on staying compliant with SSM annual returns and company records explains the routine.
+
+### Tax adviser
+Tax rules are detailed and change often. A qualified tax adviser can help you plan and file correctly, and support you if you face a query or audit.
+
+### Insurance agent or broker
+They explain the cover available and help you compare options. Our guide on business insurance for Malaysian SMEs explains what to ask.
+
+### Other specialists
+Depending on your business, you may also use a financial planner, an HR consultant, an engineer, a safety officer, or an IT support provider.
+
+## 2. Decide what you need help with
+
+### List your questions first
+Write down the decisions, worries, and tasks you need help with. A clear list stops you from paying for general chat.
+
+### Separate ongoing from one-off help
+Ongoing help, such as monthly bookkeeping, suits a retainer. One-off help, such as reviewing a lease, suits a fixed-fee project.
+
+### Decide what you can do yourself
+Simple, routine tasks may be done by you or your team, leaving the adviser to focus on the judgement calls. Our guide on cutting costs the smart way explains how to spend where it matters.
+
+### Think about timing
+Ask early, before you sign a contract, hire someone, or file a return. Advice before the decision is cheaper than a cure afterwards.
+
+### Set a budget
+Know roughly how much you can spend, and tell the adviser, so they can suggest what fits.
+
+## 3. Find and shortlist advisers
+
+### Ask people you trust
+Other business owners, your bank, and trade groups often know good advisers. Our guide on building business networks and partnerships explains how to ask.
+
+### Check credentials
+Confirm that the person is properly qualified and registered with the relevant professional body or regulator where one applies, and that they are in good standing.
+
+### Look for experience with businesses like yours
+An adviser who knows your industry and size will spot issues faster. Ask for examples of similar clients, without asking them to break confidentiality.
+
+### Meet two or three
+An introductory chat, often free or low cost, shows whether you can understand each other. You can [browse the directory](/en) to find accountants, lawyers, and other advisers near you.
+
+### Trust your sense of fit
+You will share sensitive details, so choose someone who listens, explains clearly, and respects your time.
+
+## 4. Compare fees and scope clearly
+
+### Ask how they charge
+Common methods include a fixed fee, an hourly rate, a monthly retainer, or a mix. Ask which fits your need and what is not included.
+
+### Get the scope in writing
+A short engagement letter or quotation should state what the adviser will do, what they will not, the fees, the timelines, and what you must provide. Our guide on quotations, proposals, and written estimates explains what a clear scope looks like.
+
+### Ask about extra costs
+Check whether filing fees, travel, or urgent requests cost more, and how changes to the scope are handled.
+
+### Compare value, not only price
+The cheapest option may not be the best, and the dearest is not always better. Compare experience, responsiveness, and clarity as well as cost.
+
+### Be wary of promises
+Be cautious of anyone who guarantees outcomes, promises to reduce your tax to nothing, or pushes you to act quickly. Good advisers explain risks as well as benefits.
+
+## 5. Prepare for every meeting
+
+### Bring your numbers
+Bring your numbers, your questions, and a notebook to every meeting. A short summary of your sales, costs, and cash position lets the adviser give specific advice instead of general guesses.
+
+### Send documents ahead
+Share relevant documents before the meeting, so paid time is used for advice, not reading. Our guide on invoicing basics explains how to keep records you can find.
+
+### State your goal
+Say what a good outcome looks like, such as "I want to know whether to register for tax" or "I need a clear lease before I sign".
+
+### Take notes and confirm actions
+At the end, repeat what was agreed, who does what, and by when. Ask for a short written summary if it matters.
+
+### Ask for plain language
+If you do not understand a term, ask for it to be explained. A good adviser will not mind.
+
+## 6. Work together well
+
+### Send information promptly
+Delays on your side cost money and can cause missed deadlines. Set a routine for sending records and answering questions.
+
+### Be honest and complete
+Share bad news early. Advisers can fix problems they know about, but they cannot fix the ones you hide.
+
+### Agree how you will communicate
+Decide on the best channel, how quickly to expect replies, and whom to contact. Our guide on serving customers on WhatsApp explains habits that also work for clients and advisers.
+
+### Keep a file of advice
+Store emails, letters, and notes about key advice, so you can recall why a decision was made.
+
+### Respect their time
+Group questions into one message instead of many small ones, and pay invoices on time.
+
+## 7. Understand limits and protect confidentiality
+
+### Know what an adviser can and cannot do
+An adviser gives advice, but you make the decision and carry the responsibility. Ask them to explain the options and risks.
+
+### Be careful with documents you sign
+Read what you sign, and do not sign blank or incomplete forms. Keep your own copies of everything.
+
+### Protect your data
+Share sensitive documents through secure methods, and share only what is needed. Our guide on PDPA compliance for Malaysian SMEs explains your duties when handling personal data.
+
+> A good adviser is not a cost to be minimised but a second pair of eyes that catches the expensive mistake before you make it.
+
+### Get a second opinion when the stakes are high
+For major decisions, such as a large contract, a sale of the business, or a dispute, a second opinion can be well worth the fee.
+
+### Watch for conflicts of interest
+Ask how the adviser is paid, especially for insurance or financial products, and whether they benefit from recommending a particular choice.
+
+## 8. Review the relationship and know when to change
+
+### Review value every year
+Ask what the adviser saved you, caught, or clarified, and compare it with what you paid. A short annual review keeps the relationship honest.
+
+### Watch for warning signs
+Slow replies, missed deadlines, vague answers, and repeated errors are signs that something is wrong. Raise it politely first.
+
+### Change without drama
+If it is not working, thank them, settle fees, and ask for your records and a handover. Our guide on business continuity planning explains why keeping your own copies matters.
+
+### Keep your own copies of key records
+Never let your only copy of important records sit with someone else. Keep a backup of your books, contracts, and filings.
+
+### Build a small trusted team
+Over time, a trusted accountant, lawyer, and insurance contact who know your business make decisions faster. You can [create a free business listing](/en/signup) so that customers and partners can find your business and its contact details too.
+
+## Common mistakes Malaysian SMEs make with professional advisers
+
+- **Calling only in a crisis.** Early advice is cheaper and more useful, so ask before you sign, hire, or file.
+- **Hiring without checking credentials or scope.** Confirm registration and get fees and scope in writing before work begins.
+- **Hiding bad news or handing over documents late.** Advisers can only fix what they know about, so share early and send records on time.
+
+## Where to start
+
+- **This week:** List the three questions or tasks where you most need expert help.
+- **Next:** Ask other owners for recommendations, check credentials, and meet two or three advisers.
+- **Then:** Agree scope and fees in writing, and set up a routine for sending records.
+- **Every year:** Review the value you received, and update your small team of advisers.
+
+You do not need to know everything to run a good business. You need to know when to ask, whom to ask, and how to prepare, so that expert advice turns into better decisions.`,
+    faqs: [
+      {
+        question: "Which professional advisers does a small business usually need?",
+        answer:
+          "Common ones are an accountant or bookkeeper, a lawyer, a company secretary if you run a company, a tax adviser, and an insurance agent or broker. Others, such as HR, safety, or IT specialists, depend on your business.",
+      },
+      {
+        question: "When should I call an adviser?",
+        answer:
+          "Early, before you sign a contract, hire someone, or file a return. Advice before a decision is usually cheaper and more useful than a cure afterwards.",
+      },
+      {
+        question: "How do I check that an adviser is genuine?",
+        answer:
+          "Ask other owners for referrals, then confirm the person's qualifications and registration with the relevant professional body or regulator where one applies, and that they are in good standing.",
+      },
+      {
+        question: "How do advisers charge?",
+        answer:
+          "Common methods are a fixed fee, an hourly rate, a monthly retainer, or a mix. Ask what is included and what costs extra, and get the scope and fees in a short written engagement letter or quotation.",
+      },
+      {
+        question: "How can I get more value from each meeting?",
+        answer:
+          "Bring your numbers and a short list of questions, send documents ahead, state the outcome you want, take notes, and confirm who does what by when. Ask for plain language whenever you do not understand a term.",
+      },
+      {
+        question: "What should I be wary of?",
+        answer:
+          "Be cautious of anyone who guarantees results, promises to cut your tax to nothing, pushes you to act quickly, or will not explain the risks. Also ask how they are paid, in case a recommendation benefits them.",
+      },
+      {
+        question: "Should I get a second opinion?",
+        answer:
+          "For major decisions such as a large contract, a sale of the business, or a dispute, a second opinion can be well worth the fee, especially when the stakes are high.",
+      },
+      {
+        question: "When should I change adviser?",
+        answer:
+          "If replies are slow, deadlines are missed, answers are vague, or errors repeat, raise it politely first. If it does not improve, settle fees, ask for your records and a handover, and keep your own copies of key documents.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "与会计师、律师和其他专业顾问合作：马来西亚中小企业如何选好并获得价值",
+        excerpt:
+          "好的顾问能为小企业节省的远多于他们的收费，然而许多老板只在危机时才求助。本指南帮助马来西亚中小企业决定需要哪些顾问，查验资格，比较收费和服务范围，为会面做准备，良好地合作，并检视所获得的价值。",
+        body: `经营小企业意味着要就税务、合约、保险、员工和资金做出决定，而这些方面您往往并非专家。一位好的专业顾问，例如会计师、律师、公司秘书或保险代理，能为您节省的远多于他们的收费，也能帮您避免那些代价高昂、难以弥补的错误。
+
+然而，许多老板只在危机时才打电话给顾问，随意挑选一位，或者从未学会如何从这段关系中获得最大价值。稍作准备，就能让顾问更便宜、更快，也更有用。
+
+本文仅为一般信息，并非专业意见。各行业的资格、注册要求、收费以及可提供的服务各不相同，也可能变动，因此在聘请顾问之前，请向相关专业机构或监管机构确认其资格。
+
+## 1. 了解小企业可能需要哪些顾问
+
+### 会计师或簿记员
+他们协助处理记录、财务报表、预算和税务。我们关于簿记和会计基础的指南解释了哪些工作留在内部、哪些交给他人。
+
+### 律师
+律师协助处理合约、纠纷、租约、股东安排和执照问题。我们关于小企业合约和条款的指南解释了何时值得请律师审阅。
+
+### 公司秘书或注册协助人员
+如果您的企业是公司，申报和记录必须保持最新。我们关于遵守公司注册局年度申报和公司记录要求的指南解释了日常流程。
+
+### 税务顾问
+税务规则繁复且经常变动。合资格的税务顾问可以帮助您正确规划和申报，并在您面对查询或审计时提供支持。
+
+### 保险代理或经纪
+他们解释可用的保障，并帮助您比较选项。我们关于马来西亚中小企业商业保险的指南解释了该问什么。
+
+### 其他专家
+视您的业务而定，您还可能用到理财规划师、人力资源顾问、工程师、安全主任或信息技术支持服务商。
+
+## 2. 决定您需要哪方面的协助
+
+### 先列出您的问题
+写下您需要协助的决定、担忧和任务。清晰的清单能避免您为泛泛的闲聊付费。
+
+### 区分长期和一次性的协助
+长期协助，例如每月簿记，适合聘用制。一次性协助，例如审阅租约，适合固定费用的项目。
+
+### 决定哪些事自己做
+简单的例行任务可以由您或团队完成，让顾问专注于需要判断的事项。我们关于聪明节省成本的指南解释了如何把钱花在关键之处。
+
+### 考虑时机
+尽早询问，在您签署合约、聘用员工或提交申报之前。决定之前的建议，比事后的补救便宜。
+
+### 设定预算
+大致了解您能花多少，并告诉顾问，让他们建议合适的方案。
+
+## 3. 寻找并筛选顾问
+
+### 询问您信任的人
+其他企业主、您的银行和行业团体往往认识好的顾问。我们关于建立商业人脉和合作关系的指南解释了如何询问。
+
+### 查验资格
+确认对方具备适当资格，并在适用时已向相关专业机构或监管机构注册，且信誉良好。
+
+### 寻找有类似企业经验的人
+了解您行业和规模的顾问能更快发现问题。请他们举出类似客户的例子，但不要要求他们违反保密。
+
+### 见两三位
+一次介绍性的交谈，通常免费或低成本，能显示你们是否能互相理解。您可以[浏览名录](/zh)寻找附近的会计师、律师和其他顾问。
+
+### 相信您对合拍程度的感觉
+您会分享敏感的资料，所以请选择善于倾听、解释清楚并尊重您时间的人。
+
+## 4. 清楚比较收费和服务范围
+
+### 询问他们如何收费
+常见方式包括固定费用、按小时计费、每月聘用费，或混合方式。请询问哪种适合您的需要，以及什么不包含在内。
+
+### 把服务范围写成书面
+一份简短的委聘信或报价单应写明顾问会做什么、不会做什么、费用、时间表以及您必须提供什么。我们关于报价单、提案和书面估价的指南解释了清晰的服务范围是什么样子。
+
+### 询问额外费用
+确认申报费、交通费或紧急请求是否额外收费，以及服务范围变更如何处理。
+
+### 比较价值，而不只是价格
+最便宜的选择不一定最好，最贵的也不一定更好。除了成本，也要比较经验、响应速度和清晰程度。
+
+### 对承诺保持警惕
+对任何保证结果、承诺把您的税减到零或催您快速行动的人要保持警惕。好的顾问既会解释益处，也会解释风险。
+
+## 5. 为每次会面做好准备
+
+### 带上您的数字
+每次会面都请带上您的数字、您的问题和一本笔记本。一份简短的销售、成本和现金状况摘要，让顾问能给出具体的建议，而不是泛泛的猜测。
+
+### 提前发送文件
+在会面前分享相关文件，让付费的时间用于提供建议，而不是阅读。我们关于开发票基础的指南解释了如何保存可以找到的记录。
+
+### 说明您的目标
+说明好的结果是什么样子，例如“我想知道是否该注册税务”或“我需要在签署之前得到一份清晰的租约”。
+
+### 做笔记并确认行动
+结束时重复约定了什么、谁做什么以及何时完成。如果事关重大，请索取一份简短的书面摘要。
+
+### 要求用平实的语言
+如果您不懂某个术语，请要求解释。好的顾问不会介意。
+
+## 6. 良好地合作
+
+### 及时发送资料
+您这边的延误会花钱，也可能导致错过期限。请建立发送记录和回答问题的例行做法。
+
+### 诚实而完整
+尽早分享坏消息。顾问可以解决他们知道的问题，但无法解决您隐瞒的问题。
+
+### 约定沟通方式
+决定最佳的渠道、预期多快回复以及联系谁。我们关于在 WhatsApp 上服务客户的指南解释了同样适用于客户和顾问的习惯。
+
+### 保存建议的档案
+保存关于重要建议的电子邮件、信函和笔记，以便回想当初为何做出某个决定。
+
+### 尊重他们的时间
+把问题合并成一条信息，而不是许多小信息，并按时支付发票。
+
+## 7. 了解局限并保护机密
+
+### 了解顾问能做和不能做什么
+顾问提供建议，但决定由您做出，责任也由您承担。请他们解释各种选项和风险。
+
+### 对您签署的文件要谨慎
+阅读您签署的内容，不要签署空白或不完整的表格。自己保留所有文件的副本。
+
+### 保护您的数据
+通过安全的方式分享敏感文件，并且只分享必要的内容。我们关于马来西亚中小企业个人数据保护法令合规的指南解释了您在处理个人数据时的责任。
+
+> 好的顾问不是需要压低的成本，而是第二双眼睛，在您犯下代价高昂的错误之前把它抓出来。
+
+### 风险高时寻求第二意见
+对于重大决定，例如大型合约、出售企业或纠纷，第二意见可能非常值得付出费用。
+
+### 留意利益冲突
+询问顾问如何获得报酬，特别是保险或金融产品，以及他们是否会因推荐某一选择而获益。
+
+## 8. 检视这段关系并知道何时更换
+
+### 每年检视价值
+问问顾问为您节省、发现或厘清了什么，并与您付出的费用比较。简短的年度检视让这段关系保持诚实。
+
+### 留意警示信号
+回复缓慢、错过期限、含糊的回答和一再出错，都是出了问题的信号。请先礼貌地提出。
+
+### 平和地更换
+如果行不通，请致谢、结清费用，并索取您的记录和交接。我们关于业务持续计划的指南解释了为什么保留自己的副本很重要。
+
+### 自己保留关键记录的副本
+绝不要让重要记录的唯一副本放在别人手里。请备份您的账簿、合约和申报文件。
+
+### 建立一个小而可信赖的团队
+随着时间推移，一位了解您业务的可信赖会计师、律师和保险联系人，能让决定更快做出。您也可以[创建免费商家列表](/zh/signup)，让顾客和合作伙伴也能找到您的企业和联系方式。
+
+## 马来西亚中小企业在与专业顾问合作方面常犯的错误
+
+- **只在危机时才求助。** 及早的建议更便宜也更有用，所以请在签署、聘用或申报之前询问。
+- **未查验资格或服务范围就聘用。** 在工作开始前确认注册情况，并把费用和服务范围写成书面。
+- **隐瞒坏消息或迟交文件。** 顾问只能解决他们知道的事，所以请尽早分享并按时交付记录。
+
+## 从哪里开始
+
+- **本周：**列出您最需要专家协助的三个问题或任务。
+- **接下来：**向其他企业主询问推荐，查验资格，并见两三位顾问。
+- **然后：**以书面约定服务范围和费用，并建立发送记录的例行做法。
+- **每年：**检视您获得的价值，并更新您的小型顾问团队。
+
+经营一家好企业，并不需要什么都懂。您需要知道何时询问、向谁询问以及如何准备，让专家的建议转化为更好的决定。`,
+        faqs: [
+          {
+            question: "小企业通常需要哪些专业顾问？",
+            answer:
+              "常见的有会计师或簿记员、律师、经营公司时的公司秘书、税务顾问，以及保险代理或经纪。其他如人力资源、安全或信息技术专家，则视您的业务而定。",
+          },
+          {
+            question: "我应该什么时候联系顾问？",
+            answer:
+              "尽早，在您签署合约、聘用员工或提交申报之前。决定之前的建议，通常比事后的补救更便宜也更有用。",
+          },
+          {
+            question: "我如何查验顾问是否可靠？",
+            answer:
+              "向其他企业主询问推荐，然后确认对方的资格以及在适用时向相关专业机构或监管机构的注册情况，并确认其信誉良好。",
+          },
+          {
+            question: "顾问如何收费？",
+            answer:
+              "常见方式是固定费用、按小时计费、每月聘用费或混合方式。请询问包含什么、哪些额外收费，并用简短的书面委聘信或报价单写明服务范围和费用。",
+          },
+          {
+            question: "我如何让每次会面更有价值？",
+            answer:
+              "带上您的数字和一份简短的问题清单，提前发送文件，说明您想要的结果，做笔记，并确认谁在何时做什么。遇到不懂的术语时，请要求用平实的语言解释。",
+          },
+          {
+            question: "我应该提防什么？",
+            answer:
+              "对任何保证结果、承诺把您的税减到零、催您快速行动或不愿解释风险的人要保持警惕。也要询问他们如何获得报酬，以防某项推荐让他们获益。",
+          },
+          {
+            question: "我应该寻求第二意见吗？",
+            answer:
+              "对于重大决定，例如大型合约、出售企业或纠纷，第二意见可能非常值得付出费用，尤其是风险很高的时候。",
+          },
+          {
+            question: "我什么时候应该更换顾问？",
+            answer:
+              "如果回复缓慢、错过期限、回答含糊或一再出错，请先礼貌地提出。如果没有改善，请结清费用，索取您的记录和交接，并自己保留关键文件的副本。",
+          },
+        ],
+      },
+      ms: {
+        title: "Bekerjasama dengan Akauntan, Peguam dan Penasihat Profesional Lain: Cara PKS Malaysia Memilih dengan Baik dan Mendapat Nilai",
+        excerpt:
+          "Penasihat yang baik boleh menjimatkan perniagaan kecil jauh lebih banyak daripada kosnya, namun ramai pemilik hanya menghubungi ketika krisis. Panduan ini membantu PKS Malaysia memutuskan penasihat mana yang diperlukan, menyemak kelayakan, membandingkan yuran dan skop, bersedia untuk mesyuarat, bekerjasama dengan baik dan menyemak nilai yang diterima.",
+        body: `Menjalankan perniagaan kecil bermakna membuat keputusan tentang cukai, kontrak, insurans, kakitangan dan wang, selalunya tanpa menjadi pakar dalam mana-mana satu. Penasihat profesional yang baik, seperti akauntan, peguam, setiausaha syarikat atau ejen insurans, boleh menjimatkan jauh lebih banyak daripada kosnya, dan membantu anda mengelakkan kesilapan yang mahal untuk dibetulkan.
+
+Namun ramai pemilik hanya menghubungi penasihat ketika krisis, memilih secara kebetulan, atau tidak pernah belajar cara mendapat manfaat maksimum daripada hubungan itu. Sedikit persediaan menjadikan penasihat lebih murah, lebih pantas dan jauh lebih berguna.
+
+Ini maklumat umum, bukan nasihat profesional. Kelayakan, keperluan pendaftaran, yuran dan perkhidmatan yang boleh diberikan oleh setiap profesion berbeza dan boleh berubah, jadi sahkan kelayakan penasihat dengan badan profesional atau pengawal selia berkaitan sebelum anda mengambil mereka.
+
+## 1. Ketahui penasihat mana yang mungkin diperlukan perniagaan kecil
+
+### Akauntan atau penyimpan buku
+Mereka membantu dengan rekod, penyata kewangan, belanjawan dan cukai. Panduan kami tentang asas simpan kira dan perakaunan menerangkan apa yang perlu disimpan sendiri dan apa yang diserahkan.
+
+### Peguam
+Peguam membantu dengan kontrak, pertikaian, pajakan, perjanjian pemegang saham dan soalan pelesenan. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan bila semakan peguam berbaloi.
+
+### Setiausaha syarikat atau pembantu pendaftaran
+Jika perniagaan anda syarikat, pemfailan dan rekod mesti dikemas kini. Panduan kami tentang mematuhi pulangan tahunan SSM dan rekod syarikat menerangkan rutinnya.
+
+### Penasihat cukai
+Peraturan cukai terperinci dan kerap berubah. Penasihat cukai yang layak boleh membantu anda merancang dan memfailkan dengan betul, dan menyokong anda jika anda menghadapi pertanyaan atau audit.
+
+### Ejen atau broker insurans
+Mereka menerangkan perlindungan yang ada dan membantu anda membandingkan pilihan. Panduan kami tentang insurans perniagaan untuk PKS Malaysia menerangkan apa yang perlu ditanya.
+
+### Pakar lain
+Bergantung pada perniagaan anda, anda mungkin juga menggunakan perancang kewangan, perunding sumber manusia, jurutera, pegawai keselamatan atau pembekal sokongan IT.
+
+## 2. Putuskan apa yang anda perlukan bantuan
+
+### Senaraikan soalan anda dahulu
+Tulis keputusan, kebimbangan dan tugas yang anda perlukan bantuan. Senarai yang jelas menghalang anda membayar untuk bual-bual umum.
+
+### Asingkan bantuan berterusan daripada sekali sahaja
+Bantuan berterusan, seperti simpan kira bulanan, sesuai dengan retainer. Bantuan sekali sahaja, seperti menyemak pajakan, sesuai dengan projek yuran tetap.
+
+### Putuskan apa yang boleh anda lakukan sendiri
+Tugas rutin yang mudah boleh dilakukan oleh anda atau pasukan anda, supaya penasihat menumpukan pada keputusan yang memerlukan pertimbangan. Panduan kami tentang menjimatkan kos dengan bijak menerangkan cara berbelanja di tempat yang penting.
+
+### Fikirkan masa
+Tanya lebih awal, sebelum anda menandatangani kontrak, mengambil pekerja atau memfailkan pulangan. Nasihat sebelum keputusan lebih murah daripada pemulihan kemudian.
+
+### Tetapkan belanjawan
+Ketahui kira-kira berapa yang boleh anda belanjakan, dan beritahu penasihat, supaya mereka boleh mencadangkan apa yang sesuai.
+
+## 3. Cari dan senaraikan penasihat
+
+### Tanya orang yang anda percayai
+Pemilik perniagaan lain, bank anda dan kumpulan perdagangan sering mengenali penasihat yang baik. Panduan kami tentang membina rangkaian dan perkongsian perniagaan menerangkan cara bertanya.
+
+### Semak kelayakan
+Sahkan bahawa orang itu layak dengan betul dan berdaftar dengan badan profesional atau pengawal selia berkaitan jika ada, dan berada dalam kedudukan baik.
+
+### Cari pengalaman dengan perniagaan seperti anda
+Penasihat yang mengenali industri dan saiz anda akan mengesan isu lebih cepat. Minta contoh pelanggan yang serupa, tanpa meminta mereka melanggar kerahsiaan.
+
+### Berjumpa dua atau tiga orang
+Perbualan pengenalan, selalunya percuma atau berkos rendah, menunjukkan sama ada anda boleh saling memahami. Anda boleh [layari direktori](/ms) untuk mencari akauntan, peguam dan penasihat lain berhampiran anda.
+
+### Percayai rasa kesesuaian anda
+Anda akan berkongsi butiran sensitif, jadi pilih seseorang yang mendengar, menerangkan dengan jelas dan menghormati masa anda.
+
+## 4. Bandingkan yuran dan skop dengan jelas
+
+### Tanya bagaimana mereka mengenakan bayaran
+Kaedah biasa termasuk yuran tetap, kadar sejam, retainer bulanan atau campuran. Tanya yang mana sesuai dengan keperluan anda dan apa yang tidak termasuk.
+
+### Dapatkan skop secara bertulis
+Surat pelantikan atau sebut harga ringkas patut menyatakan apa yang akan dilakukan penasihat, apa yang tidak, yuran, garis masa dan apa yang mesti anda sediakan. Panduan kami tentang sebut harga, cadangan dan anggaran bertulis menerangkan rupa skop yang jelas.
+
+### Tanya tentang kos tambahan
+Semak sama ada yuran pemfailan, perjalanan atau permintaan segera dikenakan lebih, dan bagaimana perubahan skop dikendalikan.
+
+### Bandingkan nilai, bukan harga sahaja
+Pilihan termurah mungkin bukan yang terbaik, dan yang termahal tidak selalu lebih baik. Bandingkan pengalaman, tindak balas dan kejelasan serta kos.
+
+### Berwaspada dengan janji
+Berhati-hati dengan sesiapa yang menjamin hasil, berjanji mengurangkan cukai anda kepada sifar atau mendesak anda bertindak cepat. Penasihat yang baik menerangkan risiko serta manfaat.
+
+## 5. Bersedia untuk setiap mesyuarat
+
+### Bawa angka anda
+Bawa angka anda, soalan anda dan buku nota pada setiap mesyuarat. Ringkasan pendek jualan, kos dan kedudukan tunai anda membolehkan penasihat memberi nasihat khusus dan bukan tekaan umum.
+
+### Hantar dokumen lebih awal
+Kongsi dokumen berkaitan sebelum mesyuarat, supaya masa berbayar digunakan untuk nasihat, bukan membaca. Panduan kami tentang asas pengeluaran invois menerangkan cara menyimpan rekod yang boleh dijumpai.
+
+### Nyatakan matlamat anda
+Nyatakan rupa hasil yang baik, seperti "Saya mahu tahu sama ada hendak mendaftar untuk cukai" atau "Saya perlukan pajakan yang jelas sebelum menandatangani".
+
+### Ambil nota dan sahkan tindakan
+Pada akhirnya, ulang apa yang dipersetujui, siapa buat apa dan bila. Minta ringkasan bertulis yang pendek jika ia penting.
+
+### Minta bahasa yang mudah
+Jika anda tidak faham sesuatu istilah, minta ia diterangkan. Penasihat yang baik tidak akan kisah.
+
+## 6. Bekerjasama dengan baik
+
+### Hantar maklumat dengan segera
+Kelewatan di pihak anda memakan kos dan boleh menyebabkan tarikh akhir terlepas. Tetapkan rutin untuk menghantar rekod dan menjawab soalan.
+
+### Jujur dan lengkap
+Kongsi berita buruk lebih awal. Penasihat boleh membetulkan masalah yang mereka tahu, tetapi tidak yang anda sembunyikan.
+
+### Setujui cara berkomunikasi
+Putuskan saluran terbaik, seberapa cepat balasan dijangka dan siapa yang perlu dihubungi. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan tabiat yang juga berfungsi untuk pelanggan dan penasihat.
+
+### Simpan fail nasihat
+Simpan e-mel, surat dan nota tentang nasihat penting, supaya anda dapat mengingat mengapa sesuatu keputusan dibuat.
+
+### Hormati masa mereka
+Kumpulkan soalan dalam satu mesej dan bukannya banyak mesej kecil, dan bayar invois tepat pada masanya.
+
+## 7. Fahami had dan lindungi kerahsiaan
+
+### Ketahui apa yang boleh dan tidak boleh dilakukan penasihat
+Penasihat memberi nasihat, tetapi anda membuat keputusan dan memikul tanggungjawab. Minta mereka menerangkan pilihan dan risiko.
+
+### Berhati-hati dengan dokumen yang anda tandatangani
+Baca apa yang anda tandatangani, dan jangan menandatangani borang kosong atau tidak lengkap. Simpan salinan anda sendiri bagi semuanya.
+
+### Lindungi data anda
+Kongsi dokumen sensitif melalui kaedah yang selamat, dan kongsi hanya apa yang diperlukan. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan kewajipan anda semasa mengendalikan data peribadi.
+
+> Penasihat yang baik bukan kos yang perlu diminimumkan tetapi sepasang mata kedua yang mengesan kesilapan mahal sebelum anda melakukannya.
+
+### Dapatkan pendapat kedua apabila taruhannya tinggi
+Untuk keputusan besar, seperti kontrak besar, penjualan perniagaan atau pertikaian, pendapat kedua boleh berbaloi dengan yurannya.
+
+### Perhatikan konflik kepentingan
+Tanya bagaimana penasihat dibayar, terutamanya untuk produk insurans atau kewangan, dan sama ada mereka mendapat manfaat daripada mengesyorkan pilihan tertentu.
+
+## 8. Semak hubungan dan ketahui bila hendak bertukar
+
+### Semak nilai setiap tahun
+Tanya apa yang penasihat jimatkan, kesan atau jelaskan untuk anda, dan bandingkan dengan apa yang anda bayar. Semakan tahunan yang ringkas memastikan hubungan itu jujur.
+
+### Perhatikan tanda amaran
+Balasan lambat, tarikh akhir terlepas, jawapan kabur dan kesilapan berulang ialah tanda ada sesuatu yang tidak kena. Bangkitkannya dengan sopan dahulu.
+
+### Bertukar tanpa drama
+Jika tidak berfungsi, ucap terima kasih, selesaikan yuran, dan minta rekod serta serah terima anda. Panduan kami tentang perancangan kesinambungan perniagaan menerangkan mengapa menyimpan salinan sendiri penting.
+
+### Simpan salinan rekod penting anda sendiri
+Jangan sekali-kali membiarkan satu-satunya salinan rekod penting berada pada orang lain. Simpan sandaran buku, kontrak dan pemfailan anda.
+
+### Bina pasukan kecil yang dipercayai
+Lama-kelamaan, akauntan, peguam dan hubungan insurans yang dipercayai dan mengenali perniagaan anda membuat keputusan lebih pantas. Anda juga boleh [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dan rakan kongsi dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan penasihat profesional
+
+- **Menghubungi hanya ketika krisis.** Nasihat awal lebih murah dan lebih berguna, jadi tanya sebelum anda menandatangani, mengambil pekerja atau memfailkan.
+- **Mengambil tanpa menyemak kelayakan atau skop.** Sahkan pendaftaran dan dapatkan yuran serta skop secara bertulis sebelum kerja bermula.
+- **Menyembunyikan berita buruk atau menyerahkan dokumen lewat.** Penasihat hanya boleh membetulkan apa yang mereka tahu, jadi kongsi awal dan hantar rekod tepat pada masanya.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Senaraikan tiga soalan atau tugas di mana anda paling memerlukan bantuan pakar.
+- **Seterusnya:** Minta pemilik lain untuk cadangan, semak kelayakan, dan berjumpa dua atau tiga penasihat.
+- **Kemudian:** Setujui skop dan yuran secara bertulis, dan sediakan rutin untuk menghantar rekod.
+- **Setiap tahun:** Semak nilai yang anda terima, dan kemas kini pasukan kecil penasihat anda.
+
+Anda tidak perlu tahu segala-galanya untuk menjalankan perniagaan yang baik. Anda perlu tahu bila hendak bertanya, siapa yang hendak ditanya dan cara bersedia, supaya nasihat pakar bertukar menjadi keputusan yang lebih baik.`,
+        faqs: [
+          {
+            question: "Penasihat profesional mana yang biasanya diperlukan perniagaan kecil?",
+            answer:
+              "Yang biasa ialah akauntan atau penyimpan buku, peguam, setiausaha syarikat jika anda menjalankan syarikat, penasihat cukai, dan ejen atau broker insurans. Yang lain, seperti pakar sumber manusia, keselamatan atau IT, bergantung pada perniagaan anda.",
+          },
+          {
+            question: "Bilakah saya patut menghubungi penasihat?",
+            answer:
+              "Awal, sebelum anda menandatangani kontrak, mengambil pekerja atau memfailkan pulangan. Nasihat sebelum keputusan biasanya lebih murah dan lebih berguna daripada pemulihan kemudian.",
+          },
+          {
+            question: "Bagaimana saya menyemak penasihat itu tulen?",
+            answer:
+              "Minta rujukan daripada pemilik lain, kemudian sahkan kelayakan dan pendaftaran orang itu dengan badan profesional atau pengawal selia berkaitan jika ada, dan bahawa mereka berada dalam kedudukan baik.",
+          },
+          {
+            question: "Bagaimana penasihat mengenakan bayaran?",
+            answer:
+              "Kaedah biasa ialah yuran tetap, kadar sejam, retainer bulanan atau campuran. Tanya apa yang termasuk dan apa yang dikenakan tambahan, dan dapatkan skop serta yuran dalam surat pelantikan atau sebut harga bertulis yang ringkas.",
+          },
+          {
+            question: "Bagaimana saya boleh mendapat lebih nilai daripada setiap mesyuarat?",
+            answer:
+              "Bawa angka anda dan senarai ringkas soalan, hantar dokumen lebih awal, nyatakan hasil yang anda mahu, ambil nota, dan sahkan siapa buat apa dan bila. Minta bahasa mudah apabila anda tidak faham sesuatu istilah.",
+          },
+          {
+            question: "Apakah yang perlu saya waspadai?",
+            answer:
+              "Berhati-hati dengan sesiapa yang menjamin hasil, berjanji mengurangkan cukai anda kepada sifar, mendesak anda bertindak cepat atau enggan menerangkan risiko. Tanya juga bagaimana mereka dibayar, sekiranya sesuatu cadangan memberi manfaat kepada mereka.",
+          },
+          {
+            question: "Patutkah saya mendapatkan pendapat kedua?",
+            answer:
+              "Untuk keputusan besar seperti kontrak besar, penjualan perniagaan atau pertikaian, pendapat kedua boleh berbaloi dengan yurannya, terutamanya apabila taruhannya tinggi.",
+          },
+          {
+            question: "Bilakah saya patut menukar penasihat?",
+            answer:
+              "Jika balasan lambat, tarikh akhir terlepas, jawapan kabur atau kesilapan berulang, bangkitkannya dengan sopan dahulu. Jika tiada penambahbaikan, selesaikan yuran, minta rekod serta serah terima anda, dan simpan salinan dokumen penting anda sendiri.",
+          },
+        ],
+      },
+    },
+  },
 ];

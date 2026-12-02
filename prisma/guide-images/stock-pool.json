@@ -88,7 +88,8 @@
         "meeting",
         "office"
       ],
-      "description": "Business team in an office meeting room"
+      "description": "Business team in an office meeting room",
+      "usedBy": null
     },
     {
       "id": 8101492,
@@ -1125,7 +1126,8 @@
         "corporate",
         "asian"
       ],
-      "description": "Asian woman in corporate attire at a business meeting in a conference room"
+      "description": "Asian woman in corporate attire at a business meeting in a conference room",
+      "usedBy": "working-with-professional-advisers-for-malaysian-smes-cover.webp"
     },
     {
       "id": 7651956,
@@ -1789,6 +1791,38 @@
       ],
       "description": "Two baristas in aprons laughing together in a modern cafe",
       "usedBy": "collecting-customer-feedback-and-surveys-for-malaysian-smes-baristas.webp"
+    },
+    {
+      "id": 7857532,
+      "tags": [
+        "wholesale",
+        "packing",
+        "orders",
+        "laptop"
+      ],
+      "description": "Two people packing online orders in a small business setting with a laptop",
+      "usedBy": "wholesale-and-bulk-orders-for-malaysian-smes-packing.webp"
+    },
+    {
+      "id": 7309217,
+      "tags": [
+        "wholesale",
+        "packing",
+        "products"
+      ],
+      "description": "Young female entrepreneur packing mugs in a bright modern workspace",
+      "usedBy": "wholesale-and-bulk-orders-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 4623094,
+      "tags": [
+        "advisers",
+        "meeting",
+        "notebooks",
+        "laptops"
+      ],
+      "description": "Business professionals in a friendly meeting with notebooks and laptops",
+      "usedBy": "working-with-professional-advisers-for-malaysian-smes-meeting.webp"
     }
   ]
 }
