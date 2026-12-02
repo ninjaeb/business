@@ -15,20 +15,19 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Delivery and Courier Management for Malaysian SMEs: Choosing Couriers, Costing Shipping, Tracking Parcels, and Handling Late or Lost Orders**
-   — Why delivery shapes customer trust, comparing own delivery, couriers
-   and on-demand riders, getting rate quotes and understanding weight and
-   size rules, packing to prevent damage, setting delivery times and
-   shipping fees customers understand, tracking and proactive updates,
-   cash-on-delivery risks, handling late, damaged or lost parcels and
-   claims (to hedge, courier terms vary, so read the current ones), and
-   reviewing courier performance.
+1. **Hosting Events, Workshops, and Open Days to Attract and Keep Customers for Malaysian SMEs**
+   — Why events build trust and sales, choosing a goal and format (demo,
+   workshop, open day, launch), setting a realistic budget and headcount,
+   picking a date that avoids clashes with festive periods and holidays,
+   inviting people and handling sign-ups with consent, preparing the space
+   and staff, safety and permission basics (to hedge, check venue and
+   council rules), offers and follow-up after the event, measuring results
+   honestly, and learning for next time.
 
-2. **Wholesale and Bulk Orders for Malaysian SMEs: Pricing Tiers, Minimum Order Quantities, and Terms for Trade Customers**
-   — When selling wholesale makes sense, separating retail and trade
-   prices, working out margins at volume, setting minimum order quantities
-   and tiered discounts, trade terms such as deposits and credit
-   (to hedge, keep terms clear and confirm with an adviser), sample and
-   trial orders, production and stock planning for large orders, packing
-   and delivery for bulk, finding and keeping trade customers, and
-   avoiding over-commitment.
+2. **Customer Referrals and Word-of-Mouth: Asking, Rewarding, and Tracking Referrals for Malaysian SMEs**
+   — Why referrals convert better than cold leads, when and how to ask,
+   making it easy to share (links, cards, chat messages), simple thank-you
+   rewards that stay fair and honest (to hedge, keep claims truthful and
+   check platform rules), referral codes and tracking, handling referred
+   customers well, partner and staff referrals, avoiding pressure, and
+   reviewing which referrals bring repeat customers.
