@@ -784,7 +784,7 @@
         "shop"
       ],
       "description": "Confident Asian woman in a modern boutique",
-      "usedBy": "second-outlet-cover.webp"
+      "usedBy": "store-layout-and-visual-merchandising-for-malaysian-shops-cover.webp"
     },
     {
       "id": 36730466,
@@ -1867,6 +1867,40 @@
       ],
       "description": "Man and woman painting together at a table in an indoor workshop",
       "usedBy": "hosting-events-workshops-and-open-days-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 4126761,
+      "tags": [
+        "research",
+        "laptop",
+        "notes",
+        "asian"
+      ],
+      "description": "Cheerful Asian woman at a table with notes and a laptop seen through glass",
+      "usedBy": "competitor-research-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 8374296,
+      "tags": [
+        "research",
+        "laptop",
+        "notes",
+        "asian"
+      ],
+      "description": "Young Asian woman using a laptop and taking notes at a home office desk",
+      "usedBy": "competitor-research-for-malaysian-smes-notes.webp"
+    },
+    {
+      "id": 6068953,
+      "tags": [
+        "retail",
+        "store",
+        "clothes",
+        "rack",
+        "asian"
+      ],
+      "description": "Asian woman choosing clothes from a rack in a store",
+      "usedBy": "store-layout-and-visual-merchandising-for-malaysian-shops-rack.webp"
     }
   ]
 }

@@ -15,19 +15,19 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Store Layout and Visual Merchandising for Small Retail Shops in Malaysia**
-   — Why layout shapes what customers see and buy, planning the entrance
-   and customer flow, grouping products and creating focal points, shelf
-   and display basics, lighting and cleanliness, pricing labels customers
-   can read (to hedge, check current price display rules), seasonal and
-   festive displays, keeping fast sellers visible and stock tidy, testing
-   one change at a time, and low-cost improvements for small spaces.
+1. **Recruiting and Interviewing for Malaysian SMEs: Writing Job Ads, Shortlisting Candidates, and Choosing the Right Person**
+   — Why a careful hire saves money, defining the role and must-have skills,
+   writing a clear job ad with pay and hours stated honestly, where to post
+   and how to share it, screening applications fairly, structuring a short
+   interview with consistent questions, practical tests and trial tasks,
+   checking references with permission, avoiding unfair bias (to hedge,
+   confirm current employment and data rules), making and confirming an
+   offer in writing, and handling candidates you turn down politely.
 
-2. **Competitor Research for Malaysian SMEs: Watching Competitors Ethically and Standing Out**
-   — Why knowing competitors helps, identifying direct and indirect
-   competitors, gathering public information honestly (websites, listings,
-   reviews, prices, social media), mystery visits done fairly, comparing
-   offers and gaps, learning from customer reviews, avoiding copying and
-   misleading comparisons (to hedge, keep claims truthful and respect
-   intellectual property), finding a clear point of difference, and
-   reviewing the market regularly.
+2. **Testing and Launching a New Product with Small Batches and Pre-Orders for Malaysian SMEs**
+   — Why test before investing heavily, turning an idea into a simple
+   offer, small-batch production and samples, gathering early feedback,
+   pre-orders and deposits handled clearly (to hedge, state delivery
+   dates honestly and check consumer rules), pricing a first run, product
+   photos and a short launch plan, handling quality problems, deciding
+   whether to scale, stop, or change, and recording lessons.

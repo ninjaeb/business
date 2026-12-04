@@ -58068,4 +58068,1332 @@ Rujukan berkembang perlahan, tetapi ia berkembang atas kepercayaan. Lakukan kerj
       },
     },
   },
+  {
+    slug: "store-layout-and-visual-merchandising-for-malaysian-shops",
+    title: "Store Layout and Visual Merchandising for Small Retail Shops in Malaysia",
+    seoTitle: "Store Layout and Visual Merchandising for Malaysian Shops",
+    seoDescription:
+      "Improve your shop layout: plan the entrance and flow, group products, set up shelves, light the space, label prices clearly and test one change at a time.",
+    coverImage: {
+      file: "store-layout-and-visual-merchandising-for-malaysian-shops-cover.webp",
+      mimeType: "image/webp",
+      alt: "A young woman in a grey blazer standing behind a wooden counter in a clothing boutique, with racks of hanging clothes, a mannequin and suspended spotlights around her",
+      altTranslations: {
+        zh: "一位身穿灰色西装外套的年轻女士站在服装精品店的木质柜台后面，周围是挂满衣服的衣架、一个人台和悬挂的聚光灯",
+        ms: "Seorang wanita muda berblazer kelabu berdiri di belakang kaunter kayu di sebuah butik pakaian, dengan rak pakaian tergantung, patung peraga dan lampu sorot tergantung di sekelilingnya",
+      },
+    },
+    contentImages: {
+      rack: {
+        file: "store-layout-and-visual-merchandising-for-malaysian-shops-rack.webp",
+        mimeType: "image/webp",
+        alt: "A woman in a red knit sweater with a white shoulder bag browsing garments on a clothes rack in a boutique, with a beaded top and beige curtains beside her",
+        altTranslations: {
+          zh: "一位身穿红色针织毛衣、背着白色肩包的女士在精品店的衣架前挑选衣服，旁边有一件缀有亮片的上衣和米色窗帘",
+          ms: "Seorang wanita berswiter kait merah dengan beg bahu putih melihat-lihat pakaian di rak di sebuah butik, dengan baju bermanik dan langsir krim di sebelahnya",
+        },
+        after: "Place your fastest sellers at eye level, where customers see them without bending.",
+        afterTranslations: {
+          zh: "把您最畅销的产品放在与视线齐平的位置，让顾客不必弯腰就能看到。",
+          ms: "Letakkan barang paling laris anda setinggi paras mata, di mana pelanggan melihatnya tanpa perlu membongkok.",
+        },
+      },
+    },
+    excerpt:
+      "Customers decide whether to stay in a shop within seconds, so layout shapes what they notice and buy. This guide helps Malaysian retailers plan the entrance and flow, group products, set up shelves, use light and cleanliness, label prices clearly, and test one change at a time.",
+    body: `Customers decide whether to stay in a shop within seconds, long before they speak to anyone. What they see at the door, how easily they can move around, and which products catch their eye all shape what they buy.
+
+You do not need a designer or a big budget to improve a shop. A few clear principles, tested one at a time, can lift sales and make the space more pleasant for customers and staff alike.
+
+This is general information, not legal or safety advice. Rules on price display, fire safety, access, and signage can change and differ by place, so confirm what applies to your premises with the relevant authority or your landlord before you make changes.
+
+## 1. Understand why layout shapes what customers buy
+
+### First impressions are fast
+Customers form an opinion at the entrance. A clear, tidy, welcoming front tells them the shop is worth entering.
+
+### Layout guides attention
+People look where the space and light lead them. You can steer attention to products you want to sell.
+
+### Comfort keeps people longer
+Shoppers who can move freely and see clearly stay longer, and people who stay longer tend to buy more.
+
+### Layout is cheaper than advertising
+Rearranging shelves costs mostly time. Our guide on cutting costs the smart way explains why free improvements come first.
+
+### Layout should fit your kind of shop
+A small grocery, a clothes boutique, and a gift shop each need a different flow. Think about whether your customers come for a quick errand or to browse, and plan the space around that habit.
+
+## 2. Plan the entrance and customer flow
+
+### Make the entrance inviting
+Keep the doorway clear and the window clean, with a simple display that shows what you sell. Our guide on working with local councils and neighbours explains the rules on shopfront displays.
+
+### Leave a landing space
+Give people a few steps of open floor after the door so they can adjust and look around before choosing a direction.
+
+### Plan a clear path
+Walk the shop as a customer. Make sure the path through the shop is obvious, passes your key products, and ends at the till.
+
+### Keep aisles wide enough
+Aisles that are too narrow cause people to turn back. Leave enough room for a person with a bag, a pram, or a wheelchair, and confirm any access requirements that apply.
+
+### Think about the till area
+Keep the till visible and tidy, with small impulse items nearby and enough space for a queue.
+
+## 3. Group products and create focal points
+
+### Group by how customers think
+Place products that go together next to each other, such as snacks beside drinks or phone cases beside chargers, so shoppers find what they need and notice extras.
+
+### Create one focal point
+A bold display near the entrance or at the end of an aisle draws the eye and sets the mood. Keep it simple and change it often.
+
+### Use height and depth
+Mix tall, medium, and low items, and bring featured products forward. A flat shelf is easy to ignore.
+
+### Tell a small story
+Show how products are used together, such as a table set for a meal, so customers can imagine them at home.
+
+### Do not overcrowd
+Too many items on a shelf look like clutter. Leave space around the best products so they stand out.
+
+## 4. Get shelves and displays right
+
+### Keep best sellers visible
+Place your fastest sellers at eye level, where customers see them without bending. Put heavier or less popular items higher or lower.
+
+### Keep shelves full but tidy
+Gaps look neglected, but jumbled stock looks cheap. Face the labels forwards and straighten items each day.
+
+### Use simple fixtures
+Baskets, crates, and stands can add variety without cost. Keep them clean, stable, and safe.
+
+### Rotate stock
+Place older stock at the front and move new arrivals in carefully. Our guide on managing inventory and stock explains how to keep track.
+
+### Use signs sparingly
+A few clear signs for categories and offers help people find things, but too many signs become noise. Keep wording short and in the languages your customers read.
+
+### Keep important items within reach
+Customers should be able to pick up and examine a product easily. Items that are hard to reach are less likely to be bought.
+
+## 5. Use light, cleanliness, and atmosphere
+
+### Make the space bright
+Good lighting makes products look better and the shop feel safer. Light key displays more strongly than the background.
+
+### Keep it clean
+Dust, smudged glass, and sticky floors drive people away faster than almost anything. Make a short cleaning checklist. Our guide on standard operating procedures and checklists explains how.
+
+### Control sound and scent
+Gentle music and a pleasant, mild scent can help, but keep both modest so no customer feels crowded or bothered.
+
+### Keep the temperature comfortable
+A shop that is too hot or too cold shortens visits. Make sure fans, air conditioning, and ventilation work well.
+
+### Keep the back-of-house tidy
+Boxes and rubbish in view spoil the look and can block exits. Store them out of sight and keep walkways clear.
+
+## 6. Make price labels customers can read
+
+### Show a clear price on every item
+Shoppers dislike having to ask. Clear, consistent labels build trust and speed up decisions.
+
+### Keep labels readable
+Use plain type, sensible size, and a tidy format. Keep each label next to the product it describes.
+
+### Check the rules on price display
+Rules on how prices must be shown, and on how discounts and sale prices may be advertised, can change, so confirm the current requirements. Our guide on running promotions and discounts explains the wider picture.
+
+### Be consistent
+Use the same style across the shop so customers learn how to read it quickly.
+
+### Keep labels accurate
+A wrong price at the till damages trust, so update labels whenever prices change. Our guide on pricing products and services in Malaysia explains how to set prices.
+
+## 7. Plan seasonal and festive displays
+
+### Plan early
+Choose themes, order materials, and prepare displays before the busy period. Our guide on planning for festive peaks and slow seasons explains how.
+
+### Respect your customers' celebrations
+Make displays that are welcoming for the festivals your customers celebrate, and keep the decorations tasteful. Our guide on serving a multicultural market and tourists explains how to do this well.
+
+### Refresh without rebuilding
+Change a focal display, a few signs, and the front window to keep the shop feeling fresh with little cost.
+
+### Keep fast-moving festive items accessible
+Put the products customers need first at the front, with enough stock and simple signs.
+
+### Take displays down on time
+Old decorations make a shop look neglected, so schedule the change in your calendar.
+
+> A shop layout is a quiet conversation with customers: make the path clear, the products easy to see, and the experience pleasant, and sales tend to follow.
+
+## 8. Test one change at a time and use low-cost improvements
+
+### Change one thing at a time
+Move one display or product group and watch what happens. Changing many things at once hides what worked.
+
+### Watch customers, not just numbers
+Notice where people slow down, turn back, or pick things up and put them down. Their movements show what to fix.
+
+### Count simple measures
+Track daily sales of the moved products, and ask staff what customers are asking about. A simple notebook is enough. Our guide on tracking business performance with KPIs explains how to measure.
+
+### Keep a before-and-after record
+Take a photo of each display before and after a change, and note the date. Over a few months you will see which changes mattered and which you can stop repeating.
+
+### Ask for opinions
+Staff and a few regular customers can spot problems you no longer see. Our guide on collecting customer feedback explains how to ask.
+
+### Start with free fixes
+Declutter, clean, straighten, brighten, and relabel before spending money. You can [browse the directory](/en) to find shopfitters, signmakers, and suppliers near you, and [create a free business listing](/en/signup) so that new customers can find your shop and its opening hours before they visit.
+
+## Common mistakes Malaysian SMEs make with shop layout
+
+- **Overcrowding the shelves and aisles.** Cluttered shops feel stressful, so leave space around key products and keep aisles clear.
+- **Hiding best sellers.** Products customers want should be easy to see and reach, not tucked away.
+- **Making many changes at once.** You will not know what worked, so change one thing at a time and watch.
+
+## Where to start
+
+- **This week:** Walk your shop as a customer, and list five things that confuse or annoy.
+- **Next:** Clear the entrance, tidy the shelves, and move your best sellers to eye level.
+- **Then:** Create one focal display, and check your price labels and lighting.
+- **Every month:** Refresh one display, review sales of the moved products, and plan the next change.
+
+A good layout does not require a big budget. It requires paying attention to how customers actually move, look, and choose, and making small, steady improvements.`,
+    faqs: [
+      {
+        question: "Why does shop layout matter?",
+        answer:
+          "Customers form an opinion at the entrance and look where space and light lead them. A clear, comfortable layout keeps people longer, shows off your key products, and often lifts sales at little cost.",
+      },
+      {
+        question: "How should I plan the entrance and customer flow?",
+        answer:
+          "Keep the doorway clear and the window clean, leave a few steps of open floor after the door, and make the path through the shop obvious, passing key products and ending at the till. Keep aisles wide enough for bags, prams, and wheelchairs.",
+      },
+      {
+        question: "Where should I put my best sellers?",
+        answer:
+          "At eye level, where customers see them without bending, and near the main path. Keep shelves full but tidy, face labels forwards, and use focal points to draw attention to featured products.",
+      },
+      {
+        question: "How can I make displays look better?",
+        answer:
+          "Group products customers use together, mix heights, bring featured items forward, and do not overcrowd. Leave space around your best products and refresh a focal display often.",
+      },
+      {
+        question: "Do lighting and cleanliness really matter?",
+        answer:
+          "Yes. Good lighting makes products look better and the shop feel safer, while dust, smudged glass, and sticky floors drive people away. Use a short cleaning checklist, and keep temperature, sound, and scent comfortable.",
+      },
+      {
+        question: "How should I label prices?",
+        answer:
+          "Show a clear price on every item, keep labels readable and next to the product, and update them whenever prices change. Rules on price display and sale advertising can change, so confirm the current requirements.",
+      },
+      {
+        question: "How do I plan festive displays?",
+        answer:
+          "Plan early, order materials before the busy period, respect the festivals your customers celebrate, and refresh a focal display rather than rebuilding. Put fast-moving festive items where customers need them first, and take displays down on time.",
+      },
+      {
+        question: "How do I know whether a layout change worked?",
+        answer:
+          "Change one thing at a time, watch where customers slow down or turn back, track sales of the moved products, and keep before-and-after photos. Ask staff and regular customers for opinions, and start with free fixes.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "小型零售店的店铺布局与视觉陈列：马来西亚店主指南",
+        excerpt:
+          "顾客在几秒钟内就会决定是否留在一家店里，所以布局会影响他们注意到什么和买什么。本指南帮助马来西亚零售商规划入口和动线，把产品分组，布置货架，运用灯光和清洁，清楚标示价格，并一次测试一项改变。",
+        body: `顾客在几秒钟内就会决定是否留在一家店里，远在他们与任何人交谈之前。他们在门口看到什么、能否轻松走动，以及哪些产品吸引了他们的目光，都会影响他们买什么。
+
+改善店铺不需要设计师或庞大的预算。几条清晰的原则，一次测试一项，就能提升销售，并让空间对顾客和员工都更舒适。
+
+本文仅为一般信息，并非法律或安全意见。关于价格标示、消防安全、通道和招牌的规定可能变动，也因地而异，因此在作出改动之前，请向相关机构或您的房东确认适用于您店铺的规定。
+
+## 1. 了解布局如何影响顾客购买
+
+### 第一印象很快形成
+顾客在入口处就形成了看法。清晰、整洁、热情的门面告诉他们这家店值得进来。
+
+### 布局引导注意力
+人们看向空间和灯光引导他们看的地方。您可以把注意力引向您想卖的产品。
+
+### 舒适让人停留更久
+能自由走动、看得清楚的购物者停留更久，而停留更久的人往往买得更多。
+
+### 布局比广告便宜
+重新摆放货架主要花费的是时间。我们关于聪明节省成本的指南解释了为什么免费的改善应该先做。
+
+### 布局应符合您的店铺类型
+小杂货店、服装精品店和礼品店各自需要不同的动线。想想您的顾客是来快速办事还是来逛逛，并围绕这个习惯规划空间。
+
+## 2. 规划入口和顾客动线
+
+### 让入口有吸引力
+保持门口畅通、橱窗干净，并用一个简单的陈列展示您卖什么。我们关于与地方政府和邻居相处的指南解释了关于店面陈列的规定。
+
+### 留出缓冲空间
+在门后留出几步开阔的地面，让人们在选择方向之前可以适应并环顾四周。
+
+### 规划清晰的路线
+以顾客的身份走一遍店铺。确保穿过店铺的路线明显，经过您的主要产品，并终止于收银台。
+
+### 让走道够宽
+太窄的走道会让人转身离开。请留出足够空间给携带包包、推婴儿车或坐轮椅的人，并确认适用的无障碍要求。
+
+### 考虑收银台区域
+让收银台清晰可见且整洁，附近放小件的冲动购买商品，并留出足够的排队空间。
+
+## 3. 把产品分组并创造焦点
+
+### 按顾客的思路分组
+把搭配使用的产品放在一起，例如零食放在饮料旁边、手机壳放在充电器旁边，让购物者找到所需并注意到额外商品。
+
+### 创造一个焦点
+入口附近或走道尽头的醒目陈列能吸引目光并营造气氛。保持简单，并经常更换。
+
+### 利用高度和层次
+混合高、中、低的商品，并把重点产品往前放。平坦的货架很容易被忽略。
+
+### 讲一个小故事
+展示产品如何搭配使用，例如摆好餐具的餐桌，让顾客想象它们在家里的样子。
+
+### 不要过度拥挤
+货架上东西太多就像杂乱。在最好的产品周围留出空间，让它们脱颖而出。
+
+## 4. 把货架和陈列做好
+
+### 让畅销品清晰可见
+把您最畅销的产品放在与视线齐平的位置，让顾客不必弯腰就能看到。较重或较不受欢迎的商品放在更高或更低的位置。
+
+### 让货架充实而整齐
+空缺显得被忽视，杂乱的存货则显得廉价。让标签朝前，并每天把商品摆正。
+
+### 使用简单的陈列架
+篮子、木箱和展架可以不花钱增加变化。请保持它们干净、稳固而安全。
+
+### 轮换存货
+把较旧的存货放在前面，并小心地把新到的货放进去。我们关于管理库存和存货的指南解释了如何追踪。
+
+### 谨慎使用标示
+几块清晰的类别和优惠标示有助于人们找到东西，但太多标示会变成噪音。让措辞简短，并使用您的顾客所读的语言。
+
+### 让重要商品触手可及
+顾客应该能轻松拿起并查看产品。难以够到的商品更不容易被买走。
+
+## 5. 运用灯光、清洁和氛围
+
+### 让空间明亮
+良好的灯光让产品看起来更好，也让店铺感觉更安全。让关键陈列比背景更亮。
+
+### 保持清洁
+灰尘、有污渍的玻璃和黏脚的地板，几乎比任何东西都更快地把人赶走。制作一份简短的清洁清单。我们关于标准作业程序和检查清单的指南解释了方法。
+
+### 控制声音和气味
+轻柔的音乐和宜人、淡雅的香气可能有帮助，但请保持适度，别让任何顾客觉得拥挤或被打扰。
+
+### 保持舒适的温度
+太热或太冷的店铺会缩短停留时间。请确保风扇、冷气和通风运作良好。
+
+### 保持后台整齐
+看得见的纸箱和垃圾会破坏观感，也可能堵住出口。请把它们存放在看不见的地方，并保持通道畅通。
+
+## 6. 让顾客看得清价格标签
+
+### 每件商品都清楚标价
+购物者不喜欢必须开口询问。清晰一致的标签建立信任并加快决定。
+
+### 让标签易读
+使用清晰的字体、合适的大小和整齐的格式。让每张标签紧挨着它所说明的产品。
+
+### 查看关于价格标示的规定
+关于价格必须如何标示，以及折扣和特价如何宣传的规定可能变动，因此请确认当前要求。我们关于举办促销和折扣的指南解释了更全面的情况。
+
+### 保持一致
+在整家店使用相同的风格，让顾客很快学会如何阅读。
+
+### 保持标签准确
+收银台上出现错误的价格会损害信任，所以价格变动时请更新标签。我们关于马来西亚产品和服务定价的指南解释了如何定价。
+
+## 7. 规划季节性和节庆陈列
+
+### 提早规划
+在忙季之前选好主题、订购材料并准备陈列。我们关于规划节庆高峰和淡季的指南解释了方法。
+
+### 尊重顾客的庆典
+制作对您的顾客所庆祝的节日友好的陈列，并保持装饰得体。我们关于服务多元文化市场和游客的指南解释了如何做好。
+
+### 不用重建也能焕然一新
+更换一个焦点陈列、几块标示和前面的橱窗，就能以很低的成本让店铺保持新鲜感。
+
+### 让快速流通的节庆商品容易取得
+把顾客最先需要的产品放在前面，备足存货并配上简单的标示。
+
+### 按时撤下陈列
+旧的装饰让店铺显得被忽视，所以请把更换的时间排进您的日历。
+
+> 店铺布局是与顾客之间无声的对话：让路线清晰、产品容易看见、体验愉快，销售往往随之而来。
+
+## 8. 一次测试一项改变，并采用低成本的改善
+
+### 一次只改变一件事
+移动一个陈列或产品组，观察会发生什么。同时改变许多事情会掩盖哪项有效。
+
+### 观察顾客，而不只是数字
+留意人们在哪里放慢脚步、转身离开，或拿起又放下东西。他们的动作显示了该修正什么。
+
+### 统计简单的指标
+追踪被移动产品的每日销售，并询问员工顾客在问什么。一本简单的笔记本就够了。我们关于以关键绩效指标追踪企业表现的指南解释了如何衡量。
+
+### 保留改动前后的记录
+每次改动前后为陈列拍照，并记下日期。几个月后，您会看到哪些改变重要、哪些可以不再重复。
+
+### 征求意见
+员工和几位熟客能发现您已看不到的问题。我们关于收集客户反馈的指南解释了如何询问。
+
+### 从免费的改进开始
+整理、清洁、摆正、增亮和重新贴标签，然后再花钱。您可以[浏览名录](/zh)寻找附近的店铺装修商、招牌制作商和供应商，并[创建免费商家列表](/zh/signup)，让新顾客在到访前就能找到您的店铺和营业时间。
+
+## 马来西亚中小企业在店铺布局方面常犯的错误
+
+- **货架和走道过度拥挤。** 杂乱的店铺让人有压力，所以请在重点产品周围留出空间并保持走道畅通。
+- **把畅销品藏起来。** 顾客想要的产品应该容易看见和拿到，而不是藏起来。
+- **同时做许多改变。** 您将不知道什么有效，所以请一次改变一件事并观察。
+
+## 从哪里开始
+
+- **本周：**以顾客的身份走一遍您的店铺，列出五件令人困惑或烦恼的事。
+- **接下来：**清理入口，整理货架，并把畅销品移到与视线齐平的位置。
+- **然后：**创造一个焦点陈列，并检查您的价格标签和灯光。
+- **每个月：**更新一个陈列，检视被移动产品的销售，并规划下一次改变。
+
+好的布局不需要庞大的预算。它需要留意顾客实际如何走动、观看和选择，并做出细小而稳定的改善。`,
+        faqs: [
+          {
+            question: "店铺布局为什么重要？",
+            answer:
+              "顾客在入口处就形成看法，并看向空间和灯光引导他们看的地方。清晰舒适的布局让人停留更久，展示您的重点产品，往往以很低的成本提升销售。",
+          },
+          {
+            question: "我应该如何规划入口和顾客动线？",
+            answer:
+              "保持门口畅通、橱窗干净，在门后留出几步开阔的地面，并让穿过店铺的路线明显，经过重点产品并终止于收银台。让走道宽到足以容纳包包、婴儿车和轮椅。",
+          },
+          {
+            question: "我应该把畅销品放在哪里？",
+            answer:
+              "放在与视线齐平的位置，让顾客不必弯腰就能看到，并靠近主要通道。让货架充实而整齐，让标签朝前，并用焦点吸引人们注意主推产品。",
+          },
+          {
+            question: "我如何让陈列看起来更好？",
+            answer:
+              "把顾客搭配使用的产品放在一起，混合高低层次，把主推商品往前放，并且不要过度拥挤。在最好的产品周围留出空间，并经常更新焦点陈列。",
+          },
+          {
+            question: "灯光和清洁真的重要吗？",
+            answer:
+              "重要。良好的灯光让产品看起来更好、店铺感觉更安全，而灰尘、有污渍的玻璃和黏脚的地板会把人赶走。使用简短的清洁清单，并让温度、声音和气味保持舒适。",
+          },
+          {
+            question: "我应该如何标示价格？",
+            answer:
+              "每件商品都清楚标价，让标签易读并紧挨着产品，价格变动时请更新。关于价格标示和特价宣传的规定可能变动，因此请确认当前要求。",
+          },
+          {
+            question: "我如何规划节庆陈列？",
+            answer:
+              "提早规划，在忙季之前订购材料，尊重顾客所庆祝的节日，并更新焦点陈列而不是重建。把快速流通的节庆商品放在顾客最先需要的位置，并按时撤下陈列。",
+          },
+          {
+            question: "我怎么知道布局改变有没有效果？",
+            answer:
+              "一次只改变一件事，观察顾客在哪里放慢脚步或转身，追踪被移动产品的销售，并保留改动前后的照片。询问员工和熟客的意见，并从免费的改进开始。",
+          },
+        ],
+      },
+      ms: {
+        title: "Susun Atur Kedai dan Paparan Visual untuk Kedai Runcit Kecil di Malaysia",
+        excerpt:
+          "Pelanggan memutuskan sama ada hendak kekal dalam kedai dalam beberapa saat, jadi susun atur membentuk apa yang mereka perasan dan beli. Panduan ini membantu peruncit Malaysia merancang pintu masuk dan aliran, mengumpul produk, menyusun rak, menggunakan cahaya dan kebersihan, melabel harga dengan jelas, dan menguji satu perubahan pada satu masa.",
+        body: `Pelanggan memutuskan sama ada hendak kekal dalam sebuah kedai dalam beberapa saat, lama sebelum mereka bercakap dengan sesiapa. Apa yang mereka lihat di pintu, betapa mudah mereka bergerak, dan produk mana yang menarik perhatian mereka semuanya membentuk apa yang mereka beli.
+
+Anda tidak memerlukan pereka atau bajet besar untuk memperbaik sebuah kedai. Beberapa prinsip yang jelas, diuji satu demi satu, boleh meningkatkan jualan dan menjadikan ruang lebih selesa untuk pelanggan dan kakitangan.
+
+Ini maklumat umum, bukan nasihat undang-undang atau keselamatan. Peraturan tentang paparan harga, keselamatan kebakaran, akses dan papan tanda boleh berubah dan berbeza mengikut tempat, jadi sahkan apa yang terpakai kepada premis anda dengan pihak berkuasa berkaitan atau tuan tanah anda sebelum anda membuat perubahan.
+
+## 1. Fahami mengapa susun atur membentuk apa yang pelanggan beli
+
+### Tanggapan pertama cepat terbentuk
+Pelanggan membentuk pendapat di pintu masuk. Bahagian hadapan yang jelas, kemas dan mesra memberitahu mereka kedai itu berbaloi dimasuki.
+
+### Susun atur memandu perhatian
+Orang memandang ke arah yang dipandu oleh ruang dan cahaya. Anda boleh mengarahkan perhatian kepada produk yang anda mahu jual.
+
+### Keselesaan mengekalkan orang lebih lama
+Pembeli yang boleh bergerak bebas dan melihat dengan jelas tinggal lebih lama, dan orang yang tinggal lebih lama cenderung membeli lebih banyak.
+
+### Susun atur lebih murah daripada pengiklanan
+Menyusun semula rak kebanyakannya memakan masa. Panduan kami tentang menjimatkan kos dengan bijak menerangkan mengapa penambahbaikan percuma didahulukan.
+
+### Susun atur patut sesuai dengan jenis kedai anda
+Kedai runcit kecil, butik pakaian dan kedai hadiah masing-masing memerlukan aliran yang berbeza. Fikirkan sama ada pelanggan anda datang untuk urusan pantas atau untuk melihat-lihat, dan rancang ruang mengikut tabiat itu.
+
+## 2. Rancang pintu masuk dan aliran pelanggan
+
+### Jadikan pintu masuk mengundang
+Pastikan ambang pintu jelas dan tingkap bersih, dengan paparan mudah yang menunjukkan apa yang anda jual. Panduan kami tentang berurusan dengan pihak berkuasa tempatan dan jiran menerangkan peraturan tentang paparan depan kedai.
+
+### Tinggalkan ruang pendaratan
+Beri orang beberapa langkah lantai terbuka selepas pintu supaya mereka boleh menyesuaikan diri dan melihat sekeliling sebelum memilih arah.
+
+### Rancang laluan yang jelas
+Berjalan di dalam kedai sebagai pelanggan. Pastikan laluan melalui kedai itu jelas, melalui produk utama anda dan berakhir di kaunter bayaran.
+
+### Pastikan lorong cukup lebar
+Lorong yang terlalu sempit menyebabkan orang berpatah balik. Tinggalkan ruang yang cukup untuk orang yang membawa beg, kereta sorong bayi atau kerusi roda, dan sahkan sebarang keperluan akses yang terpakai.
+
+### Fikirkan kawasan kaunter bayaran
+Pastikan kaunter bayaran kelihatan dan kemas, dengan barang kecil yang dibeli secara impuls berdekatan dan ruang yang cukup untuk barisan.
+
+## 3. Kumpulkan produk dan cipta titik fokus
+
+### Kumpulkan mengikut cara pelanggan berfikir
+Letakkan produk yang digunakan bersama bersebelahan, seperti makanan ringan di sebelah minuman atau sarung telefon di sebelah pengecas, supaya pembeli menemui apa yang mereka perlukan dan perasan barang tambahan.
+
+### Cipta satu titik fokus
+Paparan yang menonjol berhampiran pintu masuk atau di hujung lorong menarik mata dan menetapkan suasana. Pastikan ia mudah dan ubah dengan kerap.
+
+### Gunakan ketinggian dan kedalaman
+Campurkan barang tinggi, sederhana dan rendah, dan bawa produk pilihan ke hadapan. Rak yang rata mudah diabaikan.
+
+### Ceritakan kisah kecil
+Tunjukkan bagaimana produk digunakan bersama, seperti meja yang disediakan untuk makan, supaya pelanggan dapat membayangkannya di rumah.
+
+### Jangan terlalu sesak
+Terlalu banyak barang pada rak kelihatan berselerak. Tinggalkan ruang di sekeliling produk terbaik supaya ia menonjol.
+
+## 4. Betulkan rak dan paparan
+
+### Pastikan barang paling laris kelihatan
+Letakkan barang paling laris anda setinggi paras mata, di mana pelanggan melihatnya tanpa perlu membongkok. Letakkan barang yang lebih berat atau kurang popular lebih tinggi atau lebih rendah.
+
+### Pastikan rak penuh tetapi kemas
+Ruang kosong kelihatan diabaikan, tetapi stok yang bercampur aduk kelihatan murahan. Hadapkan label ke hadapan dan luruskan barang setiap hari.
+
+### Gunakan perabot yang mudah
+Bakul, peti dan pelantar boleh menambah kepelbagaian tanpa kos. Pastikan ia bersih, stabil dan selamat.
+
+### Putarkan stok
+Letakkan stok lama di hadapan dan masukkan ketibaan baharu dengan berhati-hati. Panduan kami tentang menguruskan inventori dan stok menerangkan cara menjejakinya.
+
+### Gunakan papan tanda secara berjimat
+Beberapa papan tanda yang jelas untuk kategori dan tawaran membantu orang menemui barang, tetapi terlalu banyak papan tanda menjadi bunyi bising. Pastikan perkataan ringkas dan dalam bahasa yang dibaca pelanggan anda.
+
+### Pastikan barang penting mudah dicapai
+Pelanggan patut dapat mengambil dan memeriksa produk dengan mudah. Barang yang sukar dicapai kurang berkemungkinan dibeli.
+
+## 5. Gunakan cahaya, kebersihan dan suasana
+
+### Jadikan ruang cerah
+Pencahayaan yang baik menjadikan produk kelihatan lebih baik dan kedai terasa lebih selamat. Terangkan paparan utama lebih kuat daripada latar belakang.
+
+### Pastikan ia bersih
+Habuk, kaca yang berconteng dan lantai yang melekit menghalau orang lebih cepat daripada hampir apa-apa. Buat senarai semak pembersihan yang ringkas. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan caranya.
+
+### Kawal bunyi dan bau
+Muzik yang lembut dan haruman yang menyenangkan dan ringan boleh membantu, tetapi pastikan kedua-duanya sederhana supaya tiada pelanggan rasa sesak atau terganggu.
+
+### Pastikan suhu selesa
+Kedai yang terlalu panas atau terlalu sejuk memendekkan lawatan. Pastikan kipas, penyaman udara dan pengudaraan berfungsi dengan baik.
+
+### Pastikan bahagian belakang kemas
+Kotak dan sampah yang kelihatan merosakkan rupa dan boleh menghalang pintu keluar. Simpan di luar pandangan dan pastikan laluan jelas.
+
+## 6. Buat label harga yang boleh dibaca pelanggan
+
+### Tunjukkan harga yang jelas pada setiap barang
+Pembeli tidak suka perlu bertanya. Label yang jelas dan konsisten membina kepercayaan dan mempercepat keputusan.
+
+### Pastikan label boleh dibaca
+Gunakan huruf biasa, saiz yang munasabah dan format yang kemas. Letakkan setiap label bersebelahan produk yang diterangkannya.
+
+### Semak peraturan tentang paparan harga
+Peraturan tentang bagaimana harga mesti ditunjukkan, dan bagaimana diskaun dan harga jualan boleh diiklankan, boleh berubah, jadi sahkan keperluan semasa. Panduan kami tentang menjalankan promosi dan diskaun menerangkan gambaran yang lebih luas.
+
+### Bersikap konsisten
+Gunakan gaya yang sama di seluruh kedai supaya pelanggan cepat belajar cara membacanya.
+
+### Pastikan label tepat
+Harga yang salah di kaunter bayaran merosakkan kepercayaan, jadi kemas kini label setiap kali harga berubah. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menetapkan harga.
+
+## 7. Rancang paparan bermusim dan perayaan
+
+### Rancang lebih awal
+Pilih tema, tempah bahan dan sediakan paparan sebelum tempoh sibuk. Panduan kami tentang merancang kemuncak perayaan dan musim lengang menerangkan caranya.
+
+### Hormati perayaan pelanggan anda
+Buat paparan yang mesra untuk perayaan yang disambut pelanggan anda, dan pastikan hiasan beradab. Panduan kami tentang melayani pasaran pelbagai budaya dan pelancong menerangkan cara melakukannya dengan baik.
+
+### Segarkan tanpa membina semula
+Tukar paparan titik fokus, beberapa papan tanda dan tingkap hadapan untuk mengekalkan kedai terasa segar dengan kos yang rendah.
+
+### Pastikan barang perayaan yang bergerak pantas mudah diakses
+Letakkan produk yang pelanggan perlukan dahulu di hadapan, dengan stok yang cukup dan papan tanda yang mudah.
+
+### Turunkan paparan tepat pada masanya
+Hiasan lama menjadikan kedai kelihatan diabaikan, jadi jadualkan perubahan dalam kalendar anda.
+
+> Susun atur kedai ialah perbualan senyap dengan pelanggan: jadikan laluan jelas, produk mudah dilihat dan pengalaman menyenangkan, dan jualan cenderung menyusul.
+
+## 8. Uji satu perubahan pada satu masa dan gunakan penambahbaikan kos rendah
+
+### Ubah satu perkara pada satu masa
+Alihkan satu paparan atau kumpulan produk dan perhatikan apa yang berlaku. Mengubah banyak perkara serentak menyembunyikan apa yang berkesan.
+
+### Perhatikan pelanggan, bukan angka sahaja
+Perhatikan di mana orang memperlahankan langkah, berpatah balik, atau mengambil dan meletakkan semula barang. Pergerakan mereka menunjukkan apa yang perlu dibaiki.
+
+### Kira ukuran mudah
+Jejaki jualan harian produk yang dialihkan, dan tanya kakitangan apa yang ditanyakan pelanggan. Buku nota ringkas sudah memadai. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengukur.
+
+### Simpan rekod sebelum dan selepas
+Ambil gambar setiap paparan sebelum dan selepas perubahan, dan catat tarikhnya. Dalam beberapa bulan anda akan melihat perubahan mana yang penting dan mana yang boleh anda berhenti ulang.
+
+### Minta pendapat
+Kakitangan dan beberapa pelanggan tetap boleh mengesan masalah yang anda tidak lagi nampak. Panduan kami tentang mengumpul maklum balas pelanggan menerangkan cara bertanya.
+
+### Mulakan dengan pembaikan percuma
+Kemaskan, bersihkan, luruskan, terangkan dan labelkan semula sebelum membelanjakan wang. Anda boleh [layari direktori](/ms) untuk mencari pemasang kedai, pembuat papan tanda dan pembekal berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan baharu dapat mencari kedai anda dan waktu operasinya sebelum mereka melawat.
+
+## Kesilapan biasa PKS Malaysia dengan susun atur kedai
+
+- **Terlalu menyesakkan rak dan lorong.** Kedai yang berselerak terasa menekan, jadi tinggalkan ruang di sekeliling produk utama dan pastikan lorong jelas.
+- **Menyembunyikan barang paling laris.** Produk yang pelanggan mahu patut mudah dilihat dan dicapai, bukan disorok.
+- **Membuat banyak perubahan serentak.** Anda tidak akan tahu apa yang berkesan, jadi ubah satu perkara pada satu masa dan perhatikan.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Berjalan di dalam kedai anda sebagai pelanggan, dan senaraikan lima perkara yang mengelirukan atau menjengkelkan.
+- **Seterusnya:** Kosongkan pintu masuk, kemaskan rak, dan alihkan barang paling laris anda ke paras mata.
+- **Kemudian:** Cipta satu paparan titik fokus, dan semak label harga dan pencahayaan anda.
+- **Setiap bulan:** Segarkan satu paparan, semak jualan produk yang dialihkan, dan rancang perubahan seterusnya.
+
+Susun atur yang baik tidak memerlukan bajet besar. Ia memerlukan perhatian terhadap bagaimana pelanggan sebenarnya bergerak, melihat dan memilih, dan membuat penambahbaikan kecil yang berterusan.`,
+        faqs: [
+          {
+            question: "Mengapa susun atur kedai penting?",
+            answer:
+              "Pelanggan membentuk pendapat di pintu masuk dan memandang ke arah yang dipandu oleh ruang dan cahaya. Susun atur yang jelas dan selesa mengekalkan orang lebih lama, menonjolkan produk utama anda, dan sering meningkatkan jualan dengan kos yang rendah.",
+          },
+          {
+            question: "Bagaimana saya patut merancang pintu masuk dan aliran pelanggan?",
+            answer:
+              "Pastikan ambang pintu jelas dan tingkap bersih, tinggalkan beberapa langkah lantai terbuka selepas pintu, dan jadikan laluan melalui kedai jelas, melalui produk utama dan berakhir di kaunter bayaran. Pastikan lorong cukup lebar untuk beg, kereta sorong bayi dan kerusi roda.",
+          },
+          {
+            question: "Di mana saya patut letakkan barang paling laris?",
+            answer:
+              "Setinggi paras mata, di mana pelanggan melihatnya tanpa membongkok, dan berhampiran laluan utama. Pastikan rak penuh tetapi kemas, hadapkan label ke hadapan, dan gunakan titik fokus untuk menarik perhatian kepada produk pilihan.",
+          },
+          {
+            question: "Bagaimana saya boleh menjadikan paparan kelihatan lebih baik?",
+            answer:
+              "Kumpulkan produk yang digunakan bersama pelanggan, campurkan ketinggian, bawa barang pilihan ke hadapan dan jangan terlalu sesak. Tinggalkan ruang di sekeliling produk terbaik anda dan segarkan paparan titik fokus dengan kerap.",
+          },
+          {
+            question: "Adakah pencahayaan dan kebersihan benar-benar penting?",
+            answer:
+              "Ya. Pencahayaan yang baik menjadikan produk kelihatan lebih baik dan kedai terasa lebih selamat, manakala habuk, kaca berconteng dan lantai melekit menghalau orang. Gunakan senarai semak pembersihan yang ringkas, dan pastikan suhu, bunyi dan bau selesa.",
+          },
+          {
+            question: "Bagaimana saya patut melabel harga?",
+            answer:
+              "Tunjukkan harga yang jelas pada setiap barang, pastikan label boleh dibaca dan bersebelahan produk, dan kemas kini setiap kali harga berubah. Peraturan tentang paparan harga dan pengiklanan jualan boleh berubah, jadi sahkan keperluan semasa.",
+          },
+          {
+            question: "Bagaimana saya merancang paparan perayaan?",
+            answer:
+              "Rancang lebih awal, tempah bahan sebelum tempoh sibuk, hormati perayaan yang disambut pelanggan anda, dan segarkan paparan titik fokus dan bukannya membina semula. Letakkan barang perayaan yang bergerak pantas di tempat pelanggan memerlukannya dahulu, dan turunkan paparan tepat pada masanya.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada perubahan susun atur berkesan?",
+            answer:
+              "Ubah satu perkara pada satu masa, perhatikan di mana pelanggan memperlahankan langkah atau berpatah balik, jejaki jualan produk yang dialihkan, dan simpan gambar sebelum dan selepas. Minta pendapat kakitangan dan pelanggan tetap, dan mulakan dengan pembaikan percuma.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "competitor-research-for-malaysian-smes",
+    title: "Competitor Research for Malaysian SMEs: Watching Competitors Ethically and Standing Out",
+    seoTitle: "Competitor Research for Malaysian SMEs",
+    seoDescription:
+      "Research competitors honestly: list rivals, gather public prices and reviews, compare offers and gaps, avoid copying and find a clear point of difference.",
+    coverImage: {
+      file: "competitor-research-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling young person with bleached bowl-cut hair typing on a laptop at a wooden table with an open notebook, seen through a glass window with green foliage reflected on it",
+      altTranslations: {
+        zh: "一位留着漂白碗盖头的微笑年轻人在木桌前使用笔记本电脑，桌上摊开着一本笔记本，透过玻璃窗拍摄，玻璃上映着绿色的枝叶",
+        ms: "Seorang anak muda tersenyum berambut potongan mangkuk yang dilunturkan menaip pada komputer riba di meja kayu dengan buku nota terbuka, dilihat melalui tingkap kaca dengan pantulan dedaunan hijau",
+      },
+    },
+    contentImages: {
+      notes: {
+        file: "competitor-research-for-malaysian-smes-notes.webp",
+        mimeType: "image/webp",
+        alt: "A young woman with wavy dark hair and one wireless earbud looking at the camera while holding a pen over an open notebook, with a laptop in the foreground and a gold sunburst mirror on the wall behind her",
+        altTranslations: {
+          zh: "一位留着深色波浪卷发、戴着一只无线耳机的年轻女士看向镜头，手握一支笔放在翻开的笔记本上，前景是一台笔记本电脑，身后墙上挂着金色放射状镜子",
+          ms: "Seorang wanita muda berambut gelap beralun dengan sebelah fon telinga tanpa wayar memandang ke kamera sambil memegang pen di atas buku nota terbuka, dengan komputer riba di latar depan dan cermin berbentuk matahari keemasan di dinding di belakangnya",
+        },
+        after: "Write down what you see on the day, with the date and the source.",
+        afterTranslations: {
+          zh: "把您当天看到的内容记下来，并注明日期和来源。",
+          ms: "Catat apa yang anda lihat pada hari itu, beserta tarikh dan sumbernya.",
+        },
+      },
+    },
+    excerpt:
+      "Customers always compare you with someone, so knowing what they compare helps you stand out for the right reasons. This guide helps Malaysian SMEs identify competitors, gather public information honestly, visit and test fairly, find gaps, avoid copying and misleading comparisons, and choose a clear point of difference.",
+    body: `Every business has competitors, even those who say they do not. Customers compare you with the shop down the road, the online seller, or the free alternative they could do themselves. Knowing what they are comparing helps you stand out for the right reasons.
+
+Competitor research does not mean spying or copying. It means looking honestly at what others offer, what customers say about them, and where the gaps are, so you can make better decisions about your price, product, and message.
+
+This is general information, not legal advice. Rules on intellectual property, misleading advertising, comparisons, and personal data apply to what you collect and say, and they can change, so confirm what is allowed with a qualified adviser or the relevant authority before you publish comparisons or use another business's material.
+
+## 1. Understand why knowing competitors helps
+
+### Customers always compare
+Buyers look at your price, your reviews, and your alternatives before they decide. Knowing the comparison helps you answer it before they ask.
+
+### Research reveals gaps
+You may find unmet needs, such as faster delivery, clearer prices, or a service nobody offers locally. Our guide on understanding your customers and market research explains how to go further.
+
+### Research protects your price
+Knowing the usual range stops you from pricing blindly too high or too low. Our guide on pricing products and services in Malaysia explains how to set a sensible price.
+
+### Research shows trends
+You will notice new products, changing styles, and what customers are asking for, so you can adapt early.
+
+### Research keeps you realistic
+It is easy to believe you are the best at everything. Seeing honest comparisons helps you focus on what you truly do well, and fix what you do not.
+
+## 2. Identify direct and indirect competitors
+
+### List direct competitors
+These sell a similar product or service to the same customers in the same area. Start with the three to five closest.
+
+### List indirect competitors
+These solve the same problem in a different way, such as a home cook instead of a restaurant, or a video tutorial instead of a class.
+
+### Include online competitors
+Marketplaces, social sellers, and delivery apps may compete with you even if they are not in your town. Our guide on selling through marketplaces and social commerce explains how they operate.
+
+### Ask your customers
+Ask new customers who else they considered and why they chose you. Their answers often surprise you.
+
+### Keep the list short
+Five to ten names is plenty. A long list becomes a chore that you never finish.
+
+## 3. Gather public information honestly
+
+### Visit websites and listings
+Read their websites, online shop pages, and business listings, noting what they offer, how they describe themselves, and what they charge.
+
+### Read their social media
+Look at what they post, how often, and how customers respond. Our guide on social media marketing for Malaysian SMEs explains what good looks like.
+
+### Check prices
+Note prices for similar items or services, including delivery fees and extras. Compare like with like.
+
+### Read customer reviews
+Reviews reveal what customers love and what annoys them. Our guide on handling difficult customers and online reviews explains how to interpret feedback.
+
+### Stay with public sources
+Use only information that is openly available. Do not pretend to be someone else, access private systems, or pressure their staff to reveal confidential details.
+
+## 4. Visit and test fairly
+
+### Make a visit as a customer
+Visit a competitor's shop or buy a small item, and note the service, the atmosphere, the layout, the queue, and the packaging. Our guide on store layout and visual merchandising explains what to notice.
+
+### Use a simple checklist
+Score the same things each time, such as greeting, speed, cleanliness, product range, price clarity, and after-sales help.
+
+### Be respectful
+Do not waste staff time, take photos where it is not allowed, or leave misleading reviews. Behave as an ordinary, polite customer.
+
+### Learn from the best, not only the closest
+Visit businesses in other areas or industries that are known for great service, and borrow ideas that suit you.
+
+### Keep a simple record
+Write down what you see on the day, with the date and the source. A short note now is worth more than a memory next month.
+
+## 5. Compare offers and find gaps
+
+### Build a comparison table
+List competitors in rows and the key features in columns, such as price, range, speed, quality, location, hours, and guarantees.
+
+### Include yourself honestly
+Add your own business to the table and mark where you are stronger, equal, or weaker.
+
+### Look for gaps customers care about
+A gap matters only if customers want it filled. Check against reviews, enquiries, and your own sales.
+
+### Look for crowded areas
+If everyone offers the same, competing on price alone is hard. Consider where you can be different.
+
+### Test your offer against a real customer question
+Imagine a customer asking "why should I choose you instead of them?" Write a short, truthful answer for each main competitor, and see whether it holds up.
+
+### Check your assumptions
+Ask staff and regular customers whether they agree with your table. They may correct things you got wrong.
+
+## 6. Learn from customer reviews and comments
+
+### Group comments into themes
+Sort praise and complaints about competitors into themes such as price, speed, quality, friendliness, and reliability.
+
+### Note repeated complaints
+A problem that appears across many reviews is an opportunity if you can do it better, honestly and consistently.
+
+### Note repeated praise
+Find out what customers value in the best competitors, and ask whether you can match it in your own way.
+
+### Be careful with small samples
+A handful of reviews may not reflect the whole picture. Treat them as clues, not proof.
+
+> Competitor research is not about copying the business next door, it is about understanding what customers compare and choosing a clear reason for them to choose you.
+
+### Turn insight into action
+Pick one or two findings you can act on, such as faster replies or clearer prices, and make a small change.
+
+## 7. Avoid copying and misleading comparisons
+
+### Do not copy other people's work
+Photos, text, logos, designs, and recipes may be protected. Create your own, and confirm what is allowed if you are unsure. Our guide on trademark registration in Malaysia explains how names and logos are protected.
+
+### Keep comparisons truthful
+If you compare yourself with others, be accurate, fair, and able to prove it. Misleading or disparaging claims can create legal and reputation problems.
+
+### Do not criticise rivals publicly
+Focus on your strengths, not on attacking others. It reflects better on you.
+
+### Respect personal data
+If you collect information about people, such as names from reviews, use it carefully and only for a legitimate purpose. Our guide on PDPA compliance for Malaysian SMEs explains your duties.
+
+### Ask for advice on grey areas
+If you are unsure whether something is allowed, check with a qualified adviser before you act.
+
+## 8. Find a clear difference and review regularly
+
+### Choose one clear point of difference
+It could be speed, quality, convenience, expertise, warmth, or price in a niche. Pick what you can deliver consistently.
+
+### Say it simply
+Use a short, truthful sentence that customers can remember and repeat. Our guide on building a brand on a small budget explains how to express it.
+
+### Check that customers can see it
+Look at your signs, your online profiles, and your packaging. If a stranger cannot tell what makes you different within a few seconds, simplify your message.
+
+### Make sure your whole business supports it
+If you say you are fastest, staff, process, and delivery must back it up.
+
+### Review the market regularly
+Set a quarterly reminder to re-check key competitors, prices, and reviews, and note what changed.
+
+### Keep your own numbers in view
+Track your sales and customer feedback so you know whether your difference is working. You can [browse the directory](/en) to find other businesses, suppliers, and advisers near you, and [create a free business listing](/en/signup) so that customers comparing options can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with competitor research
+
+- **Copying instead of learning.** Copying invites legal problems and makes you the second-best version, so borrow ideas and create your own.
+- **Comparing prices without comparing value.** Customers weigh quality, speed, and trust as well, so look at the whole offer.
+- **Doing it once and forgetting.** Markets change, so review key competitors every quarter.
+
+## Where to start
+
+- **This week:** List three to five direct competitors and two indirect ones.
+- **Next:** Collect their prices, offers, and reviews from public sources into one simple table.
+- **Then:** Visit one or two as a customer, note what you learn, and choose one clear point of difference.
+- **Every quarter:** Re-check competitors and your own results, and adjust your message and offer.
+
+Knowing your competitors will not win customers by itself. It helps you see where you can serve people better, say it clearly, and keep improving, which is what keeps customers choosing you.`,
+    faqs: [
+      {
+        question: "Why research competitors?",
+        answer:
+          "Customers always compare you with someone, so knowing what they compare helps you answer before they ask. Research reveals gaps, protects your pricing, and shows trends, as long as you use it to learn rather than copy.",
+      },
+      {
+        question: "Who counts as a competitor?",
+        answer:
+          "Direct competitors sell something similar to the same customers, while indirect ones solve the same problem differently, such as a home cook instead of a restaurant. Include online sellers, and ask new customers who else they considered.",
+      },
+      {
+        question: "What information can I collect?",
+        answer:
+          "Use public sources such as websites, listings, social media, prices, and customer reviews. Do not pretend to be someone else, access private systems, or pressure staff to reveal confidential details.",
+      },
+      {
+        question: "Can I visit a competitor?",
+        answer:
+          "Yes, as an ordinary, polite customer. Note service, atmosphere, layout, queues, and packaging with a simple checklist, avoid wasting staff time or taking photos where it is not allowed, and never leave misleading reviews.",
+      },
+      {
+        question: "How do I find gaps in the market?",
+        answer:
+          "Build a comparison table with competitors in rows and features such as price, range, speed, and quality in columns, include yourself honestly, and check gaps against reviews, enquiries, and your own sales to see whether customers care.",
+      },
+      {
+        question: "Can I compare myself with competitors in my marketing?",
+        answer:
+          "Only if your comparison is accurate, fair, and provable. Misleading or disparaging claims can create legal and reputation problems, so confirm what is allowed with a qualified adviser if unsure.",
+      },
+      {
+        question: "How do I avoid copying?",
+        answer:
+          "Photos, text, logos, designs, and recipes may be protected, so create your own and borrow ideas rather than material. Focus on your own strengths and do not criticise rivals publicly.",
+      },
+      {
+        question: "How do I choose a point of difference?",
+        answer:
+          "Pick one thing you can deliver consistently, such as speed, quality, convenience, expertise, or warmth, say it in a short truthful sentence, and make sure your staff, process, and signs back it up. Review competitors every quarter.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的竞争对手研究：合乎道德地观察对手并脱颖而出",
+        excerpt:
+          "顾客总会拿您与某个对手比较，所以了解他们在比较什么，能帮助您以正确的理由脱颖而出。本指南帮助马来西亚中小企业找出竞争对手，诚实地收集公开信息，公平地访问和测试，找出差距，避免抄袭和误导性比较，并选定一个清晰的差异点。",
+        body: `每家企业都有竞争对手，即使那些说自己没有的企业也是如此。顾客会拿您与街上的那家店、网上的卖家，或他们可以自己动手做的免费替代方案比较。了解他们在比较什么，能帮助您以正确的理由脱颖而出。
+
+竞争对手研究并不意味着刺探或抄袭。它意味着诚实地看待别人提供什么、顾客如何评价他们以及差距在哪里，让您能就价格、产品和信息做出更好的决定。
+
+本文仅为一般信息，并非法律意见。关于知识产权、误导性广告、比较和个人数据的规定，适用于您收集的内容和您所说的话，而且可能变动，因此在发布比较或使用其他企业的资料之前，请向合资格的顾问或相关机构确认哪些是允许的。
+
+## 1. 了解为何认识竞争对手有帮助
+
+### 顾客总是会比较
+买家在决定之前会查看您的价格、您的评价和您的替代选项。了解这些比较，能帮助您在他们开口之前就给出答案。
+
+### 研究揭示差距
+您可能发现尚未被满足的需求，例如更快的送货、更清晰的价格，或本地没人提供的服务。我们关于了解客户和市场调研的指南介绍了如何更进一步。
+
+### 研究保护您的价格
+了解通常的范围，能避免您盲目地把价格定得太高或太低。我们关于马来西亚产品和服务定价的指南解释了如何定出合理的价格。
+
+### 研究显示趋势
+您会注意到新产品、变化的风格以及顾客在询问什么，让您能及早适应。
+
+### 研究让您保持现实
+人很容易相信自己样样都是最好的。看到诚实的比较，有助于您专注于真正做得好的事，并修正做得不好的事。
+
+## 2. 找出直接和间接的竞争对手
+
+### 列出直接竞争对手
+他们向同一地区的同类顾客销售类似的产品或服务。先从最接近的三到五家开始。
+
+### 列出间接竞争对手
+他们以不同的方式解决同样的问题，例如家庭厨师而不是餐厅，或视频教程而不是课堂。
+
+### 包括线上的竞争对手
+电商平台、社交卖家和外送应用，即使不在您的城镇，也可能与您竞争。我们关于通过电商平台和社交商务销售的指南解释了它们如何运作。
+
+### 询问您的顾客
+询问新顾客还考虑过谁以及为什么选择了您。他们的答案往往令您惊讶。
+
+### 保持名单简短
+五到十个名字就足够了。过长的名单会变成一件永远做不完的苦差。
+
+## 3. 诚实地收集公开信息
+
+### 查看网站和商家列表
+阅读他们的网站、网店页面和商家列表，记下他们提供什么、如何描述自己以及收费多少。
+
+### 阅读他们的社交媒体
+看看他们发布什么、多频繁，以及顾客如何回应。我们关于马来西亚中小企业社交媒体营销的指南解释了好的做法是什么样子。
+
+### 查看价格
+记下类似商品或服务的价格，包括运费和额外费用。要拿同类来比较。
+
+### 阅读顾客评价
+评价揭示了顾客喜爱什么、讨厌什么。我们关于处理难缠顾客和网络评价的指南解释了如何解读反馈。
+
+### 只用公开的来源
+只使用公开可得的信息。不要冒充他人、侵入私人系统，或向他们的员工施压以泄露机密。
+
+## 4. 公平地访问和测试
+
+### 以顾客的身份访问
+访问竞争对手的店铺或买一件小东西，并记下服务、氛围、布局、排队和包装。我们关于店铺布局和视觉陈列的指南解释了该注意什么。
+
+### 使用简单的清单
+每次都对相同的项目打分，例如问候、速度、清洁、产品范围、价格清晰度和售后协助。
+
+### 保持尊重
+不要浪费员工的时间、在不允许的地方拍照，或留下误导性的评价。像普通、有礼貌的顾客那样行事。
+
+### 向最好的学习，而不只是最接近的
+访问其他地区或行业中以优质服务闻名的企业，借鉴适合您的想法。
+
+### 保留一份简单的记录
+把您当天看到的内容记下来，并注明日期和来源。现在的一条简短笔记，胜过下个月的记忆。
+
+## 5. 比较优惠并找出差距
+
+### 建立比较表
+把竞争对手列在行里，把关键特点列在栏里，例如价格、范围、速度、品质、地点、营业时间和保证。
+
+### 诚实地把自己也放进去
+把您自己的企业加入表格，并标出您更强、相当或更弱的地方。
+
+### 寻找顾客在乎的差距
+只有当顾客想要填补时，差距才重要。请对照评价、询问和您自己的销售来检验。
+
+### 寻找拥挤的领域
+如果每个人都提供同样的东西，仅靠价格竞争很困难。考虑您可以在哪里与众不同。
+
+### 用真实的顾客问题检验您的优惠
+想象一位顾客问：“我为什么要选您而不是他们？”为每个主要竞争对手写一个简短而真实的答案，看看是否站得住脚。
+
+### 检查您的假设
+询问员工和熟客是否同意您的表格。他们可能会纠正您弄错的地方。
+
+## 6. 从顾客评价和意见中学习
+
+### 把意见按主题分组
+把对竞争对手的赞美和投诉按主题分类，例如价格、速度、品质、友善程度和可靠性。
+
+### 留意重复的投诉
+在许多评价中反复出现的问题，如果您能做得更好、诚实且稳定，就是一个机会。
+
+### 留意重复的赞美
+了解顾客在最好的竞争对手身上看重什么，并思考您能否以自己的方式做到。
+
+### 小心小样本
+寥寥几条评价可能无法反映全貌。把它们当作线索，而不是证据。
+
+> 竞争对手研究不是要抄袭隔壁的企业，而是要了解顾客在比较什么，并选定一个清晰的理由让他们选择您。
+
+### 把洞察转化为行动
+选择一两项您可以采取行动的发现，例如更快的回复或更清晰的价格，并做出一个小改变。
+
+## 7. 避免抄袭和误导性比较
+
+### 不要抄袭他人的作品
+照片、文字、标志、设计和食谱可能受到保护。请创作您自己的，如果不确定，请确认哪些是允许的。我们关于马来西亚商标注册的指南解释了名称和标志如何受到保护。
+
+### 保持比较真实
+如果您与他人比较，请做到准确、公平，并且能够证明。误导性或贬低性的说法可能带来法律和声誉问题。
+
+### 不要公开批评对手
+专注于您的优势，而不是攻击他人。这对您的形象更有利。
+
+### 尊重个人数据
+如果您收集有关人的信息，例如评价中的姓名，请谨慎使用，并且仅用于正当目的。我们关于马来西亚中小企业个人数据保护法令合规的指南解释了您的责任。
+
+### 对灰色地带寻求建议
+如果您不确定某件事是否被允许，请在行动前向合资格的顾问确认。
+
+## 8. 找到清晰的差异并定期检视
+
+### 选择一个清晰的差异点
+可以是速度、品质、便利、专业、亲切，或某个细分市场的价格。选择您能稳定做到的。
+
+### 简单地说出来
+使用一句简短而真实、顾客能记住和转述的话。我们关于小预算打造品牌的指南解释了如何表达。
+
+### 检查顾客是否看得见
+看看您的标示、网上资料和包装。如果陌生人在几秒钟内无法看出您有何不同，请简化您的信息。
+
+### 确保整个企业都支持它
+如果您说自己最快，员工、流程和送货都必须支持这一点。
+
+### 定期检视市场
+设定每季度的提醒，重新检查主要竞争对手、价格和评价，并记下有什么变化。
+
+### 关注自己的数字
+追踪您的销售和顾客反馈，了解您的差异是否有效。您可以[浏览名录](/zh)寻找附近的其他企业、供应商和顾问，并[创建免费商家列表](/zh/signup)，让比较各种选择的顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在竞争对手研究方面常犯的错误
+
+- **抄袭而不是学习。** 抄袭会招来法律问题，也让您成为第二好的版本，所以请借鉴想法并创造自己的。
+- **只比价格而不比价值。** 顾客也会权衡品质、速度和信任，所以请看整体的优惠。
+- **只做一次就忘了。** 市场会变，所以请每季度检视主要竞争对手。
+
+## 从哪里开始
+
+- **本周：**列出三到五个直接竞争对手和两个间接竞争对手。
+- **接下来：**把他们的价格、优惠和评价从公开来源收集到一张简单的表格里。
+- **然后：**以顾客的身份访问一两家，记下所学，并选定一个清晰的差异点。
+- **每个季度：**重新检查竞争对手和您自己的成果，并调整您的信息和优惠。
+
+了解竞争对手本身并不能赢得顾客。它帮助您看清在哪里可以更好地服务人们，把它清楚地说出来，并不断改进，而这正是让顾客持续选择您的原因。`,
+        faqs: [
+          {
+            question: "为什么要研究竞争对手？",
+            answer:
+              "顾客总会拿您与某个对手比较，所以了解他们在比较什么，能帮助您在他们开口之前就给出答案。研究能揭示差距、保护您的定价并显示趋势，前提是您用它来学习而不是抄袭。",
+          },
+          {
+            question: "谁算竞争对手？",
+            answer:
+              "直接竞争对手向同样的顾客销售类似的东西，而间接竞争对手以不同的方式解决同样的问题，例如家庭厨师而不是餐厅。请把线上卖家也算进去，并询问新顾客还考虑过谁。",
+          },
+          {
+            question: "我可以收集哪些信息？",
+            answer:
+              "使用公开的来源，例如网站、商家列表、社交媒体、价格和顾客评价。不要冒充他人、侵入私人系统，或向员工施压以泄露机密。",
+          },
+          {
+            question: "我可以去访问竞争对手吗？",
+            answer:
+              "可以，以普通、有礼貌的顾客身份。用简单的清单记下服务、氛围、布局、排队和包装，避免浪费员工时间或在不允许的地方拍照，并且绝不留下误导性的评价。",
+          },
+          {
+            question: "我如何找出市场的空白？",
+            answer:
+              "建立比较表，把竞争对手列在行里，把价格、范围、速度和品质等特点列在栏里，诚实地把自己也放进去，并对照评价、询问和您自己的销售来检验这些差距，看看顾客是否在乎。",
+          },
+          {
+            question: "我可以在营销中把自己与竞争对手比较吗？",
+            answer:
+              "只有当您的比较准确、公平且可以证明时才可以。误导性或贬低性的说法可能带来法律和声誉问题，如果不确定，请向合资格的顾问确认哪些是允许的。",
+          },
+          {
+            question: "我如何避免抄袭？",
+            answer:
+              "照片、文字、标志、设计和食谱可能受到保护，所以请创作自己的，借鉴想法而不是素材。专注于您自己的优势，不要公开批评对手。",
+          },
+          {
+            question: "我如何选择差异点？",
+            answer:
+              "选择一件您能稳定做到的事，例如速度、品质、便利、专业或亲切，用一句简短而真实的话说出来，并确保员工、流程和标示都支持它。每季度检视竞争对手。",
+          },
+        ],
+      },
+      ms: {
+        title: "Penyelidikan Pesaing untuk PKS Malaysia: Memerhati Pesaing dengan Beretika dan Menonjol",
+        excerpt:
+          "Pelanggan sentiasa membandingkan anda dengan seseorang, jadi mengetahui apa yang mereka bandingkan membantu anda menonjol atas sebab yang betul. Panduan ini membantu PKS Malaysia mengenal pasti pesaing, mengumpul maklumat awam dengan jujur, melawat dan menguji dengan adil, mencari jurang, mengelakkan peniruan dan perbandingan yang mengelirukan, serta memilih titik perbezaan yang jelas.",
+        body: `Setiap perniagaan mempunyai pesaing, malah yang berkata mereka tiada. Pelanggan membandingkan anda dengan kedai di hujung jalan, penjual dalam talian atau alternatif percuma yang boleh mereka lakukan sendiri. Mengetahui apa yang mereka bandingkan membantu anda menonjol atas sebab yang betul.
+
+Penyelidikan pesaing tidak bermakna mengintip atau meniru. Ia bermakna melihat dengan jujur apa yang ditawarkan orang lain, apa yang pelanggan katakan tentang mereka dan di mana jurangnya, supaya anda dapat membuat keputusan yang lebih baik tentang harga, produk dan mesej anda.
+
+Ini maklumat umum, bukan nasihat undang-undang. Peraturan tentang harta intelek, pengiklanan mengelirukan, perbandingan dan data peribadi terpakai kepada apa yang anda kumpul dan katakan, dan ia boleh berubah, jadi sahkan apa yang dibenarkan dengan penasihat yang layak atau pihak berkuasa berkaitan sebelum anda menerbitkan perbandingan atau menggunakan bahan perniagaan lain.
+
+## 1. Fahami mengapa mengenali pesaing membantu
+
+### Pelanggan sentiasa membandingkan
+Pembeli melihat harga anda, ulasan anda dan alternatif anda sebelum membuat keputusan. Mengetahui perbandingan itu membantu anda menjawabnya sebelum mereka bertanya.
+
+### Penyelidikan mendedahkan jurang
+Anda mungkin menemui keperluan yang belum dipenuhi, seperti penghantaran lebih pantas, harga lebih jelas atau perkhidmatan yang tiada siapa tawarkan di tempatan. Panduan kami tentang memahami pelanggan dan penyelidikan pasaran menerangkan cara untuk melangkah lebih jauh.
+
+### Penyelidikan melindungi harga anda
+Mengetahui julat biasa menghalang anda menetapkan harga terlalu tinggi atau rendah secara membuta tuli. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menetapkan harga yang munasabah.
+
+### Penyelidikan menunjukkan aliran
+Anda akan perasan produk baharu, gaya yang berubah dan apa yang pelanggan minta, supaya anda dapat menyesuaikan diri lebih awal.
+
+### Penyelidikan memastikan anda realistik
+Mudah untuk percaya anda yang terbaik dalam semua perkara. Melihat perbandingan yang jujur membantu anda menumpukan pada apa yang benar-benar anda lakukan dengan baik, dan membaiki apa yang tidak.
+
+## 2. Kenal pasti pesaing langsung dan tidak langsung
+
+### Senaraikan pesaing langsung
+Mereka menjual produk atau perkhidmatan yang serupa kepada pelanggan yang sama di kawasan yang sama. Mulakan dengan tiga hingga lima yang paling hampir.
+
+### Senaraikan pesaing tidak langsung
+Mereka menyelesaikan masalah yang sama dengan cara berbeza, seperti tukang masak rumah dan bukannya restoran, atau tutorial video dan bukannya kelas.
+
+### Sertakan pesaing dalam talian
+Pasar, penjual sosial dan aplikasi penghantaran mungkin bersaing dengan anda walaupun mereka tidak berada di bandar anda. Panduan kami tentang menjual melalui pasar dan perdagangan sosial menerangkan cara ia beroperasi.
+
+### Tanya pelanggan anda
+Tanya pelanggan baharu siapa lagi yang mereka pertimbangkan dan mengapa mereka memilih anda. Jawapan mereka sering mengejutkan anda.
+
+### Pastikan senarai pendek
+Lima hingga sepuluh nama sudah mencukupi. Senarai panjang menjadi kerja yang tidak pernah anda siapkan.
+
+## 3. Kumpulkan maklumat awam dengan jujur
+
+### Layari laman web dan penyenaraian
+Baca laman web, halaman kedai dalam talian dan penyenaraian perniagaan mereka, catat apa yang mereka tawarkan, bagaimana mereka menggambarkan diri dan apa yang mereka caj.
+
+### Baca media sosial mereka
+Lihat apa yang mereka siarkan, seberapa kerap, dan bagaimana pelanggan bertindak balas. Panduan kami tentang pemasaran media sosial untuk PKS Malaysia menerangkan rupa yang baik.
+
+### Semak harga
+Catat harga bagi barang atau perkhidmatan yang serupa, termasuk yuran penghantaran dan tambahan. Bandingkan yang setara.
+
+### Baca ulasan pelanggan
+Ulasan mendedahkan apa yang pelanggan suka dan apa yang menjengkelkan mereka. Panduan kami tentang mengendalikan pelanggan yang sukar dan ulasan dalam talian menerangkan cara mentafsir maklum balas.
+
+### Kekal dengan sumber awam
+Gunakan hanya maklumat yang terbuka kepada umum. Jangan berpura-pura menjadi orang lain, mengakses sistem persendirian atau menekan kakitangan mereka untuk mendedahkan butiran sulit.
+
+## 4. Lawat dan uji dengan adil
+
+### Lawat sebagai pelanggan
+Lawat kedai pesaing atau beli barang kecil, dan catat perkhidmatan, suasana, susun atur, barisan dan pembungkusan. Panduan kami tentang susun atur kedai dan paparan visual menerangkan apa yang perlu diperhatikan.
+
+### Gunakan senarai semak yang mudah
+Beri skor kepada perkara yang sama setiap kali, seperti sambutan, kelajuan, kebersihan, julat produk, kejelasan harga dan bantuan selepas jualan.
+
+### Bersikap hormat
+Jangan bazirkan masa kakitangan, mengambil gambar di tempat yang tidak dibenarkan atau meninggalkan ulasan yang mengelirukan. Berkelakuan sebagai pelanggan biasa yang sopan.
+
+### Belajar daripada yang terbaik, bukan hanya yang terdekat
+Lawat perniagaan di kawasan atau industri lain yang terkenal dengan perkhidmatan hebat, dan pinjam idea yang sesuai dengan anda.
+
+### Simpan rekod yang mudah
+Catat apa yang anda lihat pada hari itu, beserta tarikh dan sumbernya. Nota ringkas sekarang lebih bernilai daripada ingatan bulan depan.
+
+## 5. Bandingkan tawaran dan cari jurang
+
+### Bina jadual perbandingan
+Senaraikan pesaing dalam baris dan ciri utama dalam lajur, seperti harga, julat, kelajuan, kualiti, lokasi, waktu dan jaminan.
+
+### Sertakan diri anda dengan jujur
+Tambah perniagaan anda sendiri pada jadual dan tandakan di mana anda lebih kuat, setara atau lebih lemah.
+
+### Cari jurang yang dipedulikan pelanggan
+Jurang hanya penting jika pelanggan mahu ia diisi. Semak berbanding ulasan, pertanyaan dan jualan anda sendiri.
+
+### Cari kawasan yang sesak
+Jika semua orang menawarkan perkara yang sama, bersaing dengan harga sahaja sukar. Pertimbangkan di mana anda boleh berbeza.
+
+### Uji tawaran anda terhadap soalan pelanggan sebenar
+Bayangkan pelanggan bertanya "mengapa saya patut memilih anda dan bukan mereka?" Tulis jawapan ringkas dan benar untuk setiap pesaing utama, dan lihat sama ada ia kukuh.
+
+### Semak andaian anda
+Tanya kakitangan dan pelanggan tetap sama ada mereka bersetuju dengan jadual anda. Mereka mungkin membetulkan perkara yang anda silap.
+
+## 6. Belajar daripada ulasan dan komen pelanggan
+
+### Kumpulkan komen kepada tema
+Susun pujian dan aduan tentang pesaing kepada tema seperti harga, kelajuan, kualiti, keramahan dan kebolehpercayaan.
+
+### Catat aduan yang berulang
+Masalah yang muncul dalam banyak ulasan ialah peluang jika anda boleh melakukannya dengan lebih baik, dengan jujur dan konsisten.
+
+### Catat pujian yang berulang
+Ketahui apa yang pelanggan hargai pada pesaing terbaik, dan tanya sama ada anda boleh menyamainya dengan cara anda sendiri.
+
+### Berhati-hati dengan sampel kecil
+Segelintir ulasan mungkin tidak mencerminkan gambaran keseluruhan. Anggap ia sebagai petunjuk, bukan bukti.
+
+> Penyelidikan pesaing bukan tentang meniru perniagaan sebelah, ia tentang memahami apa yang pelanggan bandingkan dan memilih sebab yang jelas untuk mereka memilih anda.
+
+### Tukar pandangan kepada tindakan
+Pilih satu atau dua penemuan yang boleh anda ambil tindakan, seperti balasan lebih pantas atau harga lebih jelas, dan buat perubahan kecil.
+
+## 7. Elakkan meniru dan perbandingan yang mengelirukan
+
+### Jangan meniru hasil kerja orang lain
+Gambar, teks, logo, reka bentuk dan resipi mungkin dilindungi. Cipta sendiri, dan sahkan apa yang dibenarkan jika anda tidak pasti. Panduan kami tentang pendaftaran tanda dagangan di Malaysia menerangkan bagaimana nama dan logo dilindungi.
+
+### Pastikan perbandingan benar
+Jika anda membandingkan diri dengan orang lain, bersikap tepat, adil dan mampu membuktikannya. Dakwaan yang mengelirukan atau merendahkan boleh mencetuskan masalah undang-undang dan reputasi.
+
+### Jangan mengkritik pesaing secara terbuka
+Tumpukan pada kekuatan anda, bukan menyerang orang lain. Ia mencerminkan lebih baik tentang anda.
+
+### Hormati data peribadi
+Jika anda mengumpul maklumat tentang orang, seperti nama daripada ulasan, gunakan dengan berhati-hati dan hanya untuk tujuan yang sah. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan kewajipan anda.
+
+### Minta nasihat tentang kawasan kelabu
+Jika anda tidak pasti sama ada sesuatu dibenarkan, semak dengan penasihat yang layak sebelum bertindak.
+
+## 8. Cari perbezaan yang jelas dan semak secara berkala
+
+### Pilih satu titik perbezaan yang jelas
+Ia boleh jadi kelajuan, kualiti, kemudahan, kepakaran, kemesraan atau harga dalam ceruk. Pilih apa yang boleh anda sampaikan secara konsisten.
+
+### Katakan dengan ringkas
+Gunakan satu ayat ringkas dan benar yang boleh diingati dan diulang pelanggan. Panduan kami tentang membina jenama dengan bajet kecil menerangkan cara menyatakannya.
+
+### Semak pelanggan dapat melihatnya
+Lihat papan tanda, profil dalam talian dan pembungkusan anda. Jika orang asing tidak dapat tahu apa yang membezakan anda dalam beberapa saat, permudahkan mesej anda.
+
+### Pastikan seluruh perniagaan anda menyokongnya
+Jika anda berkata anda paling pantas, kakitangan, proses dan penghantaran mesti menyokongnya.
+
+### Semak pasaran secara berkala
+Tetapkan peringatan suku tahunan untuk menyemak semula pesaing utama, harga dan ulasan, dan catat apa yang berubah.
+
+### Pastikan angka anda sendiri dalam pandangan
+Jejaki jualan dan maklum balas pelanggan anda supaya anda tahu sama ada perbezaan anda berfungsi. Anda boleh [layari direktori](/ms) untuk mencari perniagaan, pembekal dan penasihat lain berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan yang membandingkan pilihan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan penyelidikan pesaing
+
+- **Meniru dan bukannya belajar.** Meniru mengundang masalah undang-undang dan menjadikan anda versi kedua terbaik, jadi pinjam idea dan cipta sendiri.
+- **Membandingkan harga tanpa membandingkan nilai.** Pelanggan juga menimbang kualiti, kelajuan dan kepercayaan, jadi lihat keseluruhan tawaran.
+- **Melakukannya sekali dan melupakannya.** Pasaran berubah, jadi semak pesaing utama setiap suku tahun.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Senaraikan tiga hingga lima pesaing langsung dan dua pesaing tidak langsung.
+- **Seterusnya:** Kumpulkan harga, tawaran dan ulasan mereka daripada sumber awam ke dalam satu jadual mudah.
+- **Kemudian:** Lawat satu atau dua sebagai pelanggan, catat apa yang anda pelajari, dan pilih satu titik perbezaan yang jelas.
+- **Setiap suku tahun:** Semak semula pesaing dan keputusan anda sendiri, dan laraskan mesej serta tawaran anda.
+
+Mengenali pesaing tidak akan memenangi pelanggan dengan sendirinya. Ia membantu anda melihat di mana anda boleh melayani orang dengan lebih baik, menyatakannya dengan jelas dan terus memperbaiki, itulah yang mengekalkan pelanggan memilih anda.`,
+        faqs: [
+          {
+            question: "Mengapa menyelidik pesaing?",
+            answer:
+              "Pelanggan sentiasa membandingkan anda dengan seseorang, jadi mengetahui apa yang mereka bandingkan membantu anda menjawab sebelum mereka bertanya. Penyelidikan mendedahkan jurang, melindungi harga anda dan menunjukkan aliran, selagi anda menggunakannya untuk belajar dan bukan meniru.",
+          },
+          {
+            question: "Siapa yang dikira pesaing?",
+            answer:
+              "Pesaing langsung menjual sesuatu yang serupa kepada pelanggan yang sama, manakala pesaing tidak langsung menyelesaikan masalah yang sama dengan cara berbeza, seperti tukang masak rumah dan bukannya restoran. Sertakan penjual dalam talian, dan tanya pelanggan baharu siapa lagi yang mereka pertimbangkan.",
+          },
+          {
+            question: "Maklumat apa yang boleh saya kumpul?",
+            answer:
+              "Gunakan sumber awam seperti laman web, penyenaraian, media sosial, harga dan ulasan pelanggan. Jangan berpura-pura menjadi orang lain, mengakses sistem persendirian atau menekan kakitangan untuk mendedahkan butiran sulit.",
+          },
+          {
+            question: "Bolehkah saya melawat pesaing?",
+            answer:
+              "Boleh, sebagai pelanggan biasa yang sopan. Catat perkhidmatan, suasana, susun atur, barisan dan pembungkusan dengan senarai semak yang mudah, elakkan membazirkan masa kakitangan atau mengambil gambar di tempat yang tidak dibenarkan, dan jangan sekali-kali meninggalkan ulasan yang mengelirukan.",
+          },
+          {
+            question: "Bagaimana saya mencari jurang dalam pasaran?",
+            answer:
+              "Bina jadual perbandingan dengan pesaing dalam baris dan ciri seperti harga, julat, kelajuan dan kualiti dalam lajur, sertakan diri anda dengan jujur, dan semak jurang terhadap ulasan, pertanyaan dan jualan anda sendiri untuk melihat sama ada pelanggan mengambil berat.",
+          },
+          {
+            question: "Bolehkah saya membandingkan diri dengan pesaing dalam pemasaran saya?",
+            answer:
+              "Hanya jika perbandingan anda tepat, adil dan boleh dibuktikan. Dakwaan yang mengelirukan atau merendahkan boleh mencetuskan masalah undang-undang dan reputasi, jadi sahkan apa yang dibenarkan dengan penasihat yang layak jika tidak pasti.",
+          },
+          {
+            question: "Bagaimana saya mengelakkan peniruan?",
+            answer:
+              "Gambar, teks, logo, reka bentuk dan resipi mungkin dilindungi, jadi cipta sendiri dan pinjam idea dan bukannya bahan. Tumpukan pada kekuatan anda sendiri dan jangan mengkritik pesaing secara terbuka.",
+          },
+          {
+            question: "Bagaimana saya memilih titik perbezaan?",
+            answer:
+              "Pilih satu perkara yang boleh anda sampaikan secara konsisten, seperti kelajuan, kualiti, kemudahan, kepakaran atau kemesraan, nyatakan dalam satu ayat ringkas dan benar, dan pastikan kakitangan, proses dan papan tanda anda menyokongnya. Semak pesaing setiap suku tahun.",
+          },
+        ],
+      },
+    },
+  },
 ];
