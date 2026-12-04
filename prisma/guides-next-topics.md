@@ -15,19 +15,19 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Hosting Events, Workshops, and Open Days to Attract and Keep Customers for Malaysian SMEs**
-   — Why events build trust and sales, choosing a goal and format (demo,
-   workshop, open day, launch), setting a realistic budget and headcount,
-   picking a date that avoids clashes with festive periods and holidays,
-   inviting people and handling sign-ups with consent, preparing the space
-   and staff, safety and permission basics (to hedge, check venue and
-   council rules), offers and follow-up after the event, measuring results
-   honestly, and learning for next time.
+1. **Store Layout and Visual Merchandising for Small Retail Shops in Malaysia**
+   — Why layout shapes what customers see and buy, planning the entrance
+   and customer flow, grouping products and creating focal points, shelf
+   and display basics, lighting and cleanliness, pricing labels customers
+   can read (to hedge, check current price display rules), seasonal and
+   festive displays, keeping fast sellers visible and stock tidy, testing
+   one change at a time, and low-cost improvements for small spaces.
 
-2. **Customer Referrals and Word-of-Mouth: Asking, Rewarding, and Tracking Referrals for Malaysian SMEs**
-   — Why referrals convert better than cold leads, when and how to ask,
-   making it easy to share (links, cards, chat messages), simple thank-you
-   rewards that stay fair and honest (to hedge, keep claims truthful and
-   check platform rules), referral codes and tracking, handling referred
-   customers well, partner and staff referrals, avoiding pressure, and
-   reviewing which referrals bring repeat customers.
+2. **Competitor Research for Malaysian SMEs: Watching Competitors Ethically and Standing Out**
+   — Why knowing competitors helps, identifying direct and indirect
+   competitors, gathering public information honestly (websites, listings,
+   reviews, prices, social media), mystery visits done fairly, comparing
+   offers and gaps, learning from customer reviews, avoiding copying and
+   misleading comparisons (to hedge, keep claims truthful and respect
+   intellectual property), finding a clear point of difference, and
+   reviewing the market regularly.

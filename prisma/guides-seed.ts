@@ -56758,4 +56758,1314 @@ Anda tidak perlu tahu segala-galanya untuk menjalankan perniagaan yang baik. And
       },
     },
   },
+  {
+    slug: "hosting-events-workshops-and-open-days-for-malaysian-smes",
+    title: "Hosting Events, Workshops, and Open Days to Attract and Keep Customers for Malaysian SMEs",
+    seoTitle: "Events, Workshops and Open Days for Malaysian SMEs",
+    seoDescription:
+      "Plan events that bring customers: pick a goal and format, budget, avoid date clashes, take sign-ups with consent, make offers and follow up after the day.",
+    coverImage: {
+      file: "hosting-events-workshops-and-open-days-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling young man in a pink t-shirt holding a long calligraphy brush over paper at a white table with small paint dishes and stones, while a smiling woman with purple-tinted hair looks on, in a bright studio with plants and a lattice screen",
+      altTranslations: {
+        zh: "一位身穿粉色T恤的微笑年轻男士手持长书法毛笔悬在白色桌上的纸张上方，桌上有小颜料碟和石头，一位染着紫色挑染的微笑女士在旁观看，所在的明亮工作室里有植物和格子屏风",
+        ms: "Seorang lelaki muda tersenyum berbaju-T merah jambu memegang berus kaligrafi panjang di atas kertas di meja putih dengan piring cat kecil dan batu, manakala seorang wanita tersenyum berambut berwarna ungu melihat, di studio terang dengan tumbuhan dan skrin kekisi",
+      },
+    },
+    contentImages: {
+      crafting: {
+        file: "hosting-events-workshops-and-open-days-for-malaysian-smes-crafting.webp",
+        mimeType: "image/webp",
+        alt: "Two women laughing as they fold and arrange paper pieces at a white table covered with colourful craft materials, while other participants work at the same table in a bright hall",
+        altTranslations: {
+          zh: "两位女士在铺满彩色手工材料的白色桌上一边大笑一边折叠和摆放纸片，其他参加者在明亮大厅的同一张桌子旁忙碌",
+          ms: "Dua wanita ketawa sambil melipat dan menyusun kepingan kertas di meja putih yang dipenuhi bahan kraf berwarna-warni, manakala peserta lain bekerja di meja yang sama di dewan yang terang",
+        },
+        after: "Set out the space so people can sit, try, and talk.",
+        afterTranslations: {
+          zh: "布置场地，让人们可以坐下、尝试和交谈。",
+          ms: "Susun ruang supaya orang boleh duduk, mencuba dan berbual.",
+        },
+      },
+    },
+    excerpt:
+      "A well-run event lets customers meet you, try your product, and see how you work. This guide helps Malaysian SMEs choose a goal and format, set a budget, pick a date that avoids clashes, invite people with consent, prepare the space and team, make offers, follow up, and measure results honestly.",
+    body: `A well-run event gives customers something no advert can: a chance to meet you, try your product, and see how you work. A workshop, a demonstration, an open day, or a small launch can turn strangers into regulars, and regulars into people who recommend you.
+
+Yet many small businesses either avoid events because they sound expensive, or run one with no goal, no plan, and no follow-up, and are left with tired staff and a few photographs. A simple, planned event costs little and teaches you a great deal.
+
+This is general information, not legal or safety advice. Venue rules, council requirements, food and safety rules, and personal data rules can change and differ by place, so confirm what applies to your event with the venue, the local council, or the relevant authority before you go ahead.
+
+## 1. Understand why events build trust and sales
+
+### People trust what they can see and touch
+A customer who has tried your product, watched you work, or spoken to your team feels far more certain than one who has only seen a post.
+
+### Events create stories
+A pleasant evening gives guests something to share with friends, and photos and conversations spread your name beyond the room. Our guide on social media marketing explains how to share the highlights.
+
+### Events strengthen existing relationships
+Regular customers enjoy being invited and appreciated. Our guide on building customer loyalty and repeat business explains why this matters.
+
+### Events teach you about customers
+You will hear questions, objections, and ideas that never reach you online. Our guide on collecting customer feedback explains how to capture them.
+
+### Events suit many kinds of business
+A cafe can host a tasting, a salon a styling demo, a shop a launch evening, and a service business a free clinic or talk. If you can show, teach, or let people try something, you can host an event.
+
+## 2. Choose a goal and a format
+
+### Start with one clear goal
+Decide what success means, such as 30 new sign-ups, 10 bookings, or 50 people trying a new product. A clear goal shapes every other choice.
+
+### Pick a format that fits
+A demonstration suits products that need explaining, a workshop suits skills, an open day suits a new space, and a small launch suits a new line. Choose the simplest format that reaches your goal.
+
+### Fit it to your audience
+Think about who you want, such as neighbours, families, office workers, or other business owners, and what time and place suit them.
+
+### Consider a partner
+Sharing an event with a neighbouring business or a local group can double the audience and halve the work. Our guide on building business networks and partnerships explains how to approach them.
+
+### Keep the first event small
+A small, well-run event beats a large, chaotic one. You can grow later.
+
+## 3. Set a realistic budget and headcount
+
+### List every cost
+Include the venue, materials, food and drink, decorations, printing, equipment hire, staff time, and a small buffer. Our guide on budgeting and forecasting explains how to plan costs.
+
+### Decide what you can charge
+A small fee can raise commitment and cover costs, while a free event draws more people but more no-shows. Consider a refundable deposit.
+
+### Estimate the numbers
+Plan for how many people you want, and expect fewer to turn up than say yes. Our guide on appointments, bookings, and reducing no-shows explains how reminders help.
+
+### Plan your team
+Decide who greets, who demonstrates, who handles questions, and who looks after the space. Everyone should know their role before the day.
+
+### Set a limit
+Cap the number of guests to what your space and team can handle well.
+
+## 4. Pick a date and avoid clashes
+
+### Check the calendar
+Avoid public holidays, major festive periods, school exams, and the dates of big local events, unless the event is tied to the festival. Our guide on planning for festive peaks and slow seasons explains how to read your calendar.
+
+### Choose a good time of day
+Consider working hours, prayer times, mealtimes, and travel time. Many people prefer weekends or early evenings, but ask your own customers.
+
+### Allow lead time
+Give people at least a couple of weeks' notice, with a reminder close to the day.
+
+### Plan for the weather and traffic
+If the event is outdoors or in a busy area, have a wet-weather option and think about parking.
+
+### Consider the needs of guests
+Think about accessibility, the language you will use, and food that suits different diets and beliefs. Our guide on serving a multicultural market and tourists explains how to be welcoming.
+
+## 5. Invite people and handle sign-ups with consent
+
+### Use the channels your customers already read
+Share the invitation in chat groups, in-store, on social media, and by email. Keep it short, with the date, time, place, and one simple way to sign up.
+
+### Make signing up easy
+A simple form, a chat message, or a QR code is enough. Ask only for what you need, such as a name and one contact method.
+
+### Ask for permission to keep in touch
+Tell people how you will use their details and let them choose whether to hear from you again. Personal data rules apply, so confirm the current requirements. Our guide on email and messaging marketing explains consent-based lists.
+
+### Confirm and remind
+Send a confirmation after sign-up and a reminder before the event, with directions and any preparation.
+
+### Ask your own team to help invite
+Staff and regular customers are your best messengers. Give them a short message they can forward.
+
+## 6. Prepare the space and the staff
+
+### Prepare the space
+Set out the space so people can sit, try, and talk. Keep walkways clear, put the key activity in the centre, and make sure everyone can see and hear.
+
+### Check the practical details
+Check power, lighting, seating, toilets, signage, and a place to leave bags. A short walk-through the day before finds most problems.
+
+### Brief the team
+Explain the plan, the timings, and what to say if someone asks a hard question. Our guide on standard operating procedures and checklists explains how to write a simple run sheet.
+
+### Think about safety
+Consider crowding, trip hazards, hot items, sharp tools, food handling, and who first-aid trained staff are. Confirm any venue or authority requirements and your insurance cover.
+
+### Prepare materials and samples
+Pack enough supplies, name tags, sign-up sheets, price lists, and a small offer to take away.
+
+## 7. Make offers and follow up after the event
+
+### Offer something for the day
+A small offer for attendees, such as a discount code valid for a week, gives guests a reason to act. Our guide on running promotions and discounts explains how to design it without hurting margins.
+
+### Keep the offer honest and clear
+State what the offer includes, when it ends, and any limits, so nobody feels misled afterwards.
+
+### Capture sales and interest
+Note orders, bookings, and questions during the event, so no lead is lost.
+
+### Thank people within a day
+A short thank-you message with a photo, a summary, and the offer keeps the memory fresh.
+
+### Ask for feedback
+A one-minute question, such as what they enjoyed and what they would change, tells you what to repeat.
+
+### Follow up with those who showed interest
+A personal message a few days later, offering to answer questions or hold a spot, often turns interest into a sale.
+
+> An event is not a party for your business, it is a conversation with your customers, so plan it around what they will do, learn, and take away.
+
+## 8. Measure honestly and learn for next time
+
+### Count the basics
+Record guests invited, confirmed, and attended, along with sales, bookings, and new contacts, and the total cost.
+
+### Compare with your goal
+Check the results against the goal you set, and be honest about what fell short.
+
+### Calculate the cost per result
+Divide the cost by the sign-ups, bookings, or sales you can link to the event, and compare with other ways you could have spent the money.
+
+### Collect lessons while they are fresh
+Hold a short review with the team, noting what worked, what did not, and what to change.
+
+### Decide what happens next
+Repeat, adjust, or stop. You can [browse the directory](/en) to find venues, caterers, and suppliers near you, and [create a free business listing](/en/signup) so that guests can find your business and its contact details after the event.
+
+## Common mistakes Malaysian SMEs make with events
+
+- **Running an event with no goal.** Without a target, you cannot tell whether it worked, so decide what success looks like first.
+- **Picking a clashing date or a tight timeline.** Few people turn up, so check the calendar and invite early.
+- **Skipping the follow-up.** Most of the value comes after the day, so thank, offer, and follow up within a week.
+
+## Where to start
+
+- **This week:** Choose one goal and one simple format, and set a small budget.
+- **Next:** Pick a date that avoids clashes, and write a short invitation with a sign-up link.
+- **Then:** Prepare the space, brief the team, and plan a small offer and a follow-up message.
+- **Afterwards:** Review the results with your team, and decide whether to repeat or adjust.
+
+A good event is small, clear, and followed up. It gives customers a reason to remember you, and gives you a reason to keep doing what works.`,
+    faqs: [
+      {
+        question: "Why host an event for a small business?",
+        answer:
+          "Events let customers meet you, try your product, and see how you work, which builds trust faster than adverts. They also give you questions and ideas you rarely hear online, and guests share photos and stories that spread your name.",
+      },
+      {
+        question: "What kind of event should I run first?",
+        answer:
+          "Start with one clear goal, such as sign-ups, bookings, or trials of a new product, and choose the simplest format that reaches it, such as a demonstration, a workshop, an open day, or a small launch. Keep the first event small.",
+      },
+      {
+        question: "How do I set a budget?",
+        answer:
+          "List every cost, including venue, materials, food, printing, hire, staff time, and a buffer. Decide whether to charge a small fee or a refundable deposit, expect fewer guests than say yes, and cap numbers to what you can handle well.",
+      },
+      {
+        question: "When is the best time to hold an event?",
+        answer:
+          "Choose a date that avoids public holidays, major festive periods, school exams, and big local events, and allow at least a couple of weeks' notice. Consider prayer times, mealtimes, travel, and the weather if it is outdoors.",
+      },
+      {
+        question: "How should I handle sign-ups and personal data?",
+        answer:
+          "Make signing up easy, ask only for what you need, tell people how you will use their details, and let them choose whether to hear from you again. Personal data rules apply, so confirm the current requirements.",
+      },
+      {
+        question: "What safety points should I think about?",
+        answer:
+          "Consider crowding, trip hazards, hot or sharp items, food handling, first-aid, and any venue, council, or authority requirements and your insurance cover. Confirm what applies to your event before you go ahead.",
+      },
+      {
+        question: "What should I do after the event?",
+        answer:
+          "Thank guests within a day, share a summary or photos, give a small clear offer, ask for feedback, and follow up personally with people who showed interest. Most of the value comes after the day.",
+      },
+      {
+        question: "How do I know whether the event worked?",
+        answer:
+          "Compare the results with your goal, count invited, confirmed, and attended guests, sales, bookings, and new contacts, and divide the cost by the results you can link to the event. Hold a short review and decide whether to repeat or adjust.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "举办活动、工作坊和开放日，吸引并留住客户：马来西亚中小企业指南",
+        excerpt:
+          "办得好的活动能让顾客认识您、试用产品并看到您如何工作。本指南帮助马来西亚中小企业选择目标和形式，设定预算，选一个避开冲突的日期，在征得同意的前提下邀请人们，准备场地和团队，提供优惠、跟进并诚实地衡量结果。",
+        body: `一场办得好的活动能给顾客任何广告都给不了的东西：认识您、试用产品并看到您如何工作的机会。工作坊、示范、开放日或小型新品发布，可以把陌生人变成常客，再把常客变成向别人推荐您的人。
+
+然而，许多小企业要么因为觉得活动很贵而回避，要么办了一场没有目标、没有计划也没有跟进的活动，最后只剩下疲惫的员工和几张照片。一场简单而有计划的活动花费不多，却能让您学到很多。
+
+本文仅为一般信息，并非法律或安全意见。场地规定、地方政府要求、食品和安全规则以及个人数据规则可能变动，也因地而异，因此在举办之前，请向场地方、地方政府或相关机构确认适用于您活动的规定。
+
+## 1. 了解活动为何能建立信任和销售
+
+### 人们信任看得见、摸得着的东西
+试用过您的产品、看过您工作或与您的团队交谈过的顾客，比只看过一则帖子的顾客要确定得多。
+
+### 活动创造故事
+一个愉快的夜晚给宾客留下可以与朋友分享的内容，照片和交谈会把您的名字传到场地之外。我们关于社交媒体营销的指南解释了如何分享精彩片段。
+
+### 活动加强现有的关系
+熟客喜欢被邀请和被重视。我们关于建立客户忠诚度和回头生意的指南解释了为什么这很重要。
+
+### 活动让您了解顾客
+您会听到在线上永远传不到您耳中的问题、疑虑和想法。我们关于收集客户反馈的指南解释了如何记录它们。
+
+### 活动适合多种类型的企业
+咖啡馆可以办品尝会，美发沙龙可以办造型示范，商店可以办新品发布之夜，服务型企业可以办免费咨询或讲座。只要您能展示、教学或让人们试一试，就能办活动。
+
+## 2. 选择目标和形式
+
+### 从一个清晰的目标开始
+决定成功是什么样子，例如 30 个新订阅、10 个预约，或 50 人试用新产品。清晰的目标会影响其他所有选择。
+
+### 选择合适的形式
+示范适合需要解说的产品，工作坊适合技能，开放日适合新空间，小型发布会适合新系列。选择能达到目标的最简单形式。
+
+### 配合您的受众
+想想您想吸引谁，例如街坊、家庭、上班族或其他企业主，以及什么时间和地点适合他们。
+
+### 考虑找一位合作伙伴
+与邻近的企业或本地团体分享一场活动，可以让受众翻倍、工作减半。我们关于建立商业人脉和合作关系的指南解释了如何接触他们。
+
+### 第一场活动保持小规模
+一场小而办得好的活动，胜过一场大而混乱的活动。以后再扩大。
+
+## 3. 设定现实的预算和人数
+
+### 列出每一项成本
+包括场地、材料、餐饮、装饰、印刷、设备租用、员工时间，以及少量缓冲。我们关于预算和预测的指南解释了如何规划成本。
+
+### 决定您能收多少费用
+少量收费可以提高参与的承诺并抵消成本，而免费活动吸引更多人，但也有更多人爽约。可以考虑可退还的订金。
+
+### 估算人数
+规划您想要多少人，并预期实际到场的会比答应的少。我们关于预约和减少爽约的指南解释了提醒如何有帮助。
+
+### 规划您的团队
+决定谁负责迎宾、谁负责示范、谁负责回答问题、谁负责照看场地。每个人在当天之前都应清楚自己的角色。
+
+### 设定上限
+把宾客人数限制在您的场地和团队能够妥善应付的范围内。
+
+## 4. 选择日期并避免冲突
+
+### 查看日历
+避开公共假期、主要节庆期间、学校考试以及本地大型活动的日期，除非活动与该节日相关。我们关于规划节庆高峰和淡季的指南解释了如何看懂日历。
+
+### 选择合适的时段
+考虑工作时间、祈祷时间、用餐时间和路程时间。许多人喜欢周末或傍晚，但请询问您自己的顾客。
+
+### 留出提前量
+至少提前两周通知，并在临近当天时再提醒。
+
+### 为天气和交通做准备
+如果活动在户外或繁忙地区，请准备雨天方案，并考虑停车。
+
+### 考虑宾客的需要
+想想无障碍、您将使用的语言，以及适合不同饮食和信仰的食物。我们关于服务多元文化市场和游客的指南解释了如何做到热情好客。
+
+## 5. 邀请人们并在征得同意的前提下处理报名
+
+### 使用顾客已经在看的渠道
+在聊天群组、店内、社交媒体和电子邮件中分享邀请。保持简短，写明日期、时间、地点和一个简单的报名方式。
+
+### 让报名变得容易
+一份简单的表单、一条聊天信息或一个二维码就够了。只索取您需要的内容，例如姓名和一种联系方式。
+
+### 征求保持联系的许可
+告诉人们您将如何使用他们的资料，并让他们选择是否再收到您的消息。个人数据规则适用，因此请确认当前要求。我们关于电邮与消息营销的指南解释了基于同意的名单。
+
+### 确认并提醒
+报名后发送确认，活动前发送提醒，附上路线和任何准备事项。
+
+### 请您的团队协助邀请
+员工和熟客是您最好的传话人。给他们一条可以转发的简短信息。
+
+## 6. 准备场地和员工
+
+### 准备场地
+布置场地，让人们可以坐下、尝试和交谈。保持通道畅通，把主要活动放在中央，并确保每个人都能看见和听见。
+
+### 检查实际细节
+检查电源、灯光、座位、洗手间、标示以及存放包包的地方。活动前一天快速走一遍，就能发现大部分问题。
+
+### 向团队说明
+解释计划、时间安排，以及如果有人问难题该怎么说。我们关于标准作业程序和检查清单的指南解释了如何编写简单的流程表。
+
+### 考虑安全
+考虑拥挤、绊倒的危险、热的物品、锋利的工具、食品处理，以及谁受过急救训练。请确认任何场地或机构的要求以及您的保险保障。
+
+### 准备材料和样品
+准备足够的用品、名牌、报名表、价目表，以及一份可以带走的小优惠。
+
+## 7. 提供优惠并在活动后跟进
+
+### 为当天提供一些东西
+给参加者一份小优惠，例如一周内有效的折扣码，让宾客有行动的理由。我们关于举办促销和折扣的指南解释了如何在不损害利润的前提下设计。
+
+### 让优惠诚实而清晰
+说明优惠包含什么、何时结束以及任何限制，让没有人事后觉得被误导。
+
+### 记录销售和兴趣
+在活动期间记下订单、预约和问题，不要漏掉任何潜在客户。
+
+### 一天内致谢
+一条附有照片、摘要和优惠的简短感谢信息，能让记忆保持鲜活。
+
+### 征求反馈
+一个一分钟的问题，例如他们喜欢什么、想改变什么，能告诉您该重复什么。
+
+### 跟进表示感兴趣的人
+几天后发一条个人信息，提出回答问题或保留名额，往往能把兴趣变成销售。
+
+> 活动不是为您的企业办的派对，而是与顾客的一场对话，所以请围绕他们会做什么、学到什么和带走什么来规划。
+
+## 8. 诚实地衡量并为下次积累经验
+
+### 统计基本数据
+记录受邀、确认和出席的宾客人数，以及销售、预约、新联系人和总成本。
+
+### 与目标比较
+对照您设定的目标检查结果，并诚实面对未达成的部分。
+
+### 计算每个结果的成本
+把成本除以能与活动联系起来的订阅、预约或销售数，并与您本可以用这笔钱做的其他方式比较。
+
+### 趁记忆犹新时收集经验
+与团队开一个简短的检讨会，记下哪些有效、哪些没效以及该改什么。
+
+### 决定下一步
+重复、调整或停止。您可以[浏览名录](/zh)寻找附近的场地、餐饮供应商和供应商，并[创建免费商家列表](/zh/signup)，让宾客在活动后可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在活动方面常犯的错误
+
+- **办活动没有目标。** 没有目标，您就无法判断是否成功，所以请先决定成功是什么样子。
+- **选了冲突的日期或时间太紧。** 到场的人很少，所以请查看日历并提早邀请。
+- **省略跟进。** 大部分价值出现在活动之后，所以请在一周内致谢、提供优惠并跟进。
+
+## 从哪里开始
+
+- **本周：**选择一个目标和一种简单的形式，并设定一份小预算。
+- **接下来：**选一个避开冲突的日期，写一份附带报名链接的简短邀请。
+- **然后：**准备场地，向团队说明，并规划一份小优惠和一条跟进信息。
+- **活动之后：**与团队一起检视结果，并决定重复还是调整。
+
+好的活动小而清晰，并且有跟进。它给顾客一个记住您的理由，也给您一个继续做有效之事的理由。`,
+        faqs: [
+          {
+            question: "小企业为什么要办活动？",
+            answer:
+              "活动让顾客认识您、试用产品并看到您如何工作，比广告更快建立信任。它们还会带来您在线上很少听到的问题和想法，而宾客分享的照片和故事会传播您的名字。",
+          },
+          {
+            question: "我第一场应该办什么类型的活动？",
+            answer:
+              "从一个清晰的目标开始，例如订阅、预约或新产品试用，并选择能达到目标的最简单形式，例如示范、工作坊、开放日或小型发布会。第一场活动保持小规模。",
+          },
+          {
+            question: "我如何设定预算？",
+            answer:
+              "列出每一项成本，包括场地、材料、餐饮、印刷、租用、员工时间和缓冲。决定是否收取少量费用或可退还的订金，预期到场人数比答应的少，并把人数限制在您能妥善应付的范围内。",
+          },
+          {
+            question: "什么时候办活动最好？",
+            answer:
+              "选择一个避开公共假期、主要节庆期间、学校考试和本地大型活动的日期，并至少提前两周通知。如果在户外，请考虑祈祷时间、用餐时间、路程和天气。",
+          },
+          {
+            question: "我应该如何处理报名和个人数据？",
+            answer:
+              "让报名变得容易，只索取您需要的内容，告诉人们您将如何使用他们的资料，并让他们选择是否再收到您的消息。个人数据规则适用，因此请确认当前要求。",
+          },
+          {
+            question: "我应该考虑哪些安全要点？",
+            answer:
+              "考虑拥挤、绊倒的危险、热的或锋利的物品、食品处理、急救，以及任何场地、地方政府或机构的要求和您的保险保障。在举办之前，请确认适用于您活动的规定。",
+          },
+          {
+            question: "活动之后我该做什么？",
+            answer:
+              "一天内向宾客致谢，分享摘要或照片，提供清晰的小优惠，征求反馈，并亲自跟进表示感兴趣的人。大部分价值出现在活动之后。",
+          },
+          {
+            question: "我怎么知道活动有没有效果？",
+            answer:
+              "把结果与您的目标比较，统计受邀、确认和出席的宾客人数、销售、预约和新联系人，并把成本除以能与活动联系起来的结果。开一个简短的检讨会，并决定重复还是调整。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menganjurkan Acara, Bengkel dan Hari Terbuka untuk Menarik dan Mengekalkan Pelanggan bagi PKS Malaysia",
+        excerpt:
+          "Acara yang dikendalikan dengan baik membolehkan pelanggan bertemu anda, mencuba produk anda dan melihat cara anda bekerja. Panduan ini membantu PKS Malaysia memilih matlamat dan format, menetapkan belanjawan, memilih tarikh yang mengelakkan percanggahan, menjemput orang dengan persetujuan, menyediakan ruang dan pasukan, membuat tawaran, menyusul serta mengukur hasil dengan jujur.",
+        body: `Acara yang dikendalikan dengan baik memberi pelanggan sesuatu yang tidak dapat diberikan oleh sebarang iklan: peluang untuk bertemu anda, mencuba produk anda dan melihat cara anda bekerja. Bengkel, demonstrasi, hari terbuka atau pelancaran kecil boleh menjadikan orang asing sebagai pelanggan tetap, dan pelanggan tetap sebagai orang yang mengesyorkan anda.
+
+Namun ramai perniagaan kecil sama ada mengelak acara kerana ia kedengaran mahal, atau mengadakannya tanpa matlamat, tanpa rancangan dan tanpa susulan, lalu tinggal dengan kakitangan yang penat dan beberapa keping gambar. Acara yang mudah dan dirancang menelan kos kecil dan mengajar anda banyak perkara.
+
+Ini maklumat umum, bukan nasihat undang-undang atau keselamatan. Peraturan tempat, keperluan pihak berkuasa tempatan, peraturan makanan dan keselamatan serta peraturan data peribadi boleh berubah dan berbeza mengikut tempat, jadi sahkan apa yang terpakai kepada acara anda dengan pihak tempat, pihak berkuasa tempatan atau pihak berkuasa berkaitan sebelum anda meneruskan.
+
+## 1. Fahami mengapa acara membina kepercayaan dan jualan
+
+### Orang mempercayai apa yang boleh dilihat dan disentuh
+Pelanggan yang telah mencuba produk anda, melihat anda bekerja atau berbual dengan pasukan anda berasa jauh lebih yakin berbanding yang hanya melihat satu catatan.
+
+### Acara mencipta cerita
+Malam yang menyenangkan memberi tetamu sesuatu untuk dikongsi dengan rakan, dan gambar serta perbualan menyebarkan nama anda melangkaui bilik itu. Panduan kami tentang pemasaran media sosial menerangkan cara berkongsi detik terbaik.
+
+### Acara mengukuhkan hubungan sedia ada
+Pelanggan tetap suka dijemput dan dihargai. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan mengapa ini penting.
+
+### Acara mengajar anda tentang pelanggan
+Anda akan mendengar soalan, bantahan dan idea yang tidak pernah sampai kepada anda dalam talian. Panduan kami tentang mengumpul maklum balas pelanggan menerangkan cara merekodkannya.
+
+### Acara sesuai untuk pelbagai jenis perniagaan
+Kafe boleh mengadakan sesi rasa, salun demonstrasi gaya, kedai malam pelancaran, dan perniagaan perkhidmatan klinik percuma atau ceramah. Jika anda boleh menunjukkan, mengajar atau membiarkan orang mencuba sesuatu, anda boleh mengadakan acara.
+
+## 2. Pilih matlamat dan format
+
+### Mulakan dengan satu matlamat yang jelas
+Tentukan apa maksud kejayaan, seperti 30 pendaftaran baharu, 10 tempahan atau 50 orang mencuba produk baharu. Matlamat yang jelas membentuk setiap pilihan lain.
+
+### Pilih format yang sesuai
+Demonstrasi sesuai untuk produk yang perlu diterangkan, bengkel sesuai untuk kemahiran, hari terbuka sesuai untuk ruang baharu, dan pelancaran kecil sesuai untuk barisan baharu. Pilih format paling mudah yang mencapai matlamat anda.
+
+### Sesuaikan dengan khalayak anda
+Fikirkan siapa yang anda mahu, seperti jiran, keluarga, pekerja pejabat atau pemilik perniagaan lain, dan masa serta tempat yang sesuai dengan mereka.
+
+### Pertimbangkan rakan kongsi
+Berkongsi acara dengan perniagaan jiran atau kumpulan tempatan boleh menggandakan khalayak dan mengurangkan separuh kerja. Panduan kami tentang membina rangkaian dan perkongsian perniagaan menerangkan cara mendekati mereka.
+
+### Pastikan acara pertama kecil
+Acara kecil yang dikendalikan dengan baik mengatasi acara besar yang kucar-kacir. Anda boleh membesar kemudian.
+
+## 3. Tetapkan belanjawan dan bilangan orang yang realistik
+
+### Senaraikan setiap kos
+Sertakan tempat, bahan, makanan dan minuman, hiasan, percetakan, sewaan peralatan, masa kakitangan dan penampan kecil. Panduan kami tentang belanjawan dan ramalan menerangkan cara merancang kos.
+
+### Putuskan berapa yang boleh anda caj
+Yuran kecil boleh meningkatkan komitmen dan menampung kos, manakala acara percuma menarik lebih ramai orang tetapi lebih banyak ketidakhadiran. Pertimbangkan deposit yang boleh dikembalikan.
+
+### Anggarkan bilangan
+Rancang berapa ramai yang anda mahu, dan jangkakan lebih sedikit yang hadir daripada yang berkata ya. Panduan kami tentang temu janji dan mengurangkan ketidakhadiran menerangkan bagaimana peringatan membantu.
+
+### Rancang pasukan anda
+Putuskan siapa yang menyambut, siapa yang berdemonstrasi, siapa yang mengendalikan soalan dan siapa yang menjaga ruang. Semua orang patut tahu peranan mereka sebelum hari itu.
+
+### Tetapkan had
+Hadkan bilangan tetamu kepada apa yang boleh dikendalikan dengan baik oleh ruang dan pasukan anda.
+
+## 4. Pilih tarikh dan elakkan percanggahan
+
+### Semak kalendar
+Elakkan cuti umum, tempoh perayaan utama, peperiksaan sekolah dan tarikh acara tempatan yang besar, melainkan acara itu berkaitan dengan perayaan. Panduan kami tentang merancang kemuncak perayaan dan musim lengang menerangkan cara membaca kalendar anda.
+
+### Pilih waktu yang baik dalam sehari
+Pertimbangkan waktu bekerja, waktu solat, waktu makan dan masa perjalanan. Ramai orang lebih suka hujung minggu atau awal petang, tetapi tanya pelanggan anda sendiri.
+
+### Beri masa persediaan
+Beri sekurang-kurangnya notis dua minggu, dengan peringatan menjelang hari itu.
+
+### Rancang untuk cuaca dan trafik
+Jika acara di luar atau di kawasan sibuk, sediakan pilihan cuaca hujan dan fikirkan tentang tempat letak kereta.
+
+### Pertimbangkan keperluan tetamu
+Fikirkan tentang kebolehcapaian, bahasa yang akan anda gunakan, dan makanan yang sesuai dengan pelbagai diet dan kepercayaan. Panduan kami tentang melayani pasaran pelbagai budaya dan pelancong menerangkan cara menjadi mesra.
+
+## 5. Jemput orang dan uruskan pendaftaran dengan persetujuan
+
+### Gunakan saluran yang sudah dibaca pelanggan anda
+Kongsi jemputan dalam kumpulan sembang, di kedai, di media sosial dan melalui e-mel. Pastikan ia ringkas, dengan tarikh, masa, tempat dan satu cara mudah untuk mendaftar.
+
+### Permudahkan pendaftaran
+Borang mudah, mesej sembang atau kod QR sudah memadai. Minta hanya apa yang anda perlukan, seperti nama dan satu cara hubungan.
+
+### Minta kebenaran untuk kekal berhubung
+Beritahu orang bagaimana anda akan menggunakan butiran mereka dan biarkan mereka memilih sama ada hendak mendengar daripada anda lagi. Peraturan data peribadi terpakai, jadi sahkan keperluan semasa. Panduan kami tentang pemasaran e-mel dan pemesejan menerangkan senarai berasaskan persetujuan.
+
+### Sahkan dan ingatkan
+Hantar pengesahan selepas pendaftaran dan peringatan sebelum acara, dengan arah dan sebarang persediaan.
+
+### Minta pasukan anda membantu menjemput
+Kakitangan dan pelanggan tetap ialah pembawa mesej terbaik anda. Beri mereka mesej ringkas yang boleh dimajukan.
+
+## 6. Sediakan ruang dan kakitangan
+
+### Sediakan ruang
+Susun ruang supaya orang boleh duduk, mencuba dan berbual. Pastikan laluan jelas, letakkan aktiviti utama di tengah, dan pastikan semua orang boleh melihat dan mendengar.
+
+### Semak butiran praktikal
+Semak kuasa, pencahayaan, tempat duduk, tandas, papan tanda dan tempat meninggalkan beg. Berjalan sebentar sehari sebelumnya mengesan kebanyakan masalah.
+
+### Taklimat kepada pasukan
+Terangkan rancangan, masa dan apa yang hendak dikatakan jika seseorang bertanya soalan sukar. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara menulis lembaran urutan yang mudah.
+
+### Fikirkan keselamatan
+Pertimbangkan kesesakan, bahaya tersandung, barang panas, alatan tajam, pengendalian makanan dan siapa kakitangan yang dilatih pertolongan cemas. Sahkan sebarang keperluan tempat atau pihak berkuasa dan perlindungan insurans anda.
+
+### Sediakan bahan dan sampel
+Sediakan bekalan yang cukup, tanda nama, helaian pendaftaran, senarai harga dan tawaran kecil untuk dibawa pulang.
+
+## 7. Buat tawaran dan susul selepas acara
+
+### Tawarkan sesuatu untuk hari itu
+Tawaran kecil untuk yang hadir, seperti kod diskaun sah selama seminggu, memberi tetamu sebab untuk bertindak. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara mereka bentuknya tanpa menjejaskan margin.
+
+### Pastikan tawaran jujur dan jelas
+Nyatakan apa yang termasuk dalam tawaran, bila ia tamat dan sebarang had, supaya tiada sesiapa rasa dikelirukan kemudian.
+
+### Rekodkan jualan dan minat
+Catat pesanan, tempahan dan soalan semasa acara, supaya tiada petunjuk yang hilang.
+
+### Ucap terima kasih dalam masa sehari
+Mesej terima kasih ringkas dengan gambar, ringkasan dan tawaran mengekalkan ingatan itu segar.
+
+### Minta maklum balas
+Satu soalan seminit, seperti apa yang mereka nikmati dan apa yang mereka mahu ubah, memberitahu anda apa yang perlu diulang.
+
+### Susul mereka yang menunjukkan minat
+Mesej peribadi beberapa hari kemudian, menawarkan untuk menjawab soalan atau menyimpan tempat, sering menukar minat kepada jualan.
+
+> Acara bukan parti untuk perniagaan anda, ia perbualan dengan pelanggan anda, jadi rancanglah mengikut apa yang mereka akan lakukan, pelajari dan bawa pulang.
+
+## 8. Ukur dengan jujur dan belajar untuk kali seterusnya
+
+### Kira asasnya
+Rekodkan tetamu yang dijemput, disahkan dan hadir, beserta jualan, tempahan dan hubungan baharu, dan jumlah kos.
+
+### Bandingkan dengan matlamat anda
+Semak keputusan terhadap matlamat yang anda tetapkan, dan jujurlah tentang apa yang tidak tercapai.
+
+### Kira kos bagi setiap hasil
+Bahagikan kos dengan pendaftaran, tempahan atau jualan yang boleh dikaitkan dengan acara, dan bandingkan dengan cara lain yang anda boleh gunakan wang itu.
+
+### Kumpulkan pengajaran semasa masih segar
+Adakan semakan ringkas dengan pasukan, mencatat apa yang berkesan, apa yang tidak, dan apa yang hendak diubah.
+
+### Putuskan apa yang berlaku seterusnya
+Ulang, laraskan atau berhenti. Anda boleh [layari direktori](/ms) untuk mencari tempat, katering dan pembekal berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya tetamu dapat mencari perniagaan dan butiran hubungan anda selepas acara.
+
+## Kesilapan biasa PKS Malaysia dengan acara
+
+- **Mengadakan acara tanpa matlamat.** Tanpa sasaran, anda tidak dapat tahu sama ada ia berjaya, jadi tentukan dahulu rupa kejayaan.
+- **Memilih tarikh yang bercanggah atau garis masa yang suntuk.** Hanya sedikit yang hadir, jadi semak kalendar dan jemput awal.
+- **Melangkau susulan.** Kebanyakan nilai datang selepas hari itu, jadi ucap terima kasih, tawarkan dan susul dalam masa seminggu.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Pilih satu matlamat dan satu format yang mudah, dan tetapkan belanjawan kecil.
+- **Seterusnya:** Pilih tarikh yang mengelakkan percanggahan, dan tulis jemputan ringkas dengan pautan pendaftaran.
+- **Kemudian:** Sediakan ruang, beri taklimat kepada pasukan, dan rancang tawaran kecil serta mesej susulan.
+- **Selepas itu:** Semak keputusan bersama pasukan anda, dan putuskan sama ada hendak mengulang atau melaras.
+
+Acara yang baik adalah kecil, jelas dan disusuli. Ia memberi pelanggan sebab untuk mengingati anda, dan memberi anda sebab untuk terus melakukan apa yang berkesan.`,
+        faqs: [
+          {
+            question: "Mengapa menganjurkan acara untuk perniagaan kecil?",
+            answer:
+              "Acara membolehkan pelanggan bertemu anda, mencuba produk anda dan melihat cara anda bekerja, yang membina kepercayaan lebih cepat daripada iklan. Ia juga memberi anda soalan dan idea yang jarang anda dengar dalam talian, dan tetamu berkongsi gambar serta cerita yang menyebarkan nama anda.",
+          },
+          {
+            question: "Apakah jenis acara yang patut saya adakan dahulu?",
+            answer:
+              "Mulakan dengan satu matlamat yang jelas, seperti pendaftaran, tempahan atau percubaan produk baharu, dan pilih format paling mudah yang mencapainya, seperti demonstrasi, bengkel, hari terbuka atau pelancaran kecil. Pastikan acara pertama kecil.",
+          },
+          {
+            question: "Bagaimana saya menetapkan belanjawan?",
+            answer:
+              "Senaraikan setiap kos, termasuk tempat, bahan, makanan, percetakan, sewaan, masa kakitangan dan penampan. Putuskan sama ada hendak mengenakan yuran kecil atau deposit yang boleh dikembalikan, jangkakan lebih sedikit tetamu yang hadir daripada yang berkata ya, dan hadkan bilangan kepada apa yang boleh anda kendalikan dengan baik.",
+          },
+          {
+            question: "Bilakah masa terbaik untuk mengadakan acara?",
+            answer:
+              "Pilih tarikh yang mengelakkan cuti umum, tempoh perayaan utama, peperiksaan sekolah dan acara tempatan yang besar, dan beri notis sekurang-kurangnya dua minggu. Pertimbangkan waktu solat, waktu makan, perjalanan dan cuaca jika ia di luar.",
+          },
+          {
+            question: "Bagaimana saya mengendalikan pendaftaran dan data peribadi?",
+            answer:
+              "Permudahkan pendaftaran, minta hanya apa yang anda perlukan, beritahu orang bagaimana anda akan menggunakan butiran mereka, dan biarkan mereka memilih sama ada hendak mendengar daripada anda lagi. Peraturan data peribadi terpakai, jadi sahkan keperluan semasa.",
+          },
+          {
+            question: "Apakah perkara keselamatan yang patut saya fikirkan?",
+            answer:
+              "Pertimbangkan kesesakan, bahaya tersandung, barang panas atau tajam, pengendalian makanan, pertolongan cemas, dan sebarang keperluan tempat, pihak berkuasa tempatan atau pihak berkuasa serta perlindungan insurans anda. Sahkan apa yang terpakai kepada acara anda sebelum anda meneruskan.",
+          },
+          {
+            question: "Apakah yang patut saya lakukan selepas acara?",
+            answer:
+              "Ucap terima kasih kepada tetamu dalam masa sehari, kongsi ringkasan atau gambar, beri tawaran kecil yang jelas, minta maklum balas, dan susul secara peribadi dengan orang yang menunjukkan minat. Kebanyakan nilai datang selepas hari itu.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada acara itu berkesan?",
+            answer:
+              "Bandingkan keputusan dengan matlamat anda, kira tetamu yang dijemput, disahkan dan hadir, jualan, tempahan dan hubungan baharu, dan bahagikan kos dengan hasil yang boleh dikaitkan dengan acara. Adakan semakan ringkas dan putuskan sama ada hendak mengulang atau melaras.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "customer-referrals-and-word-of-mouth-for-malaysian-smes",
+    title: "Customer Referrals and Word-of-Mouth: Asking, Rewarding, and Tracking Referrals for Malaysian SMEs",
+    seoTitle: "Customer Referrals and Word-of-Mouth for Malaysian SMEs",
+    seoDescription:
+      "Grow by word-of-mouth: ask at the right moment, make sharing easy, offer fair thank-yous, track referrals and treat referred customers well.",
+    coverImage: {
+      file: "customer-referrals-and-word-of-mouth-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Two smiling young women sitting close together at a round cafe table with a cup of tea and a glass of latte, in a warmly lit cafe with a green wall and tiled floor",
+      altTranslations: {
+        zh: "两位微笑的年轻女士在暖色灯光的咖啡馆里紧挨着坐在圆桌旁，桌上有一杯茶和一杯拿铁，背景是绿色墙面和瓷砖地板",
+        ms: "Dua wanita muda tersenyum duduk rapat di meja kafe bulat dengan secawan teh dan segelas latte, di kafe berpencahayaan hangat dengan dinding hijau dan lantai jubin",
+      },
+    },
+    contentImages: {
+      selfie: {
+        file: "customer-referrals-and-word-of-mouth-for-malaysian-smes-selfie.webp",
+        mimeType: "image/webp",
+        alt: "Two laughing friends in white and pink tops taking a selfie with a smartphone on a leather sofa at a plant-filled cafe, with two cups of coffee on a small red table in front of them",
+        altTranslations: {
+          zh: "两位身穿白色和粉色上衣的朋友大笑着，在摆满绿植的咖啡馆皮沙发上用智能手机自拍，面前的红色小桌上放着两杯咖啡",
+          ms: "Dua rakan ketawa berbaju putih dan merah jambu mengambil swafoto dengan telefon pintar di sofa kulit di kafe penuh tumbuhan, dengan dua cawan kopi di atas meja merah kecil di hadapan mereka",
+        },
+        after: "Make it easy for happy customers to share your details with one tap.",
+        afterTranslations: {
+          zh: "让满意的顾客只需轻轻一点，就能分享您的联系方式。",
+          ms: "Jadikan mudah bagi pelanggan yang gembira untuk berkongsi butiran anda dengan satu sentuhan.",
+        },
+      },
+    },
+    excerpt:
+      "The most trusted advertisement is a friend saying you are good. This guide helps Malaysian SMEs ask for referrals at the right moment, make sharing easy, offer fair and honest thank-yous, track referrals with simple codes, treat referred customers well, and avoid pressure.",
+    body: `The most trusted advertisement for a small business is a friend saying "go there, they are good". Referrals arrive with trust already attached, so referred customers tend to buy sooner, ask fewer questions, and stay longer than people who found you through an advert.
+
+Most happy customers would recommend you if they thought of it, yet few businesses ask, make it easy, or say thank you. A simple, honest referral habit costs little and can become your cheapest source of new customers.
+
+This is general information, not legal or tax advice. Rewards, claims, personal data, and the rules of each platform can change, so check the current requirements with the relevant authority and the platform you use before you launch a scheme.
+
+## 1. Understand why referrals work
+
+### Trust is borrowed from a friend
+A recommendation from someone the buyer knows carries far more weight than your own claims. Our guide on building customer loyalty and repeat business explains why happy customers are so valuable.
+
+### Referred customers tend to stay
+People who arrive through a friend often share that friend's expectations, and they may feel a small duty to be polite and loyal.
+
+### Referrals cost less than advertising
+There is no ad to buy, only a little time and perhaps a small thank-you. Our guide on cutting costs the smart way explains why this is worth building.
+
+### Referrals depend on a good experience
+No scheme can make an unhappy customer recommend you. Fix the basics first. Our guide on customer service standards and training explains what to fix.
+
+### Referrals spread through existing circles
+Families, neighbours, colleagues, and community groups already talk to each other. A referral simply puts your name into a conversation that was going to happen anyway.
+
+## 2. Know when and how to ask
+
+### Ask at the happy moment
+The best time is straight after a good experience, such as a delivered order, a compliment, or a repeat visit. Our guide on collecting customer feedback explains how to spot those moments.
+
+### Ask in person when you can
+A warm "if you know anyone who would like this, please send them our way" costs nothing and feels natural.
+
+### Be specific about who you want
+"Do you know any other cafe owners who need a supplier?" works better than "tell your friends". Specific questions bring specific answers.
+
+### Ask once, and gently
+One clear request is enough. Repeated pressure damages the relationship and the recommendation.
+
+### Make it clear it is optional
+Customers should feel free to say no, and know that nothing changes in how you treat them.
+
+## 3. Make it easy to share
+
+### Make sharing easy
+Make it easy for happy customers to share your details with one tap. A ready-made message, a short link, or a contact card they can forward removes the effort.
+
+### Use the channels people already use
+Most referrals travel through chat apps, so give customers something that works well there. Our guide on serving customers on WhatsApp explains how.
+
+### Provide a small physical option
+A card with your name, contact method, and a simple line about what you do can be handed to a friend. Keep it clear and uncluttered.
+
+### Tell people what to say
+A short, truthful description, such as "great for urgent repairs, and they reply quickly", helps customers recommend you in their own words.
+
+### Make the next step simple for the new customer
+A new person should know how to reach you, what to ask for, and what happens next, without hunting for details.
+
+## 4. Offer thank-you rewards that stay fair and honest
+
+### Decide whether to reward at all
+Many people refer for free, so a reward is a thank-you, not a payment. Think about whether one fits your business and your customers.
+
+### Choose simple rewards
+A small discount, a free add-on, or a handwritten note works well. Choose something your margins can support. Our guide on running promotions and discounts explains how to keep offers profitable.
+
+### Reward both sides if you can
+A small welcome offer for the new customer and a thank-you for the referrer feels fair and encourages follow-through.
+
+### Keep claims truthful
+Describe your offers and results honestly, and never invent testimonials or pay for fake reviews. Check the rules of the platform you use, as well as consumer rules, since they can change.
+
+### Be careful with money and tax
+If rewards are cash or have significant value, confirm any tax or record-keeping requirements with an accountant. Our guide on bookkeeping and accounting basics explains how to keep records.
+
+## 5. Use referral codes and tracking
+
+### Give each referrer a simple code
+A short, memorable code or name lets a new customer say who sent them. Keep it easy to type and to say aloud.
+
+### Ask every new customer how they found you
+A simple question at booking or checkout shows which referrals work, even if there is no code.
+
+### Record referrals in one place
+Note who referred whom, when, and what was bought. A simple sheet is enough. Our guide on simple CRM for Malaysian SMEs explains how to keep contacts tidy.
+
+### Check codes and rewards before giving them
+Confirm that a referral is genuine and only counted once, so rewards stay fair.
+
+### Review the codes now and then
+Retire old codes, fix any that were shared too widely, and refresh the offer if it has gone stale, so the system stays simple and fair.
+
+### Respect personal data
+Collect only the details you need, say how you will use them, and keep them secure. Personal data rules apply, so confirm the current requirements. Our guide on PDPA compliance for Malaysian SMEs explains your duties.
+
+## 6. Handle referred customers well
+
+### Thank the referrer promptly
+A quick message saying that their friend visited, and thanks, shows that the recommendation mattered. Respect privacy and share only what the friend agrees to.
+
+### Give the new customer an excellent first experience
+They arrive with high expectations from a friend, so a good first impression protects the referrer's reputation as well as yours.
+
+### Do not overpromise
+Describe what you do honestly, so the new customer is not disappointed and the referrer is not embarrassed.
+
+### Follow up gently
+Ask the new customer how it went, and invite them to refer someone in turn once they are happy.
+
+### Handle problems quickly
+If something goes wrong with a referred customer, put it right fast and tell the referrer if appropriate. Our guide on handling difficult customers and online reviews explains how.
+
+## 7. Build partner and staff referrals
+
+### Find partner businesses
+Neighbouring and complementary businesses, such as a florist and a wedding planner, can send customers to each other. Our guide on building business networks and partnerships explains how to start.
+
+### Agree how it works
+Be clear about who recommends whom, what is offered, and how you will thank each other. Keep it simple and in writing for larger arrangements.
+
+### Recommend with care
+Only recommend partners you trust, since your name goes with the recommendation.
+
+### Involve your staff
+Staff often hear who needs your service. Explain what to say, and thank them when it leads to a customer.
+
+> A referral is a favour a customer does for a friend and for you, so make it easy, thank them kindly, and never let it feel like a sales target.
+
+### Keep the habit alive
+Mention your referral thank-you in your messages, and remind staff to ask at good moments.
+
+## 8. Avoid pressure and review what works
+
+### Never pressure customers
+Do not make service or prices depend on referrals, and do not chase people who say no. Goodwill matters more than numbers.
+
+### Be transparent
+If you reward referrals, say so openly, so no one feels they were used.
+
+### Track the numbers
+Count referrals received, how many became customers, how much they spent, and how many came back.
+
+### Compare with other sources
+Check how referred customers compare with those from other channels, in spending, repeat visits, and cost to win. Our guide on tracking business performance with KPIs explains how to measure.
+
+### Adjust each quarter
+Keep what works, drop what does not, and thank your best referrers personally. You can [browse the directory](/en) to find printers, designers, and partner businesses near you, and [create a free business listing](/en/signup) so that people who hear about you can find your business and contact you easily.
+
+## Common mistakes Malaysian SMEs make with referrals
+
+- **Never asking.** Happy customers rarely think to recommend you on their own, so ask at the right moment.
+- **Making it hard to share.** If recommending takes effort, it will not happen, so give people a ready message or link.
+- **Over-rewarding or pressuring.** Big rewards and pushy asks damage trust, so keep thank-yous small, honest, and optional.
+
+## Where to start
+
+- **This week:** Pick one happy-moment to ask for a referral, and write a short message customers can forward.
+- **Next:** Decide on a small, fair thank-you and a simple code or question to track referrals.
+- **Then:** Record each referral in one sheet, and thank referrers within a day.
+- **Every quarter:** Review which referrals became repeat customers, and adjust your approach.
+
+Referrals grow slowly, but they grow on trust. Do good work, ask politely, make sharing easy, and thank people sincerely, and customers will do much of your marketing for you.`,
+    faqs: [
+      {
+        question: "Why do referrals work better than adverts?",
+        answer:
+          "A recommendation from someone the buyer knows carries trust that your own claims cannot, so referred customers often buy sooner, ask fewer questions, and stay longer. They also cost far less than advertising.",
+      },
+      {
+        question: "When is the best time to ask for a referral?",
+        answer:
+          "Right after a good experience, such as a delivered order, a compliment, or a repeat visit. Ask once, gently, make it clear it is optional, and be specific about who you would like to meet.",
+      },
+      {
+        question: "How can I make it easy for customers to share?",
+        answer:
+          "Give them a ready message, a short link, or a contact card they can forward, and use the chat apps they already use. Tell them in a sentence what to say, and make the next step simple for the new customer.",
+      },
+      {
+        question: "Should I reward referrals?",
+        answer:
+          "Many people refer for free, so a reward is a thank-you, not a payment. If you offer one, keep it small and sustainable, such as a modest discount or add-on, and consider thanking both the referrer and the new customer.",
+      },
+      {
+        question: "What should I be careful about with rewards and claims?",
+        answer:
+          "Keep every claim truthful, never invent testimonials or pay for fake reviews, and check the rules of the platform you use, as they can change. Confirm any tax or record-keeping requirements for larger rewards with an accountant.",
+      },
+      {
+        question: "How do I track referrals?",
+        answer:
+          "Give each referrer a simple code or name, ask every new customer how they found you, and record who referred whom, when, and what was bought in one sheet. Confirm each referral is genuine and counted once.",
+      },
+      {
+        question: "How should I treat referred customers?",
+        answer:
+          "Give them an excellent first experience, do not overpromise, thank the referrer promptly while respecting privacy, and follow up gently. Handle any problems quickly, since the referrer's reputation is also at stake.",
+      },
+      {
+        question: "How do I avoid pressuring customers?",
+        answer:
+          "Never make service or prices depend on referrals, do not chase people who say no, and be open about any rewards. Goodwill matters more than numbers, and a gentle, optional ask keeps trust intact.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "客户推荐与口碑：马来西亚中小企业如何请求、奖励和追踪推荐",
+        excerpt:
+          "最受信赖的广告，是朋友说您很好。本指南帮助马来西亚中小企业在合适的时刻请求推荐，让分享变得容易，提供公平而诚实的谢礼，用简单的代码追踪推荐，妥善对待被推荐的顾客，并避免施压。",
+        body: `小企业最受信赖的广告，是朋友说一句“去那家，他们很好”。推荐自带信任，因此被推荐来的顾客往往购买更快、问题更少、留得更久，胜过通过广告找到您的人。
+
+大多数满意的顾客只要想到就愿意推荐您，然而很少有企业主动请求、让分享变得容易或说声谢谢。一个简单而诚实的推荐习惯花费不多，却可能成为您最便宜的新顾客来源。
+
+本文仅为一般信息，并非法律或税务意见。奖励、宣传说法、个人数据以及各平台的规则可能变动，因此在推出任何方案之前，请向相关机构和您使用的平台确认当前要求。
+
+## 1. 了解推荐为何有效
+
+### 信任是从朋友那里借来的
+来自买家所认识之人的推荐，分量远超您自己的说法。我们关于建立客户忠诚度和回头生意的指南解释了为什么满意的顾客如此宝贵。
+
+### 被推荐的顾客往往会留下
+通过朋友而来的人往往带着那位朋友的期望，也可能觉得有一点礼貌和忠诚的责任。
+
+### 推荐比广告便宜
+没有广告可买，只需要一点时间，或许再加一份小小的谢意。我们关于聪明节省成本的指南解释了为什么这值得建立。
+
+### 推荐取决于良好的体验
+没有任何方案能让不满的顾客推荐您。请先把基本功做好。我们关于客户服务标准和培训的指南解释了该改善什么。
+
+### 推荐在现有的圈子里传播
+家人、邻居、同事和社区团体本来就在互相交谈。推荐只是把您的名字放进一场本来就会发生的对话里。
+
+## 2. 知道何时以及如何开口
+
+### 在开心的时刻询问
+最好的时机是在良好体验之后，例如订单送达、收到称赞或再次光顾时。我们关于收集客户反馈的指南解释了如何发现这些时刻。
+
+### 尽可能当面询问
+一句温暖的“如果您认识想要这个的人，请介绍给我们”不花分文，也很自然。
+
+### 具体说明您想要谁
+“您认识其他需要供应商的咖啡馆老板吗？”比“告诉您的朋友”更有效。具体的问题带来具体的答案。
+
+### 只问一次，而且要温和
+一次清楚的请求就够了。反复施压会损害关系，也损害推荐。
+
+### 说明这是自愿的
+顾客应感到可以自由说不，并知道您对待他们的方式不会改变。
+
+## 3. 让分享变得容易
+
+### 让分享变得容易
+让满意的顾客只需轻轻一点，就能分享您的联系方式。一条现成的信息、一个短链接或一张可转发的名片，能省去麻烦。
+
+### 使用人们已经在用的渠道
+大多数推荐通过聊天应用传播，所以请给顾客在那里好用的东西。我们关于在 WhatsApp 上服务客户的指南介绍了方法。
+
+### 提供一个小小的实体选项
+一张写有您的名称、联系方式和一句简单业务介绍的卡片，可以递给朋友。请保持清晰、不杂乱。
+
+### 告诉人们该怎么说
+一段简短而真实的描述，例如“紧急维修很棒，而且回复很快”，帮助顾客用自己的话推荐您。
+
+### 让新顾客的下一步变得简单
+新来的人应该知道如何联系您、该问什么以及接下来会发生什么，而不必到处找资料。
+
+## 4. 提供公平而诚实的谢礼
+
+### 决定是否要给奖励
+许多人是免费推荐的，所以奖励是谢意，而不是报酬。想想它是否适合您的企业和顾客。
+
+### 选择简单的奖励
+小折扣、免费加购或一张手写的便条都很有效。请选择您的利润能够承受的。我们关于举办促销和折扣的指南解释了如何让优惠保持盈利。
+
+### 如果可以，奖励双方
+给新顾客一份小小的欢迎优惠，给推荐人一份谢礼，感觉公平，也鼓励他们跟进。
+
+### 保持说法真实
+诚实地描述您的优惠和成果，绝不要捏造推荐语或付费购买虚假评价。请查看您所使用平台的规则以及消费者规则，因为它们可能变动。
+
+### 谨慎对待金钱和税务
+如果奖励是现金或价值较大，请向会计师确认任何税务或记录要求。我们关于簿记和会计基础的指南解释了如何保存记录。
+
+## 5. 使用推荐码和追踪
+
+### 给每位推荐人一个简单的代码
+一个简短易记的代码或名字，让新顾客可以说出是谁介绍的。请保持容易输入和念出。
+
+### 询问每位新顾客是如何找到您的
+在预约或结账时问一个简单的问题，即使没有代码，也能看出哪些推荐有效。
+
+### 把推荐记录在同一个地方
+记下谁推荐了谁、何时以及买了什么。一张简单的表格就够了。我们关于马来西亚中小企业简易客户管理系统的指南解释了如何让联系人保持整洁。
+
+### 发放前先核对代码和奖励
+确认推荐是真实的并且只计算一次，让奖励保持公平。
+
+### 偶尔检视代码
+淘汰旧代码，修正被过度分享的代码，并在优惠过时后更新，让系统保持简单而公平。
+
+### 尊重个人数据
+只收集您需要的资料，说明您将如何使用，并确保安全。个人数据规则适用，因此请确认当前要求。我们关于马来西亚中小企业个人数据保护法令合规的指南解释了您的责任。
+
+## 6. 妥善对待被推荐的顾客
+
+### 及时感谢推荐人
+一条简短的信息，说他们的朋友来过了并致谢，表明这次推荐很重要。请尊重隐私，只分享朋友同意的内容。
+
+### 给新顾客绝佳的第一次体验
+他们带着来自朋友的高期望而来，所以良好的第一印象既保护推荐人的声誉，也保护您的声誉。
+
+### 不要夸大承诺
+诚实地描述您的业务，让新顾客不会失望，推荐人也不会尴尬。
+
+### 温和地跟进
+询问新顾客体验如何，并在他们满意后，邀请他们转而推荐别人。
+
+### 迅速处理问题
+如果被推荐的顾客出了问题，请迅速处理，并在适当时告知推荐人。我们关于处理难缠顾客和网络评价的指南解释了方法。
+
+## 7. 建立合作伙伴和员工的推荐
+
+### 寻找合作的企业
+邻近和互补的企业，例如花店和婚礼策划，可以互相介绍顾客。我们关于建立商业人脉和合作关系的指南解释了如何开始。
+
+### 约定如何运作
+清楚说明谁推荐谁、提供什么，以及如何互相感谢。对较大的安排，请保持简单并写成书面。
+
+### 谨慎推荐
+只推荐您信任的合作伙伴，因为推荐带着您的名字。
+
+### 让员工参与
+员工常常听到谁需要您的服务。请解释该怎么说，并在带来顾客时感谢他们。
+
+> 推荐是顾客为朋友也为您做的一个人情，所以要让它变得容易，诚恳地感谢，并且绝不要让它变成销售指标。
+
+### 让这个习惯持续下去
+在您的信息中提及推荐谢礼，并提醒员工在合适的时刻开口。
+
+## 8. 避免施压并检视什么有效
+
+### 绝不向顾客施压
+不要让服务或价格取决于推荐，也不要追着说不的人。善意比数字更重要。
+
+### 保持透明
+如果您奖励推荐，请公开说明，让没有人觉得自己被利用。
+
+### 追踪数字
+统计收到的推荐数、其中有多少成为顾客、他们花了多少钱，以及有多少人回头。
+
+### 与其他来源比较
+比较被推荐的顾客与其他渠道的顾客在消费、回头次数和获取成本上的差别。我们关于以关键绩效指标追踪企业表现的指南解释了如何衡量。
+
+### 每季度调整
+保留有效的，放弃无效的，并亲自感谢您最好的推荐人。您可以[浏览名录](/zh)寻找附近的印刷商、设计师和合作企业，并[创建免费商家列表](/zh/signup)，让听说过您的人可以轻松找到并联系您的企业。
+
+## 马来西亚中小企业在推荐方面常犯的错误
+
+- **从不开口。** 满意的顾客很少会自己想到要推荐您，所以请在合适的时刻询问。
+- **让分享变得困难。** 如果推荐要花力气，就不会发生，所以请给人们一条现成的信息或链接。
+- **奖励过度或施压。** 大额奖励和强势的请求会损害信任，所以请让谢礼保持小额、诚实并且自愿。
+
+## 从哪里开始
+
+- **本周：**选一个开心的时刻来请求推荐，并写一条顾客可以转发的简短信息。
+- **接下来：**决定一份小而公平的谢礼，以及一个简单的代码或问题来追踪推荐。
+- **然后：**把每一次推荐记录在同一张表格里，并在一天内感谢推荐人。
+- **每个季度：**检视哪些推荐成为了回头客，并调整您的做法。
+
+推荐成长缓慢，但它建立在信任之上。做好工作，礼貌地开口，让分享变得容易，并真诚地感谢人们，顾客就会替您做很大一部分营销。`,
+        faqs: [
+          {
+            question: "为什么推荐比广告更有效？",
+            answer:
+              "来自买家所认识之人的推荐带有您自己的说法所无法给予的信任，所以被推荐的顾客往往购买更快、问题更少、留得更久。它们的成本也远低于广告。",
+          },
+          {
+            question: "什么时候请求推荐最好？",
+            answer:
+              "在良好体验之后立刻，例如订单送达、收到称赞或再次光顾时。只问一次，语气温和，说明这是自愿的，并具体说明您想认识谁。",
+          },
+          {
+            question: "我如何让顾客容易分享？",
+            answer:
+              "给他们一条现成的信息、一个短链接或一张可转发的名片，并使用他们已经在用的聊天应用。用一句话告诉他们该怎么说，并让新顾客的下一步变得简单。",
+          },
+          {
+            question: "我应该奖励推荐吗？",
+            answer:
+              "许多人是免费推荐的，所以奖励是谢意，而不是报酬。如果您提供奖励，请保持小额且可持续，例如适度的折扣或加购，并考虑同时感谢推荐人和新顾客。",
+          },
+          {
+            question: "关于奖励和宣传说法，我应该注意什么？",
+            answer:
+              "保持每一项说法真实，绝不捏造推荐语或付费购买虚假评价，并查看您所使用平台的规则，因为它们可能变动。对于较大的奖励，请向会计师确认任何税务或记录要求。",
+          },
+          {
+            question: "我如何追踪推荐？",
+            answer:
+              "给每位推荐人一个简单的代码或名字，询问每位新顾客是如何找到您的，并把谁推荐了谁、何时以及买了什么记录在同一张表格里。确认每次推荐都是真实的并且只计算一次。",
+          },
+          {
+            question: "我应该如何对待被推荐的顾客？",
+            answer:
+              "给他们绝佳的第一次体验，不要夸大承诺，及时感谢推荐人并尊重隐私，并温和地跟进。迅速处理任何问题，因为推荐人的声誉也牵涉其中。",
+          },
+          {
+            question: "我如何避免向顾客施压？",
+            answer:
+              "绝不要让服务或价格取决于推荐，不要追着说不的人，并公开说明任何奖励。善意比数字更重要，温和而自愿的请求能保持信任。",
+          },
+        ],
+      },
+      ms: {
+        title: "Rujukan Pelanggan dan Dari Mulut ke Mulut: Meminta, Memberi Ganjaran dan Menjejaki Rujukan untuk PKS Malaysia",
+        excerpt:
+          "Iklan yang paling dipercayai ialah seorang rakan yang berkata anda bagus. Panduan ini membantu PKS Malaysia meminta rujukan pada saat yang sesuai, mempermudah perkongsian, menawarkan ucapan terima kasih yang adil dan jujur, menjejaki rujukan dengan kod mudah, melayan pelanggan yang dirujuk dengan baik dan mengelakkan tekanan.",
+        body: `Iklan yang paling dipercayai untuk perniagaan kecil ialah seorang rakan yang berkata "pergilah ke sana, mereka bagus". Rujukan datang dengan kepercayaan yang sudah melekat, jadi pelanggan yang dirujuk cenderung membeli lebih awal, bertanya lebih sedikit dan kekal lebih lama berbanding orang yang menemui anda melalui iklan.
+
+Kebanyakan pelanggan yang puas hati akan mengesyorkan anda jika mereka terfikir, namun sedikit perniagaan yang meminta, mempermudahkan atau mengucap terima kasih. Tabiat rujukan yang mudah dan jujur menelan kos kecil dan boleh menjadi sumber pelanggan baharu anda yang paling murah.
+
+Ini maklumat umum, bukan nasihat undang-undang atau cukai. Ganjaran, dakwaan, data peribadi dan peraturan setiap platform boleh berubah, jadi semak keperluan semasa dengan pihak berkuasa berkaitan dan platform yang anda gunakan sebelum anda melancarkan sebarang skim.
+
+## 1. Fahami mengapa rujukan berkesan
+
+### Kepercayaan dipinjam daripada rakan
+Cadangan daripada seseorang yang dikenali pembeli membawa pengaruh jauh lebih besar daripada dakwaan anda sendiri. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan mengapa pelanggan yang puas hati amat bernilai.
+
+### Pelanggan yang dirujuk cenderung kekal
+Orang yang datang melalui rakan sering berkongsi jangkaan rakan itu, dan mereka mungkin berasa sedikit kewajipan untuk bersopan dan setia.
+
+### Rujukan menelan kos lebih rendah daripada pengiklanan
+Tiada iklan untuk dibeli, hanya sedikit masa dan mungkin ucapan terima kasih kecil. Panduan kami tentang menjimatkan kos dengan bijak menerangkan mengapa ini berbaloi dibina.
+
+### Rujukan bergantung pada pengalaman yang baik
+Tiada skim yang boleh membuat pelanggan yang tidak puas hati mengesyorkan anda. Baiki asasnya dahulu. Panduan kami tentang piawaian perkhidmatan pelanggan dan latihan menerangkan apa yang perlu dibaiki.
+
+### Rujukan tersebar melalui kalangan sedia ada
+Keluarga, jiran, rakan sekerja dan kumpulan komuniti sudah pun berbual sesama sendiri. Rujukan hanya meletakkan nama anda dalam perbualan yang memang akan berlaku.
+
+## 2. Ketahui bila dan bagaimana hendak meminta
+
+### Minta pada saat yang menggembirakan
+Masa terbaik ialah sejurus selepas pengalaman yang baik, seperti pesanan yang dihantar, pujian atau lawatan berulang. Panduan kami tentang mengumpul maklum balas pelanggan menerangkan cara mengesan detik itu.
+
+### Minta secara bersemuka apabila boleh
+"Jika anda kenal sesiapa yang akan suka ini, tolong rujuk mereka kepada kami" yang mesra tidak memerlukan kos dan terasa semula jadi.
+
+### Nyatakan dengan khusus siapa yang anda mahu
+"Adakah anda kenal pemilik kafe lain yang memerlukan pembekal?" lebih berkesan daripada "beritahu rakan anda". Soalan khusus membawa jawapan khusus.
+
+### Minta sekali, dan dengan lembut
+Satu permintaan yang jelas sudah memadai. Tekanan berulang merosakkan hubungan dan cadangan itu.
+
+### Jelaskan bahawa ia pilihan
+Pelanggan patut rasa bebas untuk berkata tidak, dan tahu bahawa tiada apa yang berubah dalam cara anda melayan mereka.
+
+## 3. Permudahkan perkongsian
+
+### Permudahkan perkongsian
+Jadikan mudah bagi pelanggan yang gembira untuk berkongsi butiran anda dengan satu sentuhan. Mesej sedia ada, pautan pendek atau kad hubungan yang boleh dimajukan menghilangkan usaha.
+
+### Gunakan saluran yang sudah digunakan orang
+Kebanyakan rujukan bergerak melalui aplikasi sembang, jadi beri pelanggan sesuatu yang berfungsi dengan baik di sana. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan caranya.
+
+### Sediakan pilihan fizikal yang kecil
+Kad dengan nama anda, cara hubungan dan satu baris mudah tentang apa yang anda lakukan boleh diserahkan kepada rakan. Pastikan ia jelas dan tidak berselerak.
+
+### Beritahu orang apa yang hendak dikatakan
+Penerangan ringkas dan benar, seperti "bagus untuk pembaikan segera, dan mereka membalas dengan cepat", membantu pelanggan mengesyorkan anda dengan kata-kata mereka sendiri.
+
+### Jadikan langkah seterusnya mudah untuk pelanggan baharu
+Orang baharu patut tahu cara menghubungi anda, apa yang perlu diminta dan apa yang berlaku seterusnya, tanpa perlu mencari butiran.
+
+## 4. Tawarkan ganjaran terima kasih yang adil dan jujur
+
+### Putuskan sama ada hendak memberi ganjaran
+Ramai orang merujuk secara percuma, jadi ganjaran ialah ucapan terima kasih, bukan bayaran. Fikirkan sama ada ia sesuai dengan perniagaan dan pelanggan anda.
+
+### Pilih ganjaran yang mudah
+Diskaun kecil, tambahan percuma atau nota tulisan tangan berfungsi dengan baik. Pilih sesuatu yang boleh disokong oleh margin anda. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara mengekalkan tawaran menguntungkan.
+
+### Beri ganjaran kepada kedua-dua pihak jika boleh
+Tawaran sambutan kecil untuk pelanggan baharu dan ucapan terima kasih untuk perujuk terasa adil dan menggalakkan tindakan susulan.
+
+### Pastikan dakwaan benar
+Huraikan tawaran dan hasil anda dengan jujur, dan jangan sekali-kali mereka testimoni atau membayar untuk ulasan palsu. Semak peraturan platform yang anda gunakan, serta peraturan pengguna, kerana ia boleh berubah.
+
+### Berhati-hati dengan wang dan cukai
+Jika ganjaran berupa wang tunai atau bernilai besar, sahkan sebarang keperluan cukai atau penyimpanan rekod dengan akauntan. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara menyimpan rekod.
+
+## 5. Gunakan kod rujukan dan penjejakan
+
+### Beri setiap perujuk kod yang mudah
+Kod atau nama yang ringkas dan mudah diingat membolehkan pelanggan baharu menyebut siapa yang menghantar mereka. Pastikan ia mudah ditaip dan disebut.
+
+### Tanya setiap pelanggan baharu bagaimana mereka menemui anda
+Soalan mudah semasa tempahan atau pembayaran menunjukkan rujukan mana yang berkesan, walaupun tiada kod.
+
+### Rekodkan rujukan di satu tempat
+Catat siapa merujuk siapa, bila dan apa yang dibeli. Hamparan ringkas sudah memadai. Panduan kami tentang CRM mudah untuk PKS Malaysia menerangkan cara menyimpan hubungan dengan kemas.
+
+### Semak kod dan ganjaran sebelum memberi
+Sahkan bahawa rujukan itu tulen dan hanya dikira sekali, supaya ganjaran kekal adil.
+
+### Semak kod dari semasa ke semasa
+Bersara kod lama, baiki yang dikongsi terlalu meluas, dan segarkan tawaran jika ia sudah lapuk, supaya sistem kekal mudah dan adil.
+
+### Hormati data peribadi
+Kumpulkan hanya butiran yang anda perlukan, nyatakan bagaimana anda akan menggunakannya, dan pastikan ia selamat. Peraturan data peribadi terpakai, jadi sahkan keperluan semasa. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan kewajipan anda.
+
+## 6. Layan pelanggan yang dirujuk dengan baik
+
+### Ucap terima kasih kepada perujuk dengan segera
+Mesej ringkas yang menyatakan rakan mereka telah datang, dan terima kasih, menunjukkan bahawa cadangan itu bermakna. Hormati privasi dan kongsi hanya apa yang dipersetujui rakan itu.
+
+### Beri pelanggan baharu pengalaman pertama yang cemerlang
+Mereka datang dengan jangkaan tinggi daripada rakan, jadi tanggapan pertama yang baik melindungi reputasi perujuk serta reputasi anda.
+
+### Jangan terlalu berjanji
+Huraikan apa yang anda lakukan dengan jujur, supaya pelanggan baharu tidak kecewa dan perujuk tidak malu.
+
+### Susul dengan lembut
+Tanya pelanggan baharu bagaimana keadaannya, dan jemput mereka merujuk seseorang pula apabila mereka sudah gembira.
+
+### Kendalikan masalah dengan cepat
+Jika sesuatu berlaku silap dengan pelanggan yang dirujuk, betulkan dengan cepat dan beritahu perujuk jika sesuai. Panduan kami tentang mengendalikan pelanggan yang sukar dan ulasan dalam talian menerangkan caranya.
+
+## 7. Bina rujukan rakan kongsi dan kakitangan
+
+### Cari perniagaan rakan kongsi
+Perniagaan jiran dan pelengkap, seperti pengedai bunga dan perancang perkahwinan, boleh menghantar pelanggan antara satu sama lain. Panduan kami tentang membina rangkaian dan perkongsian perniagaan menerangkan cara memulakannya.
+
+### Setujui cara ia berfungsi
+Jelaskan siapa mengesyorkan siapa, apa yang ditawarkan dan bagaimana anda akan berterima kasih antara satu sama lain. Pastikan ia mudah dan bertulis untuk susunan yang lebih besar.
+
+### Syorkan dengan berhati-hati
+Syorkan hanya rakan kongsi yang anda percayai, kerana nama anda turut bersama cadangan itu.
+
+### Libatkan kakitangan anda
+Kakitangan sering mendengar siapa yang memerlukan perkhidmatan anda. Terangkan apa yang hendak dikatakan, dan ucap terima kasih apabila ia membawa pelanggan.
+
+> Rujukan ialah budi yang dilakukan pelanggan untuk rakan dan untuk anda, jadi permudahkannya, ucap terima kasih dengan baik, dan jangan sekali-kali membiarkannya terasa seperti sasaran jualan.
+
+### Kekalkan tabiat itu
+Sebut ucapan terima kasih rujukan anda dalam mesej anda, dan ingatkan kakitangan untuk meminta pada saat yang baik.
+
+## 8. Elakkan tekanan dan semak apa yang berkesan
+
+### Jangan sekali-kali menekan pelanggan
+Jangan jadikan perkhidmatan atau harga bergantung pada rujukan, dan jangan mengejar orang yang berkata tidak. Muhibah lebih penting daripada angka.
+
+### Bersikap telus
+Jika anda memberi ganjaran untuk rujukan, nyatakan secara terbuka, supaya tiada sesiapa rasa mereka dieksploitasi.
+
+### Jejaki angka
+Kira rujukan yang diterima, berapa yang menjadi pelanggan, berapa yang mereka belanjakan dan berapa yang kembali.
+
+### Bandingkan dengan sumber lain
+Semak bagaimana pelanggan yang dirujuk berbanding dengan yang daripada saluran lain, dalam perbelanjaan, lawatan berulang dan kos untuk memenangi mereka. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengukur.
+
+### Laraskan setiap suku tahun
+Kekalkan apa yang berkesan, gugurkan apa yang tidak, dan ucap terima kasih secara peribadi kepada perujuk terbaik anda. Anda boleh [layari direktori](/ms) untuk mencari pencetak, pereka dan perniagaan rakan kongsi berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya orang yang mendengar tentang anda dapat mencari perniagaan anda dan menghubungi anda dengan mudah.
+
+## Kesilapan biasa PKS Malaysia dengan rujukan
+
+- **Tidak pernah meminta.** Pelanggan yang gembira jarang terfikir untuk mengesyorkan anda sendiri, jadi minta pada saat yang sesuai.
+- **Menyukarkan perkongsian.** Jika mengesyorkan memerlukan usaha, ia tidak akan berlaku, jadi beri orang mesej atau pautan sedia ada.
+- **Memberi ganjaran berlebihan atau menekan.** Ganjaran besar dan permintaan yang mendesak merosakkan kepercayaan, jadi kekalkan ucapan terima kasih kecil, jujur dan pilihan.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Pilih satu detik gembira untuk meminta rujukan, dan tulis mesej ringkas yang boleh dimajukan pelanggan.
+- **Seterusnya:** Putuskan ucapan terima kasih yang kecil dan adil serta kod atau soalan mudah untuk menjejaki rujukan.
+- **Kemudian:** Rekodkan setiap rujukan dalam satu hamparan, dan ucap terima kasih kepada perujuk dalam masa sehari.
+- **Setiap suku tahun:** Semak rujukan mana yang menjadi pelanggan berulang, dan laraskan pendekatan anda.
+
+Rujukan berkembang perlahan, tetapi ia berkembang atas kepercayaan. Lakukan kerja yang baik, minta dengan sopan, permudahkan perkongsian dan ucap terima kasih dengan ikhlas, dan pelanggan akan melakukan sebahagian besar pemasaran anda untuk anda.`,
+        faqs: [
+          {
+            question: "Mengapa rujukan berfungsi lebih baik daripada iklan?",
+            answer:
+              "Cadangan daripada seseorang yang dikenali pembeli membawa kepercayaan yang tidak dapat diberikan oleh dakwaan anda sendiri, jadi pelanggan yang dirujuk sering membeli lebih awal, bertanya lebih sedikit dan kekal lebih lama. Kosnya juga jauh lebih rendah daripada pengiklanan.",
+          },
+          {
+            question: "Bilakah masa terbaik untuk meminta rujukan?",
+            answer:
+              "Sejurus selepas pengalaman yang baik, seperti pesanan yang dihantar, pujian atau lawatan berulang. Minta sekali, dengan lembut, jelaskan bahawa ia pilihan, dan nyatakan dengan khusus siapa yang anda mahu temui.",
+          },
+          {
+            question: "Bagaimana saya boleh mempermudah pelanggan berkongsi?",
+            answer:
+              "Beri mereka mesej sedia ada, pautan pendek atau kad hubungan yang boleh dimajukan, dan gunakan aplikasi sembang yang sudah mereka guna. Beritahu mereka dalam satu ayat apa yang hendak dikatakan, dan jadikan langkah seterusnya mudah untuk pelanggan baharu.",
+          },
+          {
+            question: "Patutkah saya memberi ganjaran kepada rujukan?",
+            answer:
+              "Ramai orang merujuk secara percuma, jadi ganjaran ialah ucapan terima kasih, bukan bayaran. Jika anda menawarkannya, pastikan ia kecil dan mampan, seperti diskaun sederhana atau tambahan, dan pertimbangkan berterima kasih kepada perujuk serta pelanggan baharu.",
+          },
+          {
+            question: "Apakah yang perlu saya berhati-hati tentang ganjaran dan dakwaan?",
+            answer:
+              "Pastikan setiap dakwaan benar, jangan sekali-kali mereka testimoni atau membayar untuk ulasan palsu, dan semak peraturan platform yang anda gunakan, kerana ia boleh berubah. Sahkan sebarang keperluan cukai atau penyimpanan rekod untuk ganjaran lebih besar dengan akauntan.",
+          },
+          {
+            question: "Bagaimana saya menjejaki rujukan?",
+            answer:
+              "Beri setiap perujuk kod atau nama yang mudah, tanya setiap pelanggan baharu bagaimana mereka menemui anda, dan rekodkan siapa merujuk siapa, bila dan apa yang dibeli dalam satu hamparan. Sahkan setiap rujukan itu tulen dan dikira sekali.",
+          },
+          {
+            question: "Bagaimana saya patut melayan pelanggan yang dirujuk?",
+            answer:
+              "Beri mereka pengalaman pertama yang cemerlang, jangan terlalu berjanji, ucap terima kasih kepada perujuk dengan segera sambil menghormati privasi, dan susul dengan lembut. Kendalikan sebarang masalah dengan cepat, kerana reputasi perujuk juga dipertaruhkan.",
+          },
+          {
+            question: "Bagaimana saya mengelakkan menekan pelanggan?",
+            answer:
+              "Jangan sekali-kali menjadikan perkhidmatan atau harga bergantung pada rujukan, jangan mengejar orang yang berkata tidak, dan bersikap terbuka tentang sebarang ganjaran. Muhibah lebih penting daripada angka, dan permintaan yang lembut dan pilihan memelihara kepercayaan.",
+          },
+        ],
+      },
+    },
+  },
 ];
