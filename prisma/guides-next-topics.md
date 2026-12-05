@@ -15,19 +15,20 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Recruiting and Interviewing for Malaysian SMEs: Writing Job Ads, Shortlisting Candidates, and Choosing the Right Person**
-   — Why a careful hire saves money, defining the role and must-have skills,
-   writing a clear job ad with pay and hours stated honestly, where to post
-   and how to share it, screening applications fairly, structuring a short
-   interview with consistent questions, practical tests and trial tasks,
-   checking references with permission, avoiding unfair bias (to hedge,
-   confirm current employment and data rules), making and confirming an
-   offer in writing, and handling candidates you turn down politely.
+1. **Handling Workplace Conflict, Staff Complaints, and Warnings for Malaysian SMEs**
+   — Why small teams still need a fair process, spotting early signs of
+   conflict, listening to both sides, informal conversations before formal
+   steps, recording what was said and agreed, handling a formal complaint
+   fairly and confidentially, giving clear warnings and improvement plans
+   (to hedge, confirm current employment rules and get advice before
+   serious action), supporting managers, protecting team morale, and
+   learning from each case to prevent the next.
 
-2. **Testing and Launching a New Product with Small Batches and Pre-Orders for Malaysian SMEs**
-   — Why test before investing heavily, turning an idea into a simple
-   offer, small-batch production and samples, gathering early feedback,
-   pre-orders and deposits handled clearly (to hedge, state delivery
-   dates honestly and check consumer rules), pricing a first run, product
-   photos and a short launch plan, handling quality problems, deciding
-   whether to scale, stop, or change, and recording lessons.
+2. **Managing Business Expenses, Receipts, and Staff Claims for Malaysian SMEs**
+   — Why everyday spending needs simple controls, keeping receipts and
+   recording every expense, separating personal and business spending,
+   setting a staff claims policy with limits and approval, petty cash and
+   company cards done safely, monthly review to catch leaks, spotting
+   duplicate or unusual claims, what records to keep for the accountant
+   (to hedge, confirm tax treatment and retention periods), and building
+   a habit that scales as the team grows.

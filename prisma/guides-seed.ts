@@ -59396,4 +59396,1296 @@ Mengenali pesaing tidak akan memenangi pelanggan dengan sendirinya. Ia membantu 
       },
     },
   },
+  {
+    slug: "recruiting-and-interviewing-for-malaysian-smes",
+    title: "Recruiting and Interviewing for Malaysian SMEs: Writing Job Ads, Shortlisting Candidates, and Choosing the Right Person",
+    seoTitle: "Recruiting and Interviewing for Malaysian SMEs",
+    seoDescription:
+      "Hire with care: define the role, write an honest job ad, screen fairly, run a consistent interview, check references and make a clear written offer.",
+    coverImage: {
+      file: "recruiting-and-interviewing-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with glasses and her hair tied back, in a black blazer, speaking across a wooden table in an interview, with the shoulder of an interviewer holding a clipboard in the foreground",
+      altTranslations: {
+        zh: "一位戴眼镜、扎着头发、身穿黑色西装外套的女士在面试中隔着木桌说话，前景是拿着写字板的面试官的肩膀",
+        ms: "Seorang wanita berkaca mata dan berambut diikat, berblazer hitam, bercakap merentasi meja kayu dalam temu duga, dengan bahu penemu duga yang memegang papan klip di latar depan",
+      },
+    },
+    contentImages: {
+      meeting: {
+        file: "recruiting-and-interviewing-for-malaysian-smes-meeting.webp",
+        mimeType: "image/webp",
+        alt: "Two women in blazers at a wooden meeting table, one in a beige jacket holding a pen over an open notebook and the other in glasses gesturing towards a laptop, with a glass of water on the table",
+        altTranslations: {
+          zh: "两位身穿西装外套的女士坐在木质会议桌旁，一位身穿米色外套的手握笔放在翻开的笔记本上，另一位戴眼镜的朝笔记本电脑比划，桌上有一杯水",
+          ms: "Dua wanita berblazer di meja mesyuarat kayu, seorang berjaket krim memegang pen di atas buku nota terbuka dan seorang lagi berkaca mata menunjuk ke arah komputer riba, dengan segelas air di atas meja",
+        },
+        after: "Ask every candidate the same core questions and write down their answers.",
+        afterTranslations: {
+          zh: "对每位求职者问同样的核心问题，并写下他们的回答。",
+          ms: "Tanya setiap calon soalan teras yang sama dan tulis jawapan mereka.",
+        },
+      },
+    },
+    excerpt:
+      "A good hire can lift a small business for years, while a poor one costs far more than a salary. This guide helps Malaysian SMEs define the role, write an honest job advert, screen applications fairly, run a consistent interview, check references with permission, and make a clear written offer.",
+    body: `A good hire can lift a small business for years, while a poor one costs far more than their salary in lost time, mistakes, and morale. When a team is small, every person counts, so it pays to slow down and choose with care.
+
+Many owners hire in a hurry, rely on a single chat, and hope for the best. A short, structured routine for writing the advert, screening applications, interviewing, and checking references makes better choices far more likely, and treats candidates fairly.
+
+This is general information, not legal or HR advice. Employment rules, wage requirements, equal-treatment expectations, and personal data rules can change and differ by case, so confirm the current position with the relevant authority or a qualified adviser before you advertise, interview, or make an offer.
+
+## 1. Understand why a careful hire saves money
+
+### A bad hire is expensive
+Time spent training, fixing errors, and replacing someone adds up quickly, and so does the effect on the rest of the team. Our guide on keeping your best people explains why retention begins with hiring well.
+
+### A good hire multiplies your effort
+The right person takes work off your plate and lifts the standard around them. Our guide on delegating and avoiding owner burnout explains why this matters.
+
+### Hiring is a chance to improve
+Each hire is a chance to fix a weakness, such as customer service or record-keeping, rather than only filling a gap.
+
+### Fair hiring protects your reputation
+Candidates talk, and people who feel respected recommend your business even when they are not chosen.
+
+### Hiring is also a promise to the new person
+They are trusting you with their time and income, so being clear and honest about the role from the first advert builds a better working relationship.
+
+## 2. Define the role and the must-have skills
+
+### Write down what the job really is
+List the main tasks, the hours, the place of work, and who the person reports to. Our guide on hiring your first employee in Malaysia explains the paperwork that follows.
+
+### Separate must-haves from nice-to-haves
+Decide the few skills or traits the person truly needs, such as reliability, a particular licence, or a language, and treat the rest as a bonus.
+
+### Think about attitude as well as skill
+Many skills can be taught, but honesty, willingness to learn, and care for customers are harder to change.
+
+### Decide the pay range and conditions
+Know what you can afford, what is usual for similar roles, and what benefits you offer. Our guide on payroll basics and staff scheduling explains how pay is set and managed.
+
+### Consider flexible options
+A part-timer, an intern, or a freelancer may suit the role better than a full-time hire. Our guide on part-time staff and interns explains the options.
+
+## 3. Write a clear and honest job advert
+
+### Start with a plain job title
+Use a title people would search for, such as "Cashier" or "Customer Service Executive", rather than an invented one.
+
+### Describe the work and the business
+Say what the person will do, where, and when, and add two or three lines about your business so candidates know what they are applying to.
+
+### State pay and hours honestly
+Adverts that show a realistic pay range or basis, and clear hours, attract serious people and save time. Check the rules on what must be disclosed.
+
+### List the must-haves clearly
+Keep the list short and specific, and say how to apply and by when.
+
+### Use welcoming and fair wording
+Avoid wording that excludes people for reasons unrelated to the job. Confirm what current rules require.
+
+## 4. Share the advert where candidates are
+
+### Use the channels your customers use
+Social media, chat groups, your shop window, and local community boards often reach the right people. Our guide on social media marketing for Malaysian SMEs explains how to share well.
+
+### Ask your own network
+Staff, customers, and neighbouring businesses may know someone suitable. Our guide on building business networks and partnerships explains how.
+
+### Consider job platforms and schools
+Online job platforms, training centres, and colleges can supply candidates, and some have their own terms and costs, so read them first.
+
+### Make applying easy
+A short form, a chat number, or an email address is enough. Long forms discourage good candidates.
+
+### Respond promptly
+Acknowledge applications within a few days, so candidates know they were received.
+
+## 5. Screen applications fairly
+
+### Use the same checklist for everyone
+Compare each application against your must-haves, not against your impression of the person.
+
+### Look at evidence, not only words
+Look for relevant experience, steady progress, and examples of results. Gaps are not always a warning, so ask about them politely.
+
+### Make a short list
+Choose a small number to interview, so you can give each one proper attention.
+
+### Contact candidates consistently
+Reply to shortlisted candidates with the same information about the next step, the place, and the time, so everyone has an equal chance to prepare.
+
+### Keep notes and records
+Note why each person was or was not shortlisted, so your decisions are consistent and explainable.
+
+### Protect applicants' personal data
+Store applications securely, share them only with those who need them, and delete them when no longer needed. Our guide on PDPA compliance for Malaysian SMEs explains your duties.
+
+## 6. Structure a short, consistent interview
+
+### Prepare before the day
+Read the application, decide the questions, and choose a quiet, comfortable place. Plan who will attend.
+
+### Begin by putting the candidate at ease
+Explain the role and the process, and start with an easy question. Nervous people do not show their best.
+
+### Use the same questions for everyone
+Ask every candidate the same core questions and write down their answers. This makes comparison fair and your memory less important.
+
+### Ask for examples
+Questions such as "tell me about a time when a customer was upset, and what you did" reveal real behaviour better than "how would you handle it?".
+
+### Listen more than you talk
+Aim to speak for less than a third of the time. The more the candidate talks, the more you learn.
+
+### Leave time for the candidate's questions
+Good candidates ask about the role, the team, and what success looks like. Their questions tell you how they think.
+
+> The best interview question is the one you ask every candidate, because comparing like with like is what makes a hiring decision fair and clear.
+
+## 7. Add practical tests, references, and a fair decision
+
+### Use a short practical task
+A real, short exercise, such as serving a mock customer or writing a short reply, shows skills more than talk. Keep it fair and reasonably brief, and do not use candidates for free work.
+
+### Check references with permission
+Ask for the candidate's agreement before you contact anyone, and ask simple, factual questions about reliability and skills.
+
+### Avoid unfair bias
+Judge on the job-related evidence you gathered, and notice if you favour people who are similar to you. Confirm current requirements on equal treatment with a qualified adviser if unsure.
+
+### Compare against your must-haves
+Score each candidate on the same points, discuss with a second person if you can, and then decide.
+
+### Trust but verify
+If a role needs a licence, a permit, or the right to work, confirm the current requirements and check the documents before the person starts. Our guide on hiring foreign workers in Malaysia explains what to check for those roles.
+
+## 8. Make the offer, confirm it, and treat unsuccessful candidates well
+
+### Make the offer promptly
+Good candidates may have other options, so call first, then confirm in writing.
+
+### Put the terms in writing
+State the role, start date, pay, hours, probation if any, and key conditions. Our guide on employee handbook and HR policies explains how to set expectations clearly.
+
+### Plan the first week
+Prepare their tools, introductions, and training before they arrive. Our guide on employee onboarding and the first week plan explains how.
+
+### Tell unsuccessful candidates politely
+A short, kind message is far better than silence. Keep records as needed, and delete data when you no longer need it.
+
+### Review how the hire went
+After a few months, ask what worked in your process and what you would change. You can [browse the directory](/en) to find recruitment help, training providers, and advisers near you, and [create a free business listing](/en/signup) so that candidates can find your business and see what you do.
+
+## Common mistakes Malaysian SMEs make when recruiting
+
+- **Hiring after one chat.** First impressions mislead, so use the same questions for every candidate and add a short practical task.
+- **Writing vague adverts.** Vague adverts attract the wrong people, so state the role, the pay basis, the hours, and the must-haves.
+- **Skipping references and the written offer.** Problems appear later, so check with permission and confirm the terms in writing.
+
+## Where to start
+
+- **This week:** Write down the role, the must-haves, and a realistic pay range.
+- **Next:** Draft a short, honest job advert, and decide where to share it.
+- **Then:** Prepare five to eight core interview questions and a short practical task.
+- **After each hire:** Review your process, keep what worked, and tidy your records.
+
+Careful hiring takes a little more time up front and saves a lot afterwards. A clear role, a fair process, and a written offer give both you and the new person the best start.`,
+    faqs: [
+      {
+        question: "Why does careful hiring matter for a small business?",
+        answer:
+          "Every person counts in a small team, and a poor hire costs far more than their salary in lost time, mistakes, and morale. A short, structured process makes good choices more likely and treats candidates fairly.",
+      },
+      {
+        question: "What should a job advert include?",
+        answer:
+          "A plain job title, what the person will do, where and when, a short description of your business, an honest pay range or basis, the hours, a short list of must-haves, and how and by when to apply. Use fair, welcoming wording and check what rules apply.",
+      },
+      {
+        question: "Where should I advertise a job?",
+        answer:
+          "Use the channels your customers and community already use, such as social media, chat groups, your shop window, and your own network. Job platforms, schools, and training centres can also help, but read their terms and costs first.",
+      },
+      {
+        question: "How do I screen applications fairly?",
+        answer:
+          "Compare each one against the same must-have checklist, look for evidence of relevant experience, keep notes on why people were or were not shortlisted, and store applicants' personal data securely.",
+      },
+      {
+        question: "How should I run an interview?",
+        answer:
+          "Prepare questions in advance, put the candidate at ease, ask every candidate the same core questions, ask for real examples, listen more than you talk, and leave time for their questions. Consistent questions make comparison fair.",
+      },
+      {
+        question: "Should I use a practical test or check references?",
+        answer:
+          "A short, fair practical task shows skills better than talk, and references can confirm reliability. Do not use candidates for free work, and ask for their agreement before contacting anyone.",
+      },
+      {
+        question: "How do I avoid unfair bias?",
+        answer:
+          "Judge on job-related evidence, use the same questions and checklist for everyone, discuss with a second person if possible, and notice if you favour people similar to you. Confirm current equal-treatment requirements with a qualified adviser.",
+      },
+      {
+        question: "What should happen after I choose someone?",
+        answer:
+          "Make the offer promptly, confirm the role, start date, pay, hours, and key conditions in writing, plan the first week, and tell unsuccessful candidates politely. Review the process after a few months.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的招聘与面试：撰写招聘广告、筛选求职者并选出合适的人",
+        excerpt:
+          "一位好员工能让小企业受益多年，而一位不合适的员工所造成的损失远超过薪水。本指南帮助马来西亚中小企业界定职位，撰写诚实的招聘广告，公平地筛选申请，进行一致的面试，经同意后核实推荐人，并发出清晰的书面聘用。",
+        body: `一位好员工能让小企业受益多年，而一位不合适的员工所造成的损失，远超过他们的薪水，包括浪费的时间、错误和士气。当团队很小时，每个人都举足轻重，所以放慢脚步、谨慎选择是值得的。
+
+许多老板匆忙招聘，只靠一次聊天就决定，然后听天由命。一套简短而有条理的做法，包括撰写招聘广告、筛选申请、面试和核实推荐人，能大大提高做出好选择的可能，也能公平地对待求职者。
+
+本文仅为一般信息，并非法律或人力资源意见。雇佣规定、工资要求、平等对待的期望以及个人数据规则可能变动，也因个案而异，因此在刊登广告、面试或发出聘用之前，请向相关机构或合资格的顾问确认当前的立场。
+
+## 1. 了解为什么谨慎招聘能省钱
+
+### 不合适的员工代价高昂
+花在培训、纠正错误和替换人选上的时间很快就会累积，对其他团队成员的影响也是如此。我们关于留住最佳人才的指南解释了为什么留任从好好招聘开始。
+
+### 好员工让您的努力倍增
+合适的人能分担您的工作，并提升周围的水准。我们关于委派工作和避免老板过劳的指南解释了为什么这很重要。
+
+### 招聘是改善的机会
+每次招聘都是弥补弱点的机会，例如客户服务或记录管理，而不只是填补空缺。
+
+### 招聘也是对新人的承诺
+他们把自己的时间和收入托付给您，所以从第一则广告起就对职位保持清楚和诚实，能建立更好的工作关系。
+
+### 公平的招聘保护您的声誉
+求职者会互相交谈，而感到被尊重的人，即使没被选中，也会推荐您的企业。
+
+## 2. 界定职位和必备技能
+
+### 写下这份工作到底是什么
+列出主要任务、工作时间、工作地点以及向谁汇报。我们关于在马来西亚聘请第一位员工的指南解释了随后的文书工作。
+
+### 区分必备条件和加分项
+决定这个人真正需要的少数技能或特质，例如可靠、特定的执照或某种语言，并把其余的视为加分。
+
+### 既看态度也看技能
+许多技能可以教，但诚实、愿意学习和关心顾客更难改变。
+
+### 决定薪酬范围和条件
+了解您负担得起什么、类似职位通常的水平，以及您提供哪些福利。我们关于薪资基础和员工排班的指南解释了如何设定和管理薪资。
+
+### 考虑灵活的选项
+兼职、实习生或自由工作者可能比全职更适合这个职位。我们关于兼职员工和实习生的指南解释了各种选择。
+
+## 3. 撰写清晰而诚实的招聘广告
+
+### 从朴实的职称开始
+使用人们会搜索的职称，例如“收银员”或“客户服务主任”，而不是自创的名称。
+
+### 描述工作和企业
+说明这个人将做什么、在哪里以及何时，并加上两三行关于您企业的介绍，让求职者知道自己在申请什么。
+
+### 诚实说明薪酬和工作时间
+显示现实的薪酬范围或计算基础以及清晰工作时间的广告，会吸引认真的人并节省时间。请查看关于必须披露哪些内容的规定。
+
+### 清楚列出必备条件
+保持清单简短而具体，并说明如何申请以及截止日期。
+
+### 使用友善而公平的措辞
+避免使用因与工作无关的原因而排除他人的措辞。请确认当前规定的要求。
+
+## 4. 在求职者所在的地方分享广告
+
+### 使用您的顾客所用的渠道
+社交媒体、聊天群组、您的店面橱窗和本地社区布告栏往往能接触到合适的人。我们关于马来西亚中小企业社交媒体营销的指南解释了如何做好分享。
+
+### 询问您自己的人脉
+员工、顾客和邻近的企业可能认识合适的人。我们关于建立商业人脉和合作关系的指南解释了方法。
+
+### 考虑求职平台和学校
+线上求职平台、培训中心和学院可以提供求职者，有些有自己的条款和费用，所以请先阅读。
+
+### 让申请变得容易
+一份简短的表格、一个聊天号码或一个电子邮件地址就够了。冗长的表格会让好的求职者却步。
+
+### 及时回复
+在几天内确认收到申请，让求职者知道已收到。
+
+## 5. 公平地筛选申请
+
+### 对每个人使用同一份清单
+把每份申请与您的必备条件比较，而不是与您对这个人的印象比较。
+
+### 看证据，而不只是文字
+寻找相关经验、稳定的进步以及成果的例子。空档并不总是警示信号，所以请礼貌地询问。
+
+### 列出一份短名单
+选择少数几位来面试，让您能给予每人适当的关注。
+
+### 一致地联系求职者
+向入围的求职者提供关于下一步、地点和时间的相同信息，让每个人都有平等的机会做准备。
+
+### 保存笔记和记录
+记下每个人为何入围或未入围，让您的决定一致且可以解释。
+
+### 保护申请人的个人数据
+安全存放申请，只与需要的人分享，并在不再需要时删除。我们关于马来西亚中小企业个人数据保护法令合规的指南解释了您的责任。
+
+## 6. 安排简短而一致的面试
+
+### 在当天之前做好准备
+阅读申请，确定问题，并选择一个安静舒适的地方。规划谁来参加。
+
+### 先让求职者放松
+解释职位和流程，并从一个简单的问题开始。紧张的人无法展现最好的一面。
+
+### 对每个人使用同样的问题
+对每位求职者问同样的核心问题，并写下他们的回答。这让比较公平，也不那么依赖您的记忆。
+
+### 请对方举例
+像“请告诉我一次顾客不高兴的经历，以及您怎么做”这样的问题，比“您会如何处理？”更能揭示真实的行为。
+
+### 多听少说
+目标是自己说话的时间不超过三分之一。求职者说得越多，您了解得越多。
+
+### 留出时间给求职者提问
+好的求职者会询问职位、团队以及成功的样子。他们的问题告诉您他们如何思考。
+
+> 最好的面试问题，就是您对每位求职者都问的那一个，因为比较同类事物才能让招聘决定公平而清晰。
+
+## 7. 加入实操测试、推荐人核实和公平的决定
+
+### 使用简短的实操任务
+一个真实而简短的练习，例如接待模拟顾客或写一则简短的回复，比空谈更能显示技能。请保持公平并相对简短，不要让求职者做免费的工作。
+
+### 经同意后核实推荐人
+在联系任何人之前，先征得求职者同意，并询问关于可靠性和技能的简单事实性问题。
+
+### 避免不公平的偏见
+根据您收集的与工作相关的证据来判断，并留意自己是否偏向与自己相似的人。如果不确定，请向合资格的顾问确认关于平等对待的当前要求。
+
+### 对照您的必备条件比较
+按相同的要点给每位求职者打分，如有可能，与另一个人讨论，然后再做决定。
+
+### 信任但要核实
+如果职位需要执照、许可证或工作的权利，请在对方开始工作前确认当前要求并查验文件。我们关于在马来西亚聘请外籍员工的指南解释了这些职位需要查验什么。
+
+## 8. 发出聘用、书面确认，并善待落选的求职者
+
+### 及时发出聘用
+好的求职者可能有其他选择，所以先打电话，再以书面确认。
+
+### 把条款写成书面
+写明职位、开始日期、薪酬、工作时间、试用期（如有）和主要条件。我们关于员工手册和人力资源政策的指南解释了如何清楚设定期望。
+
+### 规划第一周
+在对方到来之前准备好工具、介绍和培训。我们关于员工入职和第一周计划的指南解释了方法。
+
+### 礼貌地告知落选的求职者
+一条简短而友善的信息远胜于沉默。按需要保存记录，并在不再需要时删除数据。
+
+### 检视这次招聘的效果
+几个月后，问问您的流程中哪些有效、您会改变什么。您可以[浏览名录](/zh)寻找附近的招聘协助、培训机构和顾问，并[创建免费商家列表](/zh/signup)，让求职者可以找到您的企业并了解您做什么。
+
+## 马来西亚中小企业在招聘时常犯的错误
+
+- **只聊一次就聘用。** 第一印象会误导人，所以请对每位求职者使用同样的问题，并加入简短的实操任务。
+- **写含糊的广告。** 含糊的广告会吸引错误的人，所以请写明职位、薪酬基础、工作时间和必备条件。
+- **省略推荐人核实和书面聘用。** 问题会在日后出现，所以请经同意后核实，并以书面确认条款。
+
+## 从哪里开始
+
+- **本周：**写下职位、必备条件和现实的薪酬范围。
+- **接下来：**草拟一份简短而诚实的招聘广告，并决定在哪里分享。
+- **然后：**准备五到八个核心面试问题和一个简短的实操任务。
+- **每次招聘之后：**检视您的流程，保留有效的做法，并整理好记录。
+
+谨慎的招聘前期多花一点时间，事后省下很多。清晰的职位、公平的流程和书面聘用，给您和新员工最好的开始。`,
+        faqs: [
+          {
+            question: "小企业为什么要谨慎招聘？",
+            answer:
+              "在小团队里每个人都举足轻重，而一位不合适的员工所造成的损失，远超过薪水，包括浪费的时间、错误和士气。一套简短而有条理的流程让好的选择更有可能，也能公平地对待求职者。",
+          },
+          {
+            question: "招聘广告应该包含什么？",
+            answer:
+              "朴实的职称、这个人将做什么、在哪里以及何时、关于您企业的简短介绍、诚实的薪酬范围或计算基础、工作时间、一份简短的必备条件清单，以及如何申请和截止日期。使用公平而友善的措辞，并查看适用的规定。",
+          },
+          {
+            question: "我应该在哪里刊登招聘广告？",
+            answer:
+              "使用您的顾客和社区已经在用的渠道，例如社交媒体、聊天群组、店面橱窗和您自己的人脉。求职平台、学校和培训中心也有帮助，但请先阅读它们的条款和费用。",
+          },
+          {
+            question: "我如何公平地筛选申请？",
+            answer:
+              "把每份申请与同一份必备条件清单比较，寻找相关经验的证据，记下人们为何入围或未入围，并安全存放申请人的个人数据。",
+          },
+          {
+            question: "我应该如何进行面试？",
+            answer:
+              "提前准备问题，让求职者放松，对每位求职者问同样的核心问题，请对方举出真实的例子，多听少说，并留出时间给他们提问。一致的问题让比较公平。",
+          },
+          {
+            question: "我应该使用实操测试或核实推荐人吗？",
+            answer:
+              "简短而公平的实操任务比空谈更能显示技能，推荐人可以确认可靠性。不要让求职者做免费的工作，并在联系任何人之前征得他们同意。",
+          },
+          {
+            question: "我如何避免不公平的偏见？",
+            answer:
+              "根据与工作相关的证据来判断，对每个人使用相同的问题和清单，如有可能与另一个人讨论，并留意自己是否偏向与自己相似的人。请向合资格的顾问确认当前关于平等对待的要求。",
+          },
+          {
+            question: "选定人选之后应该怎么做？",
+            answer:
+              "及时发出聘用，以书面确认职位、开始日期、薪酬、工作时间和主要条件，规划第一周，并礼貌地告知落选的求职者。几个月后检视流程。",
+          },
+        ],
+      },
+      ms: {
+        title: "Pengambilan dan Temu Duga untuk PKS Malaysia: Menulis Iklan Kerja, Menyenarai Pendek Calon dan Memilih Orang yang Tepat",
+        excerpt:
+          "Pekerja yang baik boleh mengangkat perniagaan kecil selama bertahun-tahun, manakala yang kurang sesuai menelan kos jauh lebih tinggi daripada gaji. Panduan ini membantu PKS Malaysia menentukan jawatan, menulis iklan kerja yang jujur, menapis permohonan dengan adil, menjalankan temu duga yang konsisten, menyemak rujukan dengan kebenaran dan membuat tawaran bertulis yang jelas.",
+        body: `Pekerja yang baik boleh mengangkat perniagaan kecil selama bertahun-tahun, manakala yang kurang sesuai menelan kos jauh lebih tinggi daripada gajinya dalam bentuk masa terbuang, kesilapan dan semangat pasukan. Apabila pasukan kecil, setiap orang penting, jadi berbaloi untuk memperlahankan langkah dan memilih dengan berhati-hati.
+
+Ramai pemilik mengambil pekerja dengan tergesa-gesa, bergantung pada satu sembang dan berharap yang terbaik. Rutin yang ringkas dan tersusun untuk menulis iklan, menapis permohonan, menemu duga dan menyemak rujukan menjadikan pilihan yang lebih baik jauh lebih mungkin, dan melayan calon dengan adil.
+
+Ini maklumat umum, bukan nasihat undang-undang atau sumber manusia. Peraturan pekerjaan, keperluan gaji, jangkaan layanan sama rata dan peraturan data peribadi boleh berubah dan berbeza mengikut kes, jadi sahkan kedudukan semasa dengan pihak berkuasa berkaitan atau penasihat yang layak sebelum anda mengiklankan, menemu duga atau membuat tawaran.
+
+## 1. Fahami mengapa pengambilan pekerja yang teliti menjimatkan wang
+
+### Pekerja yang tidak sesuai itu mahal
+Masa yang dihabiskan untuk melatih, membetulkan kesilapan dan menggantikan seseorang cepat terkumpul, begitu juga kesannya kepada seluruh pasukan. Panduan kami tentang mengekalkan pekerja terbaik anda menerangkan mengapa pengekalan bermula dengan pengambilan yang baik.
+
+### Pekerja yang baik melipatgandakan usaha anda
+Orang yang sesuai mengambil kerja daripada anda dan mengangkat piawaian di sekeliling mereka. Panduan kami tentang mewakilkan tugas dan mengelakkan keletihan pemilik menerangkan mengapa ini penting.
+
+### Pengambilan ialah peluang untuk memperbaiki
+Setiap pengambilan ialah peluang untuk membaiki kelemahan, seperti perkhidmatan pelanggan atau penyimpanan rekod, dan bukan hanya mengisi kekosongan.
+
+### Pengambilan juga janji kepada orang baharu
+Mereka mempercayakan masa dan pendapatan mereka kepada anda, jadi bersikap jelas dan jujur tentang jawatan itu sejak iklan pertama membina hubungan kerja yang lebih baik.
+
+### Pengambilan yang adil melindungi reputasi anda
+Calon berbual sesama sendiri, dan orang yang berasa dihormati mengesyorkan perniagaan anda walaupun mereka tidak dipilih.
+
+## 2. Tentukan jawatan dan kemahiran wajib
+
+### Tulis apa sebenarnya kerja itu
+Senaraikan tugas utama, waktu bekerja, tempat kerja dan kepada siapa orang itu melapor. Panduan kami tentang mengambil pekerja pertama anda di Malaysia menerangkan kerja dokumen yang menyusul.
+
+### Asingkan yang wajib daripada yang elok jika ada
+Putuskan beberapa kemahiran atau sifat yang benar-benar diperlukan orang itu, seperti kebolehpercayaan, lesen tertentu atau bahasa, dan anggap selebihnya sebagai bonus.
+
+### Fikirkan sikap serta kemahiran
+Banyak kemahiran boleh diajar, tetapi kejujuran, kesediaan belajar dan keprihatinan terhadap pelanggan lebih sukar diubah.
+
+### Tentukan julat gaji dan syarat
+Ketahui apa yang mampu anda bayar, apa yang biasa bagi jawatan serupa, dan faedah apa yang anda tawarkan. Panduan kami tentang asas gaji dan jadual kakitangan menerangkan bagaimana gaji ditetapkan dan diuruskan.
+
+### Pertimbangkan pilihan fleksibel
+Pekerja sambilan, pelatih atau pekerja bebas mungkin lebih sesuai untuk jawatan itu berbanding pekerja sepenuh masa. Panduan kami tentang kakitangan sambilan dan pelatih menerangkan pilihannya.
+
+## 3. Tulis iklan kerja yang jelas dan jujur
+
+### Mulakan dengan jawatan yang mudah
+Gunakan jawatan yang akan dicari orang, seperti "Juruwang" atau "Eksekutif Perkhidmatan Pelanggan", dan bukannya yang direka.
+
+### Huraikan kerja dan perniagaan
+Nyatakan apa yang akan dilakukan orang itu, di mana dan bila, dan tambah dua atau tiga baris tentang perniagaan anda supaya calon tahu apa yang mereka pohon.
+
+### Nyatakan gaji dan waktu dengan jujur
+Iklan yang menunjukkan julat atau asas gaji yang realistik, dan waktu yang jelas, menarik orang yang serius dan menjimatkan masa. Semak peraturan tentang apa yang mesti didedahkan.
+
+### Senaraikan yang wajib dengan jelas
+Pastikan senarai pendek dan khusus, dan nyatakan cara memohon dan sebelum bila.
+
+### Gunakan perkataan yang mesra dan adil
+Elakkan perkataan yang mengecualikan orang atas sebab yang tidak berkaitan dengan kerja. Sahkan apa yang dikehendaki peraturan semasa.
+
+## 4. Kongsi iklan di tempat calon berada
+
+### Gunakan saluran yang digunakan pelanggan anda
+Media sosial, kumpulan sembang, tingkap kedai anda dan papan kenyataan komuniti tempatan sering sampai kepada orang yang betul. Panduan kami tentang pemasaran media sosial untuk PKS Malaysia menerangkan cara berkongsi dengan baik.
+
+### Tanya rangkaian anda sendiri
+Kakitangan, pelanggan dan perniagaan jiran mungkin mengenali seseorang yang sesuai. Panduan kami tentang membina rangkaian dan perkongsian perniagaan menerangkan caranya.
+
+### Pertimbangkan platform kerja dan sekolah
+Platform kerja dalam talian, pusat latihan dan kolej boleh membekalkan calon, dan sesetengahnya mempunyai terma dan kos sendiri, jadi bacalah dahulu.
+
+### Permudahkan permohonan
+Borang pendek, nombor sembang atau alamat e-mel sudah memadai. Borang panjang menghalang calon yang baik.
+
+### Balas dengan segera
+Akui permohonan dalam beberapa hari, supaya calon tahu ia telah diterima.
+
+## 5. Tapis permohonan dengan adil
+
+### Gunakan senarai semak yang sama untuk semua orang
+Bandingkan setiap permohonan dengan yang wajib anda, bukan dengan tanggapan anda tentang orang itu.
+
+### Lihat bukti, bukan hanya kata-kata
+Cari pengalaman berkaitan, kemajuan yang mantap dan contoh hasil. Jurang tidak selalu amaran, jadi tanya dengan sopan.
+
+### Buat senarai pendek
+Pilih bilangan kecil untuk ditemu duga, supaya anda dapat memberi setiap orang perhatian yang sewajarnya.
+
+### Hubungi calon secara konsisten
+Balas calon yang disenarai pendek dengan maklumat yang sama tentang langkah seterusnya, tempat dan masa, supaya setiap orang mempunyai peluang sama untuk bersedia.
+
+### Simpan nota dan rekod
+Catat mengapa setiap orang disenarai pendek atau tidak, supaya keputusan anda konsisten dan boleh diterangkan.
+
+### Lindungi data peribadi pemohon
+Simpan permohonan dengan selamat, kongsi hanya dengan mereka yang memerlukan, dan padam apabila tidak lagi diperlukan. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan kewajipan anda.
+
+## 6. Susun temu duga yang ringkas dan konsisten
+
+### Bersedia sebelum hari itu
+Baca permohonan, tentukan soalan dan pilih tempat yang tenang dan selesa. Rancang siapa yang akan hadir.
+
+### Mulakan dengan menenangkan calon
+Terangkan jawatan dan proses, dan mulakan dengan soalan mudah. Orang yang gementar tidak menunjukkan yang terbaik.
+
+### Gunakan soalan yang sama untuk semua orang
+Tanya setiap calon soalan teras yang sama dan tulis jawapan mereka. Ini menjadikan perbandingan adil dan ingatan anda kurang penting.
+
+### Minta contoh
+Soalan seperti "ceritakan tentang satu ketika pelanggan marah, dan apa yang anda lakukan" mendedahkan tingkah laku sebenar lebih baik daripada "bagaimana anda akan mengendalikannya?".
+
+### Dengar lebih banyak daripada bercakap
+Sasarkan bercakap kurang daripada satu pertiga masa. Semakin banyak calon bercakap, semakin banyak yang anda belajar.
+
+### Beri masa untuk soalan calon
+Calon yang baik bertanya tentang jawatan, pasukan dan rupa kejayaan. Soalan mereka memberitahu anda bagaimana mereka berfikir.
+
+> Soalan temu duga terbaik ialah yang anda tanya kepada setiap calon, kerana membandingkan yang setara ialah apa yang menjadikan keputusan pengambilan adil dan jelas.
+
+## 7. Tambah ujian praktikal, rujukan dan keputusan yang adil
+
+### Gunakan tugasan praktikal yang ringkas
+Latihan sebenar yang ringkas, seperti melayani pelanggan olok-olok atau menulis balasan pendek, menunjukkan kemahiran lebih daripada cakap sahaja. Pastikan ia adil dan agak ringkas, dan jangan gunakan calon untuk kerja percuma.
+
+### Semak rujukan dengan kebenaran
+Minta persetujuan calon sebelum anda menghubungi sesiapa, dan tanya soalan mudah dan berfakta tentang kebolehpercayaan dan kemahiran.
+
+### Elakkan berat sebelah yang tidak adil
+Nilai berdasarkan bukti berkaitan kerja yang anda kumpul, dan perhatikan jika anda memihak kepada orang yang serupa dengan anda. Sahkan keperluan semasa tentang layanan sama rata dengan penasihat yang layak jika tidak pasti.
+
+### Bandingkan dengan yang wajib anda
+Beri skor kepada setiap calon pada perkara yang sama, bincang dengan orang kedua jika boleh, kemudian putuskan.
+
+### Percaya tetapi sahkan
+Jika jawatan memerlukan lesen, permit atau hak untuk bekerja, sahkan keperluan semasa dan semak dokumen sebelum orang itu bermula. Panduan kami tentang mengambil pekerja asing di Malaysia menerangkan apa yang perlu disemak bagi jawatan itu.
+
+## 8. Buat tawaran, sahkan dan layan calon yang tidak berjaya dengan baik
+
+### Buat tawaran dengan segera
+Calon yang baik mungkin mempunyai pilihan lain, jadi telefon dahulu, kemudian sahkan secara bertulis.
+
+### Letakkan terma secara bertulis
+Nyatakan jawatan, tarikh mula, gaji, waktu, percubaan jika ada, dan syarat utama. Panduan kami tentang buku panduan pekerja dan dasar sumber manusia menerangkan cara menetapkan jangkaan dengan jelas.
+
+### Rancang minggu pertama
+Sediakan alatan, pengenalan dan latihan mereka sebelum mereka tiba. Panduan kami tentang orientasi pekerja dan pelan minggu pertama menerangkan caranya.
+
+### Beritahu calon yang tidak berjaya dengan sopan
+Mesej ringkas dan baik jauh lebih baik daripada diam. Simpan rekod mengikut keperluan, dan padam data apabila tidak lagi diperlukan.
+
+### Semak bagaimana pengambilan itu berjalan
+Selepas beberapa bulan, tanya apa yang berkesan dalam proses anda dan apa yang akan anda ubah. Anda boleh [layari direktori](/ms) untuk mencari bantuan pengambilan, pembekal latihan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya calon dapat mencari perniagaan anda dan melihat apa yang anda lakukan.
+
+## Kesilapan biasa PKS Malaysia semasa mengambil pekerja
+
+- **Mengambil selepas satu sembang.** Tanggapan pertama mengelirukan, jadi gunakan soalan yang sama untuk setiap calon dan tambah tugasan praktikal yang ringkas.
+- **Menulis iklan yang kabur.** Iklan yang kabur menarik orang yang salah, jadi nyatakan jawatan, asas gaji, waktu dan yang wajib.
+- **Melangkau rujukan dan tawaran bertulis.** Masalah muncul kemudian, jadi semak dengan kebenaran dan sahkan terma secara bertulis.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Tulis jawatan, yang wajib dan julat gaji yang realistik.
+- **Seterusnya:** Draf iklan kerja yang ringkas dan jujur, dan putuskan di mana hendak berkongsi.
+- **Kemudian:** Sediakan lima hingga lapan soalan temu duga teras dan satu tugasan praktikal yang ringkas.
+- **Selepas setiap pengambilan:** Semak proses anda, kekalkan apa yang berkesan, dan kemaskan rekod anda.
+
+Pengambilan yang teliti mengambil sedikit lebih masa di awal dan menjimatkan banyak selepas itu. Jawatan yang jelas, proses yang adil dan tawaran bertulis memberi anda dan orang baharu permulaan yang terbaik.`,
+        faqs: [
+          {
+            question: "Mengapa pengambilan pekerja yang teliti penting untuk perniagaan kecil?",
+            answer:
+              "Setiap orang penting dalam pasukan kecil, dan pekerja yang kurang sesuai menelan kos jauh lebih tinggi daripada gajinya dalam bentuk masa terbuang, kesilapan dan semangat pasukan. Proses yang ringkas dan tersusun menjadikan pilihan yang baik lebih mungkin dan melayan calon dengan adil.",
+          },
+          {
+            question: "Apakah yang patut ada dalam iklan kerja?",
+            answer:
+              "Jawatan yang mudah, apa yang akan dilakukan orang itu, di mana dan bila, penerangan ringkas tentang perniagaan anda, julat atau asas gaji yang jujur, waktu kerja, senarai pendek yang wajib, dan cara serta tarikh akhir memohon. Gunakan perkataan yang adil dan mesra, dan semak peraturan yang terpakai.",
+          },
+          {
+            question: "Di mana saya patut mengiklankan pekerjaan?",
+            answer:
+              "Gunakan saluran yang sudah digunakan pelanggan dan komuniti anda, seperti media sosial, kumpulan sembang, tingkap kedai dan rangkaian anda sendiri. Platform kerja, sekolah dan pusat latihan juga boleh membantu, tetapi baca terma dan kos mereka dahulu.",
+          },
+          {
+            question: "Bagaimana saya menapis permohonan dengan adil?",
+            answer:
+              "Bandingkan setiap satu dengan senarai semak wajib yang sama, cari bukti pengalaman berkaitan, simpan nota mengapa orang disenarai pendek atau tidak, dan simpan data peribadi pemohon dengan selamat.",
+          },
+          {
+            question: "Bagaimana saya patut menjalankan temu duga?",
+            answer:
+              "Sediakan soalan lebih awal, tenangkan calon, tanya setiap calon soalan teras yang sama, minta contoh sebenar, dengar lebih banyak daripada bercakap, dan beri masa untuk soalan mereka. Soalan yang konsisten menjadikan perbandingan adil.",
+          },
+          {
+            question: "Patutkah saya menggunakan ujian praktikal atau menyemak rujukan?",
+            answer:
+              "Tugasan praktikal yang ringkas dan adil menunjukkan kemahiran lebih baik daripada cakap, dan rujukan boleh mengesahkan kebolehpercayaan. Jangan gunakan calon untuk kerja percuma, dan minta persetujuan mereka sebelum menghubungi sesiapa.",
+          },
+          {
+            question: "Bagaimana saya mengelakkan berat sebelah yang tidak adil?",
+            answer:
+              "Nilai berdasarkan bukti berkaitan kerja, gunakan soalan dan senarai semak yang sama untuk semua orang, bincang dengan orang kedua jika boleh, dan perhatikan jika anda memihak kepada orang yang serupa dengan anda. Sahkan keperluan semasa tentang layanan sama rata dengan penasihat yang layak.",
+          },
+          {
+            question: "Apakah yang patut berlaku selepas saya memilih seseorang?",
+            answer:
+              "Buat tawaran dengan segera, sahkan jawatan, tarikh mula, gaji, waktu dan syarat utama secara bertulis, rancang minggu pertama, dan beritahu calon yang tidak berjaya dengan sopan. Semak proses selepas beberapa bulan.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "launching-a-new-product-with-small-batches-and-pre-orders",
+    title: "Testing and Launching a New Product with Small Batches and Pre-Orders for Malaysian SMEs",
+    seoTitle: "Launching a New Product: Small Batches and Pre-Orders",
+    seoDescription:
+      "Test a new product cheaply: define the offer, make samples and a small batch, gather feedback, use clear pre-orders and decide to scale, change or stop.",
+    coverImage: {
+      file: "launching-a-new-product-with-small-batches-and-pre-orders-cover.webp",
+      mimeType: "image/webp",
+      alt: "A young woman in a white linen shirt and orange apron folding a brown cardboard box at a white table with frosted round candles, dried straw and a wrapped gift box around her",
+      altTranslations: {
+        zh: "一位身穿白色亚麻衬衫和橙色围裙的年轻女士在白色桌前折叠棕色纸箱，周围是磨砂圆形蜡烛、干草和一个包好的礼盒",
+        ms: "Seorang wanita muda berkemeja linen putih dan apron oren melipat kotak kadbod coklat di meja putih dengan lilin bulat beframbus, jerami kering dan kotak hadiah berbalut di sekelilingnya",
+      },
+    },
+    contentImages: {
+      boxing: {
+        file: "launching-a-new-product-with-small-batches-and-pre-orders-boxing.webp",
+        mimeType: "image/webp",
+        alt: "An overhead view of two hands in red knit sleeves placing small cream ceramic cups into a gift box lined with pink shredded paper, on a marble table with ribbon and cardboard boxes",
+        altTranslations: {
+          zh: "俯视图：两只穿着红色针织袖子的手把奶油色小陶瓷杯放进铺着粉色碎纸的礼盒里，大理石桌上还有丝带和纸箱",
+          ms: "Pandangan dari atas dua tangan berlengan kait merah meletakkan cawan seramik krim kecil ke dalam kotak hadiah beralas kertas carik merah jambu, di atas meja marmar dengan reben dan kotak kadbod",
+        },
+        after: "Pack the first batch by hand so you can see what works and what breaks.",
+        afterTranslations: {
+          zh: "亲手包装第一批货，这样您就能看出什么有效、什么会损坏。",
+          ms: "Bungkus kelompok pertama dengan tangan supaya anda dapat melihat apa yang berfungsi dan apa yang pecah.",
+        },
+      },
+    },
+    excerpt:
+      "Testing a new product with small batches and pre-orders lets customers vote with their money before you commit heavily. This guide helps Malaysian SMEs define a simple offer, make samples, gather feedback, use clear pre-order terms, price a first run, launch, and decide whether to scale, change, or stop.",
+    body: `A new product feels exciting, and that excitement is exactly when owners spend too much too soon: a large first order, a stockroom full of boxes, and a launch that attracts only a handful of buyers. A smaller, more careful launch gives you the same lessons for a fraction of the risk.
+
+Testing a new product with small batches and pre-orders lets customers vote with their money before you commit heavily. It turns a guess into evidence, and it lets you fix problems while they are still cheap.
+
+This is general information, not legal or product-safety advice. Some products, such as food, cosmetics, electrical items, and children's goods, may need registration, approvals, labelling, or testing, and consumer rules can change, so confirm what applies to your product with the relevant authority before you sell.
+
+## 1. Understand why you should test before investing heavily
+
+### Ideas are cheap, stock is not
+A good idea can still fail if the price, size, or taste is wrong. Learning that after 50 units is far better than after 5,000.
+
+### Customers tell you what they really want
+Early buyers show you what they value, what they question, and what they ignore. Our guide on understanding your customers and market research explains how to listen.
+
+### Small batches protect your cash
+A small run ties up little money. Our guide on managing cash flow explains why protecting your cushion matters during a launch.
+
+### Testing builds early fans
+People who help shape a product feel connected to it, and they tend to talk about it. Our guide on customer referrals and word-of-mouth explains how that grows.
+
+## 2. Turn an idea into a simple offer
+
+### Define who it is for
+Describe the customer in a sentence, such as "busy parents who want healthy lunchbox snacks". A clear customer shapes every other choice.
+
+### Define the problem it solves
+State the benefit plainly, such as "saves 20 minutes every morning". Buyers pay for results, not features.
+
+### Keep the first version simple
+Offer one or two versions, sizes, or flavours, not ten. You can add variety once you know what sells.
+
+### Check what already exists
+Look at similar products and their prices so yours has a clear place. Our guide on competitor research for Malaysian SMEs explains how to do this fairly.
+
+### Check any rules before you invest
+Confirm whether your product needs registration, approvals, labelling, or testing, and whether you need any licences. Our guide on business licences and permits in Malaysia explains the wider picture.
+
+## 3. Make samples and a small first batch
+
+### Start with a few samples
+Make a handful, test them yourself, and ask a few trusted people to try them and be honest.
+
+### Improve before you scale
+Fix obvious problems with taste, fit, finish, or durability before you make more. Small changes now are cheap.
+
+### Decide the size of the first run
+Choose a quantity you could sell within a few weeks and afford to lose if it flops. Our guide on managing inventory and stock explains how to plan quantities.
+
+### Track the real cost
+Record materials, labour, packaging, delivery, and your time. Our guide on pricing products and services in Malaysia explains how to turn that into a price.
+
+### Keep a record of changes
+Write down what you changed between samples and why. It helps you repeat what worked.
+
+## 4. Gather early feedback
+
+### Offer samples to a small group
+Give or sell a small number to trusted customers, friends of the business, or a small online group, and ask for honest feedback.
+
+### Ask specific questions
+Questions such as "what would make you buy this again?" and "what would you change?" give more useful answers than "did you like it?".
+
+### Note what people do, not only what they say
+Watch whether they finish it, reorder it, show it to others, or return it. Actions are stronger evidence than compliments.
+
+### Listen without defending
+Thank people for criticism, and look for patterns across several people. Our guide on collecting customer feedback explains how to ask well.
+
+### Decide what to change
+Choose the one or two changes that matter most, and make them before the next batch.
+
+## 5. Use pre-orders and deposits clearly
+
+### Understand what a pre-order is
+A pre-order is a customer agreeing to buy something that is not yet ready, so you must be honest about when it will be delivered and what happens if it is delayed.
+
+### State the terms plainly
+Show the price, the deposit or full payment, the expected delivery date, and the refund or cancellation terms before you take payment. Our guide on contracts and terms for small businesses explains how to write them.
+
+### Do not promise what you cannot deliver
+Add a buffer to your dates, and tell customers early if something slips. Check the consumer rules that apply to pre-orders and refunds. Our guide on customer complaints, refunds, and consumer rights explains the wider picture.
+
+### Keep payment safe and recorded
+Give each buyer a receipt or confirmation, and keep a simple order list. Our guide on invoicing basics explains how to keep records tidy.
+
+### Keep customers updated
+A short message when production starts, when it is ready, and when it ships keeps trust high and questions low.
+
+## 6. Price and plan the first run
+
+### Price to cover the true cost
+Make sure the price covers all costs and leaves a margin, even at small volumes, where costs per unit are often higher.
+
+### Consider an early-bird offer
+A modest early price for pre-orders can encourage action, but be clear it is a limited offer and not a permanent price. Our guide on running promotions and discounts explains how to keep offers healthy.
+
+### Set a minimum number
+Decide how many orders you need to proceed, and tell customers what happens if you do not reach it.
+
+### Plan production time and capacity
+Check that you can make the quantity in time without cutting corners or exhausting your team.
+
+### Keep a simple budget
+List costs and expected sales for the first run, and set a limit on what you are willing to spend.
+
+## 7. Photos, launch, and handling problems
+
+### Show the product honestly
+Take clear photos in good light from a few angles, and describe size, materials, and use accurately. Our guide on product photography and content creation explains how.
+
+### Make a short launch plan
+Choose a date, a message, two or three channels, and one clear call to action, such as a link to order. Our guide on serving customers on WhatsApp explains how to handle enquiries.
+
+### Pack the first batch with care
+Pack the first batch by hand so you can see what works and what breaks. Note any damage and improve the packing before the next order. Our guide on packaging and going greener explains the options.
+
+### Respond to problems quickly
+If a customer reports a defect or a delay, apologise, fix it, and learn from it. Our guide on quality control and warranties explains how to handle this fairly.
+
+> A small launch is not a small ambition, it is a way of learning cheaply what customers truly want before you bet the business on it.
+
+## 8. Decide whether to scale, stop, or change
+
+### Set success measures in advance
+Decide what result would justify more production, such as orders, repeat buyers, or positive feedback, before you launch.
+
+### Compare results with your measures
+Look honestly at sales, costs, returns, and comments, and compare them with what you expected.
+
+### Choose: scale, change, or stop
+Scale up if the signs are strong, change the product or price if the signs are mixed, and stop if the signs are weak. Stopping early is a success if it saves you from a bigger loss.
+
+### Record your lessons
+Write down what you learned about customers, costs, and production, so the next product starts from a better place.
+
+### Plan the next step
+If you scale, plan a larger batch with the lessons built in. You can [browse the directory](/en) to find suppliers, packaging makers, and photographers near you, and [create a free business listing](/en/signup) so that new customers can find your business and its contact details as your range grows.
+
+## Common mistakes Malaysian SMEs make when launching a new product
+
+- **Making too much too soon.** A large first run ties up cash and hides problems, so start with a small batch you could afford to lose.
+- **Taking pre-orders without clear terms.** Confusion about dates and refunds damages trust, so state price, deposit, delivery date, and refund terms in advance.
+- **Ignoring what feedback says.** Early comments reveal fixable problems, so change the one or two things that matter before the next batch.
+
+## Where to start
+
+- **This week:** Describe your customer and the problem your product solves in two sentences.
+- **Next:** Make a few samples, test them, and ask a small group for honest feedback.
+- **Then:** Set a small first batch, a clear price, and simple pre-order terms.
+- **After the launch:** Review your results against your success measures, and decide to scale, change, or stop.
+
+A careful launch lets you learn from real customers while the cost of a mistake is still small. Start small, listen closely, and grow only what the evidence supports.`,
+    faqs: [
+      {
+        question: "Why test a new product before a big launch?",
+        answer:
+          "Ideas are cheap but stock is not. A small batch and a few pre-orders tell you whether customers truly want the product, at the right price, while mistakes are still cheap to fix.",
+      },
+      {
+        question: "How big should my first batch be?",
+        answer:
+          "Choose a quantity you could sell within a few weeks and could afford to lose if it flops. Start with a few samples, improve them, and then make a small first run.",
+      },
+      {
+        question: "How do I gather useful early feedback?",
+        answer:
+          "Offer samples to a small trusted group, ask specific questions such as what would make you buy again, and watch what people do, such as reordering or sharing. Thank people for criticism and look for patterns.",
+      },
+      {
+        question: "What are pre-orders and how should I handle them?",
+        answer:
+          "A pre-order is a customer agreeing to buy something not yet ready. State the price, deposit or full payment, expected delivery date, and refund terms before taking payment, give receipts, and update customers on progress.",
+      },
+      {
+        question: "What if I cannot deliver on time?",
+        answer:
+          "Add a buffer to your dates, tell customers early if something slips, and follow the refund or cancellation terms you stated. Check the consumer rules that apply to pre-orders and refunds.",
+      },
+      {
+        question: "Do I need approvals for a new product?",
+        answer:
+          "Some products, such as food, cosmetics, electrical items, and children's goods, may need registration, approvals, labelling, or testing. Confirm what applies to your product with the relevant authority before you sell.",
+      },
+      {
+        question: "How should I price a first run?",
+        answer:
+          "Cover all costs, including materials, labour, packaging, delivery, and your time, and remember that small batches often cost more per unit. An early-bird price can help, if you make clear it is a limited offer.",
+      },
+      {
+        question: "How do I decide whether to scale?",
+        answer:
+          "Set success measures before launch, such as orders, repeat buyers, or positive feedback. Scale if the signs are strong, change the product or price if they are mixed, and stop if they are weak, since stopping early can save a larger loss.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "以小批量和预购测试并推出新产品：马来西亚中小企业指南",
+        excerpt:
+          "用小批量和预购测试新产品，让顾客在您大举投入之前用金钱投票。本指南帮助马来西亚中小企业界定简单的优惠，制作样品，收集反馈，使用清晰的预购条款，为第一批定价、发布，并决定扩大、改变还是停止。",
+        body: `新产品令人兴奋，而恰恰在这种兴奋之中，老板们最容易过早花费过多：第一批订货量太大、库房堆满纸箱，而发布活动只吸引了寥寥几位买家。规模更小、更谨慎的发布，能以极小的风险给您同样的教训。
+
+用小批量和预购来测试新产品，让顾客在您大举投入之前用金钱投票。它把猜测变成证据，并让您在问题还便宜的时候就改正。
+
+本文仅为一般信息，并非法律或产品安全意见。有些产品，例如食品、化妆品、电器和儿童用品，可能需要注册、批准、标签或检测，消费者规则也可能变动，因此在销售之前，请向相关机构确认适用于您产品的规定。
+
+## 1. 了解为什么要在大举投入之前先测试
+
+### 点子便宜，存货不便宜
+一个好点子仍可能因为价格、尺寸或口味不对而失败。在 50 件之后得知，远胜于在 5,000 件之后才得知。
+
+### 顾客告诉您他们真正想要什么
+早期买家向您展示他们看重什么、质疑什么以及忽略什么。我们关于了解客户和市场调研的指南解释了如何倾听。
+
+### 小批量保护您的现金
+小规模生产占用的资金很少。我们关于管理现金流的指南解释了为什么在发布期间保护缓冲资金很重要。
+
+### 测试培养早期粉丝
+帮助塑造产品的人会对它产生连结，也往往会谈论它。我们关于客户推荐与口碑的指南解释了这如何成长。
+
+## 2. 把点子变成简单的优惠
+
+### 界定它是为谁而做
+用一句话描述顾客，例如“想要健康便当零食的忙碌父母”。清晰的顾客会影响其他所有选择。
+
+### 界定它解决什么问题
+清楚说明好处，例如“每天早上节省 20 分钟”。买家为结果付费，而不是为功能付费。
+
+### 第一版保持简单
+提供一两个版本、尺寸或口味，而不是十个。等您知道什么好卖之后再增加多样性。
+
+### 查看已有的产品
+看看类似产品及其价格，让您的产品有清晰的定位。我们关于马来西亚中小企业竞争对手研究的指南解释了如何公平地进行。
+
+### 投入之前先检查规定
+确认您的产品是否需要注册、批准、标签或检测，以及您是否需要任何执照。我们关于马来西亚营业执照和许可证的指南介绍了更全面的情况。
+
+## 3. 制作样品和小规模的第一批货
+
+### 从几件样品开始
+做几件，自己测试，并请几位信任的人试用并诚实反馈。
+
+### 先改进再扩大
+在多做之前，先修正口味、尺寸、做工或耐用度上的明显问题。现在的小改动很便宜。
+
+### 决定第一批的规模
+选择一个您能在几周内卖掉、而且即使失败也负担得起的数量。我们关于管理库存和存货的指南解释了如何规划数量。
+
+### 追踪真实成本
+记录材料、人工、包装、运送和您的时间。我们关于马来西亚产品和服务定价的指南解释了如何把它转化为价格。
+
+### 记录改动
+写下样品之间您改了什么以及为什么。这有助于您重复有效的做法。
+
+## 4. 收集早期反馈
+
+### 把样品提供给一小群人
+把少量产品送给或卖给信任的顾客、企业的朋友或一个小型线上群组，并征求诚实的反馈。
+
+### 问具体的问题
+像“什么会让您再次购买？”和“您会改变什么？”这样的问题，比“您喜欢吗？”能得到更有用的答案。
+
+### 留意人们做了什么，而不只是说了什么
+观察他们是否用完、再次订购、给别人看或退货。行动是比称赞更有力的证据。
+
+### 倾听而不辩解
+感谢人们的批评，并在多位的反馈中寻找规律。我们关于收集客户反馈的指南解释了如何问得好。
+
+### 决定要改什么
+选择最重要的一两项改变，并在下一批之前完成。
+
+## 5. 清楚地使用预购和订金
+
+### 了解什么是预购
+预购是顾客同意购买尚未准备好的东西，所以您必须诚实说明何时交付，以及延误时会怎样。
+
+### 清楚说明条款
+在收款之前，写明价格、订金或全额付款、预计交货日期以及退款或取消条款。我们关于小企业合约和条款的指南解释了如何撰写。
+
+### 不要承诺无法兑现的事
+为日期留出缓冲，并在出现延误时及早告知顾客。请查看适用于预购和退款的消费者规则。我们关于客户投诉、退款和消费者权益的指南介绍了更全面的情况。
+
+### 保持付款安全并有记录
+给每位买家一张收据或确认信息，并保存一份简单的订单清单。我们关于开发票基础的指南解释了如何保持记录整齐。
+
+### 让顾客随时了解进度
+在开始生产、准备就绪和发货时各发一条简短的信息，能保持高度信任并减少询问。
+
+## 6. 为第一批定价并规划
+
+### 定价要涵盖真实成本
+确保价格涵盖所有成本并留有利润，即使在小批量下，因为小批量的单位成本往往更高。
+
+### 考虑早鸟优惠
+为预购提供适度的早鸟价可以鼓励行动，但请说明这是限时优惠，而不是永久价格。我们关于举办促销和折扣的指南解释了如何让优惠保持健康。
+
+### 设定最低数量
+决定需要多少订单才能继续，并告诉顾客如果未达到会怎样。
+
+### 规划生产时间和产能
+检查您是否能按时做出这个数量，而不必偷工减料或让团队筋疲力尽。
+
+### 保持一份简单的预算
+列出第一批的成本和预期销售，并为您愿意花费的金额设定上限。
+
+## 7. 照片、发布和处理问题
+
+### 诚实地展示产品
+在良好的光线下从几个角度拍摄清晰的照片，并准确描述尺寸、材料和用途。我们关于产品摄影和内容创作的指南解释了方法。
+
+### 制定简短的发布计划
+选定日期、一则信息、两三个渠道和一个清晰的行动号召，例如下单链接。我们关于在 WhatsApp 上服务客户的指南解释了如何处理询问。
+
+### 细心地包装第一批货
+亲手包装第一批货，这样您就能看出什么有效、什么会损坏。记下任何损坏，并在下一张订单之前改进包装。我们关于包装与环保的指南解释了各种选择。
+
+### 迅速回应问题
+如果顾客反映缺陷或延误，请道歉、解决，并从中学习。我们关于质量控制和保修的指南解释了如何公平地处理。
+
+> 小规模的发布并不是小小的志向，而是在您把整个企业押上去之前，以低成本了解顾客真正想要什么的方法。
+
+## 8. 决定是扩大、停止还是改变
+
+### 提前设定成功的衡量标准
+在发布之前，决定什么结果足以证明增加生产是合理的，例如订单、回头买家或正面反馈。
+
+### 把结果与标准比较
+诚实地查看销售、成本、退货和意见，并与您的预期比较。
+
+### 选择：扩大、改变还是停止
+迹象强劲就扩大，迹象好坏参半就改变产品或价格，迹象薄弱就停止。如果提早停止能让您避免更大的损失，那也是一种成功。
+
+### 记录您的经验
+写下您对顾客、成本和生产的了解，让下一个产品从更好的起点开始。
+
+### 规划下一步
+如果您要扩大，请规划一个融入这些经验的更大批次。您可以[浏览名录](/zh)寻找附近的供应商、包装制造商和摄影师，并[创建免费商家列表](/zh/signup)，让新顾客在您的产品线扩大时可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在推出新产品时常犯的错误
+
+- **过早做得太多。** 大规模的第一批会占用现金并掩盖问题，所以请从您亏得起的小批量开始。
+- **接受预购却没有清晰的条款。** 对日期和退款的困惑会损害信任，所以请提前写明价格、订金、交货日期和退款条款。
+- **忽略反馈所说的。** 早期意见揭示可以修正的问题，所以请在下一批之前改变最重要的一两件事。
+
+## 从哪里开始
+
+- **本周：**用两句话描述您的顾客以及您的产品解决什么问题。
+- **接下来：**制作几件样品，测试它们，并请一小群人给出诚实的反馈。
+- **然后：**设定小规模的第一批、清晰的价格和简单的预购条款。
+- **发布之后：**对照您的成功衡量标准检视结果，并决定扩大、改变还是停止。
+
+谨慎的发布让您在犯错成本仍然很小时，从真实的顾客身上学习。从小处开始，仔细倾听，只扩大证据所支持的部分。`,
+        faqs: [
+          {
+            question: "为什么要在大规模发布前测试新产品？",
+            answer:
+              "点子便宜，存货不便宜。小批量和几份预购能告诉您顾客是否真的想要这个产品、价格是否合适，而此时错误还很便宜就能纠正。",
+          },
+          {
+            question: "我的第一批应该多大？",
+            answer:
+              "选择一个您能在几周内卖掉、而且即使失败也负担得起的数量。先从几件样品开始，改进它们，然后再做小规模的第一批。",
+          },
+          {
+            question: "我如何收集有用的早期反馈？",
+            answer:
+              "把样品提供给一小群信任的人，问具体的问题，例如什么会让您再次购买，并观察人们的行为，例如再次订购或分享。感谢人们的批评，并寻找规律。",
+          },
+          {
+            question: "什么是预购，我该如何处理？",
+            answer:
+              "预购是顾客同意购买尚未准备好的东西。在收款之前，写明价格、订金或全额付款、预计交货日期和退款条款，给予收据，并向顾客更新进度。",
+          },
+          {
+            question: "如果我无法按时交付怎么办？",
+            answer:
+              "为日期留出缓冲，出现延误时及早告知顾客，并遵守您所写明的退款或取消条款。请查看适用于预购和退款的消费者规则。",
+          },
+          {
+            question: "新产品需要批准吗？",
+            answer:
+              "有些产品，例如食品、化妆品、电器和儿童用品，可能需要注册、批准、标签或检测。在销售之前，请向相关机构确认适用于您产品的规定。",
+          },
+          {
+            question: "我应该如何为第一批定价？",
+            answer:
+              "涵盖所有成本，包括材料、人工、包装、运送和您的时间，并记住小批量的单位成本往往更高。早鸟价可能有帮助，但请说明这是限时优惠。",
+          },
+          {
+            question: "我如何决定是否扩大？",
+            answer:
+              "在发布之前设定成功的衡量标准，例如订单、回头买家或正面反馈。迹象强劲就扩大，迹象好坏参半就改变产品或价格，迹象薄弱就停止，因为提早停止可以避免更大的损失。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menguji dan Melancarkan Produk Baharu dengan Kelompok Kecil dan Pra-tempahan untuk PKS Malaysia",
+        excerpt:
+          "Menguji produk baharu dengan kelompok kecil dan pra-tempahan membolehkan pelanggan mengundi dengan wang mereka sebelum anda membuat komitmen besar. Panduan ini membantu PKS Malaysia menentukan tawaran yang mudah, membuat sampel, mengumpul maklum balas, menggunakan terma pra-tempahan yang jelas, menetapkan harga pengeluaran pertama, melancarkan, dan memutuskan sama ada hendak meluaskan, mengubah atau berhenti.",
+        body: `Produk baharu terasa menarik, dan keterujaan itulah yang membuat pemilik membelanjakan terlalu banyak terlalu awal: pesanan pertama yang besar, bilik stok penuh kotak, dan pelancaran yang hanya menarik segelintir pembeli. Pelancaran yang lebih kecil dan lebih berhati-hati memberi anda pengajaran yang sama dengan risiko yang jauh lebih kecil.
+
+Menguji produk baharu dengan kelompok kecil dan pra-tempahan membolehkan pelanggan mengundi dengan wang mereka sebelum anda membuat komitmen besar. Ia menukar tekaan kepada bukti, dan membolehkan anda membaiki masalah semasa ia masih murah.
+
+Ini maklumat umum, bukan nasihat undang-undang atau keselamatan produk. Sesetengah produk, seperti makanan, kosmetik, barang elektrik dan barangan kanak-kanak, mungkin memerlukan pendaftaran, kelulusan, pelabelan atau ujian, dan peraturan pengguna boleh berubah, jadi sahkan apa yang terpakai kepada produk anda dengan pihak berkuasa berkaitan sebelum anda menjual.
+
+## 1. Fahami mengapa anda patut menguji sebelum melabur besar-besaran
+
+### Idea itu murah, stok tidak
+Idea yang baik masih boleh gagal jika harga, saiz atau rasanya salah. Mengetahuinya selepas 50 unit jauh lebih baik daripada selepas 5,000.
+
+### Pelanggan memberitahu anda apa yang mereka benar-benar mahu
+Pembeli awal menunjukkan apa yang mereka hargai, persoalkan dan abaikan. Panduan kami tentang memahami pelanggan dan penyelidikan pasaran menerangkan cara mendengar.
+
+### Kelompok kecil melindungi wang tunai anda
+Pengeluaran kecil mengikat sedikit wang. Panduan kami tentang menguruskan aliran tunai menerangkan mengapa melindungi simpanan penampan anda penting semasa pelancaran.
+
+### Ujian membina peminat awal
+Orang yang membantu membentuk produk berasa terhubung dengannya, dan mereka cenderung bercakap tentangnya. Panduan kami tentang rujukan pelanggan dan dari mulut ke mulut menerangkan bagaimana itu berkembang.
+
+## 2. Tukar idea kepada tawaran yang mudah
+
+### Tentukan untuk siapa ia
+Huraikan pelanggan dalam satu ayat, seperti "ibu bapa sibuk yang mahu snek kotak bekal yang sihat". Pelanggan yang jelas membentuk setiap pilihan lain.
+
+### Tentukan masalah yang diselesaikannya
+Nyatakan manfaat dengan jelas, seperti "menjimatkan 20 minit setiap pagi". Pembeli membayar untuk hasil, bukan ciri.
+
+### Pastikan versi pertama mudah
+Tawarkan satu atau dua versi, saiz atau perisa, bukan sepuluh. Anda boleh menambah kepelbagaian setelah anda tahu apa yang laku.
+
+### Semak apa yang sudah ada
+Lihat produk serupa dan harganya supaya produk anda mempunyai tempat yang jelas. Panduan kami tentang penyelidikan pesaing untuk PKS Malaysia menerangkan cara melakukannya dengan adil.
+
+### Semak sebarang peraturan sebelum anda melabur
+Sahkan sama ada produk anda memerlukan pendaftaran, kelulusan, pelabelan atau ujian, dan sama ada anda memerlukan sebarang lesen. Panduan kami tentang lesen dan permit perniagaan di Malaysia menerangkan gambaran yang lebih luas.
+
+## 3. Buat sampel dan kelompok pertama yang kecil
+
+### Mulakan dengan beberapa sampel
+Buat segelintir, uji sendiri, dan minta beberapa orang yang dipercayai mencubanya dan bersikap jujur.
+
+### Perbaiki sebelum meluaskan
+Baiki masalah yang jelas pada rasa, kesesuaian, kemasan atau ketahanan sebelum anda membuat lebih banyak. Perubahan kecil sekarang murah.
+
+### Tentukan saiz pengeluaran pertama
+Pilih kuantiti yang boleh anda jual dalam beberapa minggu dan mampu rugi jika ia gagal. Panduan kami tentang menguruskan inventori dan stok menerangkan cara merancang kuantiti.
+
+### Jejaki kos sebenar
+Rekodkan bahan, upah, pembungkusan, penghantaran dan masa anda. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menukarnya kepada harga.
+
+### Simpan rekod perubahan
+Tulis apa yang anda ubah antara sampel dan mengapa. Ia membantu anda mengulang apa yang berkesan.
+
+## 4. Kumpulkan maklum balas awal
+
+### Tawarkan sampel kepada kumpulan kecil
+Beri atau jual sejumlah kecil kepada pelanggan yang dipercayai, rakan perniagaan atau kumpulan dalam talian yang kecil, dan minta maklum balas yang jujur.
+
+### Tanya soalan yang khusus
+Soalan seperti "apa yang akan membuat anda membeli ini lagi?" dan "apa yang akan anda ubah?" memberi jawapan lebih berguna daripada "adakah anda suka?".
+
+### Catat apa yang orang lakukan, bukan hanya apa yang mereka katakan
+Perhatikan sama ada mereka menghabiskannya, memesannya semula, menunjukkannya kepada orang lain atau memulangkannya. Tindakan ialah bukti yang lebih kukuh daripada pujian.
+
+### Dengar tanpa membela diri
+Ucap terima kasih atas kritikan, dan cari corak merentasi beberapa orang. Panduan kami tentang mengumpul maklum balas pelanggan menerangkan cara bertanya dengan baik.
+
+### Putuskan apa yang hendak diubah
+Pilih satu atau dua perubahan yang paling penting, dan lakukannya sebelum kelompok seterusnya.
+
+## 5. Gunakan pra-tempahan dan deposit dengan jelas
+
+### Fahami apa itu pra-tempahan
+Pra-tempahan ialah pelanggan bersetuju membeli sesuatu yang belum siap, jadi anda mesti jujur tentang bila ia akan dihantar dan apa yang berlaku jika ia lewat.
+
+### Nyatakan terma dengan jelas
+Tunjukkan harga, deposit atau bayaran penuh, tarikh penghantaran dijangka dan terma bayaran balik atau pembatalan sebelum anda menerima bayaran. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan cara menulisnya.
+
+### Jangan menjanjikan apa yang tidak dapat anda hantar
+Tambah penampan pada tarikh anda, dan beritahu pelanggan lebih awal jika sesuatu tergelincir. Semak peraturan pengguna yang terpakai kepada pra-tempahan dan bayaran balik. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan gambaran yang lebih luas.
+
+### Pastikan pembayaran selamat dan direkodkan
+Beri setiap pembeli resit atau pengesahan, dan simpan senarai pesanan yang mudah. Panduan kami tentang asas pengeluaran invois menerangkan cara menyimpan rekod dengan kemas.
+
+### Kemas kini pelanggan
+Mesej ringkas apabila pengeluaran bermula, apabila ia siap dan apabila ia dihantar mengekalkan kepercayaan tinggi dan soalan rendah.
+
+## 6. Tetapkan harga dan rancang pengeluaran pertama
+
+### Tetapkan harga untuk menampung kos sebenar
+Pastikan harga menampung semua kos dan meninggalkan margin, walaupun pada isi padu kecil, di mana kos seunit selalunya lebih tinggi.
+
+### Pertimbangkan tawaran awal
+Harga awal yang sederhana untuk pra-tempahan boleh menggalakkan tindakan, tetapi jelaskan ia tawaran terhad dan bukan harga tetap. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara mengekalkan tawaran yang sihat.
+
+### Tetapkan bilangan minimum
+Putuskan berapa banyak pesanan yang anda perlukan untuk meneruskan, dan beritahu pelanggan apa yang berlaku jika ia tidak dicapai.
+
+### Rancang masa dan kapasiti pengeluaran
+Semak bahawa anda boleh menghasilkan kuantiti itu tepat pada masanya tanpa memotong jalan atau memenatkan pasukan anda.
+
+### Simpan belanjawan yang mudah
+Senaraikan kos dan jualan dijangka bagi pengeluaran pertama, dan tetapkan had berapa yang sanggup anda belanjakan.
+
+## 7. Gambar, pelancaran dan menangani masalah
+
+### Tunjukkan produk dengan jujur
+Ambil gambar yang jelas dalam cahaya yang baik dari beberapa sudut, dan huraikan saiz, bahan dan kegunaan dengan tepat. Panduan kami tentang fotografi produk dan penciptaan kandungan menerangkan caranya.
+
+### Buat pelan pelancaran yang ringkas
+Pilih tarikh, mesej, dua atau tiga saluran dan satu seruan tindakan yang jelas, seperti pautan untuk memesan. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara mengendalikan pertanyaan.
+
+### Bungkus kelompok pertama dengan teliti
+Bungkus kelompok pertama dengan tangan supaya anda dapat melihat apa yang berfungsi dan apa yang pecah. Catat sebarang kerosakan dan perbaiki pembungkusan sebelum pesanan seterusnya. Panduan kami tentang pembungkusan dan menjadi lebih hijau menerangkan pilihannya.
+
+### Balas masalah dengan cepat
+Jika pelanggan melaporkan kecacatan atau kelewatan, mohon maaf, betulkan dan belajar daripadanya. Panduan kami tentang kawalan kualiti dan waranti menerangkan cara mengendalikannya dengan adil.
+
+> Pelancaran kecil bukan cita-cita kecil, ia cara belajar dengan murah apa yang pelanggan benar-benar mahu sebelum anda mempertaruhkan perniagaan padanya.
+
+## 8. Putuskan sama ada hendak meluaskan, berhenti atau mengubah
+
+### Tetapkan ukuran kejayaan lebih awal
+Putuskan hasil apa yang membenarkan pengeluaran lebih banyak, seperti pesanan, pembeli berulang atau maklum balas positif, sebelum anda melancarkan.
+
+### Bandingkan keputusan dengan ukuran anda
+Lihat jualan, kos, pemulangan dan komen dengan jujur, dan bandingkan dengan apa yang anda jangka.
+
+### Pilih: meluaskan, mengubah atau berhenti
+Luaskan jika tanda-tandanya kuat, ubah produk atau harga jika tanda-tandanya bercampur, dan berhenti jika tanda-tandanya lemah. Berhenti awal ialah kejayaan jika ia menyelamatkan anda daripada kerugian yang lebih besar.
+
+### Rekodkan pengajaran anda
+Tulis apa yang anda pelajari tentang pelanggan, kos dan pengeluaran, supaya produk seterusnya bermula dari tempat yang lebih baik.
+
+### Rancang langkah seterusnya
+Jika anda meluaskan, rancang kelompok lebih besar dengan pengajaran itu dimasukkan. Anda boleh [layari direktori](/ms) untuk mencari pembekal, pembuat pembungkusan dan jurugambar berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan baharu dapat mencari perniagaan dan butiran hubungan anda apabila barisan produk anda berkembang.
+
+## Kesilapan biasa PKS Malaysia semasa melancarkan produk baharu
+
+- **Membuat terlalu banyak terlalu awal.** Pengeluaran pertama yang besar mengikat wang tunai dan menyembunyikan masalah, jadi mulakan dengan kelompok kecil yang mampu anda rugi.
+- **Menerima pra-tempahan tanpa terma yang jelas.** Kekeliruan tentang tarikh dan bayaran balik merosakkan kepercayaan, jadi nyatakan harga, deposit, tarikh penghantaran dan terma bayaran balik lebih awal.
+- **Mengabaikan apa yang dikatakan maklum balas.** Komen awal mendedahkan masalah yang boleh dibaiki, jadi ubah satu atau dua perkara yang penting sebelum kelompok seterusnya.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Huraikan pelanggan anda dan masalah yang diselesaikan produk anda dalam dua ayat.
+- **Seterusnya:** Buat beberapa sampel, uji, dan minta kumpulan kecil memberi maklum balas yang jujur.
+- **Kemudian:** Tetapkan kelompok pertama yang kecil, harga yang jelas dan terma pra-tempahan yang mudah.
+- **Selepas pelancaran:** Semak keputusan anda berbanding ukuran kejayaan anda, dan putuskan untuk meluaskan, mengubah atau berhenti.
+
+Pelancaran yang teliti membolehkan anda belajar daripada pelanggan sebenar semasa kos kesilapan masih kecil. Mulakan kecil, dengar dengan teliti, dan kembangkan hanya apa yang disokong oleh bukti.`,
+        faqs: [
+          {
+            question: "Mengapa menguji produk baharu sebelum pelancaran besar?",
+            answer:
+              "Idea itu murah tetapi stok tidak. Kelompok kecil dan beberapa pra-tempahan memberitahu anda sama ada pelanggan benar-benar mahukan produk itu, pada harga yang betul, semasa kesilapan masih murah untuk dibetulkan.",
+          },
+          {
+            question: "Seberapa besar kelompok pertama saya patut?",
+            answer:
+              "Pilih kuantiti yang boleh anda jual dalam beberapa minggu dan mampu rugi jika ia gagal. Mulakan dengan beberapa sampel, perbaikinya, kemudian buat pengeluaran pertama yang kecil.",
+          },
+          {
+            question: "Bagaimana saya mengumpul maklum balas awal yang berguna?",
+            answer:
+              "Tawarkan sampel kepada kumpulan kecil yang dipercayai, tanya soalan khusus seperti apa yang akan membuat anda membeli lagi, dan perhatikan apa yang orang lakukan, seperti memesan semula atau berkongsi. Ucap terima kasih atas kritikan dan cari corak.",
+          },
+          {
+            question: "Apakah pra-tempahan dan bagaimana saya patut mengendalikannya?",
+            answer:
+              "Pra-tempahan ialah pelanggan bersetuju membeli sesuatu yang belum siap. Nyatakan harga, deposit atau bayaran penuh, tarikh penghantaran dijangka dan terma bayaran balik sebelum menerima bayaran, beri resit, dan kemas kini pelanggan tentang kemajuan.",
+          },
+          {
+            question: "Bagaimana jika saya tidak dapat menghantar tepat pada masanya?",
+            answer:
+              "Tambah penampan pada tarikh anda, beritahu pelanggan lebih awal jika sesuatu tergelincir, dan ikut terma bayaran balik atau pembatalan yang anda nyatakan. Semak peraturan pengguna yang terpakai kepada pra-tempahan dan bayaran balik.",
+          },
+          {
+            question: "Adakah saya memerlukan kelulusan untuk produk baharu?",
+            answer:
+              "Sesetengah produk, seperti makanan, kosmetik, barang elektrik dan barangan kanak-kanak, mungkin memerlukan pendaftaran, kelulusan, pelabelan atau ujian. Sahkan apa yang terpakai kepada produk anda dengan pihak berkuasa berkaitan sebelum anda menjual.",
+          },
+          {
+            question: "Bagaimana saya patut menetapkan harga pengeluaran pertama?",
+            answer:
+              "Tampung semua kos, termasuk bahan, upah, pembungkusan, penghantaran dan masa anda, dan ingat bahawa kelompok kecil sering menelan kos lebih tinggi seunit. Harga awal boleh membantu, jika anda jelaskan ia tawaran terhad.",
+          },
+          {
+            question: "Bagaimana saya memutuskan sama ada hendak meluaskan?",
+            answer:
+              "Tetapkan ukuran kejayaan sebelum pelancaran, seperti pesanan, pembeli berulang atau maklum balas positif. Luaskan jika tanda-tandanya kuat, ubah produk atau harga jika bercampur, dan berhenti jika lemah, kerana berhenti awal boleh menyelamatkan kerugian yang lebih besar.",
+          },
+        ],
+      },
+    },
+  },
 ];
