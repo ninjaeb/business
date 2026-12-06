@@ -15,20 +15,18 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Handling Workplace Conflict, Staff Complaints, and Warnings for Malaysian SMEs**
-   — Why small teams still need a fair process, spotting early signs of
-   conflict, listening to both sides, informal conversations before formal
-   steps, recording what was said and agreed, handling a formal complaint
-   fairly and confidentially, giving clear warnings and improvement plans
-   (to hedge, confirm current employment rules and get advice before
-   serious action), supporting managers, protecting team morale, and
-   learning from each case to prevent the next.
+1. **Reducing Waste and Spoilage in Food and Retail Businesses in Malaysia**
+   — Why waste quietly eats profit, measuring what is thrown away and why,
+   ordering and stock rotation that match real demand, portion and batch
+   sizes, storage and handling basics (to hedge, confirm current food
+   safety rules), pricing and promoting items that are close to their
+   date fairly and honestly, donations and reuse options, staff habits and
+   training, simple waste logs, and reviewing results monthly.
 
-2. **Managing Business Expenses, Receipts, and Staff Claims for Malaysian SMEs**
-   — Why everyday spending needs simple controls, keeping receipts and
-   recording every expense, separating personal and business spending,
-   setting a staff claims policy with limits and approval, petty cash and
-   company cards done safely, monthly review to catch leaks, spotting
-   duplicate or unusual claims, what records to keep for the accountant
-   (to hedge, confirm tax treatment and retention periods), and building
-   a habit that scales as the team grows.
+2. **Remote Work and Hybrid Arrangements for Malaysian SME Teams**
+   — When working from home suits a role, setting clear expectations for
+   hours, availability, and output, choosing simple tools for chat, files,
+   and meetings, keeping data and devices secure (to hedge, confirm current
+   data and employment rules), staying connected as a team, measuring work
+   fairly without watching every minute, handling equipment and costs,
+   supporting wellbeing, and reviewing the arrangement after a trial.

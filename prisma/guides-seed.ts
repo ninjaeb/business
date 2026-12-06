@@ -60688,4 +60688,1332 @@ Pelancaran yang teliti membolehkan anda belajar daripada pelanggan sebenar semas
       },
     },
   },
+  {
+    slug: "workplace-conflict-and-staff-complaints-for-malaysian-smes",
+    title: "Handling Workplace Conflict, Staff Complaints, and Warnings for Malaysian SMEs",
+    seoTitle: "Workplace Conflict, Complaints and Warnings: Malaysian SMEs",
+    seoDescription:
+      "Handle conflict fairly: spot early signs, listen to both sides, try informal talks, run complaints confidentially, give clear warnings, prevent repeats.",
+    coverImage: {
+      file: "workplace-conflict-and-staff-complaints-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with short blonde hair and glasses in a navy blazer holding a clipboard faces a woman in a white sleeveless top across a scratched metal table in a bright brick-walled room with a large plant",
+      altTranslations: {
+        zh: "一位留着金色短发、戴眼镜、身穿深蓝色西装外套、手握写字板的女士，隔着一张有刮痕的金属桌子面对一位身穿白色无袖上衣的女士，所在的明亮砖墙房间里有一盆大植物",
+        ms: "Seorang wanita berambut perang pendek dan berkaca mata berblazer biru laut memegang papan klip berhadapan dengan seorang wanita berbaju putih tanpa lengan merentasi meja logam yang bercalar di bilik berdinding bata yang terang dengan pokok besar",
+      },
+    },
+    contentImages: {
+      tension: {
+        file: "workplace-conflict-and-staff-complaints-for-malaysian-smes-talk.webp",
+        mimeType: "image/webp",
+        alt: "A man in a black blazer and pink shirt standing and gesturing sharply while a woman in a beige blazer seated beside him rests her hand on her forehead, with a colleague's head in the foreground and blinds behind",
+        altTranslations: {
+          zh: "一位身穿黑色西装外套和粉色衬衫的男士站着，用力比划，坐在旁边的一位身穿米色西装外套的女士用手扶着额头，前景是一位同事的头部，身后是百叶窗",
+          ms: "Seorang lelaki berblazer hitam dan berkemeja merah jambu berdiri sambil bergerak tangan dengan tegas manakala seorang wanita berblazer krim yang duduk di sebelahnya meletakkan tangan di dahi, dengan kepala seorang rakan sekerja di latar depan dan bidai di belakang",
+        },
+        after: "Step in early, stay calm, and speak to each person privately first.",
+        afterTranslations: {
+          zh: "及早介入，保持冷静，先分别私下与每个人交谈。",
+          ms: "Masuk campur lebih awal, kekal tenang, dan bercakap dengan setiap orang secara peribadi dahulu.",
+        },
+      },
+    },
+    excerpt:
+      "In a small business, a disagreement between two people can quickly affect the whole team. This guide helps Malaysian SMEs spot early signs of conflict, listen to both sides, try informal conversations first, handle formal complaints fairly and confidentially, give clear warnings, and learn from each case.",
+    body: `In a small business, people work close together, share space, and depend on each other every day. That closeness is a strength, but it also means a disagreement between two people can quickly affect the whole team.
+
+Many owners avoid conflict until it becomes serious, or they react in anger and make it worse. A calm, fair process for listening, recording, and responding protects the team, the business, and you.
+
+This is general information, not legal or HR advice. Employment rules on complaints, warnings, discipline, and dismissal are detailed and can change, and serious cases can carry legal risk, so confirm the current requirements with the relevant authority or a qualified adviser before you take formal action.
+
+## 1. Understand why even small teams need a fair process
+
+### Unresolved conflict spreads
+A quiet grudge between two people soon affects meetings, service, and mood. Others take sides, and good people may leave. Our guide on keeping your best people explains why morale matters.
+
+### Fairness builds trust
+When staff see that complaints are heard and handled consistently, they feel safe raising problems early, while they are still small.
+
+### A process protects the owner
+A clear, documented approach shows that you acted reasonably, which matters if a case becomes serious.
+
+### Not every disagreement is a complaint
+Differences of opinion, personality clashes, and real misconduct need different responses. Learning to tell them apart saves time and avoids overreaction.
+
+### Small teams feel conflict more
+With only a handful of people, you cannot simply move someone to another department. That makes early, honest handling even more important.
+
+## 2. Spot early signs of conflict
+
+### Watch for changes in behaviour
+Short answers, avoided conversations, gossip, absences, or a drop in quality can signal a problem under the surface.
+
+### Listen to side comments
+Remarks to colleagues, jokes with an edge, and complaints in chat groups often show where tension lies.
+
+### Notice workload and role issues
+Many conflicts start from unclear roles, uneven workloads, or schedules that feel unfair. Our guide on payroll basics and staff scheduling explains how to plan shifts fairly.
+
+### Check in regularly
+Short one-to-one chats help you hear concerns before they grow. Our guide on giving employee feedback and performance reviews explains how to run them.
+
+### Ask a simple question
+"Is anything getting in the way of your work?" often opens a conversation that would not start on its own.
+
+## 3. Step in early and listen to both sides
+
+### Choose a private, calm setting
+Step in early, stay calm, and speak to each person privately first. Public confrontation makes people defensive.
+
+### Listen before you judge
+Let each person describe what happened in their own words without interruption. Ask open questions and avoid taking sides.
+
+### Separate facts from feelings
+Note what actually happened, such as dates and words used, and also how the person felt. Both matter, but they are different.
+
+### Check your own reaction
+If you feel angry or close to one of the people involved, pause. Take time before responding so that your decisions stay fair.
+
+### Avoid promises you cannot keep
+Do not promise secrecy or outcomes before you know the facts. Say what you will do next and when.
+
+### Take notes
+Write down who said what, when, and what was agreed. Keep the notes secure, because they contain personal information.
+
+## 4. Try informal conversations before formal steps
+
+### Start with a quiet word
+Many problems are solved by a clear, kind conversation that explains the issue and the standard you expect.
+
+### Bring the people together when it is safe
+If both are willing, a facilitated conversation with ground rules can clear misunderstandings. Do not force it if one person feels unsafe.
+
+### Agree on small changes
+Agree on specific actions, such as how to share tasks or communicate, and a date to check in.
+
+### Follow up
+A short check-in a week or two later shows you take it seriously and lets you catch any return of the problem.
+
+### Know when informal is not enough
+Serious matters, such as harassment, threats, theft, or safety risks, should not be handled informally. Confirm current requirements and get advice. Our guide on workplace safety for Malaysian SMEs explains safety duties.
+
+## 5. Handle a formal complaint fairly and confidentially
+
+### Have a simple written route
+Tell staff how to raise a complaint, to whom, and what will happen next. Our guide on employee handbook and HR policies explains how to write this down.
+
+### Acknowledge the complaint promptly
+Confirm that it was received, explain the next steps, and give a realistic timeline.
+
+### Look at the facts
+Gather what the complainant says, what the other person says, and any evidence or witnesses, and keep an open mind.
+
+### Keep it confidential
+Share details only with those who need to know, and remind people not to discuss it. Our guide on PDPA compliance for Malaysian SMEs explains your duties with personal data.
+
+### Decide who should handle it
+If the complaint involves you or a family member, ask a neutral person, such as an adviser or a senior colleague, to help, so the process is seen to be fair.
+
+### Protect people from retaliation
+Make it clear that nobody will be punished for raising a concern in good faith, and watch for subtle pressure afterwards.
+
+## 6. Give clear warnings and improvement plans
+
+### Be specific about the problem
+Describe what happened, when, and which standard or rule was not met. Vague criticism cannot be acted on.
+
+### Let the person respond
+Give the person a chance to explain before you decide, and consider what they say.
+
+### Choose a proportionate response
+Match the response to the seriousness, from a conversation to a written warning, and treat similar cases in similar ways. Confirm current rules and get advice before serious action.
+
+### Write an improvement plan
+State the change needed, the support you will give, and a date to review. Keep a copy, and give one to the employee.
+
+> A fair process is not a way to avoid hard conversations, it is how you have them calmly, consistently, and with a record that protects everyone.
+
+### Be careful with termination
+Dismissal carries legal risk and must follow current rules. Our guide on terminating an employee in Malaysia explains the basics, and an adviser can help with specific cases.
+
+## 7. Support managers and protect team morale
+
+### Train managers to listen
+Supervisors are often the first to hear of a problem. Show them how to listen, stay neutral, and know when to involve you.
+
+### Back your managers fairly
+Support their decisions when they followed the process, and help them improve when they did not.
+
+### Look after those affected
+Colleagues who witnessed the conflict may feel uneasy. A short, calm conversation can restore confidence.
+
+### Keep the team informed without gossip
+Share only what is needed, such as changes to schedules or roles, and avoid personal details.
+
+### Give managers simple tools
+A one-page guide with example questions, a note template, and a reminder of when to escalate helps managers act consistently.
+
+### Celebrate good teamwork
+Recognise people who help others, share the load, and solve problems quietly.
+
+## 8. Learn from each case and prevent the next
+
+### Look for the root cause
+Ask whether the conflict came from unclear roles, workload, poor communication, or a gap in your rules. Fix the cause, not only the symptom.
+
+### Update your policies
+If a case showed a gap, update your handbook and tell the team. Our guide on standard operating procedures and checklists explains how to keep routines clear.
+
+### Keep records tidy
+Store records securely, for only as long as needed, and delete them when no longer needed.
+
+### Review your own role
+Consider whether your own behaviour, such as favouritism or last-minute changes, contributed.
+
+### Ask for help when needed
+For difficult or serious cases, get advice early. You can [browse the directory](/en) to find HR advisers, mediators, and trainers near you, and [create a free business listing](/en/signup) so that candidates and customers can find your business and see how you run it.
+
+## Common mistakes Malaysian SMEs make with workplace conflict
+
+- **Waiting until it explodes.** Small problems become large ones, so step in early and listen privately.
+- **Taking sides before hearing everyone.** It destroys trust, so hear each person and record the facts.
+- **Skipping the written record.** Without notes, no one remembers the same thing, so write down what was said and agreed.
+
+## Where to start
+
+- **This week:** Write a one-page route for raising a complaint, and share it with the team.
+- **Next:** Hold short one-to-one chats with each person, and note any concerns.
+- **Then:** Practise listening to both sides, and keep simple, secure notes.
+- **Every quarter:** Review any cases, fix root causes, and update your policies.
+
+Conflict is a normal part of working together. A calm, fair, and well-recorded response turns it into a chance to build trust and make the team stronger.`,
+    faqs: [
+      {
+        question: "Why does a small team need a fair process for conflict?",
+        answer:
+          "Unresolved conflict spreads quickly in a small team, and fair, consistent handling builds trust, encourages people to raise problems early, and protects you if a case becomes serious.",
+      },
+      {
+        question: "How do I spot conflict early?",
+        answer:
+          "Watch for changes in behaviour such as short answers, avoided conversations, gossip, absences, or falling quality, and listen to side comments. Regular one-to-one chats and a simple question such as is anything getting in the way of your work help.",
+      },
+      {
+        question: "What should I do first when two people clash?",
+        answer:
+          "Step in early, stay calm, and speak to each person privately. Listen before you judge, separate facts from feelings, avoid promises you cannot keep, and take notes.",
+      },
+      {
+        question: "When is an informal conversation enough?",
+        answer:
+          "Many problems are solved by a clear, kind conversation and agreed small changes with a follow-up. Serious matters such as harassment, threats, theft, or safety risks should not be handled informally.",
+      },
+      {
+        question: "How should I handle a formal complaint?",
+        answer:
+          "Have a simple written route, acknowledge the complaint promptly, gather the facts from all sides, keep it confidential, and protect people from retaliation. If the complaint involves you or a family member, ask a neutral person to help.",
+      },
+      {
+        question: "What makes a warning fair?",
+        answer:
+          "Be specific about the problem, let the person respond, choose a proportionate response, treat similar cases similarly, and write an improvement plan with support and a review date. Confirm current rules and get advice before serious action.",
+      },
+      {
+        question: "Can I dismiss someone after a conflict?",
+        answer:
+          "Dismissal carries legal risk and must follow current rules, so get advice before you act. A fair process, clear records, and proportionate steps matter.",
+      },
+      {
+        question: "How do I prevent the next conflict?",
+        answer:
+          "Look for the root cause, such as unclear roles, workload, or communication, update your policies, train managers to listen, keep records tidy and secure, and review your own behaviour as well.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "处理职场冲突、员工投诉和警告：马来西亚中小企业指南",
+        excerpt:
+          "在小企业里，两个人之间的分歧会很快影响整个团队。本指南帮助马来西亚中小企业发现冲突的早期迹象，听取双方，先尝试非正式的交谈，公平而保密地处理正式投诉，给予清晰的警告，并从每个案例中学习。",
+        body: `在小企业里，人们近距离共事、共用空间，每天互相依赖。这种亲近是一种优势，但也意味着两个人之间的分歧会很快影响整个团队。
+
+许多老板回避冲突，直到它变得严重，或者在气头上反应而让情况更糟。一套冷静而公平的倾听、记录和回应的做法，能保护团队、企业和您自己。
+
+本文仅为一般信息，并非法律或人力资源意见。关于投诉、警告、纪律处分和解雇的雇佣规定繁复且可能变动，严重案件还可能带来法律风险，因此在采取正式行动之前，请向相关机构或合资格的顾问确认当前要求。
+
+## 1. 了解为什么连小团队也需要公平的流程
+
+### 未解决的冲突会扩散
+两个人之间悄悄的怨恨很快就会影响会议、服务和气氛。其他人会站队，好员工可能离开。我们关于留住最佳人才的指南解释了为什么士气很重要。
+
+### 公平建立信任
+当员工看到投诉被听取并一致地处理，他们会觉得在问题还小的时候提出来是安全的。
+
+### 流程保护老板
+清晰、有记录的做法表明您采取了合理的行动，这在案件变得严重时很重要。
+
+### 小团队更能感受到冲突
+只有寥寥几个人时，您不能简单地把某人调到另一个部门。这使得及早而诚实的处理更加重要。
+
+### 并非每次分歧都是投诉
+意见不合、性格冲突和真正的不当行为需要不同的回应。学会区分它们能节省时间并避免反应过度。
+
+## 2. 发现冲突的早期迹象
+
+### 留意行为的变化
+简短的回答、回避交谈、闲话、缺勤或质量下降，可能暗示表面之下有问题。
+
+### 倾听旁敲侧击的话
+对同事的评论、带刺的玩笑以及聊天群组里的抱怨，往往显示紧张的所在。
+
+### 留意工作量和职责问题
+许多冲突始于职责不清、工作量不均或让人觉得不公平的排班。我们关于薪资基础和员工排班的指南解释了如何公平地安排轮班。
+
+### 定期沟通
+简短的一对一交谈能让您在担忧扩大之前听到它们。我们关于给予员工反馈和绩效评估的指南解释了如何进行。
+
+### 问一个简单的问题
+“有什么妨碍您工作吗？”往往能打开一场本来不会自行开始的对话。
+
+## 3. 及早介入并听取双方
+
+### 选择私下而平静的场合
+及早介入，保持冷静，先分别私下与每个人交谈。公开对质会让人产生防御心理。
+
+### 先倾听再判断
+让每个人用自己的话描述发生了什么，不要打断。提出开放式问题，避免偏袒任何一方。
+
+### 区分事实与感受
+记下实际发生了什么，例如日期和所说的话，也记下对方的感受。两者都重要，但它们不同。
+
+### 检查自己的反应
+如果您感到愤怒或与当事人之一关系亲近，请先停一停。给自己一些时间再回应，让您的决定保持公平。
+
+### 避免做出无法兑现的承诺
+在了解事实之前，不要承诺保密或结果。说明您接下来会做什么以及何时做。
+
+### 做笔记
+写下谁在何时说了什么，以及达成了什么共识。请妥善保管笔记，因为其中包含个人信息。
+
+## 4. 在正式步骤之前先尝试非正式的交谈
+
+### 从私下的一句话开始
+许多问题通过一次清晰而友善的交谈就能解决，说明问题以及您所期望的标准。
+
+### 在安全时让双方坐到一起
+如果双方都愿意，在设定基本规则的情况下进行的协调对话可以消除误会。如果有人感到不安全，请不要强迫。
+
+### 约定细小的改变
+约定具体的行动，例如如何分担任务或沟通，以及检视的日期。
+
+### 跟进
+一两周后简短的回访表明您很重视，也让您能发现问题是否复发。
+
+### 知道非正式何时不够
+严重的事项，例如骚扰、威胁、盗窃或安全风险，不应以非正式方式处理。请确认当前要求并寻求建议。我们关于马来西亚中小企业工作场所安全的指南解释了安全责任。
+
+## 5. 公平而保密地处理正式投诉
+
+### 设立简单的书面途径
+告诉员工如何提出投诉、向谁提出以及接下来会发生什么。我们关于员工手册和人力资源政策的指南解释了如何写下来。
+
+### 及时确认收到投诉
+确认已收到，说明接下来的步骤，并给出现实的时间表。
+
+### 查看事实
+收集投诉人所说的、另一方所说的，以及任何证据或证人，并保持开放的心态。
+
+### 保守机密
+只与需要知道的人分享细节，并提醒人们不要议论。我们关于马来西亚中小企业个人数据保护法令合规的指南解释了您在处理个人数据时的责任。
+
+### 决定由谁来处理
+如果投诉涉及您或家人，请请一位中立的人，例如顾问或资深同事，来协助，让流程显得公平。
+
+### 保护人们免遭报复
+明确表示没有人会因善意地提出担忧而受到惩罚，并留意事后的微妙压力。
+
+## 6. 给予清晰的警告和改进计划
+
+### 对问题要具体
+描述发生了什么、何时发生，以及哪项标准或规则没有达到。含糊的批评无从付诸行动。
+
+### 让对方回应
+在您做决定之前，给对方解释的机会，并考虑他们所说的。
+
+### 选择相称的回应
+让回应与严重程度相称，从一次谈话到书面警告，并以类似的方式处理类似的案件。在采取严重行动之前，请确认当前规定并寻求建议。
+
+### 写一份改进计划
+写明需要的改变、您将提供的支持以及检视日期。保留一份副本，并给员工一份。
+
+> 公平的流程不是回避艰难对话的方法，而是您以冷静、一致，并留有保护每个人的记录的方式来进行这些对话。
+
+### 谨慎对待终止雇佣
+解雇带有法律风险，必须遵循当前的规定。我们关于在马来西亚终止雇佣员工的指南解释了基本知识，顾问可以协助具体的案件。
+
+## 7. 支持管理者并保护团队士气
+
+### 培训管理者倾听
+主管往往最先听到问题。向他们示范如何倾听、保持中立，并知道何时让您介入。
+
+### 公平地支持您的管理者
+当他们遵循了流程时，支持他们的决定；当他们没有时，帮助他们改进。
+
+### 照顾受影响的人
+目睹冲突的同事可能感到不安。一次简短而平静的交谈可以恢复信心。
+
+### 在不传闲话的前提下让团队知情
+只分享必要的内容，例如排班或职责的变动，并避免个人细节。
+
+### 给管理者简单的工具
+一页纸的指南，附有示例问题、笔记模板以及何时上报的提醒，能帮助管理者一致地行事。
+
+### 表扬良好的团队合作
+肯定那些帮助他人、分担工作并悄悄解决问题的人。
+
+## 8. 从每个案例中学习并预防下一次
+
+### 寻找根本原因
+问问冲突是否源于职责不清、工作量、沟通不良或规则上的漏洞。要修正原因，而不只是症状。
+
+### 更新您的政策
+如果某个案例显示出漏洞，请更新您的手册并告诉团队。我们关于标准作业程序和检查清单的指南解释了如何让例行工作保持清晰。
+
+### 保持记录整齐
+安全存放记录，只保留所需的时间，并在不再需要时删除。
+
+### 检视自己的角色
+想想自己的行为，例如偏心或临时改变安排，是否有所影响。
+
+### 需要时寻求协助
+对于困难或严重的案件，请及早寻求建议。您可以[浏览名录](/zh)寻找附近的人力资源顾问、调解人和培训师，并[创建免费商家列表](/zh/signup)，让求职者和顾客可以找到您的企业并了解您如何经营。
+
+## 马来西亚中小企业在处理职场冲突方面常犯的错误
+
+- **等到爆发才处理。** 小问题会变成大问题，所以请及早介入并私下倾听。
+- **在听取所有人之前就站队。** 这会摧毁信任，所以请听取每个人并记录事实。
+- **省略书面记录。** 没有笔记，没有人会记得同样的事，所以请写下所说的和约定的。
+
+## 从哪里开始
+
+- **本周：**写一页提出投诉的途径，并与团队分享。
+- **接下来：**与每个人进行简短的一对一交谈，并记下任何担忧。
+- **然后：**练习倾听双方，并保留简单而安全的笔记。
+- **每个季度：**检视所有案例，修正根本原因，并更新您的政策。
+
+冲突是共事中正常的一部分。冷静、公平且记录完备的回应，能把它变成建立信任、让团队更强大的机会。`,
+        faqs: [
+          {
+            question: "为什么小团队也需要公平的冲突处理流程？",
+            answer:
+              "未解决的冲突在小团队里扩散很快，而公平、一致的处理能建立信任，鼓励人们及早提出问题，并在案件变得严重时保护您。",
+          },
+          {
+            question: "我如何及早发现冲突？",
+            answer:
+              "留意行为的变化，例如简短的回答、回避交谈、闲话、缺勤或质量下降，并倾听旁敲侧击的话。定期的一对一交谈以及一个简单的问题，例如有什么妨碍您工作吗，会有帮助。",
+          },
+          {
+            question: "两个人起冲突时我应该先做什么？",
+            answer:
+              "及早介入，保持冷静，分别私下与每个人交谈。先倾听再判断，区分事实与感受，避免做出无法兑现的承诺，并做笔记。",
+          },
+          {
+            question: "什么时候非正式的交谈就够了？",
+            answer:
+              "许多问题通过一次清晰而友善的交谈、约定细小的改变并跟进就能解决。严重的事项，例如骚扰、威胁、盗窃或安全风险，不应以非正式方式处理。",
+          },
+          {
+            question: "我应该如何处理正式投诉？",
+            answer:
+              "设立简单的书面途径，及时确认收到投诉，从各方收集事实，保守机密，并保护人们免遭报复。如果投诉涉及您或家人，请请一位中立的人协助。",
+          },
+          {
+            question: "怎样的警告才算公平？",
+            answer:
+              "对问题要具体，让对方回应，选择相称的回应，以类似的方式处理类似的案件，并写一份附有支持和检视日期的改进计划。在采取严重行动之前，请确认当前规定并寻求建议。",
+          },
+          {
+            question: "冲突之后我可以解雇某人吗？",
+            answer:
+              "解雇带有法律风险，必须遵循当前的规定，所以行动前请寻求建议。公平的流程、清晰的记录和相称的步骤很重要。",
+          },
+          {
+            question: "我如何预防下一次冲突？",
+            answer:
+              "寻找根本原因，例如职责不清、工作量或沟通问题，更新您的政策，培训管理者倾听，保持记录整齐而安全，并检视您自己的行为。",
+          },
+        ],
+      },
+      ms: {
+        title: "Mengendalikan Konflik di Tempat Kerja, Aduan Kakitangan dan Amaran untuk PKS Malaysia",
+        excerpt:
+          "Dalam perniagaan kecil, perselisihan antara dua orang boleh cepat menjejaskan seluruh pasukan. Panduan ini membantu PKS Malaysia mengesan tanda awal konflik, mendengar kedua-dua pihak, mencuba perbualan tidak rasmi dahulu, mengendalikan aduan rasmi dengan adil dan sulit, memberi amaran yang jelas, dan belajar daripada setiap kes.",
+        body: `Dalam perniagaan kecil, orang bekerja dengan rapat, berkongsi ruang dan bergantung antara satu sama lain setiap hari. Keakraban itu satu kekuatan, tetapi ia juga bermakna perselisihan antara dua orang boleh cepat menjejaskan seluruh pasukan.
+
+Ramai pemilik mengelak konflik sehingga ia menjadi serius, atau bertindak balas dalam kemarahan dan memburukkannya. Proses yang tenang dan adil untuk mendengar, merekod dan bertindak melindungi pasukan, perniagaan dan anda.
+
+Ini maklumat umum, bukan nasihat undang-undang atau sumber manusia. Peraturan pekerjaan tentang aduan, amaran, tindakan disiplin dan pemberhentian adalah terperinci dan boleh berubah, dan kes serius boleh membawa risiko undang-undang, jadi sahkan keperluan semasa dengan pihak berkuasa berkaitan atau penasihat yang layak sebelum anda mengambil tindakan rasmi.
+
+## 1. Fahami mengapa pasukan kecil pun memerlukan proses yang adil
+
+### Konflik yang tidak diselesaikan merebak
+Dendam senyap antara dua orang tidak lama kemudian menjejaskan mesyuarat, perkhidmatan dan suasana. Orang lain memihak, dan pekerja yang baik mungkin pergi. Panduan kami tentang mengekalkan pekerja terbaik anda menerangkan mengapa semangat penting.
+
+### Keadilan membina kepercayaan
+Apabila kakitangan melihat aduan didengar dan dikendalikan secara konsisten, mereka berasa selamat membangkitkan masalah lebih awal, semasa ia masih kecil.
+
+### Proses melindungi pemilik
+Pendekatan yang jelas dan didokumenkan menunjukkan anda bertindak dengan munasabah, yang penting jika sesuatu kes menjadi serius.
+
+### Pasukan kecil lebih merasai konflik
+Dengan hanya beberapa orang, anda tidak boleh memindahkan seseorang ke jabatan lain. Itu menjadikan pengendalian yang awal dan jujur lebih penting.
+
+### Bukan setiap perselisihan ialah aduan
+Perbezaan pendapat, pertembungan personaliti dan salah laku sebenar memerlukan tindak balas berbeza. Belajar membezakannya menjimatkan masa dan mengelakkan tindak balas berlebihan.
+
+## 2. Kesan tanda awal konflik
+
+### Perhatikan perubahan tingkah laku
+Jawapan pendek, perbualan yang dielakkan, gosip, ketidakhadiran atau kualiti yang menurun boleh menandakan masalah di bawah permukaan.
+
+### Dengar kata-kata sampingan
+Komen kepada rakan sekerja, gurauan yang tajam dan rungutan dalam kumpulan sembang sering menunjukkan di mana ketegangan berada.
+
+### Perhatikan isu beban kerja dan peranan
+Banyak konflik bermula daripada peranan yang tidak jelas, beban kerja yang tidak sekata atau jadual yang terasa tidak adil. Panduan kami tentang asas gaji dan jadual kakitangan menerangkan cara merancang syif dengan adil.
+
+### Semak secara berkala
+Sembang satu lawan satu yang ringkas membantu anda mendengar kebimbangan sebelum ia membesar. Panduan kami tentang memberi maklum balas pekerja dan penilaian prestasi menerangkan cara menjalankannya.
+
+### Tanya soalan yang mudah
+"Adakah apa-apa yang menghalang kerja anda?" sering membuka perbualan yang tidak akan bermula dengan sendirinya.
+
+## 3. Masuk campur lebih awal dan dengar kedua-dua pihak
+
+### Pilih suasana yang peribadi dan tenang
+Masuk campur lebih awal, kekal tenang, dan bercakap dengan setiap orang secara peribadi dahulu. Konfrontasi di khalayak membuat orang bersikap defensif.
+
+### Dengar sebelum menilai
+Biarkan setiap orang menghuraikan apa yang berlaku dengan kata-kata sendiri tanpa disampuk. Tanya soalan terbuka dan elakkan memihak.
+
+### Asingkan fakta daripada perasaan
+Catat apa yang sebenarnya berlaku, seperti tarikh dan kata-kata yang digunakan, dan juga bagaimana perasaan orang itu. Kedua-duanya penting, tetapi ia berbeza.
+
+### Semak reaksi anda sendiri
+Jika anda berasa marah atau rapat dengan salah seorang yang terlibat, berhenti seketika. Ambil masa sebelum bertindak balas supaya keputusan anda kekal adil.
+
+### Elakkan janji yang tidak dapat anda tepati
+Jangan menjanjikan kerahsiaan atau hasil sebelum anda tahu faktanya. Nyatakan apa yang akan anda lakukan seterusnya dan bila.
+
+### Ambil nota
+Tulis siapa berkata apa, bila, dan apa yang dipersetujui. Simpan nota dengan selamat, kerana ia mengandungi maklumat peribadi.
+
+## 4. Cuba perbualan tidak rasmi sebelum langkah rasmi
+
+### Mulakan dengan teguran senyap
+Banyak masalah diselesaikan melalui perbualan yang jelas dan baik yang menerangkan isu itu dan piawaian yang anda jangka.
+
+### Satukan orang apabila selamat
+Jika kedua-duanya bersedia, perbualan yang difasilitasi dengan peraturan asas boleh menjernihkan salah faham. Jangan paksa jika seseorang berasa tidak selamat.
+
+### Setujui perubahan kecil
+Setujui tindakan khusus, seperti cara berkongsi tugas atau berkomunikasi, dan tarikh untuk menyemak.
+
+### Susul
+Semakan ringkas seminggu atau dua kemudian menunjukkan anda mengambil serius dan membolehkan anda mengesan jika masalah itu kembali.
+
+### Ketahui bila tidak rasmi tidak mencukupi
+Perkara serius, seperti gangguan, ugutan, kecurian atau risiko keselamatan, tidak patut dikendalikan secara tidak rasmi. Sahkan keperluan semasa dan dapatkan nasihat. Panduan kami tentang keselamatan tempat kerja untuk PKS Malaysia menerangkan kewajipan keselamatan.
+
+## 5. Kendalikan aduan rasmi dengan adil dan sulit
+
+### Sediakan laluan bertulis yang mudah
+Beritahu kakitangan cara membuat aduan, kepada siapa, dan apa yang berlaku seterusnya. Panduan kami tentang buku panduan pekerja dan dasar sumber manusia menerangkan cara menulisnya.
+
+### Akui aduan dengan segera
+Sahkan ia diterima, terangkan langkah seterusnya dan beri garis masa yang realistik.
+
+### Lihat fakta
+Kumpulkan apa yang dikatakan pengadu, apa yang dikatakan pihak lain, dan sebarang bukti atau saksi, dan kekalkan fikiran terbuka.
+
+### Pastikan kerahsiaan
+Kongsi butiran hanya dengan mereka yang perlu tahu, dan ingatkan orang supaya tidak membincangkannya. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan kewajipan anda terhadap data peribadi.
+
+### Putuskan siapa yang patut mengendalikannya
+Jika aduan melibatkan anda atau ahli keluarga, minta orang yang neutral, seperti penasihat atau rakan sekerja kanan, membantu, supaya proses itu dilihat adil.
+
+### Lindungi orang daripada tindakan balas
+Jelaskan bahawa tiada sesiapa akan dihukum kerana membangkitkan kebimbangan dengan niat baik, dan perhatikan tekanan halus selepas itu.
+
+## 6. Beri amaran yang jelas dan pelan penambahbaikan
+
+### Nyatakan masalah dengan khusus
+Huraikan apa yang berlaku, bila, dan piawaian atau peraturan mana yang tidak dipenuhi. Kritikan yang kabur tidak boleh ditindaki.
+
+### Biarkan orang itu menjawab
+Beri orang itu peluang menerangkan sebelum anda memutuskan, dan pertimbangkan apa yang mereka katakan.
+
+### Pilih tindak balas yang berpadanan
+Padankan tindak balas dengan keseriusan, daripada perbualan kepada amaran bertulis, dan layan kes yang serupa dengan cara yang serupa. Sahkan peraturan semasa dan dapatkan nasihat sebelum tindakan serius.
+
+### Tulis pelan penambahbaikan
+Nyatakan perubahan yang diperlukan, sokongan yang akan anda beri dan tarikh untuk menyemak. Simpan salinan, dan beri satu kepada pekerja itu.
+
+> Proses yang adil bukan cara mengelak perbualan sukar, ia cara anda melakukannya dengan tenang, konsisten, dan dengan rekod yang melindungi semua orang.
+
+### Berhati-hati dengan penamatan
+Pemberhentian membawa risiko undang-undang dan mesti mengikut peraturan semasa. Panduan kami tentang menamatkan pekerjaan pekerja di Malaysia menerangkan asasnya, dan penasihat boleh membantu dengan kes khusus.
+
+## 7. Sokong pengurus dan lindungi semangat pasukan
+
+### Latih pengurus untuk mendengar
+Penyelia sering yang pertama mendengar sesuatu masalah. Tunjukkan kepada mereka cara mendengar, kekal neutral dan tahu bila hendak melibatkan anda.
+
+### Sokong pengurus anda dengan adil
+Sokong keputusan mereka apabila mereka mengikut proses, dan bantu mereka memperbaiki apabila tidak.
+
+### Jaga mereka yang terjejas
+Rakan sekerja yang menyaksikan konflik mungkin berasa tidak senang. Perbualan ringkas dan tenang boleh memulihkan keyakinan.
+
+### Beri pasukan maklumat tanpa gosip
+Kongsi hanya apa yang perlu, seperti perubahan jadual atau peranan, dan elakkan butiran peribadi.
+
+### Beri pengurus alat yang mudah
+Panduan satu halaman dengan contoh soalan, templat nota dan peringatan bila hendak merujuk membantu pengurus bertindak secara konsisten.
+
+### Raikan kerja berpasukan yang baik
+Iktiraf orang yang membantu orang lain, berkongsi beban dan menyelesaikan masalah dengan senyap.
+
+## 8. Belajar daripada setiap kes dan cegah yang seterusnya
+
+### Cari punca sebenar
+Tanya sama ada konflik datang daripada peranan yang tidak jelas, beban kerja, komunikasi yang lemah atau jurang dalam peraturan anda. Baiki puncanya, bukan hanya gejalanya.
+
+### Kemas kini dasar anda
+Jika sesuatu kes menunjukkan jurang, kemas kini buku panduan anda dan beritahu pasukan. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara mengekalkan rutin yang jelas.
+
+### Pastikan rekod kemas
+Simpan rekod dengan selamat, hanya selama yang diperlukan, dan padam apabila tidak lagi diperlukan.
+
+### Semak peranan anda sendiri
+Pertimbangkan sama ada tingkah laku anda sendiri, seperti pilih kasih atau perubahan saat akhir, turut menyumbang.
+
+### Minta bantuan apabila perlu
+Untuk kes yang sukar atau serius, dapatkan nasihat lebih awal. Anda boleh [layari direktori](/ms) untuk mencari penasihat sumber manusia, pengantara dan jurulatih berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya calon dan pelanggan dapat mencari perniagaan anda dan melihat cara anda menguruskannya.
+
+## Kesilapan biasa PKS Malaysia dengan konflik di tempat kerja
+
+- **Menunggu sehingga meletup.** Masalah kecil menjadi besar, jadi masuk campur lebih awal dan dengar secara peribadi.
+- **Memihak sebelum mendengar semua orang.** Ia memusnahkan kepercayaan, jadi dengar setiap orang dan rekodkan fakta.
+- **Melangkau rekod bertulis.** Tanpa nota, tiada sesiapa ingat perkara yang sama, jadi tulis apa yang dikatakan dan dipersetujui.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Tulis laluan satu halaman untuk membuat aduan, dan kongsi dengan pasukan.
+- **Seterusnya:** Adakan sembang satu lawan satu yang ringkas dengan setiap orang, dan catat sebarang kebimbangan.
+- **Kemudian:** Berlatih mendengar kedua-dua pihak, dan simpan nota yang mudah dan selamat.
+- **Setiap suku tahun:** Semak sebarang kes, baiki punca sebenar dan kemas kini dasar anda.
+
+Konflik ialah sebahagian normal daripada bekerja bersama. Tindak balas yang tenang, adil dan direkodkan dengan baik menjadikannya peluang untuk membina kepercayaan dan menguatkan pasukan.`,
+        faqs: [
+          {
+            question: "Mengapa pasukan kecil memerlukan proses yang adil untuk konflik?",
+            answer:
+              "Konflik yang tidak diselesaikan merebak dengan cepat dalam pasukan kecil, dan pengendalian yang adil dan konsisten membina kepercayaan, menggalakkan orang membangkitkan masalah lebih awal, dan melindungi anda jika sesuatu kes menjadi serius.",
+          },
+          {
+            question: "Bagaimana saya mengesan konflik lebih awal?",
+            answer:
+              "Perhatikan perubahan tingkah laku seperti jawapan pendek, perbualan yang dielakkan, gosip, ketidakhadiran atau kualiti yang menurun, dan dengar kata-kata sampingan. Sembang satu lawan satu secara berkala dan soalan mudah seperti adakah apa-apa yang menghalang kerja anda membantu.",
+          },
+          {
+            question: "Apakah yang patut saya lakukan dahulu apabila dua orang bertelagah?",
+            answer:
+              "Masuk campur lebih awal, kekal tenang, dan bercakap dengan setiap orang secara peribadi. Dengar sebelum menilai, asingkan fakta daripada perasaan, elakkan janji yang tidak dapat anda tepati, dan ambil nota.",
+          },
+          {
+            question: "Bilakah perbualan tidak rasmi sudah memadai?",
+            answer:
+              "Banyak masalah diselesaikan melalui perbualan yang jelas dan baik serta perubahan kecil yang dipersetujui dengan susulan. Perkara serius seperti gangguan, ugutan, kecurian atau risiko keselamatan tidak patut dikendalikan secara tidak rasmi.",
+          },
+          {
+            question: "Bagaimana saya patut mengendalikan aduan rasmi?",
+            answer:
+              "Sediakan laluan bertulis yang mudah, akui aduan dengan segera, kumpulkan fakta daripada semua pihak, pastikan kerahsiaan, dan lindungi orang daripada tindakan balas. Jika aduan melibatkan anda atau ahli keluarga, minta orang yang neutral membantu.",
+          },
+          {
+            question: "Apakah yang menjadikan amaran adil?",
+            answer:
+              "Nyatakan masalah dengan khusus, biarkan orang itu menjawab, pilih tindak balas yang berpadanan, layan kes yang serupa dengan cara yang serupa, dan tulis pelan penambahbaikan dengan sokongan dan tarikh semakan. Sahkan peraturan semasa dan dapatkan nasihat sebelum tindakan serius.",
+          },
+          {
+            question: "Bolehkah saya memberhentikan seseorang selepas konflik?",
+            answer:
+              "Pemberhentian membawa risiko undang-undang dan mesti mengikut peraturan semasa, jadi dapatkan nasihat sebelum bertindak. Proses yang adil, rekod yang jelas dan langkah yang berpadanan penting.",
+          },
+          {
+            question: "Bagaimana saya mencegah konflik seterusnya?",
+            answer:
+              "Cari punca sebenar, seperti peranan yang tidak jelas, beban kerja atau komunikasi, kemas kini dasar anda, latih pengurus untuk mendengar, pastikan rekod kemas dan selamat, dan semak tingkah laku anda sendiri.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "managing-business-expenses-and-staff-claims-for-malaysian-smes",
+    title: "Managing Business Expenses, Receipts, and Staff Claims for Malaysian SMEs",
+    seoTitle: "Managing Expenses and Staff Claims for Malaysian SMEs",
+    seoDescription:
+      "Control everyday spending: keep receipts, separate personal and business costs, set a claims policy, handle petty cash safely and review spending monthly.",
+    coverImage: {
+      file: "managing-business-expenses-and-staff-claims-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A young woman in a polka-dot blouse with a fringe looking down at a stack of papers on a clipboard, holding a pink highlighter, with sticky notes, a succulent and warm string lights behind her",
+      altTranslations: {
+        zh: "一位身穿波点衬衫、留着刘海的年轻女士低头看着写字板上的一叠纸，手握粉色荧光笔，身后有便利贴、一盆多肉植物和暖色串灯",
+        ms: "Seorang wanita muda berblaus bertitik polka dan berjuntai memandang ke bawah pada timbunan kertas di papan klip, memegang penyerlah merah jambu, dengan nota melekit, tumbuhan sukulen dan lampu rentetan hangat di belakangnya",
+      },
+    },
+    contentImages: {
+      calculator: {
+        file: "managing-business-expenses-and-staff-claims-for-malaysian-smes-office.webp",
+        mimeType: "image/webp",
+        alt: "A woman with a high ponytail in a white shirt and black jacket using a calculator beside a laptop and a stack of folders at a window desk with a green plant, a black mug and a city view behind",
+        altTranslations: {
+          zh: "一位扎着高马尾、身穿白衬衫和黑色外套的女士在窗边的书桌前，在笔记本电脑和一叠文件夹旁使用计算器，旁边有绿色植物和黑色马克杯，身后是城市景观",
+          ms: "Seorang wanita berkuncir tinggi berkemeja putih dan berjaket hitam menggunakan kalkulator di sebelah komputer riba dan timbunan fail di meja tepi tingkap dengan pokok hijau, mug hitam dan pemandangan bandar di belakangnya",
+        },
+        after: "Sit down once a month with the receipts and compare them with your budget.",
+        afterTranslations: {
+          zh: "每月坐下来，把收据与您的预算对照。",
+          ms: "Duduk sekali sebulan dengan resit dan bandingkan dengan belanjawan anda.",
+        },
+      },
+    },
+    excerpt:
+      "Small businesses rarely fail from one huge mistake; they leak money through many small ones. This guide helps Malaysian SMEs keep receipts, record every expense, separate personal and business spending, set a staff claims policy, handle petty cash safely, review spending monthly, and prepare tidy records for the accountant.",
+    body: `Most small businesses do not fail because of one huge mistake, they leak money through hundreds of small ones: a lost receipt, a subscription nobody uses, a staff claim nobody checked. Simple controls over everyday spending protect your profit more reliably than chasing one big saving.
+
+Good expense habits also make life easier at tax time, when your accountant asks for records, and when you want to know where the money really goes. A short, consistent routine is enough for most small teams.
+
+This is general information, not tax, accounting, or legal advice. Rules on what expenses are allowed, how long records must be kept, and how claims are treated for tax can change and depend on your situation, so confirm the current position with an accountant or the relevant authority before you rely on any of it.
+
+## 1. Understand why everyday spending needs simple controls
+
+### Small leaks add up
+A little spent here and there seems harmless, but across a year and a whole team it can be the difference between profit and loss. Our guide on cutting costs the smart way explains where leaks usually hide.
+
+### Controls protect honest people
+Clear rules make it easy for staff to do the right thing, and they protect good employees from suspicion when something goes missing.
+
+### Records make decisions easier
+When you know where money goes, you can price better, budget better, and spot problems sooner. Our guide on budgeting and forecasting explains how to use the numbers.
+
+### Controls scale as you grow
+A habit that works for three people is easy to grow to thirty. Starting early is far easier than fixing a mess later.
+
+## 2. Keep receipts and record every expense
+
+### Ask for a receipt every time
+A receipt or invoice is the proof of what was bought, from whom, and for how much. Make it a rule that no receipt means no reimbursement, apart from agreed exceptions.
+
+### Capture it the same day
+A quick photo on the phone, saved to a shared folder, beats a pile of paper at the end of the month. Receipts also fade, so a digital copy helps.
+
+### Record each expense in one place
+Enter the date, supplier, amount, purpose, and who paid, in a simple sheet or accounting tool. Our guide on choosing accounting software for your Malaysian SME explains the options.
+
+### Use clear categories
+Group spending into a few clear categories, such as stock, rent, utilities, transport, and marketing, so you can see patterns. Our guide on bookkeeping and accounting basics explains how.
+
+### Note the purpose on the receipt
+A few words such as "client lunch" or "delivery fuel" written on the receipt or in the record make it easy to understand later, when memory has faded.
+
+### Keep records for the required period
+How long records must be kept depends on the rules that apply, so confirm the current requirement with your accountant or the relevant authority rather than guessing.
+
+## 3. Separate personal and business spending
+
+### Use a business account
+Pay business costs from a business account, not your personal one. Our guide on opening a business bank account in Malaysia explains how.
+
+### Avoid mixing small purchases
+A personal lunch on the business card or a business item on your own card muddles the books. Choose one rule and stick to it.
+
+### Record owner's use properly
+If you use business money for personal needs, or personal money for the business, record it as such and ask your accountant how to treat it. Our guide on separating personal and business finances explains why this matters.
+
+### Keep it simple for staff
+Make it clear which costs the business pays, such as work travel, and which it does not, such as personal meals.
+
+### Review it regularly
+A quick monthly look shows whether the line between personal and business spending is staying clear.
+
+## 4. Set a staff claims policy with limits and approval
+
+### Put the policy in writing
+Explain what can be claimed, the limits, how to submit a claim, and by when. Our guide on employee handbook and HR policies explains how to set clear rules.
+
+### Set sensible limits
+State daily or per-item limits for meals, transport, and accommodation, and require approval for anything above them.
+
+### Require a receipt and a purpose
+Every claim should show what, when, how much, and why it was for the business.
+
+### Decide who approves
+Choose one person who approves claims, and a second for claims by that person, so nobody approves their own.
+
+### Allow exceptions with approval
+Sometimes a receipt is lost or a cost is unusual. Let the approver decide, and write down the reason, so exceptions stay rare and visible.
+
+### Pay claims promptly
+Reimburse approved claims on a fixed date each month. Our guide on payroll basics and staff scheduling explains how to keep pay dates reliable.
+
+## 5. Handle petty cash and company cards safely
+
+### Keep a small float
+Hold only a small amount of cash for minor costs, and record each use with a receipt. Count it regularly against the records.
+
+### Give one person responsibility
+One named person looks after the petty cash box, so it is clear who is accountable.
+
+### Use cards with clear rules
+If you issue company cards, set limits, state what they may be used for, and review the statements monthly.
+
+### Keep cards and cash secure
+Lock up cash, never share PINs, and report lost cards at once. Our guide on cybersecurity for Malaysian small businesses explains basic protection.
+
+### Prefer traceable payments
+Bank transfers and cards leave a record, which makes checking easier than cash. Our guide on accepting digital payments in Malaysia explains the options.
+
+## 6. Review spending every month to catch leaks
+
+### Review spending every month
+Sit down once a month with the receipts and compare them with your budget. Look at the biggest categories first, then at anything that changed.
+
+### Look for subscriptions and repeat charges
+Cancel services nobody uses, and check whether you are paying for duplicates.
+
+### Compare suppliers
+If a regular cost keeps rising, get another quote. Our guide on managing supplier relationships and negotiating better terms explains how.
+
+### Ask staff for ideas
+People who do the work often know where waste hides, and they will suggest savings if they see you act on them.
+
+### Track the trend
+Note whether total spending, and spending as a share of sales, is rising or falling. A simple sheet is enough.
+
+## 7. Spot duplicate or unusual claims
+
+### Check for duplicates
+The same receipt submitted twice, or the same trip claimed by two people, is a common error. Mark receipts as claimed to prevent it.
+
+### Look for round numbers and patterns
+Many claims for exactly the same amount, or always just under a limit, deserve a polite question.
+
+### Ask, do not accuse
+Most odd claims have simple explanations. Ask calmly, and keep a record of the answer.
+
+### Keep controls proportionate
+Too many rules slow honest people down. Focus checks on larger amounts and unusual items.
+
+### Act fairly if something is wrong
+Handle serious concerns carefully and confidentially, and get advice before formal action. Our guide on handling workplace conflict, staff complaints, and warnings explains a fair process.
+
+> The best expense control is not suspicion, it is a simple routine that makes the right way the easy way and leaves a clear record behind.
+
+## 8. Keep records for your accountant and build the habit
+
+### Give your accountant a tidy pack
+A monthly folder with receipts, statements, and a summary sheet saves time and fees. Our guide on small business tax calendar in Malaysia explains why timing matters.
+
+### Ask about tax treatment
+Whether and how an expense counts for tax depends on the rules and your situation, so ask your accountant instead of assuming. Our guide on tax deductions and incentives for Malaysian SMEs explains the wider picture.
+
+### Back up your records
+Keep a second copy of digital records in a safe place, so a lost phone or laptop does not mean lost evidence.
+
+### Make it a monthly habit
+Pick a fixed day for the review, so it never slips. You can [browse the directory](/en) to find accountants, bookkeepers, and software providers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+### Review the system once a year
+Check whether your limits, categories, and approvals still fit the size of your team, and adjust.
+
+## Common mistakes Malaysian SMEs make with expenses
+
+- **Losing or never asking for receipts.** Without proof, a cost may not be recoverable, so ask every time and photograph it the same day.
+- **Mixing personal and business spending.** It muddles the books, so use separate accounts and clear rules.
+- **Having no claims policy.** Staff guess what is allowed, so write down limits, approvals, and pay dates.
+
+## Where to start
+
+- **This week:** Set up one folder for receipts, and agree that photos go in the same day.
+- **Next:** Write a one-page claims policy with limits, approval, and a monthly payment date.
+- **Then:** Separate business and personal spending, and categorise each expense.
+- **Every month:** Review spending against your budget, cancel what you do not use, and send your accountant a tidy pack.
+
+Control of everyday spending is not about distrust. It is about knowing where the money goes, making honest behaviour easy, and giving you the clear numbers you need to run the business with confidence.`,
+    faqs: [
+      {
+        question: "Why do small expenses matter so much?",
+        answer:
+          "A little spent here and there adds up across a year and a whole team, and it can be the difference between profit and loss. Simple controls over everyday spending protect profit more reliably than chasing one big saving.",
+      },
+      {
+        question: "What should I do with receipts?",
+        answer:
+          "Ask for a receipt every time, photograph it the same day into a shared folder, note the purpose, and record the date, supplier, amount, and who paid in one place. Confirm how long records must be kept with your accountant or the relevant authority.",
+      },
+      {
+        question: "Should I separate personal and business spending?",
+        answer:
+          "Yes. Pay business costs from a business account, avoid mixing small purchases, and record any owner's use properly, asking your accountant how to treat it. Clear separation keeps the books accurate.",
+      },
+      {
+        question: "What should a staff claims policy include?",
+        answer:
+          "What can be claimed, sensible limits, how and when to submit claims, a required receipt and purpose, who approves, a second approver for the approver's own claims, and a fixed monthly payment date.",
+      },
+      {
+        question: "How do I handle petty cash and company cards?",
+        answer:
+          "Keep a small float with one named person responsible, record each use with a receipt, count it regularly, set limits and rules for company cards, review statements monthly, and keep cash and cards secure.",
+      },
+      {
+        question: "How do I catch spending leaks?",
+        answer:
+          "Review spending against your budget every month, start with the largest categories, cancel unused subscriptions, compare suppliers when a cost keeps rising, and track total spending as a share of sales.",
+      },
+      {
+        question: "What if a claim looks duplicate or unusual?",
+        answer:
+          "Check for duplicate receipts, notice patterns such as identical or just-under-limit amounts, and ask calmly rather than accusing. Keep controls proportionate and get advice before formal action on serious concerns.",
+      },
+      {
+        question: "How do I prepare records for my accountant?",
+        answer:
+          "Keep a monthly folder with receipts, statements, and a summary sheet, back it up in a second place, and ask how each expense is treated for tax rather than assuming. Review your system once a year.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "管理企业开支、收据和员工报销：马来西亚中小企业指南",
+        excerpt:
+          "小企业很少因为一个巨大的错误而失败，而是通过许多小错误漏掉了钱。本指南帮助马来西亚中小企业保留收据，记录每一笔开支，区分个人和企业开支，制定员工报销政策，安全地处理零用金，每月检视开支，并为会计师准备整齐的记录。",
+        body: `大多数小企业并不是因为一个巨大的错误而失败，而是通过数百个小错误漏掉了钱：丢失的收据、没人使用的订阅、没人检查的员工报销。对日常开支设置简单的管控，比追求一项大的节省更可靠地保护您的利润。
+
+良好的费用习惯也能让报税时、会计师索取记录时，以及您想知道钱究竟花到哪里去时，都更轻松。对大多数小团队来说，一套简短而一致的例行做法就够了。
+
+本文仅为一般信息，并非税务、会计或法律意见。关于哪些费用被允许、记录必须保存多久，以及报销在税务上如何处理的规定可能变动，也取决于您的情况，因此在依赖其中任何内容之前，请向会计师或相关机构确认当前的立场。
+
+## 1. 了解为什么日常开支需要简单的管控
+
+### 小漏洞会累积
+这里花一点、那里花一点看似无害，但一整年、全团队累计起来，可能就是盈利与亏损之间的差别。我们关于聪明节省成本的指南解释了漏洞通常藏在哪里。
+
+### 管控保护诚实的人
+清晰的规则让员工容易做正确的事，也在东西丢失时保护好员工免受怀疑。
+
+### 记录让决定更容易
+当您知道钱花到哪里去，就能更好地定价、更好地编预算，并更早发现问题。我们关于预算和预测的指南解释了如何运用这些数字。
+
+### 管控随成长而扩展
+适用于三个人的习惯，很容易扩展到三十个人。及早开始，远比日后收拾烂摊子容易。
+
+## 2. 保留收据并记录每一笔开支
+
+### 每次都索取收据
+收据或发票是证明买了什么、向谁买以及花了多少的凭据。请定下规矩：没有收据就不予报销，约定的例外除外。
+
+### 当天就记录下来
+用手机快速拍照并存到共享文件夹，胜过月底一堆纸张。收据还会褪色，所以数码副本很有帮助。
+
+### 在同一个地方记录每一笔开支
+在简单的表格或会计工具中输入日期、供应商、金额、用途和付款人。我们关于为您的马来西亚中小企业选择会计软件的指南解释了各种选择。
+
+### 使用清晰的类别
+把开支分成几个清晰的类别，例如存货、租金、水电、交通和营销，让您能看出规律。我们关于簿记和会计基础的指南解释了方法。
+
+### 在收据上注明用途
+在收据上或记录中写几个字，例如“客户午餐”或“送货油费”，让日后记忆淡去时也容易理解。
+
+### 按规定期限保存记录
+记录必须保存多久取决于适用的规定，因此请向会计师或相关机构确认当前的要求，而不是猜测。
+
+## 3. 区分个人和企业开支
+
+### 使用企业账户
+用企业账户而不是您的个人账户支付企业费用。我们关于在马来西亚开设企业银行账户的指南解释了方法。
+
+### 避免混用小额购买
+用企业卡付个人午餐，或用自己的卡买企业物品，会让账目变得混乱。选一个规则并坚持。
+
+### 正确记录老板的使用
+如果您把企业的钱用于个人需要，或把个人的钱用于企业，请如实记录，并询问会计师该如何处理。我们关于分开个人与企业财务的指南解释了为什么这很重要。
+
+### 让员工容易理解
+清楚说明企业支付哪些费用，例如因公出差，哪些不支付，例如个人餐费。
+
+### 定期检视
+每月快速看一眼，能显示个人与企业开支之间的界线是否保持清晰。
+
+## 4. 制定有限额和审批的员工报销政策
+
+### 把政策写成书面
+说明哪些可以报销、限额、如何提交报销以及截止日期。我们关于员工手册和人力资源政策的指南解释了如何设定清晰的规则。
+
+### 设定合理的限额
+为餐费、交通和住宿设定每日或每项的限额，超过的部分需要审批。
+
+### 要求提供收据和用途
+每一笔报销都应写明买了什么、何时、多少钱，以及为什么属于企业用途。
+
+### 决定由谁审批
+选择一个人来审批报销，再指定另一个人审批该人的报销，让没有人批准自己的报销。
+
+### 经审批允许例外
+有时收据丢了，或费用不寻常。让审批人决定，并写下理由，让例外保持罕见且可见。
+
+### 及时支付报销款
+在每月固定的日期偿还已批准的报销。我们关于薪资基础和员工排班的指南解释了如何让发薪日可靠。
+
+## 5. 安全地处理零用金和公司卡
+
+### 保持少量备用金
+只保留少量现金用于小额费用，并以收据记录每次使用。定期将其与记录核对。
+
+### 让一个人负责
+由一位指定的人负责零用金盒，让谁负责一目了然。
+
+### 以清晰的规则使用卡
+如果您发放公司卡，请设定限额，说明可用于什么，并每月检视账单。
+
+### 确保卡和现金安全
+把现金锁好，绝不分享密码，卡遗失时立即报告。我们关于马来西亚小企业网络安全的指南解释了基本防护。
+
+### 优先选择可追踪的付款
+银行转账和刷卡会留下记录，比现金更易核对。我们关于在马来西亚接受数字支付的指南解释了各种选择。
+
+## 6. 每月检视开支以发现漏洞
+
+### 每月检视开支
+每月坐下来，把收据与您的预算对照。先看最大的类别，再看任何有变化的项目。
+
+### 留意订阅和重复扣款
+取消没人使用的服务，并检查您是否为重复的项目付费。
+
+### 比较供应商
+如果某项经常性成本不断上涨，请再取得一份报价。我们关于管理供应商关系和争取更好条款的指南解释了方法。
+
+### 向员工征求想法
+做事的人往往知道浪费藏在哪里，如果他们看到您采取行动，就会提出节省的建议。
+
+### 追踪趋势
+留意总开支，以及开支占销售额的比例，是上升还是下降。一张简单的表格就够了。
+
+## 7. 发现重复或异常的报销
+
+### 检查重复
+同一张收据提交两次，或同一趟行程被两个人报销，是常见的错误。把收据标记为已报销以避免。
+
+### 留意整数和规律
+许多金额完全相同的报销，或总是刚好低于限额，值得礼貌地问一句。
+
+### 询问，而不是指控
+大多数奇怪的报销都有简单的解释。请平静地询问，并记录答案。
+
+### 保持管控相称
+规则太多会拖慢诚实的人。请把检查集中在较大的金额和不寻常的项目上。
+
+### 如果出了问题要公平处理
+谨慎而保密地处理严重的担忧，并在采取正式行动之前寻求建议。我们关于处理职场冲突、员工投诉和警告的指南解释了公平的流程。
+
+> 最好的费用管控不是猜疑，而是一套简单的例行做法，让正确的方式成为容易的方式，并留下清晰的记录。
+
+## 8. 为会计师保留记录并养成习惯
+
+### 给会计师一份整齐的资料包
+每月一个包含收据、对账单和汇总表的文件夹，能节省时间和费用。我们关于马来西亚小企业税务日历的指南解释了为什么时间安排很重要。
+
+### 询问税务处理
+一笔开支是否以及如何在税务上被计入，取决于规定和您的情况，所以请询问会计师而不是想当然。我们关于马来西亚中小企业税务扣除和优惠的指南介绍了更全面的情况。
+
+### 备份您的记录
+把数码记录的第二份副本存放在安全的地方，让丢失手机或笔记本电脑不等于丢失证据。
+
+### 让它成为每月的习惯
+选一个固定的日子来检视，让它永远不会被拖延。您可以[浏览名录](/zh)寻找附近的会计师、簿记员和软件服务商，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+### 每年检视一次制度
+检查您的限额、类别和审批是否仍适合您团队的规模，并加以调整。
+
+## 马来西亚中小企业在开支方面常犯的错误
+
+- **丢失或从不索取收据。** 没有凭据，成本可能无法追回，所以每次都要索取，并在当天拍照。
+- **混用个人和企业开支。** 这会让账目混乱，所以请使用分开的账户和清晰的规则。
+- **没有报销政策。** 员工只能猜什么被允许，所以请写下限额、审批和发放日期。
+
+## 从哪里开始
+
+- **本周：**设立一个存放收据的文件夹，并约定照片当天就存入。
+- **接下来：**写一页包含限额、审批和每月发放日期的报销政策。
+- **然后：**分开企业和个人开支，并为每笔开支分类。
+- **每个月：**对照预算检视开支，取消不用的项目，并给会计师一份整齐的资料包。
+
+控制日常开支并不是不信任。它是为了知道钱花到哪里去，让诚实的行为变得容易，并给您带来自信经营企业所需的清晰数字。`,
+        faqs: [
+          {
+            question: "为什么小额开支这么重要？",
+            answer:
+              "这里花一点、那里花一点，累计一整年、全团队，可能就是盈利与亏损的差别。对日常开支设置简单的管控，比追求一项大的节省更可靠地保护利润。",
+          },
+          {
+            question: "收据我该怎么处理？",
+            answer:
+              "每次都索取收据，当天拍照存入共享文件夹，注明用途，并在同一个地方记录日期、供应商、金额和付款人。请向会计师或相关机构确认记录必须保存多久。",
+          },
+          {
+            question: "我应该区分个人和企业开支吗？",
+            answer:
+              "应该。用企业账户支付企业费用，避免混用小额购买，并正确记录老板的使用，向会计师询问该如何处理。清楚的区分能让账目保持准确。",
+          },
+          {
+            question: "员工报销政策应该包含什么？",
+            answer:
+              "哪些可以报销、合理的限额、如何以及何时提交报销、必须有收据和用途、由谁审批、对审批人自己的报销由第二位审批人处理，以及每月固定的发放日期。",
+          },
+          {
+            question: "我如何处理零用金和公司卡？",
+            answer:
+              "保持少量备用金并由一位指定的人负责，以收据记录每次使用，定期清点，为公司卡设定限额和规则，每月检视账单，并确保现金和卡的安全。",
+          },
+          {
+            question: "我如何发现开支漏洞？",
+            answer:
+              "每月对照预算检视开支，先从最大的类别开始，取消没用的订阅，当某项成本不断上涨时比较供应商，并追踪总开支占销售额的比例。",
+          },
+          {
+            question: "如果报销看起来重复或异常怎么办？",
+            answer:
+              "检查重复的收据，留意金额相同或刚好低于限额的规律，并平静地询问而不是指控。保持管控相称，对严重的担忧在采取正式行动之前先寻求建议。",
+          },
+          {
+            question: "我如何为会计师准备记录？",
+            answer:
+              "保留每月一个包含收据、对账单和汇总表的文件夹，在第二个地方备份，并询问每笔开支在税务上如何处理，而不是想当然。每年检视一次您的制度。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menguruskan Perbelanjaan Perniagaan, Resit dan Tuntutan Kakitangan untuk PKS Malaysia",
+        excerpt:
+          "Perniagaan kecil jarang gagal kerana satu kesilapan besar; mereka bocor wang melalui banyak kesilapan kecil. Panduan ini membantu PKS Malaysia menyimpan resit, merekodkan setiap perbelanjaan, mengasingkan perbelanjaan peribadi dan perniagaan, menetapkan dasar tuntutan kakitangan, mengendalikan wang runcit dengan selamat, menyemak perbelanjaan setiap bulan, dan menyediakan rekod yang kemas untuk akauntan.",
+        body: `Kebanyakan perniagaan kecil tidak gagal kerana satu kesilapan besar, mereka bocor wang melalui ratusan kesilapan kecil: resit yang hilang, langganan yang tiada siapa guna, tuntutan kakitangan yang tiada siapa semak. Kawalan mudah ke atas perbelanjaan harian melindungi keuntungan anda dengan lebih boleh dipercayai daripada mengejar satu penjimatan besar.
+
+Tabiat perbelanjaan yang baik juga memudahkan urusan semasa musim cukai, apabila akauntan anda meminta rekod, dan apabila anda mahu tahu ke mana wang sebenarnya pergi. Rutin yang ringkas dan konsisten sudah memadai untuk kebanyakan pasukan kecil.
+
+Ini maklumat umum, bukan nasihat cukai, perakaunan atau undang-undang. Peraturan tentang apa perbelanjaan yang dibenarkan, berapa lama rekod mesti disimpan dan bagaimana tuntutan dilayan untuk cukai boleh berubah dan bergantung pada keadaan anda, jadi sahkan kedudukan semasa dengan akauntan atau pihak berkuasa berkaitan sebelum anda bergantung pada mana-mana daripadanya.
+
+## 1. Fahami mengapa perbelanjaan harian memerlukan kawalan yang mudah
+
+### Kebocoran kecil terkumpul
+Sedikit dibelanjakan di sini dan di sana kelihatan tidak berbahaya, tetapi sepanjang setahun dan seluruh pasukan ia boleh menjadi perbezaan antara untung dan rugi. Panduan kami tentang menjimatkan kos dengan bijak menerangkan di mana kebocoran biasanya bersembunyi.
+
+### Kawalan melindungi orang yang jujur
+Peraturan yang jelas memudahkan kakitangan melakukan perkara yang betul, dan melindungi pekerja yang baik daripada syak wasangka apabila sesuatu hilang.
+
+### Rekod memudahkan keputusan
+Apabila anda tahu ke mana wang pergi, anda boleh menetapkan harga dengan lebih baik, membuat belanjawan dengan lebih baik dan mengesan masalah lebih awal. Panduan kami tentang belanjawan dan ramalan menerangkan cara menggunakan angka itu.
+
+### Kawalan berkembang bersama anda
+Tabiat yang berfungsi untuk tiga orang mudah dikembangkan kepada tiga puluh. Bermula awal jauh lebih mudah daripada membaiki kekusutan kemudian.
+
+## 2. Simpan resit dan rekodkan setiap perbelanjaan
+
+### Minta resit setiap kali
+Resit atau invois ialah bukti apa yang dibeli, daripada siapa dan berapa harganya. Jadikan peraturan bahawa tiada resit bermakna tiada bayaran balik, selain pengecualian yang dipersetujui.
+
+### Rakam pada hari yang sama
+Gambar pantas pada telefon, disimpan dalam folder kongsi, mengatasi timbunan kertas pada akhir bulan. Resit juga pudar, jadi salinan digital membantu.
+
+### Rekodkan setiap perbelanjaan di satu tempat
+Masukkan tarikh, pembekal, jumlah, tujuan dan siapa yang membayar dalam hamparan atau alat perakaunan yang mudah. Panduan kami tentang memilih perisian perakaunan untuk PKS Malaysia anda menerangkan pilihannya.
+
+### Gunakan kategori yang jelas
+Kumpulkan perbelanjaan kepada beberapa kategori yang jelas, seperti stok, sewa, utiliti, pengangkutan dan pemasaran, supaya anda dapat melihat corak. Panduan kami tentang asas simpan kira dan perakaunan menerangkan caranya.
+
+### Catat tujuan pada resit
+Beberapa patah perkataan seperti "makan tengah hari pelanggan" atau "minyak penghantaran" yang ditulis pada resit atau dalam rekod memudahkan pemahaman kemudian, apabila ingatan telah pudar.
+
+### Simpan rekod untuk tempoh yang dikehendaki
+Berapa lama rekod mesti disimpan bergantung pada peraturan yang terpakai, jadi sahkan keperluan semasa dengan akauntan atau pihak berkuasa berkaitan dan jangan meneka.
+
+## 3. Asingkan perbelanjaan peribadi dan perniagaan
+
+### Gunakan akaun perniagaan
+Bayar kos perniagaan daripada akaun perniagaan, bukan akaun peribadi anda. Panduan kami tentang membuka akaun bank perniagaan di Malaysia menerangkan caranya.
+
+### Elakkan mencampur pembelian kecil
+Makan tengah hari peribadi menggunakan kad perniagaan atau barang perniagaan menggunakan kad sendiri mengelirukan buku. Pilih satu peraturan dan patuhinya.
+
+### Rekodkan penggunaan pemilik dengan betul
+Jika anda menggunakan wang perniagaan untuk keperluan peribadi, atau wang peribadi untuk perniagaan, rekodkan sedemikian dan tanya akauntan anda cara melayannya. Panduan kami tentang mengasingkan kewangan peribadi dan perniagaan menerangkan mengapa ini penting.
+
+### Pastikan mudah untuk kakitangan
+Jelaskan kos mana yang dibayar perniagaan, seperti perjalanan kerja, dan yang mana tidak, seperti makanan peribadi.
+
+### Semak secara berkala
+Pandangan ringkas setiap bulan menunjukkan sama ada garis antara perbelanjaan peribadi dan perniagaan kekal jelas.
+
+## 4. Tetapkan dasar tuntutan kakitangan dengan had dan kelulusan
+
+### Letakkan dasar secara bertulis
+Terangkan apa yang boleh dituntut, had, cara mengemukakan tuntutan dan sebelum bila. Panduan kami tentang buku panduan pekerja dan dasar sumber manusia menerangkan cara menetapkan peraturan yang jelas.
+
+### Tetapkan had yang munasabah
+Nyatakan had harian atau setiap item untuk makanan, pengangkutan dan penginapan, dan perlukan kelulusan bagi apa-apa yang melebihinya.
+
+### Perlukan resit dan tujuan
+Setiap tuntutan patut menunjukkan apa, bila, berapa banyak dan mengapa ia untuk perniagaan.
+
+### Putuskan siapa yang meluluskan
+Pilih seorang yang meluluskan tuntutan, dan seorang lagi untuk tuntutan oleh orang itu, supaya tiada sesiapa meluluskan tuntutan sendiri.
+
+### Benarkan pengecualian dengan kelulusan
+Kadangkala resit hilang atau kos luar biasa. Biarkan pelulus memutuskan, dan tulis sebabnya, supaya pengecualian kekal jarang dan kelihatan.
+
+### Bayar tuntutan dengan segera
+Bayar balik tuntutan yang diluluskan pada tarikh tetap setiap bulan. Panduan kami tentang asas gaji dan jadual kakitangan menerangkan cara mengekalkan tarikh gaji yang boleh dipercayai.
+
+## 5. Kendalikan wang runcit dan kad syarikat dengan selamat
+
+### Simpan wang runcit yang kecil
+Simpan hanya sedikit wang tunai untuk kos kecil, dan rekodkan setiap penggunaan dengan resit. Kira dengan kerap berbanding rekod.
+
+### Beri satu orang tanggungjawab
+Seorang yang dinamakan menjaga kotak wang runcit, supaya jelas siapa yang bertanggungjawab.
+
+### Gunakan kad dengan peraturan yang jelas
+Jika anda mengeluarkan kad syarikat, tetapkan had, nyatakan untuk apa ia boleh digunakan dan semak penyata setiap bulan.
+
+### Pastikan kad dan wang tunai selamat
+Kunci wang tunai, jangan sekali-kali berkongsi PIN, dan laporkan kad hilang dengan segera. Panduan kami tentang keselamatan siber untuk perniagaan kecil Malaysia menerangkan perlindungan asas.
+
+### Utamakan pembayaran yang boleh dijejaki
+Pindahan bank dan kad meninggalkan rekod, yang menjadikan semakan lebih mudah daripada wang tunai. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan pilihannya.
+
+## 6. Semak perbelanjaan setiap bulan untuk mengesan kebocoran
+
+### Semak perbelanjaan setiap bulan
+Duduk sekali sebulan dengan resit dan bandingkan dengan belanjawan anda. Lihat kategori terbesar dahulu, kemudian apa-apa yang berubah.
+
+### Cari langganan dan caj berulang
+Batalkan perkhidmatan yang tiada siapa guna, dan semak sama ada anda membayar untuk duplikat.
+
+### Bandingkan pembekal
+Jika kos tetap terus meningkat, dapatkan sebut harga lain. Panduan kami tentang menguruskan hubungan pembekal dan merundingkan terma yang lebih baik menerangkan caranya.
+
+### Minta idea kakitangan
+Orang yang melakukan kerja sering tahu di mana pembaziran bersembunyi, dan mereka akan mencadangkan penjimatan jika mereka melihat anda bertindak.
+
+### Jejaki aliran
+Catat sama ada jumlah perbelanjaan, dan perbelanjaan sebagai bahagian jualan, meningkat atau menurun. Hamparan ringkas sudah memadai.
+
+## 7. Kesan tuntutan pendua atau luar biasa
+
+### Semak pendua
+Resit yang sama dikemukakan dua kali, atau perjalanan yang sama dituntut oleh dua orang, ialah kesilapan biasa. Tandakan resit sebagai telah dituntut untuk mengelakkannya.
+
+### Cari nombor bulat dan corak
+Banyak tuntutan dengan jumlah yang sama tepat, atau sentiasa sedikit di bawah had, wajar ditanya dengan sopan.
+
+### Tanya, jangan menuduh
+Kebanyakan tuntutan yang pelik mempunyai penjelasan yang mudah. Tanya dengan tenang, dan simpan rekod jawapannya.
+
+### Pastikan kawalan berpadanan
+Terlalu banyak peraturan memperlahankan orang yang jujur. Tumpukan semakan pada jumlah yang lebih besar dan item luar biasa.
+
+### Bertindak dengan adil jika ada yang tidak kena
+Kendalikan kebimbangan serius dengan berhati-hati dan sulit, dan dapatkan nasihat sebelum tindakan rasmi. Panduan kami tentang mengendalikan konflik di tempat kerja, aduan kakitangan dan amaran menerangkan proses yang adil.
+
+> Kawalan perbelanjaan terbaik bukan syak wasangka, ia rutin mudah yang menjadikan cara yang betul sebagai cara yang mudah dan meninggalkan rekod yang jelas.
+
+## 8. Simpan rekod untuk akauntan anda dan bina tabiat
+
+### Beri akauntan anda pek yang kemas
+Folder bulanan dengan resit, penyata dan helaian ringkasan menjimatkan masa dan yuran. Panduan kami tentang kalendar cukai perniagaan kecil di Malaysia menerangkan mengapa masa penting.
+
+### Tanya tentang layanan cukai
+Sama ada dan bagaimana sesuatu perbelanjaan dikira untuk cukai bergantung pada peraturan dan keadaan anda, jadi tanya akauntan anda dan jangan mengandaikan. Panduan kami tentang potongan dan insentif cukai untuk PKS Malaysia menerangkan gambaran yang lebih luas.
+
+### Sandarkan rekod anda
+Simpan salinan kedua rekod digital di tempat selamat, supaya telefon atau komputer riba yang hilang tidak bermakna bukti hilang.
+
+### Jadikan ia tabiat bulanan
+Pilih hari tetap untuk semakan, supaya ia tidak pernah tertangguh. Anda boleh [layari direktori](/ms) untuk mencari akauntan, penyimpan buku dan pembekal perisian berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+### Semak sistem sekali setahun
+Semak sama ada had, kategori dan kelulusan anda masih sesuai dengan saiz pasukan anda, dan laraskan.
+
+## Kesilapan biasa PKS Malaysia dengan perbelanjaan
+
+- **Kehilangan atau tidak pernah meminta resit.** Tanpa bukti, sesuatu kos mungkin tidak boleh dituntut semula, jadi minta setiap kali dan ambil gambar pada hari yang sama.
+- **Mencampur perbelanjaan peribadi dan perniagaan.** Ia mengelirukan buku, jadi gunakan akaun berasingan dan peraturan yang jelas.
+- **Tidak mempunyai dasar tuntutan.** Kakitangan meneka apa yang dibenarkan, jadi tulis had, kelulusan dan tarikh bayaran.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Sediakan satu folder untuk resit, dan setujui bahawa gambar dimasukkan pada hari yang sama.
+- **Seterusnya:** Tulis dasar tuntutan satu halaman dengan had, kelulusan dan tarikh bayaran bulanan.
+- **Kemudian:** Asingkan perbelanjaan perniagaan dan peribadi, dan kategorikan setiap perbelanjaan.
+- **Setiap bulan:** Semak perbelanjaan berbanding belanjawan anda, batalkan apa yang tidak anda guna, dan hantar pek yang kemas kepada akauntan anda.
+
+Kawalan perbelanjaan harian bukan tentang tidak percaya. Ia tentang mengetahui ke mana wang pergi, mempermudah tingkah laku yang jujur, dan memberi anda angka yang jelas yang anda perlukan untuk menjalankan perniagaan dengan yakin.`,
+        faqs: [
+          {
+            question: "Mengapa perbelanjaan kecil begitu penting?",
+            answer:
+              "Sedikit dibelanjakan di sini dan di sana terkumpul sepanjang setahun dan seluruh pasukan, dan ia boleh menjadi perbezaan antara untung dan rugi. Kawalan mudah ke atas perbelanjaan harian melindungi keuntungan dengan lebih boleh dipercayai daripada mengejar satu penjimatan besar.",
+          },
+          {
+            question: "Apakah yang patut saya lakukan dengan resit?",
+            answer:
+              "Minta resit setiap kali, ambil gambar pada hari yang sama ke dalam folder kongsi, catat tujuan, dan rekodkan tarikh, pembekal, jumlah dan siapa yang membayar di satu tempat. Sahkan berapa lama rekod mesti disimpan dengan akauntan atau pihak berkuasa berkaitan.",
+          },
+          {
+            question: "Patutkah saya mengasingkan perbelanjaan peribadi dan perniagaan?",
+            answer:
+              "Ya. Bayar kos perniagaan daripada akaun perniagaan, elakkan mencampur pembelian kecil, dan rekodkan penggunaan pemilik dengan betul, tanya akauntan anda cara melayannya. Pengasingan yang jelas memastikan buku tepat.",
+          },
+          {
+            question: "Apakah yang patut ada dalam dasar tuntutan kakitangan?",
+            answer:
+              "Apa yang boleh dituntut, had yang munasabah, cara dan bila hendak mengemukakan tuntutan, resit dan tujuan yang diperlukan, siapa yang meluluskan, pelulus kedua untuk tuntutan pelulus sendiri, dan tarikh bayaran bulanan yang tetap.",
+          },
+          {
+            question: "Bagaimana saya mengendalikan wang runcit dan kad syarikat?",
+            answer:
+              "Simpan wang runcit yang kecil dengan seorang yang dinamakan bertanggungjawab, rekodkan setiap penggunaan dengan resit, kira dengan kerap, tetapkan had dan peraturan untuk kad syarikat, semak penyata setiap bulan, dan pastikan wang tunai dan kad selamat.",
+          },
+          {
+            question: "Bagaimana saya mengesan kebocoran perbelanjaan?",
+            answer:
+              "Semak perbelanjaan berbanding belanjawan setiap bulan, mulakan dengan kategori terbesar, batalkan langganan yang tidak digunakan, bandingkan pembekal apabila sesuatu kos terus meningkat, dan jejaki jumlah perbelanjaan sebagai bahagian jualan.",
+          },
+          {
+            question: "Bagaimana jika tuntutan kelihatan pendua atau luar biasa?",
+            answer:
+              "Semak resit pendua, perhatikan corak seperti jumlah yang sama atau sedikit di bawah had, dan tanya dengan tenang dan bukan menuduh. Pastikan kawalan berpadanan dan dapatkan nasihat sebelum tindakan rasmi bagi kebimbangan serius.",
+          },
+          {
+            question: "Bagaimana saya menyediakan rekod untuk akauntan saya?",
+            answer:
+              "Simpan folder bulanan dengan resit, penyata dan helaian ringkasan, sandarkan di tempat kedua, dan tanya bagaimana setiap perbelanjaan dilayan untuk cukai dan bukannya mengandaikan. Semak sistem anda sekali setahun.",
+          },
+        ],
+      },
+    },
+  },
 ];
