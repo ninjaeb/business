@@ -15,18 +15,20 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Reducing Waste and Spoilage in Food and Retail Businesses in Malaysia**
-   — Why waste quietly eats profit, measuring what is thrown away and why,
-   ordering and stock rotation that match real demand, portion and batch
-   sizes, storage and handling basics (to hedge, confirm current food
-   safety rules), pricing and promoting items that are close to their
-   date fairly and honestly, donations and reuse options, staff habits and
-   training, simple waste logs, and reviewing results monthly.
+1. **Selling More to Existing Customers: Upselling, Cross-Selling, and Bundles for Malaysian SMEs**
+   — Why existing customers are the easiest sales, the difference between
+   upselling, cross-selling and bundling, spotting natural add-ons from
+   real purchases, training staff to suggest helpfully without pressure,
+   building simple bundles and tiered options with clear prices (to hedge,
+   keep claims truthful and follow current price display rules), timing
+   offers at checkout, chat and after-sales follow-up, protecting trust
+   and margins, and measuring which suggestions actually sell.
 
-2. **Remote Work and Hybrid Arrangements for Malaysian SME Teams**
-   — When working from home suits a role, setting clear expectations for
-   hours, availability, and output, choosing simple tools for chat, files,
-   and meetings, keeping data and devices secure (to hedge, confirm current
-   data and employment rules), staying connected as a team, measuring work
-   fairly without watching every minute, handling equipment and costs,
-   supporting wellbeing, and reviewing the arrangement after a trial.
+2. **Closing for Holidays and Taking Breaks: Notices, Coverage, and Customer Communication for Malaysian SMEs**
+   — Why planned closures protect your business and your health, choosing
+   dates around festive periods and demand, telling customers early through
+   signs, chat and online listings, handling orders, deliveries and
+   payments during a break, arranging cover and emergency contacts,
+   leave and pay for staff (to hedge, confirm current employment rules),
+   securing the premises and stock, reopening smoothly, and learning
+   from each closure.

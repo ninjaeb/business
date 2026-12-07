@@ -62016,4 +62016,1350 @@ Kawalan perbelanjaan harian bukan tentang tidak percaya. Ia tentang mengetahui k
       },
     },
   },
+  {
+    slug: "reducing-waste-and-spoilage-for-malaysian-food-and-retail-businesses",
+    title: "Reducing Waste and Spoilage in Food and Retail Businesses in Malaysia",
+    seoTitle: "Reducing Waste and Spoilage for Malaysian Businesses",
+    seoDescription:
+      "Cut waste and protect profit: log what is discarded, order to demand, rotate stock, set portions right, store safely and price near-date items fairly.",
+    coverImage: {
+      file: "reducing-waste-and-spoilage-for-malaysian-food-and-retail-businesses-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman in a white t-shirt and grey linen apron with a brown strap standing at a kitchen counter, looking down at a tray of eggs, a bunch of parsley and a mesh bag of produce beside the sink",
+      altTranslations: {
+        zh: "一位身穿白色T恤和灰色亚麻围裙（配棕色肩带）的女士站在厨房台面前，低头看着一盒鸡蛋、一束欧芹和水槽边一个装着农产品的网袋",
+        ms: "Seorang wanita berbaju-T putih dan apron linen kelabu bertali coklat berdiri di kaunter dapur, memandang ke bawah pada dulang telur, seikat pasli dan beg jaring berisi hasil tanaman di sebelah singki",
+      },
+    },
+    contentImages: {
+      bread: {
+        file: "reducing-waste-and-spoilage-for-malaysian-food-and-retail-businesses-bread.webp",
+        mimeType: "image/webp",
+        alt: "A woman with short dark hair and round glasses in a grey t-shirt and yellow apron holding a freshly baked loaf above a wooden table of baguettes, rolls, a cut loaf and muffins on a stand",
+        altTranslations: {
+          zh: "一位留着深色短发、戴圆框眼镜、身穿灰色T恤和黄色围裙的女士，手捧一条刚出炉的面包，面前的木桌上摆放着法棍、小餐包、一条切开的面包和架子上的松饼",
+          ms: "Seorang wanita berambut pendek gelap dan berkaca mata bulat berbaju-T kelabu dan apron kuning memegang sebuku roti yang baru dibakar di atas meja kayu yang dipenuhi baguette, roti kecil, sebuku roti yang dipotong dan muffin di atas pelantar",
+        },
+        after: "Bake or prepare in smaller batches through the day instead of one big morning batch.",
+        afterTranslations: {
+          zh: "全天分较小的批次烘焙或准备，而不是早上一大批。",
+          ms: "Bakar atau sediakan dalam kelompok lebih kecil sepanjang hari dan bukannya satu kelompok besar pada waktu pagi.",
+        },
+      },
+    },
+    excerpt:
+      "Waste is a cost you pay twice: when you buy the stock and when you throw it away. This guide helps Malaysian food and retail businesses measure what is discarded, order and rotate stock to match demand, right-size portions, store safely, price near-date items fairly, and review results every month.",
+    body: `In a shop, a cafe, or a food business, waste is a cost you pay twice: once when you buy the stock, and again when you throw it away. Bread that goes stale, vegetables that wilt, and goods that pass their date quietly eat into profit, often without anyone noticing.
+
+You do not need a large operation to cut waste. A few simple habits, such as measuring what is thrown away, ordering to match demand, and rotating stock, can recover real money within weeks and make your business more sustainable.
+
+This is general information, not legal or food-safety advice. Rules on food handling, storage temperatures, date marking, selling near-expiry items, and donating food can change and differ by product, so confirm what applies to your business with the relevant authority before you change how you store, label, sell, or give away stock.
+
+## 1. Understand why waste quietly eats profit
+
+### Waste is paid for twice
+You pay for the stock, the labour that handled it, and the electricity that kept it cold, and then you lose the sale. Our guide on cutting costs the smart way explains why hidden costs matter.
+
+### Small amounts add up
+A few slices here and a few kilograms there look harmless, but across a month they can equal a staff wage.
+
+### Waste signals other problems
+Frequent waste often points to over-ordering, poor forecasting, weak storage, or unclear portion sizes. Fixing the cause helps in many ways.
+
+### Less waste helps customers and the planet
+Fresher products, steadier prices, and a smaller environmental footprint are all benefits. Our guide on packaging and going greener explains the wider picture.
+
+### Waste is easier to cut than sales are to win
+Winning a new customer takes marketing and time, while keeping stock you already paid for out of the bin is under your control today.
+
+## 2. Measure what you throw away and why
+
+### Start a simple waste log
+For two weeks, note what is discarded, how much, and the reason, such as expired, damaged, over-prepared, or returned. A sheet by the bin is enough.
+
+### Weigh or count the biggest items
+Focus on the items that are most expensive or most often wasted. You do not need to measure everything.
+
+### Put a cost on it
+Multiply the quantity by the cost price so everyone can see what waste costs per week. Our guide on bookkeeping and accounting basics explains how to keep records.
+
+### Look for patterns
+Do you waste more on certain days, in certain seasons, or on certain products? Patterns show where to act.
+
+### Involve the team
+Staff who throw things away see the causes first. Ask them what they notice, and share the weekly figure.
+
+## 3. Order and rotate stock to match real demand
+
+### Base orders on sales, not hope
+Use your recent sales, the day of the week, and the season to decide how much to order. Our guide on managing inventory and stock explains how to plan quantities.
+
+### Order smaller amounts more often
+Where suppliers allow it, frequent smaller deliveries reduce spoilage, though you should compare delivery costs.
+
+### Rotate stock first in, first out
+Place new stock behind older stock and use or sell the older items first. Label items with dates so everyone can see.
+
+### Plan for festive peaks and quiet days
+Demand swings with festivals and weather, so adjust orders. Our guide on planning for festive peaks and slow seasons explains how.
+
+### Check your storage space
+If you cannot see what you have, you will reorder what you already hold. Keep shelves and fridges organised enough that a quick look tells you what is in stock.
+
+### Talk to your suppliers
+Ask about returns, shorter shelf-life products, and flexible quantities. Our guide on managing supplier relationships and negotiating better terms explains how.
+
+## 4. Right-size portions and batches
+
+### Match portions to what customers finish
+If plates come back half-full, the portion may be too large. Adjust, or offer smaller and larger sizes.
+
+### Prepare in smaller batches
+Bake or prepare in smaller batches through the day instead of one big morning batch. Fresh items sell better, and less is left at closing.
+
+### Use a simple prep list
+Decide each morning how much to prepare based on bookings, weather, and sales history, and record the results.
+
+### Use trimmings and leftovers sensibly
+Offcuts can become stocks, fillings, or staff meals, if food safety rules allow. Confirm the current requirements before reusing anything.
+
+### Standardise recipes
+Written recipes with exact quantities reduce over-use and keep quality steady. Our guide on standard operating procedures and checklists explains how to write them.
+
+## 5. Store and handle stock properly
+
+### Keep storage clean and organised
+Group items, label shelves, and keep a clear path to older stock. A tidy store means fewer forgotten items.
+
+### Control temperature
+Check fridges and freezers regularly, and keep a simple temperature log. Equipment that fails can spoil a whole delivery. Our guide on buying and maintaining business equipment explains how to look after it.
+
+### Protect against pests and damp
+Seal food, keep floors dry, and clean regularly. Pests and moisture can ruin stock overnight.
+
+### Check deliveries on arrival
+Inspect quality, dates, and temperatures when stock arrives, and refuse or report items that are not acceptable.
+
+### Confirm the food safety rules that apply
+Rules on storage and handling depend on what you sell. Our guide on starting a food business in Malaysia explains the main requirements, and you should confirm the current rules with the relevant authority.
+
+## 6. Price and promote near-date items fairly
+
+### Know your dates
+Check items regularly and separate those approaching their dates, so you can act in time.
+
+### Offer a fair discount early
+A modest discount a few days before the date often sells stock that would otherwise be thrown away. Our guide on running promotions and discounts explains how to do it without confusing customers.
+
+### Be honest and clear
+Make sure customers can see the date, and never sell or relabel items that are past the date you must not sell after. Confirm what rules apply to selling near-expiry items.
+
+### Keep a short list of items that need action
+At opening or closing, note anything close to its date, and decide who will discount, move, or use it that day.
+
+### Bundle or repurpose
+Combine slower items into bundles, set menus, or daily specials so they sell before they spoil.
+
+### Do not train customers to wait
+If discounts are too regular, customers may wait for them. Keep offers occasional and sensible.
+
+## 7. Consider donations, reuse, and staff habits
+
+### Consider donating safe surplus
+Some charities and community groups accept surplus food, but there are safety and handling expectations, so ask what they accept and confirm any rules that apply.
+
+### Explore reuse options
+Some waste, such as coffee grounds or vegetable scraps, may have a use for composting or animal feed, where rules allow. Check before you start.
+
+### Train staff on the why
+Explain what waste costs and show the weekly figure. People waste less when they understand the impact.
+
+### Make it easy to do the right thing
+Provide labelled containers, date labels, and clear instructions, so good habits are the default.
+
+> The cheapest stock is the stock you never have to throw away, so measure waste, match your orders to demand, and make the first-in-first-out habit automatic.
+
+### Recognise good results
+Thank the team when waste falls. A small reward or a mention in a team chat keeps the habit alive.
+
+## 8. Review results monthly and keep improving
+
+### Compare your waste log each month
+Check whether the weight, count, or cost of waste is falling, and by how much.
+
+### Find the top three causes
+Pick the three biggest reasons for waste and act on those first, rather than trying to fix everything.
+
+### Test one change at a time
+Change one order size, portion, or storage habit, and watch the effect. Our guide on tracking business performance with KPIs explains how to measure.
+
+### Share the savings
+Tell the team how much money was saved, and how it helped the business.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find suppliers, equipment services, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with waste
+
+- **Not measuring what is thrown away.** You cannot fix what you cannot see, so keep a simple waste log for a few weeks.
+- **Ordering and preparing on guesswork.** Over-ordering is the biggest cause of waste, so base orders and batches on real sales.
+- **Ignoring dates and storage.** Forgotten stock spoils, so rotate first in, first out and check temperatures and dates.
+
+## Where to start
+
+- **This week:** Put a waste log by the bin, and record items and reasons.
+- **Next:** Apply first-in, first-out and date labels to your fastest-spoiling items.
+- **Then:** Adjust orders, portions, and batch sizes based on what the log shows.
+- **Every month:** Review the results, pick the top three causes, and thank the team.
+
+Cutting waste is one of the few changes that saves money, improves quality, and helps the planet at once. Start by measuring, then change one habit at a time.`,
+    faqs: [
+      {
+        question: "Why does waste matter so much to profit?",
+        answer:
+          "You pay for the stock, the labour, and the energy to keep it fresh, and then you lose the sale. Small amounts add up across a month and can equal a staff wage, so cutting waste often saves more than chasing new sales.",
+      },
+      {
+        question: "How do I start measuring waste?",
+        answer:
+          "Keep a simple waste log by the bin for two weeks, noting what was discarded, how much, and why, such as expired, damaged, over-prepared, or returned. Put a cost on it and look for patterns by day, season, and product.",
+      },
+      {
+        question: "How can I order better?",
+        answer:
+          "Base orders on recent sales, the day of the week, and the season, order smaller amounts more often where suppliers allow, and talk to suppliers about returns and shorter shelf-life products. Keep storage organised so you see what you already hold.",
+      },
+      {
+        question: "What is first in, first out?",
+        answer:
+          "It means putting new stock behind older stock and using or selling the older items first. Label items with dates so everyone can see, and check items regularly.",
+      },
+      {
+        question: "How do I right-size portions and batches?",
+        answer:
+          "If plates come back half full, reduce the portion or offer sizes. Prepare in smaller batches through the day, use a daily prep list based on bookings and sales, and standardise recipes with exact quantities.",
+      },
+      {
+        question: "What storage and food safety rules should I follow?",
+        answer:
+          "Keep storage clean and organised, control temperatures with a simple log, protect against pests and damp, and check deliveries on arrival. Rules depend on what you sell, so confirm the current requirements with the relevant authority.",
+      },
+      {
+        question: "Can I sell items that are close to their date?",
+        answer:
+          "Often a fair discount a few days before the date sells stock that would be thrown away, but be honest and clear, never sell or relabel items past the date you must not sell after, and confirm what rules apply to near-expiry items.",
+      },
+      {
+        question: "What can I do with surplus food or scraps?",
+        answer:
+          "Some charities accept safe surplus, and some scraps may be used for composting or feed where rules allow. Ask what is accepted, confirm any safety and handling rules, and check before you start.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "减少马来西亚食品和零售企业的浪费与变质",
+        excerpt:
+          "浪费是一笔付了两次的成本：购买存货时和把它扔掉时。本指南帮助马来西亚的食品和零售企业衡量被丢弃的东西，按需求订货和轮换存货，调整份量，安全储存，公平地为临近到期的商品定价，并每月检视成果。",
+        body: `在商店、咖啡馆或食品企业里，浪费是一笔付了两次的成本：一次是购买存货时，另一次是把它扔掉时。变质的面包、枯萎的蔬菜和过期的商品悄悄侵蚀利润，往往无人察觉。
+
+您不需要庞大的规模就能减少浪费。几个简单的习惯，例如衡量被丢弃的东西、按需求订货和轮换存货，几周内就能挽回真金白银，并让您的企业更可持续。
+
+本文仅为一般信息，并非法律或食品安全意见。关于食品处理、储存温度、日期标示、销售临近到期商品以及捐赠食物的规定可能变动，也因产品而异，因此在改变您储存、标示、销售或赠送存货的方式之前，请向相关机构确认适用于您企业的规定。
+
+## 1. 了解为什么浪费悄悄吞噬利润
+
+### 浪费要付两次钱
+您为存货、处理它的人工以及让它保持冷藏的电费付了钱，然后又失去了销售。我们关于聪明节省成本的指南解释了为什么隐藏的成本很重要。
+
+### 小数量会累积
+这里几片、那里几公斤看似无害，但一个月下来可能相当于一份员工的薪水。
+
+### 浪费是其他问题的信号
+频繁的浪费往往指向订货过多、预测不佳、储存不当或份量不清。解决原因在许多方面都有帮助。
+
+### 减少浪费有利于顾客和地球
+更新鲜的产品、更稳定的价格以及更小的环境足迹都是好处。我们关于包装与环保的指南介绍了更全面的情况。
+
+### 减少浪费比赢得销售更容易
+赢得新顾客需要营销和时间，而把您已经付过钱的存货留在垃圾桶之外，今天就在您的掌控之中。
+
+## 2. 衡量您丢弃了什么以及为什么
+
+### 开始记录一份简单的浪费日志
+连续两周，记下被丢弃的东西、数量和原因，例如过期、损坏、准备过多或退货。垃圾桶旁放一张表格就够了。
+
+### 称重或计数最大宗的项目
+把重点放在最贵或最常被浪费的项目上。您不需要衡量所有东西。
+
+### 标上成本
+把数量乘以进货价，让每个人都能看到每周浪费的成本。我们关于簿记和会计基础的指南解释了如何保存记录。
+
+### 寻找规律
+您是否在某几天、某些季节或某些产品上浪费更多？规律显示该在哪里采取行动。
+
+### 让团队参与
+丢东西的员工最先看到原因。请问问他们注意到什么，并分享每周的数字。
+
+## 3. 按实际需求订货并轮换存货
+
+### 订货依据销售，而不是希望
+利用近期的销售、星期几和季节来决定订多少。我们关于管理库存和存货的指南解释了如何规划数量。
+
+### 少量多次订货
+在供应商允许的情况下，更频繁的小批量送货能减少变质，但您应该比较运费。
+
+### 按先进先出的原则轮换存货
+把新存货放在旧存货后面，并先使用或销售较旧的商品。给商品标上日期，让每个人都看得到。
+
+### 为节庆高峰和淡日做计划
+需求会随节庆和天气波动，所以请调整订货。我们关于规划节庆高峰和淡季的指南解释了方法。
+
+### 检查您的储存空间
+如果您看不到自己有什么，就会重复订购已有的东西。让货架和冰箱保持足够整齐，一眼就能知道有什么存货。
+
+### 与您的供应商沟通
+询问退货、保质期较短的产品以及灵活的数量。我们关于管理供应商关系和争取更好条款的指南解释了方法。
+
+## 4. 让份量和批次大小恰到好处
+
+### 让份量与顾客吃得完的相匹配
+如果盘子回来时还剩一半，份量可能太大。请调整，或提供较小和较大的规格。
+
+### 以较小的批次制作
+全天分较小的批次烘焙或准备，而不是早上一大批。新鲜的商品卖得更好，打烊时剩下的也更少。
+
+### 使用简单的备料清单
+每天早上根据预订、天气和销售记录决定准备多少，并记录结果。
+
+### 合理利用边角料和剩余食材
+在食品安全规定允许的情况下，边角料可以变成高汤、馅料或员工餐。在重复使用任何东西之前，请确认当前要求。
+
+### 标准化食谱
+写明确切用量的书面食谱能减少过度使用并保持品质稳定。我们关于标准作业程序和检查清单的指南解释了如何撰写。
+
+## 5. 正确储存和处理存货
+
+### 保持储存区清洁而有条理
+把商品分组，给货架贴标签，并保持通往旧存货的清晰路径。整齐的库房意味着更少被遗忘的商品。
+
+### 控制温度
+定期检查冰箱和冷冻库，并保留一份简单的温度记录。设备故障可能毁掉一整批货。我们关于购买与维护商业设备的指南解释了如何保养。
+
+### 防范虫害和潮湿
+把食物密封好，保持地板干燥，并定期清洁。虫害和潮湿可能一夜之间毁掉存货。
+
+### 到货时检查
+在存货到达时检查品质、日期和温度，并拒收或举报不合格的商品。
+
+### 确认适用的食品安全规定
+储存和处理的规定取决于您所销售的东西。我们关于在马来西亚开设食品企业的指南解释了主要要求，您应向相关机构确认当前规定。
+
+## 6. 公平地为临近到期的商品定价和促销
+
+### 了解您的日期
+定期检查商品，把临近日期的商品分开放，让您能及时采取行动。
+
+### 及早提供合理的折扣
+在到期日前几天给予适度的折扣，往往能卖掉本来会被扔掉的存货。我们关于举办促销和折扣的指南解释了如何在不让顾客困惑的前提下进行。
+
+### 诚实而清晰
+确保顾客能看到日期，绝不要销售或重新标示已过规定不得销售日期的商品。请确认销售临近到期商品适用哪些规定。
+
+### 记录需要处理的商品清单
+开门或打烊时，记下任何临近日期的东西，并决定当天由谁来打折、搬移或使用。
+
+### 组合或改作他用
+把滞销的商品组合成套餐、套装或每日特餐，让它们在变质前卖出。
+
+### 不要训练顾客等待
+如果折扣太频繁，顾客可能会等着。请让优惠偶尔出现且合理。
+
+## 7. 考虑捐赠、再利用和员工习惯
+
+### 考虑捐赠安全的剩余物
+一些慈善机构和社区团体接受剩余食物，但有安全和处理方面的要求，所以请询问他们接受什么，并确认适用的规定。
+
+### 探索再利用的选择
+一些废弃物，例如咖啡渣或蔬菜边角，在规定允许的情况下可能可用于堆肥或饲料。开始之前请先查证。
+
+### 向员工讲解原因
+解释浪费的成本并展示每周的数字。当人们理解其影响，就会浪费得更少。
+
+### 让做对的事变得容易
+提供贴好标签的容器、日期标签和清晰的说明，让好习惯成为默认。
+
+> 最便宜的存货是您永远不必扔掉的存货，所以请衡量浪费，让订货配合需求，并让先进先出成为自动的习惯。
+
+### 肯定良好的成果
+当浪费下降时感谢团队。一点小小的奖励或在团队聊天中提及，能让习惯延续。
+
+## 8. 每月检视成果并持续改进
+
+### 每月比较您的浪费日志
+检查浪费的重量、数量或成本是否在下降，以及下降了多少。
+
+### 找出前三大原因
+选出浪费的三大原因并优先处理，而不是试图解决一切。
+
+### 一次测试一项改变
+改变一个订货量、份量或储存习惯，并观察效果。我们关于以关键绩效指标追踪企业表现的指南解释了如何衡量。
+
+### 分享节省的成果
+告诉团队节省了多少钱，以及这如何帮助了企业。
+
+### 需要时寻求协助
+您可以[浏览名录](/zh)寻找附近的供应商、设备维修服务和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在浪费方面常犯的错误
+
+- **不衡量被丢弃的东西。** 看不见就无法改善，所以请记录几周的简单浪费日志。
+- **凭猜测订货和准备。** 订货过多是浪费最大的原因，所以请根据真实的销售来订货和决定批次。
+- **忽略日期和储存。** 被遗忘的存货会变质，所以请先进先出，并检查温度和日期。
+
+## 从哪里开始
+
+- **本周：**在垃圾桶旁放一份浪费日志，并记录项目和原因。
+- **接下来：**对最容易变质的商品实行先进先出和日期标签。
+- **然后：**根据日志所显示的内容调整订货、份量和批次大小。
+- **每个月：**检视成果，选出前三大原因，并感谢团队。
+
+减少浪费是少数能同时省钱、提升品质并帮助地球的改变之一。先从衡量开始，再一次改变一个习惯。`,
+        faqs: [
+          {
+            question: "为什么浪费对利润影响这么大？",
+            answer:
+              "您为存货、人工以及保持新鲜的能源付了钱，然后又失去了销售。小数量一个月下来累积起来可能相当于一份员工薪水，所以减少浪费往往比追求新销售省得更多。",
+          },
+          {
+            question: "我如何开始衡量浪费？",
+            answer:
+              "连续两周在垃圾桶旁放一份简单的浪费日志，记下被丢弃的东西、数量和原因，例如过期、损坏、准备过多或退货。标上成本，并按日期、季节和产品寻找规律。",
+          },
+          {
+            question: "我如何订货更精准？",
+            answer:
+              "根据近期销售、星期几和季节来订货，在供应商允许的情况下少量多次订货，并与供应商沟通退货和保质期较短的产品。保持储存整齐，让您看得到已有的存货。",
+          },
+          {
+            question: "什么是先进先出？",
+            answer:
+              "就是把新存货放在旧存货后面，并先使用或销售较旧的商品。给商品标上日期让每个人都看得到，并定期检查商品。",
+          },
+          {
+            question: "我如何调整份量和批次大小？",
+            answer:
+              "如果盘子回来时还剩一半，就减少份量或提供不同规格。全天分较小的批次准备，根据预订和销售使用每日备料清单，并以确切用量标准化食谱。",
+          },
+          {
+            question: "我应该遵守哪些储存和食品安全规定？",
+            answer:
+              "保持储存区清洁整齐，用简单的记录控制温度，防范虫害和潮湿，并在到货时检查。规定取决于您所销售的东西，所以请向相关机构确认当前要求。",
+          },
+          {
+            question: "我可以销售临近到期日的商品吗？",
+            answer:
+              "在到期日前几天给予合理的折扣，往往能卖掉本来会被扔掉的存货，但请诚实而清晰，绝不要销售或重新标示已过规定不得销售日期的商品，并确认销售临近到期商品适用哪些规定。",
+          },
+          {
+            question: "剩余的食物或边角料可以怎么处理？",
+            answer:
+              "一些慈善机构接受安全的剩余物，一些边角料在规定允许的情况下可能可用于堆肥或饲料。请询问接受什么，确认任何安全和处理规定，并在开始之前先查证。",
+          },
+        ],
+      },
+      ms: {
+        title: "Mengurangkan Pembaziran dan Kerosakan dalam Perniagaan Makanan dan Runcit di Malaysia",
+        excerpt:
+          "Pembaziran ialah kos yang anda bayar dua kali: apabila anda membeli stok dan apabila anda membuangnya. Panduan ini membantu perniagaan makanan dan runcit Malaysia mengukur apa yang dibuang, memesan dan memutarkan stok sepadan dengan permintaan, menyesuaikan saiz hidangan, menyimpan dengan selamat, menetapkan harga barang hampir luput dengan adil, dan menyemak hasil setiap bulan.",
+        body: `Dalam kedai, kafe atau perniagaan makanan, pembaziran ialah kos yang anda bayar dua kali: sekali apabila anda membeli stok, dan sekali lagi apabila anda membuangnya. Roti yang basi, sayur yang layu dan barang yang melepasi tarikh senyap-senyap memakan keuntungan, selalunya tanpa disedari.
+
+Anda tidak memerlukan operasi besar untuk mengurangkan pembaziran. Beberapa tabiat mudah, seperti mengukur apa yang dibuang, memesan sepadan dengan permintaan dan memutarkan stok, boleh memulihkan wang sebenar dalam beberapa minggu dan menjadikan perniagaan anda lebih mampan.
+
+Ini maklumat umum, bukan nasihat undang-undang atau keselamatan makanan. Peraturan tentang pengendalian makanan, suhu penyimpanan, penandaan tarikh, penjualan barang hampir luput dan pendermaan makanan boleh berubah dan berbeza mengikut produk, jadi sahkan apa yang terpakai kepada perniagaan anda dengan pihak berkuasa berkaitan sebelum anda mengubah cara anda menyimpan, melabel, menjual atau memberikan stok.
+
+## 1. Fahami mengapa pembaziran senyap-senyap memakan keuntungan
+
+### Pembaziran dibayar dua kali
+Anda membayar untuk stok, upah yang mengendalikannya dan elektrik yang memastikannya sejuk, kemudian anda kehilangan jualan. Panduan kami tentang menjimatkan kos dengan bijak menerangkan mengapa kos tersembunyi penting.
+
+### Jumlah kecil terkumpul
+Beberapa keping di sini dan beberapa kilogram di sana kelihatan tidak berbahaya, tetapi dalam sebulan ia boleh bersamaan dengan gaji seorang kakitangan.
+
+### Pembaziran menandakan masalah lain
+Pembaziran yang kerap sering menunjukkan pesanan berlebihan, ramalan yang lemah, penyimpanan yang lemah atau saiz hidangan yang tidak jelas. Membaiki puncanya membantu dalam banyak cara.
+
+### Pembaziran kurang membantu pelanggan dan planet
+Produk yang lebih segar, harga yang lebih stabil dan jejak alam sekitar yang lebih kecil semuanya manfaat. Panduan kami tentang pembungkusan dan menjadi lebih hijau menerangkan gambaran yang lebih luas.
+
+### Pembaziran lebih mudah dikurangkan daripada memenangi jualan
+Memenangi pelanggan baharu memerlukan pemasaran dan masa, manakala memastikan stok yang telah anda bayar tidak masuk tong sampah adalah dalam kawalan anda hari ini.
+
+## 2. Ukur apa yang anda buang dan mengapa
+
+### Mulakan log pembaziran yang mudah
+Selama dua minggu, catat apa yang dibuang, berapa banyak dan sebabnya, seperti luput, rosak, disediakan berlebihan atau dipulangkan. Helaian di tepi tong sampah sudah memadai.
+
+### Timbang atau kira item terbesar
+Tumpukan pada item yang paling mahal atau paling kerap dibazirkan. Anda tidak perlu mengukur segala-galanya.
+
+### Letakkan kos padanya
+Darabkan kuantiti dengan harga kos supaya semua orang dapat melihat kos pembaziran seminggu. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara menyimpan rekod.
+
+### Cari corak
+Adakah anda membazir lebih pada hari tertentu, musim tertentu atau produk tertentu? Corak menunjukkan di mana hendak bertindak.
+
+### Libatkan pasukan
+Kakitangan yang membuang barang melihat puncanya dahulu. Tanya mereka apa yang mereka perasan, dan kongsi angka mingguan.
+
+## 3. Pesan dan putarkan stok sepadan dengan permintaan sebenar
+
+### Dasarkan pesanan pada jualan, bukan harapan
+Gunakan jualan terkini, hari dalam seminggu dan musim untuk memutuskan berapa banyak hendak dipesan. Panduan kami tentang menguruskan inventori dan stok menerangkan cara merancang kuantiti.
+
+### Pesan jumlah lebih kecil dengan lebih kerap
+Jika pembekal membenarkan, penghantaran lebih kerap dan lebih kecil mengurangkan kerosakan, tetapi anda patut membandingkan kos penghantaran.
+
+### Putarkan stok masuk dahulu, keluar dahulu
+Letakkan stok baharu di belakang stok lama dan gunakan atau jual barang lama dahulu. Labelkan barang dengan tarikh supaya semua orang dapat melihat.
+
+### Rancang untuk kemuncak perayaan dan hari lengang
+Permintaan berayun dengan perayaan dan cuaca, jadi laraskan pesanan. Panduan kami tentang merancang kemuncak perayaan dan musim lengang menerangkan caranya.
+
+### Semak ruang penyimpanan anda
+Jika anda tidak dapat melihat apa yang anda ada, anda akan memesan semula apa yang sudah ada. Pastikan rak dan peti sejuk cukup teratur supaya pandangan pantas memberitahu apa yang ada dalam stok.
+
+### Berbincang dengan pembekal anda
+Tanya tentang pemulangan, produk jangka hayat lebih pendek dan kuantiti yang fleksibel. Panduan kami tentang menguruskan hubungan pembekal dan merundingkan terma yang lebih baik menerangkan caranya.
+
+## 4. Sesuaikan saiz hidangan dan kelompok
+
+### Padankan hidangan dengan apa yang pelanggan habiskan
+Jika pinggan kembali separuh penuh, hidangan mungkin terlalu besar. Laraskan, atau tawarkan saiz lebih kecil dan lebih besar.
+
+### Sediakan dalam kelompok lebih kecil
+Bakar atau sediakan dalam kelompok lebih kecil sepanjang hari dan bukannya satu kelompok besar pada waktu pagi. Barang segar lebih laris, dan kurang tinggal pada waktu tutup.
+
+### Gunakan senarai persediaan yang mudah
+Putuskan setiap pagi berapa banyak hendak disediakan berdasarkan tempahan, cuaca dan sejarah jualan, dan rekodkan hasilnya.
+
+### Gunakan sisa dan baki dengan bijak
+Sisa potongan boleh menjadi stok, inti atau makanan kakitangan, jika peraturan keselamatan makanan membenarkan. Sahkan keperluan semasa sebelum menggunakan semula apa-apa.
+
+### Piawaikan resipi
+Resipi bertulis dengan kuantiti tepat mengurangkan penggunaan berlebihan dan mengekalkan kualiti yang stabil. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara menulisnya.
+
+## 5. Simpan dan kendalikan stok dengan betul
+
+### Pastikan penyimpanan bersih dan teratur
+Kumpulkan barang, labelkan rak dan pastikan laluan jelas ke stok lama. Stor yang kemas bermakna kurang barang yang terlupa.
+
+### Kawal suhu
+Semak peti sejuk dan peti sejuk beku dengan kerap, dan simpan log suhu yang mudah. Peralatan yang gagal boleh merosakkan seluruh penghantaran. Panduan kami tentang membeli dan menyelenggara peralatan perniagaan menerangkan cara menjaganya.
+
+### Lindungi daripada perosak dan lembap
+Tutup makanan, pastikan lantai kering dan bersihkan dengan kerap. Perosak dan kelembapan boleh merosakkan stok dalam semalam.
+
+### Semak penghantaran semasa tiba
+Periksa kualiti, tarikh dan suhu apabila stok tiba, dan tolak atau laporkan barang yang tidak boleh diterima.
+
+### Sahkan peraturan keselamatan makanan yang terpakai
+Peraturan penyimpanan dan pengendalian bergantung pada apa yang anda jual. Panduan kami tentang memulakan perniagaan makanan di Malaysia menerangkan keperluan utama, dan anda patut mengesahkan peraturan semasa dengan pihak berkuasa berkaitan.
+
+## 6. Tetapkan harga dan promosikan barang hampir luput dengan adil
+
+### Ketahui tarikh anda
+Semak barang dengan kerap dan asingkan yang menghampiri tarikhnya, supaya anda boleh bertindak tepat pada masanya.
+
+### Tawarkan diskaun yang adil lebih awal
+Diskaun sederhana beberapa hari sebelum tarikh sering menjual stok yang jika tidak akan dibuang. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara melakukannya tanpa mengelirukan pelanggan.
+
+### Bersikap jujur dan jelas
+Pastikan pelanggan dapat melihat tarikh, dan jangan sekali-kali menjual atau melabel semula barang yang telah melepasi tarikh yang anda tidak boleh jual selepasnya. Sahkan peraturan yang terpakai untuk menjual barang hampir luput.
+
+### Simpan senarai pendek barang yang memerlukan tindakan
+Semasa membuka atau menutup, catat apa-apa yang hampir tarikhnya, dan putuskan siapa yang akan memberi diskaun, mengalihkan atau menggunakannya pada hari itu.
+
+### Gabung atau guna semula
+Gabungkan barang yang perlahan laku ke dalam bundel, set menu atau hidangan istimewa harian supaya ia terjual sebelum rosak.
+
+### Jangan melatih pelanggan untuk menunggu
+Jika diskaun terlalu kerap, pelanggan mungkin menunggunya. Pastikan tawaran sekali-sekala dan munasabah.
+
+## 7. Pertimbangkan derma, guna semula dan tabiat kakitangan
+
+### Pertimbangkan mendermakan lebihan yang selamat
+Sesetengah badan amal dan kumpulan komuniti menerima lebihan makanan, tetapi ada jangkaan keselamatan dan pengendalian, jadi tanya apa yang mereka terima dan sahkan sebarang peraturan yang terpakai.
+
+### Terokai pilihan guna semula
+Sesetengah sisa, seperti hampas kopi atau sisa sayur, mungkin boleh digunakan untuk kompos atau makanan haiwan, jika peraturan membenarkan. Semak sebelum anda bermula.
+
+### Latih kakitangan tentang sebabnya
+Terangkan kos pembaziran dan tunjukkan angka mingguan. Orang membazir kurang apabila mereka memahami kesannya.
+
+### Jadikan mudah untuk melakukan perkara yang betul
+Sediakan bekas berlabel, label tarikh dan arahan yang jelas, supaya tabiat baik menjadi lalai.
+
+> Stok termurah ialah stok yang anda tidak perlu buang, jadi ukur pembaziran, padankan pesanan dengan permintaan, dan jadikan tabiat masuk dahulu keluar dahulu automatik.
+
+### Iktiraf hasil yang baik
+Ucap terima kasih kepada pasukan apabila pembaziran menurun. Ganjaran kecil atau sebutan dalam sembang pasukan mengekalkan tabiat itu.
+
+## 8. Semak keputusan setiap bulan dan teruskan memperbaiki
+
+### Bandingkan log pembaziran anda setiap bulan
+Semak sama ada berat, bilangan atau kos pembaziran menurun, dan berapa banyak.
+
+### Cari tiga punca teratas
+Pilih tiga sebab terbesar pembaziran dan bertindak ke atasnya dahulu, dan bukannya cuba membaiki segala-galanya.
+
+### Uji satu perubahan pada satu masa
+Ubah satu saiz pesanan, hidangan atau tabiat penyimpanan, dan perhatikan kesannya. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengukur.
+
+### Kongsi penjimatan
+Beritahu pasukan berapa banyak wang yang dijimatkan, dan bagaimana ia membantu perniagaan.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembekal, perkhidmatan peralatan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan pembaziran
+
+- **Tidak mengukur apa yang dibuang.** Anda tidak dapat membaiki apa yang tidak nampak, jadi simpan log pembaziran yang mudah selama beberapa minggu.
+- **Memesan dan menyediakan berdasarkan tekaan.** Pesanan berlebihan ialah punca terbesar pembaziran, jadi dasarkan pesanan dan kelompok pada jualan sebenar.
+- **Mengabaikan tarikh dan penyimpanan.** Stok yang terlupa rosak, jadi putarkan masuk dahulu keluar dahulu dan semak suhu serta tarikh.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Letakkan log pembaziran di tepi tong sampah, dan rekodkan item serta sebab.
+- **Seterusnya:** Laksanakan masuk dahulu keluar dahulu dan label tarikh pada item anda yang paling cepat rosak.
+- **Kemudian:** Laraskan pesanan, hidangan dan saiz kelompok berdasarkan apa yang ditunjukkan oleh log.
+- **Setiap bulan:** Semak keputusan, pilih tiga punca teratas, dan ucap terima kasih kepada pasukan.
+
+Mengurangkan pembaziran ialah antara sedikit perubahan yang menjimatkan wang, meningkatkan kualiti dan membantu planet sekali gus. Mulakan dengan mengukur, kemudian ubah satu tabiat pada satu masa.`,
+        faqs: [
+          {
+            question: "Mengapa pembaziran begitu penting kepada keuntungan?",
+            answer:
+              "Anda membayar untuk stok, upah dan tenaga untuk memastikannya segar, kemudian anda kehilangan jualan. Jumlah kecil terkumpul dalam sebulan dan boleh bersamaan dengan gaji kakitangan, jadi mengurangkan pembaziran sering menjimatkan lebih banyak daripada mengejar jualan baharu.",
+          },
+          {
+            question: "Bagaimana saya mula mengukur pembaziran?",
+            answer:
+              "Simpan log pembaziran yang mudah di tepi tong sampah selama dua minggu, mencatat apa yang dibuang, berapa banyak dan sebabnya, seperti luput, rosak, disediakan berlebihan atau dipulangkan. Letakkan kos padanya dan cari corak mengikut hari, musim dan produk.",
+          },
+          {
+            question: "Bagaimana saya boleh memesan dengan lebih baik?",
+            answer:
+              "Dasarkan pesanan pada jualan terkini, hari dalam seminggu dan musim, pesan jumlah lebih kecil dengan lebih kerap jika pembekal membenarkan, dan berbincang dengan pembekal tentang pemulangan dan produk jangka hayat lebih pendek. Pastikan penyimpanan teratur supaya anda nampak apa yang sudah ada.",
+          },
+          {
+            question: "Apakah masuk dahulu, keluar dahulu?",
+            answer:
+              "Ia bermakna meletakkan stok baharu di belakang stok lama dan menggunakan atau menjual barang lama dahulu. Labelkan barang dengan tarikh supaya semua orang dapat melihat, dan semak barang dengan kerap.",
+          },
+          {
+            question: "Bagaimana saya menyesuaikan saiz hidangan dan kelompok?",
+            answer:
+              "Jika pinggan kembali separuh penuh, kurangkan hidangan atau tawarkan saiz. Sediakan dalam kelompok lebih kecil sepanjang hari, gunakan senarai persediaan harian berdasarkan tempahan dan jualan, dan piawaikan resipi dengan kuantiti tepat.",
+          },
+          {
+            question: "Apakah peraturan penyimpanan dan keselamatan makanan yang patut saya ikut?",
+            answer:
+              "Pastikan penyimpanan bersih dan teratur, kawal suhu dengan log yang mudah, lindungi daripada perosak dan lembap, dan semak penghantaran semasa tiba. Peraturan bergantung pada apa yang anda jual, jadi sahkan keperluan semasa dengan pihak berkuasa berkaitan.",
+          },
+          {
+            question: "Bolehkah saya menjual barang yang hampir tarikhnya?",
+            answer:
+              "Selalunya diskaun yang adil beberapa hari sebelum tarikh menjual stok yang jika tidak akan dibuang, tetapi bersikap jujur dan jelas, jangan sekali-kali menjual atau melabel semula barang yang telah melepasi tarikh yang anda tidak boleh jual selepasnya, dan sahkan peraturan yang terpakai untuk barang hampir luput.",
+          },
+          {
+            question: "Apakah yang boleh saya lakukan dengan lebihan makanan atau sisa?",
+            answer:
+              "Sesetengah badan amal menerima lebihan yang selamat, dan sesetengah sisa mungkin boleh digunakan untuk kompos atau makanan haiwan jika peraturan membenarkan. Tanya apa yang diterima, sahkan sebarang peraturan keselamatan dan pengendalian, dan semak sebelum anda bermula.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "remote-work-and-hybrid-arrangements-for-malaysian-sme-teams",
+    title: "Remote Work and Hybrid Arrangements for Malaysian SME Teams",
+    seoTitle: "Remote and Hybrid Work for Malaysian SME Teams",
+    seoDescription:
+      "Set up remote or hybrid work well: choose suitable roles, agree hours and output, pick simple tools, protect data, stay connected and review after a trial.",
+    coverImage: {
+      file: "remote-work-and-hybrid-arrangements-for-malaysian-sme-teams-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling woman with long dark hair in a white blouse raising her hand to wave at a silver laptop on a white kitchen counter, with a fridge, a wooden shelf with plants and glasses behind her",
+      altTranslations: {
+        zh: "一位留着深色长发、身穿白色衬衫的微笑女士举手对着白色厨房台面上的银色笔记本电脑挥手，身后是冰箱和摆着植物与玻璃杯的木架",
+        ms: "Seorang wanita tersenyum berambut panjang gelap dan berblaus putih mengangkat tangan melambai kepada komputer riba perak di kaunter dapur putih, dengan peti sejuk dan rak kayu berisi tumbuhan dan gelas di belakangnya",
+      },
+    },
+    contentImages: {
+      call: {
+        file: "remote-work-and-hybrid-arrangements-for-malaysian-sme-teams-call.webp",
+        mimeType: "image/webp",
+        alt: "A smiling young person with short bleached hair and a black headset, wearing a grey sweater, waving at a laptop on a grey desk beside a white mug and an open notebook",
+        altTranslations: {
+          zh: "一位留着漂白短发、戴着黑色耳机、身穿灰色毛衣的微笑年轻人，对着灰色书桌上的笔记本电脑挥手，旁边有一只白色马克杯和一本翻开的笔记本",
+          ms: "Seorang anak muda tersenyum berambut pendek dilunturkan dan berfon kepala hitam, memakai switer kelabu, melambai kepada komputer riba di meja kelabu bersebelahan mug putih dan buku nota terbuka",
+        },
+        after: "Start each call with a minute of friendly talk before the agenda.",
+        afterTranslations: {
+          zh: "每次通话先花一分钟友好地聊几句，再进入议程。",
+          ms: "Mulakan setiap panggilan dengan seminit perbualan mesra sebelum agenda.",
+        },
+      },
+    },
+    excerpt:
+      "Remote and hybrid work can widen your candidate pool and keep good people, but only with clear rules. This guide helps Malaysian SMEs choose suitable roles, agree hours and output, pick simple tools, protect data and devices, stay connected, measure work fairly, and review the arrangement after a trial.",
+    body: `Working from home, once rare in small Malaysian businesses, is now an option many owners consider, whether for a bookkeeper, a designer, a customer service agent, or the owner on a busy day. Done well, it can widen your pool of candidates, save commuting time, and keep good people. Done badly, it leaves people isolated, unclear about expectations, and hard to manage.
+
+The key is to treat remote and hybrid work as a deliberate arrangement with clear rules, not a vague favour. A simple agreement about hours, tools, communication, and results lets both sides trust it.
+
+This is general information, not legal, tax, or HR advice. Employment rules, working hours, equipment and cost arrangements, data protection duties, and safety expectations can change and differ by case, so confirm the current position with the relevant authority or a qualified adviser before you set up a remote arrangement.
+
+## 1. Decide when working from home suits a role
+
+### Look at the tasks, not the person
+Some tasks, such as writing, design, bookkeeping, and online support, travel well. Others, such as serving a counter or handling stock, need someone on site.
+
+### Consider the person's situation
+Reliable internet, a quiet space, and the ability to work independently matter. Ask rather than assume.
+
+### Consider your business needs
+Think about customer contact, team coordination, training, and how much supervision a role needs.
+
+### Start with a trial
+A short, defined trial, such as one to three months, lets both sides learn what works before making it permanent.
+
+### Treat people fairly
+Apply the same standards to everyone who is eligible, and explain the reasons for any difference. Our guide on employee handbook and HR policies explains how to set clear rules.
+
+### Hybrid can be a good middle path
+A mix of days at home and days in the shop or office keeps contact and coordination while still giving flexibility. Agree which days are fixed and which are flexible.
+
+## 2. Set clear expectations for hours, availability, and output
+
+### Agree working hours
+State the expected hours, any core hours when everyone should be reachable, and how breaks are handled. Our guide on payroll basics and staff scheduling explains how to plan fairly.
+
+### Define what good output looks like
+Set clear goals, deadlines, and quality standards, so people are judged on results, not on how busy they look.
+
+### Agree how to report progress
+A short daily message or a weekly summary is often enough. Choose a simple rhythm that suits the role.
+
+### Say how quickly to respond
+Agree on reasonable response times for messages and calls, and when it is fine to be offline.
+
+### Put it in writing
+Record the arrangement, including the trial period, in a short document that both sides can read. Our guide on contracts and terms for small businesses explains how to write clear terms.
+
+## 3. Choose simple tools for chat, files, and meetings
+
+### Start with what you already use
+A chat app, a shared folder, and a video call tool are usually enough. Adding too many tools creates confusion.
+
+### Keep one place for each purpose
+Decide where messages, files, and tasks live, so nothing is lost in many places. Our guide on serving customers on WhatsApp explains how to keep chat tidy.
+
+### Use a shared task list
+A simple board or sheet showing who is doing what, and by when, keeps work visible without constant checking.
+
+### Check costs and terms
+Free tools may have limits, and paid tools should be worth their price. Read how each handles your data.
+
+### Agree how to handle urgent matters
+Decide what counts as urgent, how to reach someone quickly, and who covers when a person is unavailable, so customers are never left waiting.
+
+### Train people to use them
+A short walkthrough saves hours of confusion. Write down the basics for new starters. Our guide on standard operating procedures and checklists explains how.
+
+## 4. Keep data and devices secure
+
+### Protect business information
+Use strong, unique passwords, and turn on extra sign-in protection where it is offered. Our guide on cybersecurity for Malaysian small businesses explains the basics.
+
+### Decide which devices are allowed
+State whether staff use business devices or their own, and what rules apply, such as screen locks, updates, and no sharing with family.
+
+### Limit access to what is needed
+Give people access only to the files and systems they need for their work, and remove access when someone leaves.
+
+### Be careful with personal data
+Customer details must be handled with care, wherever the work happens. Our guide on PDPA compliance for Malaysian SMEs explains your duties.
+
+### Have a plan for lost or stolen devices
+Tell staff what to do straight away, and know how to lock or wipe a device if needed.
+
+## 5. Stay connected as a team
+
+### Meet regularly
+A short weekly team call or a few in-person days each month keeps people connected. Fix the rhythm so it does not slip.
+
+### Start each call well
+Start each call with a minute of friendly talk before the agenda. People who feel connected communicate more openly.
+
+### Keep remote staff in the loop
+Share news, decisions, and credit with everyone, so remote staff do not feel forgotten. Our guide on keeping your best people explains why belonging matters.
+
+### Make time for one-to-ones
+Short, regular chats let you hear concerns early. Our guide on giving employee feedback and performance reviews explains how to run them.
+
+### Include them in training and celebrations
+Invite remote staff to training sessions and team moments, in person or online.
+
+## 6. Measure work fairly without watching every minute
+
+### Focus on outcomes
+Look at what is delivered, how well, and on time, rather than counting hours at a screen.
+
+### Agree check-in points
+Short, regular check-ins on progress let you help early without hovering.
+
+### Avoid heavy monitoring
+Constant surveillance damages trust and rarely improves results. If you do monitor anything, be open about what and why, and confirm current rules on employee monitoring and personal data.
+
+### Make expectations the same for everyone
+Hold remote and on-site staff to the same standards, so neither group feels treated differently or unfairly.
+
+### Give feedback quickly
+Praise good work and raise issues early, in a private and respectful way.
+
+### Be clear about performance concerns
+If output falls short, discuss it, agree on support and a time to review, and keep notes.
+
+## 7. Handle equipment, costs, and wellbeing
+
+### Decide who provides what
+State whether you provide a laptop or other equipment, and whether any allowance is offered for internet or utilities. Confirm tax and payroll treatment with an accountant.
+
+### Record equipment and return it properly
+Keep a simple list of equipment lent out, and agree how it is returned. Our guide on buying and maintaining business equipment explains how to track it.
+
+### Watch for overwork
+People working from home often work longer and rest less. Encourage proper breaks, set clear end-of-day expectations, and respect time off.
+
+> Remote work succeeds on clarity, not on distance, so agree the hours, the results, and the tools in writing, and stay connected as a team.
+
+### Pay attention to safety and setup
+Encourage a comfortable, safe workspace. Confirm any safety duties that apply to work done at home. Our guide on workplace safety for Malaysian SMEs explains the wider picture.
+
+### Support isolation and stress
+Check in with people, and make it normal to say when the arrangement is not working.
+
+## 8. Review the arrangement after a trial
+
+### Ask both sides how it went
+Ask the employee and the manager what worked, what did not, and what to change.
+
+### Look at results and customers
+Check output, quality, response times, and customer feedback during the trial.
+
+### Decide: continue, adjust, or end
+Make the decision based on evidence and the agreed terms, and explain your reasons clearly.
+
+### Listen to customers and colleagues too
+Customers and teammates can tell you whether service and coordination have improved or slipped, which is useful evidence.
+
+### Update the written agreement
+If you continue, record any changes in the written agreement.
+
+### Review it each year
+Needs change, so review the policy once a year. You can [browse the directory](/en) to find IT support, training providers, and advisers near you, and [create a free business listing](/en/signup) so that candidates and customers can find your business and see how you work.
+
+## Common mistakes Malaysian SMEs make with remote work
+
+- **Leaving expectations vague.** People guess hours, response times, and output, so agree them in writing.
+- **Ignoring data security.** Home devices and shared accounts create risk, so set simple rules and protect personal data.
+- **Managing by watching, not by results.** Surveillance damages trust, so measure outcomes and keep regular check-ins.
+
+## Where to start
+
+- **This week:** List which roles could work remotely, and which tasks need to be on site.
+- **Next:** Write a one-page agreement covering hours, availability, output, tools, and equipment.
+- **Then:** Run a one to three month trial with weekly check-ins.
+- **After the trial:** Review results with both sides, and decide to continue, adjust, or end.
+
+A good remote arrangement is simple, written down, and reviewed. It gives your team flexibility without losing the trust and clarity that make a small business work.`,
+    faqs: [
+      {
+        question: "Which roles suit working from home?",
+        answer:
+          "Tasks such as writing, design, bookkeeping, and online support travel well, while counter service and stock handling need someone on site. Look at the tasks, the person's situation, and your business needs, and consider a hybrid mix.",
+      },
+      {
+        question: "Should I start with a trial?",
+        answer:
+          "Yes. A defined trial of one to three months with weekly check-ins lets both sides learn what works before making it permanent, and you can then decide to continue, adjust, or end it.",
+      },
+      {
+        question: "What should a remote work agreement cover?",
+        answer:
+          "Working hours and core hours, how to report progress, expected response times, what good output looks like, tools, equipment and any allowance, data rules, and the trial period. Put it in writing and confirm current employment rules with an adviser.",
+      },
+      {
+        question: "What tools do we need?",
+        answer:
+          "Usually a chat app, a shared folder, a shared task list, and a video call tool. Keep one place for each purpose, check costs and how each handles your data, and give new starters a short walkthrough.",
+      },
+      {
+        question: "How do I keep data safe when people work from home?",
+        answer:
+          "Use strong unique passwords and extra sign-in protection, decide which devices are allowed, limit access to what each person needs, handle personal data carefully, and have a plan for lost or stolen devices.",
+      },
+      {
+        question: "How do I keep a remote team connected?",
+        answer:
+          "Hold a short weekly team call or a few in-person days each month, start calls with friendly talk, share news and credit with everyone, hold regular one-to-ones, and include remote staff in training and celebrations.",
+      },
+      {
+        question: "How do I measure remote work fairly?",
+        answer:
+          "Focus on outcomes such as what is delivered, how well, and on time, agree regular check-in points, hold remote and on-site staff to the same standards, and avoid heavy monitoring, which damages trust.",
+      },
+      {
+        question: "Who pays for equipment and internet?",
+        answer:
+          "It depends on your arrangement, so state whether you provide equipment or an allowance, record what is lent out, and confirm tax and payroll treatment with an accountant.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业团队的远程办公与混合办公安排",
+        excerpt:
+          "远程和混合办公可以扩大您的人选范围并留住好人才，但前提是规则清晰。本指南帮助马来西亚中小企业选择合适的职位，约定工作时间和成果，挑选简单的工具，保护数据和设备，保持联系，公平地衡量工作，并在试行后检视这项安排。",
+        body: `在家工作，曾经在马来西亚小企业中很少见，如今已是许多老板考虑的选项，无论是对簿记员、设计师、客服人员，还是忙碌日子里的老板自己。做得好，它能扩大您的人选范围、节省通勤时间并留住好人才；做得不好，则会让人孤立、对期望不清楚，也难以管理。
+
+关键是把远程和混合办公视为经过深思熟虑、有清晰规则的安排，而不是含糊的人情。一份关于工作时间、工具、沟通和成果的简单协议，能让双方都信任它。
+
+本文仅为一般信息，并非法律、税务或人力资源意见。雇佣规定、工作时间、设备和费用安排、数据保护责任以及安全期望可能变动，也因个案而异，因此在设立远程安排之前，请向相关机构或合资格的顾问确认当前的立场。
+
+## 1. 决定在家工作何时适合某个职位
+
+### 看任务，而不是看人
+有些任务，例如写作、设计、簿记和线上支援，很适合远程。其他任务，例如在柜台服务或处理存货，则需要有人在现场。
+
+### 考虑个人的情况
+可靠的网络、安静的空间以及独立工作的能力很重要。请询问，而不是想当然。
+
+### 考虑您的业务需要
+想想客户接触、团队协调、培训，以及一个职位需要多少监督。
+
+### 从试行开始
+一段简短而明确的试行期，例如一到三个月，让双方在成为长期安排之前了解什么有效。
+
+### 公平对待每个人
+对每位符合条件的人适用相同的标准，并解释任何差异的理由。我们关于员工手册和人力资源政策的指南解释了如何设定清晰的规则。
+
+### 混合办公可以是个好的折中路径
+居家日与店里或办公室日的混合，能保持接触和协调，同时仍提供弹性。约定哪些日子固定、哪些日子灵活。
+
+## 2. 为工作时间、可联系性和成果设定清晰的期望
+
+### 约定工作时间
+说明预期的工作时间、所有人都应能联系到的核心时段，以及休息如何处理。我们关于薪资基础和员工排班的指南解释了如何公平地规划。
+
+### 界定好的成果是什么样子
+设定清晰的目标、期限和品质标准，让人们根据成果而不是看起来有多忙来被评价。
+
+### 约定如何汇报进度
+每日的一条简短信息或每周的摘要往往就够了。选择适合该职位的简单节奏。
+
+### 说明回复要多快
+约定对信息和电话合理的回复时间，以及何时可以离线。
+
+### 写成书面
+把这项安排，包括试行期，记录在双方都能阅读的简短文件中。我们关于小企业合约和条款的指南解释了如何撰写清晰的条款。
+
+## 3. 选择简单的聊天、文件和会议工具
+
+### 从您已在使用的开始
+一个聊天应用、一个共享文件夹和一个视频通话工具通常就够了。加入太多工具会造成混乱。
+
+### 每个用途只留一个地方
+决定信息、文件和任务放在哪里，让东西不会散落在许多地方。我们关于在 WhatsApp 上服务客户的指南解释了如何让聊天保持整洁。
+
+### 使用共享的任务清单
+一块简单的看板或表格，显示谁在做什么以及何时完成，无需不断查问就能让工作可见。
+
+### 检查费用和条款
+免费工具可能有限制，付费工具应物有所值。阅读每个工具如何处理您的数据。
+
+### 约定如何处理紧急事项
+决定什么算紧急、如何迅速联系到某人，以及某人无法联系时由谁代班，让顾客永远不必久等。
+
+### 培训人们使用它们
+一次简短的演示能省下数小时的困惑。为新员工写下基本用法。我们关于标准作业程序和检查清单的指南解释了方法。
+
+## 4. 确保数据和设备安全
+
+### 保护企业信息
+使用强而唯一的密码，并在提供时启用额外的登录保护。我们关于马来西亚小企业网络安全的指南解释了基本知识。
+
+### 决定允许使用哪些设备
+说明员工使用企业设备还是自己的设备，以及适用什么规则，例如屏幕锁定、更新，以及不与家人共用。
+
+### 把权限限制在所需的范围内
+只让人们访问其工作所需的文件和系统，并在有人离开时撤销权限。
+
+### 谨慎对待个人数据
+无论工作在哪里进行，客户资料都必须谨慎处理。我们关于马来西亚中小企业个人数据保护法令合规的指南解释了您的责任。
+
+### 为设备遗失或被盗制定计划
+告诉员工应立即做什么，并知道在必要时如何锁定或清除设备。
+
+## 5. 作为团队保持联系
+
+### 定期会面
+每周一次简短的团队通话，或每月几天的当面聚会，能让人们保持联系。固定节奏，避免它被耽搁。
+
+### 好好开始每次通话
+每次通话先花一分钟友好地聊几句，再进入议程。感到联系紧密的人沟通更坦诚。
+
+### 让远程员工了解情况
+与所有人分享消息、决定和功劳，让远程员工不觉得被遗忘。我们关于留住最佳人才的指南解释了为什么归属感很重要。
+
+### 留出时间进行一对一交谈
+简短而定期的交谈让您及早听到担忧。我们关于给予员工反馈和绩效评估的指南解释了如何进行。
+
+### 让他们参与培训和庆祝
+邀请远程员工参加培训课程和团队时刻，无论是当面还是线上。
+
+## 6. 公平地衡量工作，而不必盯着每一分钟
+
+### 专注于成果
+看交付了什么、做得多好以及是否准时，而不是计算盯着屏幕的时数。
+
+### 约定检查点
+简短而定期的进度检查，让您能及早提供帮助而不必盯着。
+
+### 避免严密的监控
+持续的监视会损害信任，也很少改善成果。如果您确实要监控任何事情，请公开说明监控什么以及原因，并确认关于员工监控和个人数据的当前规定。
+
+### 让每个人的期望一致
+对远程和现场的员工采用相同的标准，让任何一组都不觉得被区别对待或不公平对待。
+
+### 及时给予反馈
+表扬好的工作，并及早以私下而尊重的方式提出问题。
+
+### 对绩效方面的担忧要清楚
+如果成果不足，请讨论，约定支持和检视时间，并做记录。
+
+## 7. 处理设备、费用和身心健康
+
+### 决定由谁提供什么
+说明您是否提供笔记本电脑或其他设备，以及是否提供网络或水电的津贴。请向会计师确认税务和薪资处理。
+
+### 记录设备并妥善归还
+保存一份借出设备的简单清单，并约定如何归还。我们关于购买与维护商业设备的指南解释了如何追踪。
+
+### 留意过度工作
+在家工作的人往往工作更久、休息更少。鼓励适当休息，设定清晰的下班期望，并尊重休假。
+
+> 远程工作靠的是清晰，而不是距离，所以请以书面约定工作时间、成果和工具，并作为团队保持联系。
+
+### 留意安全和设置
+鼓励舒适而安全的工作空间。请确认适用于在家工作的任何安全责任。我们关于马来西亚中小企业工作场所安全的指南介绍了更全面的情况。
+
+### 支持应对孤立和压力
+关心人们的状况，并让说出这项安排行不通变得正常。
+
+## 8. 试行后检视这项安排
+
+### 询问双方的感受
+询问员工和管理者什么有效、什么没效以及该改什么。
+
+### 看成果和顾客
+检查试行期间的产出、品质、回复时间和顾客反馈。
+
+### 决定：继续、调整还是结束
+根据证据和约定的条款做出决定，并清楚解释您的理由。
+
+### 听取顾客和同事的意见
+顾客和队友能告诉您服务和协调是改善了还是变差了，这是有用的证据。
+
+### 更新书面协议
+如果继续，请把任何变更记录在书面协议中。
+
+### 每年检视一次
+需求会变，所以每年检视一次政策。您可以[浏览名录](/zh)寻找附近的信息技术支援、培训机构和顾问，并[创建免费商家列表](/zh/signup)，让求职者和顾客可以找到您的企业并了解您如何工作。
+
+## 马来西亚中小企业在远程工作方面常犯的错误
+
+- **让期望含糊不清。** 人们会猜测工作时间、回复时间和成果，所以请以书面约定。
+- **忽视数据安全。** 家中设备和共用账号会带来风险，所以请设定简单的规则并保护个人数据。
+- **靠盯着而不是靠成果来管理。** 监视会损害信任，所以请衡量成果并保持定期的检查。
+
+## 从哪里开始
+
+- **本周：**列出哪些职位可以远程工作，哪些任务需要在现场。
+- **接下来：**写一页协议，涵盖工作时间、可联系性、成果、工具和设备。
+- **然后：**进行为期一到三个月、每周检查的试行。
+- **试行之后：**与双方一起检视成果，并决定继续、调整或结束。
+
+好的远程安排简单、写成书面并经常检视。它让您的团队拥有弹性，同时不失去让小企业运转的信任和清晰。`,
+        faqs: [
+          {
+            question: "哪些职位适合在家工作？",
+            answer:
+              "写作、设计、簿记和线上支援等任务很适合远程，而柜台服务和处理存货则需要有人在现场。请看任务、个人的情况和您的业务需要，并考虑混合模式。",
+          },
+          {
+            question: "我应该从试行开始吗？",
+            answer:
+              "应该。一段为期一到三个月、每周检查的明确试行，让双方在成为长期安排之前了解什么有效，之后您可以决定继续、调整或结束。",
+          },
+          {
+            question: "远程办公协议应该涵盖什么？",
+            answer:
+              "工作时间和核心时段、如何汇报进度、预期的回复时间、好的成果是什么样子、工具、设备和任何津贴、数据规则以及试行期。请写成书面，并向顾问确认当前的雇佣规定。",
+          },
+          {
+            question: "我们需要哪些工具？",
+            answer:
+              "通常是一个聊天应用、一个共享文件夹、一份共享任务清单和一个视频通话工具。每个用途只留一个地方，检查费用以及每个工具如何处理您的数据，并给新员工一次简短的演示。",
+          },
+          {
+            question: "员工在家工作时我如何保证数据安全？",
+            answer:
+              "使用强而唯一的密码和额外的登录保护，决定允许使用哪些设备，把权限限制在每个人所需的范围内，谨慎处理个人数据，并为设备遗失或被盗制定计划。",
+          },
+          {
+            question: "我如何让远程团队保持联系？",
+            answer:
+              "每周举行一次简短的团队通话，或每月几天当面聚会，以友好的交谈开始通话，与所有人分享消息和功劳，定期进行一对一交谈，并让远程员工参与培训和庆祝。",
+          },
+          {
+            question: "我如何公平地衡量远程工作？",
+            answer:
+              "专注于成果，例如交付了什么、做得多好以及是否准时，约定定期的检查点，对远程和现场员工采用相同的标准，并避免严密的监控，因为这会损害信任。",
+          },
+          {
+            question: "谁来支付设备和网络费用？",
+            answer:
+              "这取决于您的安排，所以请说明您是否提供设备或津贴，记录借出的东西，并向会计师确认税务和薪资处理。",
+          },
+        ],
+      },
+      ms: {
+        title: "Kerja Jauh dan Susunan Hibrid untuk Pasukan PKS Malaysia",
+        excerpt:
+          "Kerja jauh dan hibrid boleh meluaskan kumpulan calon anda dan mengekalkan orang yang baik, tetapi hanya dengan peraturan yang jelas. Panduan ini membantu PKS Malaysia memilih jawatan yang sesuai, menyetujui waktu dan hasil, memilih alat yang mudah, melindungi data dan peranti, kekal berhubung, mengukur kerja dengan adil, dan menyemak susunan selepas percubaan.",
+        body: `Bekerja dari rumah, yang dahulu jarang dalam perniagaan kecil Malaysia, kini menjadi pilihan yang dipertimbangkan ramai pemilik, sama ada untuk penyimpan buku, pereka, ejen perkhidmatan pelanggan atau pemilik sendiri pada hari yang sibuk. Jika dilakukan dengan baik, ia boleh meluaskan kumpulan calon anda, menjimatkan masa perjalanan dan mengekalkan orang yang baik. Jika dilakukan dengan buruk, ia membuat orang terasing, tidak jelas tentang jangkaan dan sukar diurus.
+
+Kuncinya ialah menganggap kerja jauh dan hibrid sebagai susunan yang disengajakan dengan peraturan yang jelas, bukan budi yang kabur. Perjanjian mudah tentang waktu, alat, komunikasi dan hasil membolehkan kedua-dua pihak mempercayainya.
+
+Ini maklumat umum, bukan nasihat undang-undang, cukai atau sumber manusia. Peraturan pekerjaan, waktu bekerja, susunan peralatan dan kos, kewajipan perlindungan data dan jangkaan keselamatan boleh berubah dan berbeza mengikut kes, jadi sahkan kedudukan semasa dengan pihak berkuasa berkaitan atau penasihat yang layak sebelum anda menyediakan susunan kerja jauh.
+
+## 1. Putuskan bila bekerja dari rumah sesuai untuk sesuatu jawatan
+
+### Lihat tugas, bukan orangnya
+Sesetengah tugas, seperti menulis, reka bentuk, simpan kira dan sokongan dalam talian, sesuai dilakukan dari jauh. Yang lain, seperti melayan di kaunter atau mengendalikan stok, memerlukan seseorang di tapak.
+
+### Pertimbangkan keadaan orang itu
+Internet yang boleh dipercayai, ruang yang tenang dan keupayaan bekerja secara bebas penting. Tanya dan bukannya mengandaikan.
+
+### Pertimbangkan keperluan perniagaan anda
+Fikirkan tentang hubungan pelanggan, penyelarasan pasukan, latihan dan berapa banyak penyeliaan yang diperlukan sesuatu jawatan.
+
+### Mulakan dengan percubaan
+Percubaan yang singkat dan ditentukan, seperti satu hingga tiga bulan, membolehkan kedua-dua pihak belajar apa yang berkesan sebelum menjadikannya tetap.
+
+### Layan orang dengan adil
+Gunakan piawaian yang sama kepada semua yang layak, dan terangkan sebab bagi sebarang perbezaan. Panduan kami tentang buku panduan pekerja dan dasar sumber manusia menerangkan cara menetapkan peraturan yang jelas.
+
+### Hibrid boleh menjadi jalan tengah yang baik
+Gabungan hari di rumah dan hari di kedai atau pejabat mengekalkan hubungan dan penyelarasan sambil masih memberi fleksibiliti. Setujui hari mana yang tetap dan mana yang fleksibel.
+
+## 2. Tetapkan jangkaan yang jelas untuk waktu, kebolehhubungan dan hasil
+
+### Setujui waktu bekerja
+Nyatakan waktu yang dijangka, waktu teras apabila semua orang patut boleh dihubungi, dan bagaimana rehat dikendalikan. Panduan kami tentang asas gaji dan jadual kakitangan menerangkan cara merancang dengan adil.
+
+### Tentukan rupa hasil yang baik
+Tetapkan matlamat, tarikh akhir dan piawaian kualiti yang jelas, supaya orang dinilai berdasarkan hasil, bukan betapa sibuknya mereka kelihatan.
+
+### Setujui cara melaporkan kemajuan
+Mesej harian yang ringkas atau ringkasan mingguan selalunya sudah memadai. Pilih rentak mudah yang sesuai dengan jawatan itu.
+
+### Nyatakan seberapa pantas membalas
+Setujui masa balasan yang munasabah untuk mesej dan panggilan, dan bila tidak mengapa untuk berada di luar talian.
+
+### Letakkan secara bertulis
+Rekodkan susunan itu, termasuk tempoh percubaan, dalam dokumen ringkas yang boleh dibaca kedua-dua pihak. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan cara menulis terma yang jelas.
+
+## 3. Pilih alat yang mudah untuk sembang, fail dan mesyuarat
+
+### Mulakan dengan apa yang sudah anda gunakan
+Aplikasi sembang, folder kongsi dan alat panggilan video biasanya sudah memadai. Menambah terlalu banyak alat menimbulkan kekeliruan.
+
+### Simpan satu tempat untuk setiap tujuan
+Putuskan di mana mesej, fail dan tugas disimpan, supaya tiada apa yang hilang di banyak tempat. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara mengekalkan sembang kemas.
+
+### Gunakan senarai tugas kongsi
+Papan atau hamparan ringkas yang menunjukkan siapa melakukan apa, dan sebelum bila, memastikan kerja kelihatan tanpa semakan berterusan.
+
+### Semak kos dan terma
+Alat percuma mungkin mempunyai had, dan alat berbayar patut berbaloi dengan harganya. Baca bagaimana setiap satu mengendalikan data anda.
+
+### Setujui cara mengendalikan perkara segera
+Putuskan apa yang dikira segera, bagaimana menghubungi seseorang dengan cepat, dan siapa yang menggantikan apabila seseorang tidak dapat dihubungi, supaya pelanggan tidak pernah menunggu.
+
+### Latih orang menggunakannya
+Tunjuk cara ringkas menjimatkan berjam-jam kekeliruan. Tulis asasnya untuk pekerja baharu. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan caranya.
+
+## 4. Pastikan data dan peranti selamat
+
+### Lindungi maklumat perniagaan
+Gunakan kata laluan yang kukuh dan unik, dan hidupkan perlindungan log masuk tambahan jika ditawarkan. Panduan kami tentang keselamatan siber untuk perniagaan kecil Malaysia menerangkan asasnya.
+
+### Putuskan peranti mana yang dibenarkan
+Nyatakan sama ada kakitangan menggunakan peranti perniagaan atau peranti sendiri, dan peraturan apa yang terpakai, seperti kunci skrin, kemas kini dan tidak berkongsi dengan keluarga.
+
+### Hadkan akses kepada apa yang diperlukan
+Beri orang akses hanya kepada fail dan sistem yang mereka perlukan untuk kerja mereka, dan alih keluar akses apabila seseorang pergi.
+
+### Berhati-hati dengan data peribadi
+Butiran pelanggan mesti dikendalikan dengan berhati-hati, di mana-mana kerja dilakukan. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan kewajipan anda.
+
+### Sediakan pelan untuk peranti hilang atau dicuri
+Beritahu kakitangan apa yang perlu dilakukan dengan segera, dan ketahui cara mengunci atau memadam peranti jika perlu.
+
+## 5. Kekal berhubung sebagai pasukan
+
+### Bertemu dengan kerap
+Panggilan pasukan mingguan yang ringkas atau beberapa hari bersemuka setiap bulan mengekalkan hubungan orang. Tetapkan rentak supaya ia tidak tertangguh.
+
+### Mulakan setiap panggilan dengan baik
+Mulakan setiap panggilan dengan seminit perbualan mesra sebelum agenda. Orang yang berasa berhubung berkomunikasi dengan lebih terbuka.
+
+### Pastikan kakitangan jauh sentiasa tahu
+Kongsi berita, keputusan dan pujian dengan semua orang, supaya kakitangan jauh tidak berasa dilupakan. Panduan kami tentang mengekalkan pekerja terbaik anda menerangkan mengapa rasa kekitaan penting.
+
+### Luangkan masa untuk satu lawan satu
+Sembang ringkas yang kerap membolehkan anda mendengar kebimbangan lebih awal. Panduan kami tentang memberi maklum balas pekerja dan penilaian prestasi menerangkan cara menjalankannya.
+
+### Libatkan mereka dalam latihan dan perayaan
+Jemput kakitangan jauh ke sesi latihan dan detik pasukan, secara bersemuka atau dalam talian.
+
+## 6. Ukur kerja dengan adil tanpa memerhati setiap minit
+
+### Tumpukan pada hasil
+Lihat apa yang dihantar, sebaik mana dan tepat pada masanya, dan bukannya mengira jam di hadapan skrin.
+
+### Setujui titik semakan
+Semakan kemajuan yang ringkas dan kerap membolehkan anda membantu lebih awal tanpa mengawasi.
+
+### Elakkan pemantauan yang berat
+Pengawasan berterusan merosakkan kepercayaan dan jarang memperbaiki hasil. Jika anda memantau apa-apa, bersikap terbuka tentang apa dan mengapa, dan sahkan peraturan semasa tentang pemantauan pekerja dan data peribadi.
+
+### Jadikan jangkaan sama untuk semua orang
+Pegang kakitangan jauh dan di tapak kepada piawaian yang sama, supaya tiada kumpulan berasa dilayan berbeza atau tidak adil.
+
+### Beri maklum balas dengan cepat
+Puji kerja yang baik dan bangkitkan isu lebih awal, secara peribadi dan penuh hormat.
+
+### Jelas tentang kebimbangan prestasi
+Jika hasil tidak mencukupi, bincangkannya, setujui sokongan dan masa untuk menyemak, dan simpan nota.
+
+## 7. Kendalikan peralatan, kos dan kesejahteraan
+
+### Putuskan siapa menyediakan apa
+Nyatakan sama ada anda menyediakan komputer riba atau peralatan lain, dan sama ada sebarang elaun ditawarkan untuk internet atau utiliti. Sahkan layanan cukai dan gaji dengan akauntan.
+
+### Rekodkan peralatan dan pulangkan dengan betul
+Simpan senarai ringkas peralatan yang dipinjamkan, dan setujui cara ia dipulangkan. Panduan kami tentang membeli dan menyelenggara peralatan perniagaan menerangkan cara menjejakinya.
+
+### Perhatikan kerja berlebihan
+Orang yang bekerja dari rumah sering bekerja lebih lama dan berehat kurang. Galakkan rehat yang sewajarnya, tetapkan jangkaan akhir hari yang jelas, dan hormati cuti.
+
+> Kerja jauh berjaya atas kejelasan, bukan jarak, jadi setujui waktu, hasil dan alat secara bertulis, dan kekal berhubung sebagai pasukan.
+
+### Beri perhatian kepada keselamatan dan persediaan
+Galakkan ruang kerja yang selesa dan selamat. Sahkan sebarang kewajipan keselamatan yang terpakai kepada kerja yang dilakukan di rumah. Panduan kami tentang keselamatan tempat kerja untuk PKS Malaysia menerangkan gambaran yang lebih luas.
+
+### Sokong keterasingan dan tekanan
+Tanya khabar orang, dan jadikan perkara biasa untuk menyatakan apabila susunan itu tidak berfungsi.
+
+## 8. Semak susunan selepas percubaan
+
+### Tanya kedua-dua pihak bagaimana ia berlaku
+Tanya pekerja dan pengurus apa yang berkesan, apa yang tidak, dan apa yang hendak diubah.
+
+### Lihat hasil dan pelanggan
+Semak output, kualiti, masa balasan dan maklum balas pelanggan semasa percubaan.
+
+### Putuskan: teruskan, laraskan atau tamatkan
+Buat keputusan berdasarkan bukti dan terma yang dipersetujui, dan terangkan sebab anda dengan jelas.
+
+### Dengar pelanggan dan rakan sekerja juga
+Pelanggan dan rakan sepasukan boleh memberitahu anda sama ada perkhidmatan dan penyelarasan bertambah baik atau merosot, yang merupakan bukti berguna.
+
+### Kemas kini perjanjian bertulis
+Jika anda meneruskan, rekodkan sebarang perubahan dalam perjanjian bertulis.
+
+### Semak setiap tahun
+Keperluan berubah, jadi semak dasar sekali setahun. Anda boleh [layari direktori](/ms) untuk mencari sokongan IT, pembekal latihan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya calon dan pelanggan dapat mencari perniagaan anda dan melihat cara anda bekerja.
+
+## Kesilapan biasa PKS Malaysia dengan kerja jauh
+
+- **Membiarkan jangkaan kabur.** Orang meneka waktu, masa balasan dan hasil, jadi setujuinya secara bertulis.
+- **Mengabaikan keselamatan data.** Peranti di rumah dan akaun kongsi mencipta risiko, jadi tetapkan peraturan mudah dan lindungi data peribadi.
+- **Mengurus dengan memerhati, bukan dengan hasil.** Pengawasan merosakkan kepercayaan, jadi ukur hasil dan kekalkan semakan yang kerap.
+
+## Di mana hendak bermula
+
+- **Minggu ini:** Senaraikan jawatan mana yang boleh bekerja dari jauh, dan tugas mana yang perlu di tapak.
+- **Seterusnya:** Tulis perjanjian satu halaman yang meliputi waktu, kebolehhubungan, hasil, alat dan peralatan.
+- **Kemudian:** Jalankan percubaan satu hingga tiga bulan dengan semakan mingguan.
+- **Selepas percubaan:** Semak hasil bersama kedua-dua pihak, dan putuskan untuk meneruskan, melaraskan atau menamatkan.
+
+Susunan jauh yang baik adalah mudah, ditulis dan disemak. Ia memberi pasukan anda fleksibiliti tanpa kehilangan kepercayaan dan kejelasan yang menjadikan perniagaan kecil berfungsi.`,
+        faqs: [
+          {
+            question: "Jawatan mana yang sesuai untuk bekerja dari rumah?",
+            answer:
+              "Tugas seperti menulis, reka bentuk, simpan kira dan sokongan dalam talian sesuai dilakukan dari jauh, manakala perkhidmatan kaunter dan pengendalian stok memerlukan seseorang di tapak. Lihat tugas, keadaan orang itu dan keperluan perniagaan anda, dan pertimbangkan campuran hibrid.",
+          },
+          {
+            question: "Patutkah saya bermula dengan percubaan?",
+            answer:
+              "Ya. Percubaan yang ditentukan selama satu hingga tiga bulan dengan semakan mingguan membolehkan kedua-dua pihak belajar apa yang berkesan sebelum menjadikannya tetap, dan anda kemudian boleh memutuskan untuk meneruskan, melaraskan atau menamatkannya.",
+          },
+          {
+            question: "Apakah yang patut dilindungi perjanjian kerja jauh?",
+            answer:
+              "Waktu bekerja dan waktu teras, cara melaporkan kemajuan, masa balasan yang dijangka, rupa hasil yang baik, alat, peralatan dan sebarang elaun, peraturan data dan tempoh percubaan. Letakkan secara bertulis dan sahkan peraturan pekerjaan semasa dengan penasihat.",
+          },
+          {
+            question: "Alat apa yang kita perlukan?",
+            answer:
+              "Biasanya aplikasi sembang, folder kongsi, senarai tugas kongsi dan alat panggilan video. Simpan satu tempat untuk setiap tujuan, semak kos dan bagaimana setiap satu mengendalikan data anda, dan beri pekerja baharu tunjuk cara ringkas.",
+          },
+          {
+            question: "Bagaimana saya memastikan data selamat apabila orang bekerja dari rumah?",
+            answer:
+              "Gunakan kata laluan kukuh dan unik serta perlindungan log masuk tambahan, putuskan peranti mana yang dibenarkan, hadkan akses kepada apa yang diperlukan setiap orang, kendalikan data peribadi dengan berhati-hati, dan sediakan pelan untuk peranti hilang atau dicuri.",
+          },
+          {
+            question: "Bagaimana saya mengekalkan pasukan jauh berhubung?",
+            answer:
+              "Adakan panggilan pasukan mingguan yang ringkas atau beberapa hari bersemuka setiap bulan, mulakan panggilan dengan perbualan mesra, kongsi berita dan pujian dengan semua orang, adakan sembang satu lawan satu secara berkala, dan libatkan kakitangan jauh dalam latihan dan perayaan.",
+          },
+          {
+            question: "Bagaimana saya mengukur kerja jauh dengan adil?",
+            answer:
+              "Tumpukan pada hasil seperti apa yang dihantar, sebaik mana dan tepat pada masanya, setujui titik semakan yang kerap, pegang kakitangan jauh dan di tapak kepada piawaian yang sama, dan elakkan pemantauan yang berat, yang merosakkan kepercayaan.",
+          },
+          {
+            question: "Siapa yang membayar peralatan dan internet?",
+            answer:
+              "Ia bergantung pada susunan anda, jadi nyatakan sama ada anda menyediakan peralatan atau elaun, rekodkan apa yang dipinjamkan, dan sahkan layanan cukai dan gaji dengan akauntan.",
+          },
+        ],
+      },
+    },
+  },
 ];
