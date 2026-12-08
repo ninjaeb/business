@@ -2032,6 +2032,50 @@
       ],
       "description": "Asian woman baker holding a loaf of bread beside baked goods on a table",
       "usedBy": "reducing-waste-and-spoilage-for-malaysian-food-and-retail-businesses-bread.webp"
+    },
+    {
+      "id": 5418891,
+      "tags": [
+        "retail",
+        "upsell",
+        "saleswoman",
+        "customer"
+      ],
+      "description": "Saleswoman helping a customer choose pants in a fashion shop",
+      "usedBy": "upselling-cross-selling-and-bundles-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 7679784,
+      "tags": [
+        "retail",
+        "upsell",
+        "advice",
+        "customer"
+      ],
+      "description": "Woman helping a man choose a shirt in a modern clothing store",
+      "usedBy": "upselling-cross-selling-and-bundles-for-malaysian-smes-advice.webp"
+    },
+    {
+      "id": 6598544,
+      "tags": [
+        "holiday",
+        "break",
+        "coffee",
+        "asian"
+      ],
+      "description": "Asian woman in loungewear holding a coffee cup in a sunlit room",
+      "usedBy": "closing-for-holidays-and-taking-breaks-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 6938721,
+      "tags": [
+        "holiday",
+        "break",
+        "kitchen",
+        "asian"
+      ],
+      "description": "Asian woman in a sleeveless turtleneck drinking from a cup in a stylish kitchen",
+      "usedBy": "closing-for-holidays-and-taking-breaks-for-malaysian-smes-kitchen.webp"
     }
   ]
 }
