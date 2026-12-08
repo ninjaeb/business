@@ -63362,4 +63362,1323 @@ Susunan jauh yang baik adalah mudah, ditulis dan disemak. Ia memberi pasukan and
       },
     },
   },
+  {
+    slug: "upselling-cross-selling-and-bundles-for-malaysian-smes",
+    title: "Selling More to Existing Customers: Upselling, Cross-Selling, and Bundles for Malaysian SMEs",
+    seoTitle: "Upselling and Bundles for Malaysian SMEs",
+    seoDescription:
+      "Sell more to existing customers without pressure: spot natural add-ons, time offers well, train staff, build honest bundles and measure what really sells.",
+    coverImage: {
+      file: "upselling-cross-selling-and-bundles-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Two women in a boutique with clothing racks, one in a striped shirt holding up a pair of black trousers while the other, in a beige dress, adjusts them",
+      altTranslations: {
+        zh: "在摆放着衣架的精品服装店里，一位身穿条纹衬衫的女士举着一条黑色长裤，另一位身穿米色连衣裙的女士在帮她整理",
+        ms: "Dua wanita di butik dengan rak pakaian, seorang berbaju belang memegang sepasang seluar hitam manakala seorang lagi berpakaian beige membetulkannya",
+      },
+    },
+    contentImages: {
+      advice: {
+        file: "upselling-cross-selling-and-bundles-for-malaysian-smes-advice.webp",
+        mimeType: "image/webp",
+        alt: "A woman in glasses and a white t-shirt holding up a striped shirt on a hanger to show a man in an orange beanie and denim vest, who holds a phone, in a clothing store",
+        altTranslations: {
+          zh: "在服装店里，一位戴眼镜、身穿白色T恤的女士举起衣架上的条纹衬衫，给一位戴橙色针织帽、穿牛仔背心并拿着手机的男士看",
+          ms: "Seorang wanita berkaca mata dan berbaju-T putih mengangkat baju belang pada penyangkut untuk ditunjukkan kepada seorang lelaki bertopi bunting oren dan berjaket denim tanpa lengan yang memegang telefon, di dalam kedai pakaian",
+        },
+        after: "Hold up the item and show how it works with what they already chose.",
+        afterTranslations: {
+          zh: "举起商品，展示它如何与他们已选的东西搭配。",
+          ms: "Angkat barang itu dan tunjukkan bagaimana ia sesuai dengan apa yang telah mereka pilih.",
+        },
+      },
+    },
+    excerpt:
+      "Existing customers are the easiest people to sell to, as long as the suggestion genuinely helps them. This guide shows Malaysian SMEs how to spot natural add-ons, time offers well, train staff to suggest kindly, build honest bundles and tiered options, protect trust and margins, and measure what really sells.",
+    body: `The easiest sale to make is usually the one to a customer who has already decided to buy. They are in your shop, on your chat, or at your counter, and they trust you enough to spend money. A well-judged suggestion at that moment can raise the value of the sale and, more importantly, leave the customer better served.
+
+Done badly, selling more feels pushy and costs you trust. Done well, it feels like good service: the right battery with the toy, the matching scarf with the top, the second dish that completes the meal. This guide shows how to find natural add-ons, train your team to suggest them kindly, build simple bundles, and measure what actually works.
+
+This is general information, not legal advice. Rules on price display, advertising, discounts, and consumer protection can change and may differ by what you sell, so confirm what applies to your business with the relevant authority or an adviser before you publish bundle prices or promotional claims.
+
+## 1. Understand upselling, cross-selling, and bundling
+
+### Know the three ideas
+Upselling means offering a better or larger version of what the customer is already buying. Cross-selling means suggesting a related item that goes with it. Bundling means packaging several items together at one price.
+
+### Why existing customers are the easiest sales
+Winning a new customer takes advertising, time, and trust. A customer already at your counter has done all that work for you. Our guide on building customer loyalty and repeat business explains why keeping them matters.
+
+### Helpful or pushy is a matter of intent
+If the suggestion solves a real problem for the customer, it is service. If it only helps your till, customers can tell and will remember it.
+
+### Start small
+You do not need a new system. One good suggestion per sale, offered honestly, is enough to begin.
+
+### Think about margin as well as sales
+A suggestion that adds revenue but little profit, or creates extra work, may not be worth it. Our guide on pricing products and services in Malaysia explains how to check your margins.
+
+## 2. Spot natural add-ons from what customers really buy
+
+### Look at your own sales records
+Check what customers often buy together, and what they come back for a week later. Your receipts, order messages, and booking notes already hold the answers.
+
+### Ask what problem the item creates
+A new phone needs a case, a plant needs a pot, a haircut may need a hair product. Think of what the customer will wish they had bought after they leave.
+
+### Listen to the questions customers ask
+Repeated questions such as "Do you have a charger for this?" tell you which add-ons to stock and mention. Our guide on understanding your customers and market research explains how to listen well.
+
+### Separate must-have from nice-to-have
+Mention the essential add-on first, such as a battery or a warranty, and keep the optional extras for customers who show interest.
+
+### Check that you can deliver it
+Do not suggest items you often run out of. Our guide on managing inventory and stock explains how to keep popular add-ons available.
+
+## 3. Choose the right moment to make the offer
+
+### Offer when the customer is deciding, not before
+A suggestion works best once the customer has chosen the main item and feels confident. Offering too early can confuse the choice.
+
+### Use checkout and chat naturally
+At the counter, a short line such as "Would you like the matching bag?" is enough. In chat, send a short follow-up with a photo of the add-on. Our guide on serving customers on WhatsApp explains how to keep chats helpful.
+
+### Suggest after the sale too
+A follow-up a few days later, such as refills, accessories, or a complementary service, can feel like care when it is relevant. Our guide on email and messaging marketing explains how to do this respectfully.
+
+### Offer only one or two options
+Too many choices make people say no to everything. Pick the best one or two.
+
+### Accept a no gracefully
+Smile, say thank you, and move on. A relaxed no today often becomes a yes next time.
+
+## 4. Train your team to suggest helpfully
+
+### Teach the product first
+Staff can only recommend what they understand. Let them try the items, and share which ones solve which problems.
+
+### Show, do not just tell
+Hold up the item and show how it works with what they already chose. Seeing the benefit is more convincing than hearing a script.
+
+### Give staff two or three simple questions
+Questions such as "What will you use it for?" and "Do you already have one at home?" lead to relevant suggestions and avoid pressure. Our guide on customer service standards and training explains how to build these habits.
+
+### Avoid pushing targets that reward pressure
+If staff are rewarded only for the amount sold, they may push unwanted items. Consider rewarding satisfied customers and repeat visits as well. Our guide on giving employee feedback and performance reviews explains how to set fair expectations.
+
+### Make honesty the rule
+Staff must never claim an add-on is required when it is not, or hide a cheaper option that would suit the customer better. Trust is worth more than one sale.
+
+## 5. Build simple bundles and tiered options
+
+### Bundle items that already sell together
+Combine items customers often buy in the same visit, such as a main product with a refill or a set of accessories.
+
+### Offer good, better, best
+Three clear options, such as basic, standard, and premium, help customers choose and often encourage them to pick the middle or upper level. Make the difference between them easy to understand.
+
+### Show the saving honestly
+If a bundle is cheaper than buying separately, say so truthfully and make sure the comparison is real. Our guide on running promotions and discounts explains how to present offers without confusing customers.
+
+### Keep the numbers clear
+Show the bundle contents and the total price clearly. Confirm the current price display and advertising rules that apply to what you sell.
+
+### Protect your margin
+Add up the cost of everything in the bundle and check that you still earn a fair profit after any discount.
+
+### Start with one bundle and test it
+Launch one or two bundles before building a full menu. Our guide on launching a new product with small batches and pre-orders shows how to test before you commit.
+
+## 6. Use the places where customers already look
+
+### Display add-ons near the main item
+Put related items on the shelf, on the counter, or beside the main product. Our guide on store layout and visual merchandising explains how placement influences choices.
+
+### Mention bundles on menus and listings
+For online shops and menus, show a "goes well with" line under the main item, with a clear photo.
+
+### Use signs that explain the benefit
+A short sign such as "Pairs well with our travel case" is more useful than a bare price.
+
+### Make adding easy
+Let customers add an item in one tap online, or hand it to them at the counter without making them walk across the shop.
+
+### Keep it tidy
+A cluttered counter full of small items can irritate customers. Choose a few well-chosen add-ons and keep them neat.
+
+## 7. Protect trust, margins, and customer comfort
+
+### Never mislead
+Do not pretend an add-on is necessary, inflate a "before" price, or hide important costs. Our guide on customer complaints, refunds, and consumer rights explains why honest selling matters.
+
+### Respect budgets
+If a customer says money is tight, stop suggesting and help them choose what they came for. Goodwill lasts longer than a bigger bill.
+
+### Watch for returns and complaints
+If a suggested item often comes back, the recommendation is not working. Pause it and find out why.
+
+> The best add-on is the one the customer is glad you mentioned, so suggest what genuinely helps, and be happy to hear no.
+
+### Keep costs in view
+Check that extra packaging, extra handling, or discounts do not erase the extra profit.
+
+### Be especially careful with vulnerable customers
+Take extra care with elderly customers, young people, and anyone who seems confused. Slow down, explain clearly, and avoid pressure.
+
+## 8. Measure what sells and improve
+
+### Track a few simple numbers
+Count how many customers were offered an add-on, how many accepted, and the average value per sale. Our guide on tracking business performance with KPIs explains how to follow results.
+
+### Compare before and after
+Look at average sale value and customer comments over a few weeks before and after a change, and keep it fair.
+
+### Keep what works, drop what does not
+If an add-on is rarely accepted, change the wording, the moment, or the item itself. Do not keep repeating a suggestion that never lands.
+
+### Collect customer comments
+Ask customers whether the suggestion was helpful. Our guide on collecting customer feedback and surveys explains how.
+
+### Share wins with the team
+Tell staff which suggestions worked and thank them for good service, so the habit spreads naturally.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find suppliers, packaging services, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make when selling more to existing customers
+
+- **Pushing add-ons that do not fit.** Irrelevant suggestions feel like pressure, so only offer items that solve a real need.
+- **Making the offer too early or too often.** Wait until the main choice is made, and offer only one or two options at a time.
+- **Never checking the results.** Without counting offers and acceptances, you cannot tell what works, so track a few simple numbers.
+
+## Where to start
+
+- **This week:** Look through recent sales and list three items that customers often buy together.
+- **Next:** Agree one helpful question and one suggestion for your team to try at checkout and in chat.
+- **Then:** Create one simple bundle with clear contents and an honest price.
+- **Every month:** Review how many customers accepted, drop what did not work, and thank your team.
+
+Selling more to the customers you already have is about service first and sales second. Start with one honest, useful suggestion, and let results guide the rest.`,
+    faqs: [
+      {
+        question: "What is the difference between upselling and cross-selling?",
+        answer:
+          "Upselling offers a better or larger version of what the customer is already buying, while cross-selling suggests a related item that goes with it. Bundling packages several items together at one price. All three work best when they solve a real need.",
+      },
+      {
+        question: "How do I suggest add-ons without sounding pushy?",
+        answer:
+          "Wait until the customer has chosen the main item, offer only one or two relevant options, and ask a simple question such as what they will use it for. Accept a no gracefully, and never claim an add-on is required when it is not.",
+      },
+      {
+        question: "How do I find out which add-ons to offer?",
+        answer:
+          "Look at your sales records for items often bought together, note what customers return for, and listen to repeated questions. Start with the essential add-on, and keep optional extras for customers who show interest.",
+      },
+      {
+        question: "How should I train staff to suggest add-ons?",
+        answer:
+          "Teach them the products first, give them two or three simple questions, and let them show how an item works with what the customer already chose. Reward satisfied customers and repeat visits, not only the amount sold.",
+      },
+      {
+        question: "What makes a good bundle?",
+        answer:
+          "Combine items that already sell together, keep the contents and total price clear, and check that you still earn a fair profit after any discount. Start with one or two bundles and test before building more.",
+      },
+      {
+        question: "What rules apply to bundle prices and discounts?",
+        answer:
+          "Rules on price display, advertising, and consumer protection can change and depend on what you sell. Show real savings honestly, avoid inflated before prices, and confirm the current requirements with the relevant authority or an adviser.",
+      },
+      {
+        question: "When is the best moment to make an offer?",
+        answer:
+          "Usually when the customer is deciding or at checkout, after they feel confident about the main choice. In chat, a short follow-up with a photo works well, and a relevant follow-up a few days after the sale can feel like care.",
+      },
+      {
+        question: "How do I know whether it is working?",
+        answer:
+          "Count how many customers were offered an add-on, how many accepted, and the average value per sale, and compare over a few weeks. Keep what works, change the wording or timing of what does not, and ask customers for comments.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "向现有顾客多卖：马来西亚中小企业的向上销售、交叉销售和组合销售",
+        excerpt:
+          "现有顾客是最容易成交的对象，前提是建议真正对他们有帮助。本指南向马来西亚中小企业介绍如何找到自然的加购商品、选对提出建议的时机、训练员工亲切地推荐、设计诚实的组合和分级选项、保护信任和利润率，并衡量什么真正卖得好。",
+        body: `最容易做成的生意，通常是卖给已经决定购买的顾客。他们就在您的店里、聊天窗口里或柜台前，而且信任您到愿意花钱。在那一刻提出一个恰当的建议，可以提高这笔交易的金额，更重要的是，让顾客得到更好的服务。
+
+如果做得不好，多卖会让人觉得被推销，并损害您的信任。做得好，则像是良好的服务：玩具配上合适的电池，上衣配上相称的围巾，第二道菜让整顿饭更完整。本指南将介绍如何找到自然的加购商品，如何训练团队亲切地提出建议，如何设计简单的组合，以及如何衡量哪些做法真正有效。
+
+这是一般性信息，不构成法律意见。关于价格标示、广告、折扣和消费者保护的规定可能会改变，也可能因所销售的商品而异，所以在公布组合价格或促销说法之前，请向相关机构或顾问确认适用于您企业的规定。
+
+## 1. 了解向上销售、交叉销售和组合销售
+
+### 认识这三个概念
+向上销售是指向顾客推荐比他们正在购买的更好或更大的版本。交叉销售是指建议搭配使用的相关商品。组合销售是指把几件商品打包，以一个价格出售。
+
+### 为什么现有顾客是最容易的生意
+赢得新顾客需要广告、时间和信任。已经站在您柜台前的顾客，已经替您完成了这些工作。我们关于建立顾客忠诚度和回头生意的指南解释了留住他们为什么重要。
+
+### 是帮助还是推销，取决于出发点
+如果建议真正解决顾客的问题，那就是服务。如果它只对您的收银机有利，顾客是看得出来的，也会记住。
+
+### 从小处开始
+您不需要新的系统。每笔交易提出一个诚实的好建议，就足以开始。
+
+### 既要看销售额，也要看利润率
+如果一个建议增加了营业额却几乎没增加利润，或者带来额外的工作，可能就不值得。我们关于马来西亚产品和服务定价的指南解释了如何检查您的利润率。
+
+## 2. 从顾客的真实购买中找到自然的加购商品
+
+### 查看您自己的销售记录
+看看顾客经常一起购买什么，以及一周后又回来买什么。您的收据、订单消息和预约记录里已经有答案。
+
+### 问一问这件商品会带来什么需求
+新手机需要手机壳，植物需要花盆，理发之后可能需要护发产品。想一想顾客离开后会后悔没有买什么。
+
+### 倾听顾客提出的问题
+像“这个有配套的充电器吗？”这样反复出现的问题，告诉您该备货和介绍哪些加购商品。我们关于了解顾客和市场调研的指南解释了如何好好倾听。
+
+### 区分必需品和锦上添花
+先提及必不可少的加购商品，例如电池或保修，把可选的额外商品留给表现出兴趣的顾客。
+
+### 确认您能够供应
+不要推荐经常缺货的商品。我们关于管理库存和存货的指南解释了如何让热门的加购商品保持有货。
+
+## 3. 选择提出建议的合适时机
+
+### 在顾客做决定时提出，而不是之前
+当顾客选好主要商品并感到有把握时，建议最有效。太早提出可能会扰乱他们的选择。
+
+### 自然地利用结账和聊天
+在柜台，一句简短的话，例如“要不要搭配这个包？”就足够了。在聊天中，发一条简短的跟进消息，附上加购商品的照片。我们关于通过 WhatsApp 服务顾客的指南解释了如何让聊天保持有帮助。
+
+### 售后也可以提出建议
+几天后的跟进，例如补充装、配件或互补的服务，在相关时会让人感到被关心。我们关于电邮和消息营销的指南解释了如何尊重地做到这一点。
+
+### 只提供一两个选项
+选择太多会让人对所有选项都说不。挑选最好的一两个。
+
+### 优雅地接受拒绝
+微笑，说声谢谢，然后继续。今天轻松的一声“不”，下次往往会变成“好”。
+
+## 4. 训练团队有帮助地提出建议
+
+### 先教产品知识
+员工只能推荐他们了解的东西。让他们试用商品，并分享哪些商品解决哪些问题。
+
+### 要展示，而不只是说
+举起商品，展示它如何与他们已选的东西搭配。亲眼看到好处，比听一段话术更有说服力。
+
+### 给员工两三个简单的问题
+像“您打算用来做什么？”和“您家里已经有一个了吗？”这样的问题，会带出相关的建议，并避免造成压力。我们关于客户服务标准和培训的指南解释了如何养成这些习惯。
+
+### 避免设定奖励施压的目标
+如果员工只因销售额而获得奖励，他们可能会推销顾客不想要的东西。可以考虑同时奖励满意的顾客和回头客。我们关于给予员工反馈和绩效评估的指南解释了如何设定公平的期望。
+
+### 把诚实定为规则
+员工绝不能在加购商品并非必需时声称它是必需的，也不能隐瞒更适合顾客的较便宜选项。信任比一笔生意更有价值。
+
+## 5. 设计简单的组合和分级选项
+
+### 把本来就一起卖的商品组合起来
+把顾客常在同一次光顾中购买的商品组合起来，例如主产品搭配补充装，或一套配件。
+
+### 提供好、更好、最好
+三个清晰的选项，例如基本款、标准款和高级款，帮助顾客选择，也常促使他们选择中间或较高的档次。让它们之间的区别容易理解。
+
+### 诚实地展示优惠
+如果组合比分开购买便宜，请如实说明，并确保比较是真实的。我们关于推出促销和折扣的指南解释了如何展示优惠而不让顾客困惑。
+
+### 保持数字清晰
+清楚展示组合内容和总价。请确认适用于您所销售商品的当前价格标示和广告规定。
+
+### 保护您的利润率
+把组合中所有东西的成本加起来，检查在任何折扣之后您是否仍有合理的利润。
+
+### 从一个组合开始并测试
+在建立完整菜单之前，先推出一两个组合。我们关于以小批量和预购推出新产品的指南说明了如何在投入之前先测试。
+
+## 6. 利用顾客本来就会看的地方
+
+### 把加购商品陈列在主商品旁边
+把相关商品放在货架上、柜台上或主产品旁边。我们关于店铺布局和视觉陈列的指南解释了摆放位置如何影响选择。
+
+### 在菜单和商品页面上提及组合
+对于网店和菜单，可以在主商品下面加一行“搭配推荐”，并附上清晰的照片。
+
+### 用说明好处的标示
+像“与我们的旅行收纳包很搭”这样一句简短的标示，比单纯的价格更有用。
+
+### 让添加变得容易
+让顾客在网上一键添加商品，或在柜台直接递给他们，而不必让他们走过整间店。
+
+### 保持整洁
+挤满小东西的柜台会让顾客烦躁。挑选几件精心挑选的加购商品，并保持整齐。
+
+## 7. 保护信任、利润率和顾客的舒适感
+
+### 绝不误导
+不要假装加购商品是必需的，不要抬高“原价”，也不要隐藏重要的费用。我们关于顾客投诉、退款和消费者权益的指南解释了为什么诚实销售很重要。
+
+### 尊重预算
+如果顾客说手头紧，就停止推荐，帮他们挑选他们来买的东西。善意比更高的账单持续得更久。
+
+### 留意退货和投诉
+如果推荐的商品经常被退回，说明这个建议没有奏效。暂停并找出原因。
+
+> 最好的加购商品，是顾客庆幸您提到过的那一件，所以请推荐真正有帮助的东西，并乐于听到“不”。
+
+### 留意成本
+检查额外的包装、额外的处理或折扣是否抵消了多赚的利润。
+
+### 对弱势顾客要特别小心
+对年长的顾客、年轻人以及任何看起来困惑的人要格外留心。放慢速度，解释清楚，避免施压。
+
+## 8. 衡量什么卖得好并持续改进
+
+### 追踪几个简单的数字
+数一数向多少顾客提出了加购建议，有多少人接受，以及每笔交易的平均金额。我们关于用关键绩效指标追踪企业表现的指南解释了如何跟踪结果。
+
+### 比较改变前后
+查看改变前后几周的平均交易金额和顾客意见，并保持公平。
+
+### 保留有效的，放弃无效的
+如果一个加购商品很少被接受，就改变措辞、时机或商品本身。不要一直重复一个从未奏效的建议。
+
+### 收集顾客意见
+问问顾客这个建议是否有帮助。我们关于收集顾客反馈和问卷调查的指南解释了如何做。
+
+### 与团队分享成果
+告诉员工哪些建议奏效，并感谢他们提供的良好服务，让这个习惯自然地传开。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的供应商、包装服务和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在向现有顾客多卖时常犯的错误
+
+- **推荐不合适的加购商品。** 不相关的建议让人感到压力，所以只推荐能解决真正需求的商品。
+- **太早或太频繁地提出建议。** 等主要选择确定后再提，每次只提供一两个选项。
+- **从不检查结果。** 不统计提出建议和被接受的次数，您就无法知道什么有效，所以请追踪几个简单的数字。
+
+## 从哪里开始
+
+- **本周：** 翻看近期的销售，列出顾客常一起购买的三件商品。
+- **接下来：** 为您的团队确定一个有帮助的问题和一个建议，在结账和聊天时尝试。
+- **然后：** 设计一个内容清晰、价格诚实的简单组合。
+- **每月：** 检视有多少顾客接受，放弃无效的做法，并感谢您的团队。
+
+向现有顾客多卖，首先是服务，其次才是销售。从一个诚实、有用的建议开始，让结果来指引其余的一切。`,
+        faqs: [
+          {
+            question: "向上销售和交叉销售有什么区别？",
+            answer:
+              "向上销售是向顾客推荐比他们正在购买的更好或更大的版本，而交叉销售是建议搭配使用的相关商品。组合销售是把几件商品打包以一个价格出售。三者都在解决真正需求时效果最好。",
+          },
+          {
+            question: "我如何推荐加购商品又不显得在推销？",
+            answer:
+              "等顾客选好主要商品后再提，只提供一两个相关的选项，并问一个简单的问题，例如他们打算用来做什么。优雅地接受拒绝，并且绝不要在加购商品并非必需时声称它是必需的。",
+          },
+          {
+            question: "我如何知道该推荐哪些加购商品？",
+            answer:
+              "查看销售记录中经常一起购买的商品，留意顾客回头来买什么，并倾听反复出现的问题。先从必不可少的加购商品开始，把可选的额外商品留给表现出兴趣的顾客。",
+          },
+          {
+            question: "我应该如何训练员工推荐加购商品？",
+            answer:
+              "先教他们产品知识，给他们两三个简单的问题，并让他们展示商品如何与顾客已选的东西搭配。奖励满意的顾客和回头客，而不只是销售额。",
+          },
+          {
+            question: "怎样的组合才算好？",
+            answer:
+              "把本来就一起卖的商品组合起来，让内容和总价保持清晰，并检查在任何折扣之后您是否仍有合理的利润。先从一两个组合开始并测试，再建立更多。",
+          },
+          {
+            question: "组合价格和折扣适用哪些规定？",
+            answer:
+              "价格标示、广告和消费者保护方面的规定可能会改变，并取决于您所销售的商品。请诚实地展示真实的优惠，避免抬高“原价”，并向相关机构或顾问确认当前的要求。",
+          },
+          {
+            question: "什么时候提出建议最合适？",
+            answer:
+              "通常是在顾客正在决定时或结账时，也就是他们对主要选择感到有把握之后。在聊天中，附上照片的简短跟进效果不错，而销售几天后的相关跟进，也会让人感到被关心。",
+          },
+          {
+            question: "我怎么知道有没有效果？",
+            answer:
+              "数一数向多少顾客提出了加购建议、有多少人接受，以及每笔交易的平均金额，并比较几周的数据。保留有效的做法，调整无效做法的措辞或时机，并向顾客收集意见。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menjual Lebih Banyak kepada Pelanggan Sedia Ada: Upselling, Cross-Selling dan Pakej untuk PKS Malaysia",
+        excerpt:
+          "Pelanggan sedia ada ialah orang yang paling mudah untuk dijual kepada, selagi cadangan itu benar-benar membantu mereka. Panduan ini menunjukkan kepada PKS Malaysia cara mengenal pasti tambahan yang semula jadi, memilih masa tawaran dengan baik, melatih kakitangan mencadangkan dengan mesra, membina pakej dan pilihan berperingkat yang jujur, melindungi kepercayaan dan margin, serta mengukur apa yang benar-benar laku.",
+        body: `Jualan yang paling mudah dibuat biasanya jualan kepada pelanggan yang sudah memutuskan untuk membeli. Mereka berada di kedai anda, dalam sembang anda atau di kaunter anda, dan mereka cukup mempercayai anda untuk berbelanja. Cadangan yang dinilai dengan baik pada saat itu boleh meningkatkan nilai jualan dan, yang lebih penting, menjadikan pelanggan dilayan dengan lebih baik.
+
+Jika dilakukan dengan buruk, menjual lebih banyak terasa memaksa dan merugikan kepercayaan. Jika dilakukan dengan baik, ia terasa seperti perkhidmatan yang baik: bateri yang sesuai bersama mainan, skarf yang sepadan dengan baju, hidangan kedua yang melengkapkan juadah. Panduan ini menunjukkan cara mencari tambahan yang semula jadi, melatih pasukan anda mencadangkannya dengan mesra, membina pakej mudah, dan mengukur apa yang benar-benar berkesan.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang. Peraturan mengenai paparan harga, pengiklanan, diskaun dan perlindungan pengguna boleh berubah dan mungkin berbeza mengikut apa yang anda jual, jadi sahkan apa yang terpakai untuk perniagaan anda dengan pihak berkuasa berkaitan atau penasihat sebelum anda menerbitkan harga pakej atau dakwaan promosi.
+
+## 1. Fahami upselling, cross-selling dan pakej
+
+### Kenali tiga konsep ini
+Upselling bermaksud menawarkan versi yang lebih baik atau lebih besar daripada apa yang sedang dibeli pelanggan. Cross-selling bermaksud mencadangkan barang berkaitan yang sesuai dengannya. Pakej bermaksud membungkus beberapa barang bersama pada satu harga.
+
+### Mengapa pelanggan sedia ada ialah jualan paling mudah
+Memenangi pelanggan baharu memerlukan pengiklanan, masa dan kepercayaan. Pelanggan yang sudah berada di kaunter anda telah melakukan semua kerja itu untuk anda. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan mengapa mengekalkan mereka penting.
+
+### Membantu atau memaksa bergantung pada niat
+Jika cadangan menyelesaikan masalah sebenar pelanggan, ia ialah perkhidmatan. Jika ia hanya menguntungkan mesin tunai anda, pelanggan dapat merasainya dan akan mengingatinya.
+
+### Mulakan kecil-kecilan
+Anda tidak memerlukan sistem baharu. Satu cadangan yang baik bagi setiap jualan, ditawarkan dengan jujur, sudah memadai untuk bermula.
+
+### Fikirkan margin dan juga jualan
+Cadangan yang menambah hasil tetapi sedikit keuntungan, atau mewujudkan kerja tambahan, mungkin tidak berbaloi. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menyemak margin anda.
+
+## 2. Kenal pasti tambahan semula jadi daripada pembelian sebenar pelanggan
+
+### Lihat rekod jualan anda sendiri
+Semak apa yang sering dibeli pelanggan bersama, dan apa yang mereka kembali beli seminggu kemudian. Resit, mesej tempahan dan nota tempahan anda sudah mengandungi jawapannya.
+
+### Tanya masalah apa yang diwujudkan oleh barang itu
+Telefon baharu memerlukan sarung, pokok memerlukan pasu, gunting rambut mungkin memerlukan produk rambut. Fikirkan apa yang pelanggan akan harap mereka telah beli selepas mereka pergi.
+
+### Dengar soalan yang ditanya pelanggan
+Soalan berulang seperti "Ada pengecas untuk ini?" memberitahu anda tambahan mana yang perlu distok dan disebut. Panduan kami tentang memahami pelanggan dan penyelidikan pasaran menerangkan cara mendengar dengan baik.
+
+### Bezakan perlu-ada daripada bagus-jika-ada
+Sebut tambahan yang penting dahulu, seperti bateri atau waranti, dan simpan tambahan pilihan untuk pelanggan yang menunjukkan minat.
+
+### Pastikan anda boleh membekalkannya
+Jangan cadangkan barang yang sering kehabisan stok. Panduan kami tentang menguruskan inventori dan stok menerangkan cara memastikan tambahan popular sentiasa tersedia.
+
+## 3. Pilih saat yang sesuai untuk membuat tawaran
+
+### Tawarkan semasa pelanggan sedang membuat keputusan, bukan sebelum itu
+Cadangan paling berkesan selepas pelanggan memilih barang utama dan berasa yakin. Menawarkan terlalu awal boleh mengelirukan pilihan.
+
+### Gunakan pembayaran dan sembang dengan semula jadi
+Di kaunter, ayat pendek seperti "Mahu beg yang sepadan?" sudah memadai. Dalam sembang, hantar susulan ringkas dengan gambar tambahan itu. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara memastikan sembang membantu.
+
+### Cadangkan selepas jualan juga
+Susulan beberapa hari kemudian, seperti isi semula, aksesori atau perkhidmatan pelengkap, boleh terasa seperti keprihatinan apabila ia relevan. Panduan kami tentang pemasaran e-mel dan mesej menerangkan cara melakukannya dengan hormat.
+
+### Tawarkan satu atau dua pilihan sahaja
+Terlalu banyak pilihan membuatkan orang menolak semuanya. Pilih satu atau dua yang terbaik.
+
+### Terima penolakan dengan baik
+Senyum, ucap terima kasih dan teruskan. Penolakan yang santai hari ini sering menjadi persetujuan pada kali berikutnya.
+
+## 4. Latih pasukan anda mencadangkan dengan membantu
+
+### Ajar produk dahulu
+Kakitangan hanya boleh mengesyorkan apa yang mereka fahami. Biarkan mereka mencuba barang itu, dan kongsikan yang mana menyelesaikan masalah yang mana.
+
+### Tunjukkan, bukan sekadar beritahu
+Angkat barang itu dan tunjukkan bagaimana ia sesuai dengan apa yang telah mereka pilih. Melihat faedahnya lebih meyakinkan daripada mendengar skrip.
+
+### Beri kakitangan dua atau tiga soalan mudah
+Soalan seperti "Untuk apa anda akan gunakannya?" dan "Sudah ada satu di rumah?" membawa kepada cadangan yang relevan dan mengelakkan tekanan. Panduan kami tentang standard dan latihan perkhidmatan pelanggan menerangkan cara membina tabiat ini.
+
+### Elakkan sasaran yang memberi ganjaran kepada tekanan
+Jika kakitangan hanya diberi ganjaran berdasarkan jumlah jualan, mereka mungkin menolak barang yang tidak dikehendaki. Pertimbangkan juga memberi ganjaran kepada pelanggan yang puas hati dan lawatan berulang. Panduan kami tentang memberi maklum balas kakitangan dan penilaian prestasi menerangkan cara menetapkan jangkaan yang adil.
+
+### Jadikan kejujuran sebagai peraturan
+Kakitangan tidak boleh sekali-kali mendakwa tambahan diperlukan apabila tidak, atau menyembunyikan pilihan lebih murah yang lebih sesuai untuk pelanggan. Kepercayaan lebih bernilai daripada satu jualan.
+
+## 5. Bina pakej mudah dan pilihan berperingkat
+
+### Pakejkan barang yang memang dijual bersama
+Gabungkan barang yang sering dibeli pelanggan dalam lawatan yang sama, seperti produk utama dengan isi semula atau set aksesori.
+
+### Tawarkan baik, lebih baik, terbaik
+Tiga pilihan yang jelas, seperti asas, standard dan premium, membantu pelanggan memilih dan sering menggalakkan mereka memilih tahap tengah atau lebih tinggi. Jadikan perbezaan antara pilihan itu mudah difahami.
+
+### Tunjukkan penjimatan dengan jujur
+Jika pakej lebih murah daripada membeli secara berasingan, katakan dengan benar dan pastikan perbandingan itu sebenar. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara membentangkan tawaran tanpa mengelirukan pelanggan.
+
+### Pastikan angka jelas
+Tunjukkan kandungan pakej dan jumlah harga dengan jelas. Sahkan peraturan paparan harga dan pengiklanan semasa yang terpakai kepada apa yang anda jual.
+
+### Lindungi margin anda
+Jumlahkan kos semua barang dalam pakej dan semak bahawa anda masih memperoleh keuntungan yang adil selepas sebarang diskaun.
+
+### Mulakan dengan satu pakej dan uji
+Lancarkan satu atau dua pakej sebelum membina menu penuh. Panduan kami tentang melancarkan produk baharu dengan kelompok kecil dan pra-tempahan menunjukkan cara menguji sebelum anda komited.
+
+## 6. Gunakan tempat yang memang dilihat pelanggan
+
+### Paparkan tambahan berhampiran barang utama
+Letakkan barang berkaitan di rak, di kaunter atau di sebelah produk utama. Panduan kami tentang susun atur kedai dan paparan visual menerangkan bagaimana penempatan mempengaruhi pilihan.
+
+### Sebut pakej pada menu dan penyenaraian
+Untuk kedai dalam talian dan menu, tunjukkan baris "sesuai dipadankan dengan" di bawah barang utama, dengan gambar yang jelas.
+
+### Gunakan papan tanda yang menerangkan faedah
+Papan tanda pendek seperti "Sesuai dengan beg perjalanan kami" lebih berguna daripada harga semata-mata.
+
+### Permudah penambahan
+Biarkan pelanggan menambah barang dengan satu ketikan dalam talian, atau serahkannya di kaunter tanpa mereka perlu berjalan merentasi kedai.
+
+### Pastikan kemas
+Kaunter yang sesak dengan barang kecil boleh merimaskan pelanggan. Pilih beberapa tambahan yang dipilih dengan baik dan pastikan ia tersusun.
+
+## 7. Lindungi kepercayaan, margin dan keselesaan pelanggan
+
+### Jangan sekali-kali mengelirukan
+Jangan berpura-pura tambahan itu perlu, menaikkan harga "sebelum", atau menyembunyikan kos penting. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan mengapa jualan yang jujur penting.
+
+### Hormati bajet
+Jika pelanggan berkata wang terhad, berhenti mencadangkan dan bantu mereka memilih apa yang mereka datang untuk beli. Muhibah bertahan lebih lama daripada bil yang lebih besar.
+
+### Perhatikan pemulangan dan aduan
+Jika barang yang dicadangkan sering dipulangkan, cadangan itu tidak berkesan. Hentikan dan ketahui sebabnya.
+
+> Tambahan terbaik ialah yang pelanggan gembira anda sebutkan, jadi cadangkan apa yang benar-benar membantu, dan terimalah penolakan dengan gembira.
+
+### Perhatikan kos
+Semak bahawa pembungkusan tambahan, pengendalian tambahan atau diskaun tidak menghapuskan keuntungan tambahan.
+
+### Berhati-hati terutamanya dengan pelanggan yang terdedah
+Beri perhatian lebih kepada pelanggan warga emas, orang muda dan sesiapa yang kelihatan keliru. Perlahankan, terangkan dengan jelas dan elakkan tekanan.
+
+## 8. Ukur apa yang laku dan terus baiki
+
+### Jejaki beberapa angka mudah
+Kira berapa ramai pelanggan yang ditawarkan tambahan, berapa ramai yang menerima, dan nilai purata setiap jualan. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti hasil.
+
+### Bandingkan sebelum dan selepas
+Lihat nilai jualan purata dan komen pelanggan selama beberapa minggu sebelum dan selepas perubahan, dan pastikan ia adil.
+
+### Simpan yang berkesan, buang yang tidak
+Jika sesuatu tambahan jarang diterima, ubah kata-kata, saat atau barang itu sendiri. Jangan terus mengulang cadangan yang tidak pernah mengena.
+
+### Kumpulkan komen pelanggan
+Tanya pelanggan sama ada cadangan itu membantu. Panduan kami tentang mengumpul maklum balas pelanggan dan tinjauan menerangkan caranya.
+
+### Kongsi kejayaan dengan pasukan
+Beritahu kakitangan cadangan mana yang berkesan dan berterima kasih atas perkhidmatan yang baik, supaya tabiat itu merebak dengan semula jadi.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembekal, perkhidmatan pembungkusan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia apabila menjual lebih banyak kepada pelanggan sedia ada
+
+- **Menolak tambahan yang tidak sesuai.** Cadangan yang tidak relevan terasa seperti tekanan, jadi tawarkan hanya barang yang menyelesaikan keperluan sebenar.
+- **Membuat tawaran terlalu awal atau terlalu kerap.** Tunggu sehingga pilihan utama dibuat, dan tawarkan hanya satu atau dua pilihan pada satu masa.
+- **Tidak pernah menyemak hasil.** Tanpa mengira tawaran dan penerimaan, anda tidak dapat tahu apa yang berkesan, jadi jejaki beberapa angka mudah.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Lihat jualan terkini dan senaraikan tiga barang yang sering dibeli pelanggan bersama.
+- **Seterusnya:** Setujui satu soalan yang membantu dan satu cadangan untuk dicuba pasukan anda di kaunter dan dalam sembang.
+- **Kemudian:** Cipta satu pakej mudah dengan kandungan yang jelas dan harga yang jujur.
+- **Setiap bulan:** Semak berapa ramai pelanggan yang menerima, buang yang tidak berkesan dan berterima kasih kepada pasukan anda.
+
+Menjual lebih banyak kepada pelanggan yang sudah anda ada adalah tentang perkhidmatan dahulu dan jualan kemudian. Mulakan dengan satu cadangan yang jujur dan berguna, dan biarkan hasil membimbing selebihnya.`,
+        faqs: [
+          {
+            question: "Apakah perbezaan antara upselling dan cross-selling?",
+            answer:
+              "Upselling menawarkan versi yang lebih baik atau lebih besar daripada apa yang sedang dibeli pelanggan, manakala cross-selling mencadangkan barang berkaitan yang sesuai dengannya. Pakej membungkus beberapa barang bersama pada satu harga. Ketiga-tiganya paling berkesan apabila menyelesaikan keperluan sebenar.",
+          },
+          {
+            question: "Bagaimana saya mencadangkan tambahan tanpa kedengaran memaksa?",
+            answer:
+              "Tunggu sehingga pelanggan memilih barang utama, tawarkan hanya satu atau dua pilihan yang relevan, dan tanya soalan mudah seperti untuk apa mereka akan menggunakannya. Terima penolakan dengan baik, dan jangan sekali-kali mendakwa tambahan diperlukan apabila tidak.",
+          },
+          {
+            question: "Bagaimana saya tahu tambahan mana yang perlu ditawarkan?",
+            answer:
+              "Lihat rekod jualan anda untuk barang yang sering dibeli bersama, catat apa yang pelanggan kembali beli, dan dengar soalan yang berulang. Mulakan dengan tambahan yang penting, dan simpan tambahan pilihan untuk pelanggan yang menunjukkan minat.",
+          },
+          {
+            question: "Bagaimana saya patut melatih kakitangan untuk mencadangkan tambahan?",
+            answer:
+              "Ajar produk dahulu, beri mereka dua atau tiga soalan mudah, dan biarkan mereka menunjukkan bagaimana barang itu sesuai dengan apa yang telah pelanggan pilih. Beri ganjaran kepada pelanggan yang puas hati dan lawatan berulang, bukan hanya jumlah jualan.",
+          },
+          {
+            question: "Apakah yang menjadikan pakej yang baik?",
+            answer:
+              "Gabungkan barang yang memang dijual bersama, pastikan kandungan dan jumlah harga jelas, dan semak bahawa anda masih memperoleh keuntungan yang adil selepas sebarang diskaun. Mulakan dengan satu atau dua pakej dan uji sebelum membina lebih banyak.",
+          },
+          {
+            question: "Peraturan apakah yang terpakai untuk harga pakej dan diskaun?",
+            answer:
+              "Peraturan mengenai paparan harga, pengiklanan dan perlindungan pengguna boleh berubah dan bergantung pada apa yang anda jual. Tunjukkan penjimatan sebenar dengan jujur, elakkan harga \"sebelum\" yang dinaikkan, dan sahkan keperluan semasa dengan pihak berkuasa berkaitan atau penasihat.",
+          },
+          {
+            question: "Bilakah saat terbaik untuk membuat tawaran?",
+            answer:
+              "Biasanya apabila pelanggan sedang membuat keputusan atau semasa pembayaran, selepas mereka yakin tentang pilihan utama. Dalam sembang, susulan ringkas dengan gambar berkesan, dan susulan yang relevan beberapa hari selepas jualan boleh terasa seperti keprihatinan.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada ia berkesan?",
+            answer:
+              "Kira berapa ramai pelanggan yang ditawarkan tambahan, berapa ramai yang menerima, dan nilai purata setiap jualan, dan bandingkan selama beberapa minggu. Simpan yang berkesan, ubah kata-kata atau masa bagi yang tidak, dan minta komen daripada pelanggan.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "closing-for-holidays-and-taking-breaks-for-malaysian-smes",
+    title: "Closing for Holidays and Taking Breaks: Notices, Coverage, and Customer Communication for Malaysian SMEs",
+    seoTitle: "Closing for Holidays and Breaks: Malaysian SME Guide",
+    seoDescription:
+      "Plan closures that protect your business: choose dates, tell customers early, handle orders and payments, arrange cover, pay staff fairly, reopen smoothly.",
+    coverImage: {
+      file: "closing-for-holidays-and-taking-breaks-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with long dark hair in a colourful sweatshirt closing her eyes and holding a white mug in a dim room with sunlight falling on grey curtains, with an open magazine on the desk",
+      altTranslations: {
+        zh: "一位留着深色长发、身穿彩色卫衣的女士闭着眼睛捧着一个白色马克杯，坐在光线昏暗的房间里，阳光洒在灰色窗帘上，桌上摊着一本杂志",
+        ms: "Seorang wanita berambut panjang gelap berbaju sweater berwarna-warni memejam mata sambil memegang cawan putih di dalam bilik yang malap dengan cahaya matahari menimpa langsir kelabu, dengan majalah terbuka di atas meja",
+      },
+    },
+    contentImages: {
+      kitchen: {
+        file: "closing-for-holidays-and-taking-breaks-for-malaysian-smes-kitchen.webp",
+        mimeType: "image/webp",
+        alt: "A woman in a cream sleeveless turtleneck and jeans with her hair tied back, sipping from a white cup in a grey-blue kitchen",
+        altTranslations: {
+          zh: "一位身穿米色无袖高领上衣和牛仔裤、头发扎起的女士，在灰蓝色的厨房里啜饮白色杯子里的饮品",
+          ms: "Seorang wanita berbaju turtleneck tanpa lengan warna krim dan berseluar jean dengan rambut diikat, menghirup minuman daripada cawan putih di dapur kelabu kebiruan",
+        },
+        after: "Put up a sign at the door, post on social media, update your online listing, and mention it in chat and at checkout.",
+        afterTranslations: {
+          zh: "在门口张贴告示，在社交媒体上发帖，更新您的线上商家资料，并在聊天和结账时提及。",
+          ms: "Tampalkan notis di pintu, siarkan di media sosial, kemas kini penyenaraian dalam talian anda, dan sebutkannya dalam sembang dan di kaunter.",
+        },
+      },
+    },
+    excerpt:
+      "A planned closure protects your health, your team and your customers' trust, while a surprise one does the opposite. This guide helps Malaysian SMEs choose dates around festive periods, tell customers early, handle orders and payments, arrange cover, treat staff leave and pay fairly, and reopen smoothly.",
+    body: `Every business needs time off. Owners need rest, staff need holidays, and festive periods such as Hari Raya, Chinese New Year, and Deepavali often mean the business has to close for days. A planned closure, handled well, protects your health, your team, and your customers' trust.
+
+A closure handled badly looks different: customers arrive at a locked door, orders sit unanswered, payments are missed, and the owner never really switches off. A little planning turns a break from a risk into a routine.
+
+This is general information, not legal or employment advice. Rules on staff leave, public holidays, pay, and notices can change and depend on your staff's terms and your type of business, so confirm what applies with the relevant authority or an adviser before you finalise dates and pay arrangements.
+
+## 1. Understand why planned closures protect your business
+
+### Rest protects the owner
+A tired owner makes poor decisions. A proper break gives you the energy to run the business well. Our guide on delegating and avoiding owner burnout explains why rest is part of the job.
+
+### Breaks keep staff loyal
+Staff who get predictable time off are more likely to stay. Our guide on keeping your best people explains how small things add up.
+
+### A planned closure beats a surprise one
+Customers forgive a closure that was announced weeks ahead, but not a locked door with no explanation.
+
+### Quiet times can be used well
+A closure can double as time for deep cleaning, repairs, stocktaking, and training that are hard to do while open.
+
+### A break is also a test
+If the business cannot survive a few days without you, that is useful information. Our guide on business continuity planning explains how to reduce that risk.
+
+## 2. Choose your dates around demand and festive periods
+
+### Check your own sales calendar
+Look at which days and weeks are quietest, and which are busiest. Our guide on planning for festive peaks and slow seasons explains how to read the pattern.
+
+### Know when your customers are away too
+In some businesses, customers travel during festive periods, so a closure costs little. In others, such as food and gifts, the festive days are the busiest.
+
+### Check your suppliers and delivery partners
+If your suppliers close, you may have nothing to sell. Ask when they close and reopen, and order accordingly.
+
+### Think about shorter, regular breaks
+A weekly rest day or a short midweek closure may suit you better than one long closure each year.
+
+### Decide early and write it down
+Set your dates well ahead and share them with staff first. Confirm the dates you will use before you announce them.
+
+## 3. Tell customers early and clearly
+
+### Announce in several places
+Put up a sign at the door, post on social media, update your online listing, and mention it in chat and at checkout. Our guide on getting your business found online explains how to keep listings accurate.
+
+### Say the dates and the reopening day
+A good notice states the first day closed, the last day closed, and the day you reopen, with the opening hours. Do not leave customers guessing.
+
+### Give an alternative
+If customers might need something urgent, say who to contact or where to go. A short, friendly line is enough.
+
+### Remind them again
+Send a reminder in the final week and again on the last open day. People forget.
+
+### Use a simple message template
+Keep a short notice you can adjust each time, in the languages your customers use. Our guide on serving a multicultural market and tourists explains why this matters.
+
+## 4. Handle orders, deliveries, and payments during the break
+
+### Decide what to do with online orders
+You can pause your shop, switch on a notice, or accept orders with a clear dispatch date. Our guide on selling online in Malaysia explains how to manage this.
+
+### Set a cut-off date for orders
+Tell customers the last day for orders that will arrive before you close. Our guide on running deliveries explains how to give honest delivery estimates.
+
+### Set up an auto-reply
+Use an automatic reply in chat and email that states the dates and when you will respond. Our guide on serving customers on WhatsApp explains how to set it up.
+
+### Keep an eye on payments
+Check that rent, supplier payments, and staff pay will fall due during the closure, and arrange them ahead of time. Our guide on managing cash flow explains how to plan.
+
+### Pay attention to refunds and returns
+Tell customers how returns and complaints will be handled while you are away. Our guide on customer complaints, refunds, and consumer rights explains your responsibilities.
+
+## 5. Arrange cover and emergency contacts
+
+### Decide who is on call
+Choose one trusted person who can be reached for a real emergency, and agree what counts as an emergency.
+
+### Share a short contact sheet
+List the emergency contact, the landlord, the security company, and key suppliers, so the person on call knows who to ring.
+
+### Write down the key tasks
+List the things that must be done while you are closed, such as checking the premises and fridge, and who will do them. Our guide on standard operating procedures and checklists explains how.
+
+### Keep cover limited and fair
+If someone is asked to work during the break, agree what they will do and how they will be recognised. Confirm the rules on working during leave and public holidays.
+
+### Do not be reachable for everything
+Agree when you are available and when you are not, so the break is real.
+
+## 6. Handle staff leave and pay properly
+
+### Plan leave early
+Ask staff about their plans, and spread leave fairly so the business is not left short. Our guide on employee leave and public holidays in Malaysia explains the basics.
+
+### Be clear about paid and unpaid closure days
+If the business closes on days that are not public holidays, decide whether staff use leave or are paid. Confirm the current employment rules and what your contracts say.
+
+### Put the arrangement in writing
+Share the dates, how the closure is treated, and when staff return, in writing, so there are no surprises. Our guide on employee handbook and HR policies explains how.
+
+### Pay on time
+Check the payroll date falls in the closure, and pay staff on time. Our guide on payroll basics and staff scheduling explains how to schedule.
+
+### Be fair with part-timers and casual staff
+Tell them early, and confirm how the closure affects their hours and pay. Our guide on part-time staff and interns explains their position.
+
+## 7. Secure the premises, stock, and information
+
+### Clean and tidy before you close
+Empty bins, clean equipment, and clear surfaces to avoid pests and smells.
+
+### Handle perishable stock
+Sell down or remove items that will spoil, and check fridge and freezer settings. Our guide on reducing waste and spoilage explains how.
+
+### Protect valuables and cash
+Remove cash and valuables, lock doors and shutters, and check alarms and cameras. Our guide on business insurance explains what cover to check.
+
+> A good break is one the customer saw coming, the team planned for, and the owner can truly enjoy, so announce early and arrange cover before you lock the door.
+
+### Switch off and unplug what you can
+Turn off equipment that does not need to run, and check for leaks, gas, and electrical risks.
+
+### Back up your data
+Save important files and update passwords if needed. Our guide on cybersecurity for small businesses explains simple protections.
+
+## 8. Reopen smoothly and learn from each closure
+
+### Plan the reopening day
+Check the premises, restock, power up equipment, and brief the team before you open.
+
+### Reply to messages that built up
+Answer queries and orders in order, and thank customers for waiting.
+
+### Check deliveries and orders
+Confirm what arrived and what is outstanding, and tell customers about any delays.
+
+### Welcome customers back
+A small thank-you, such as a short offer or a friendly post, helps rebuild momentum. Our guide on building customer loyalty explains why.
+
+### Review what worked
+Note what went well, what slipped, and what to change next time. Our guide on tracking business performance with KPIs explains how to compare the periods.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find cleaners, security services, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make when closing for breaks
+
+- **Announcing too late.** Customers should hear weeks ahead, so use the door, chat, and online listings together.
+- **Forgetting payments and perishable stock.** Bills and stock do not stop during a closure, so plan both before you leave.
+- **Leaving no cover or contact.** Without an emergency contact, small problems become big ones, so name one trusted person.
+
+## Where to start
+
+- **This week:** Check last year's sales and choose your next closure dates.
+- **Next:** Write a short notice with the dates and reopening day, and post it in three places.
+- **Then:** Arrange an emergency contact, a task list, and staff pay and leave.
+- **After you reopen:** Review what worked and keep a template for next time.
+
+A planned break is part of running a healthy business. Decide your dates early, tell people clearly, and arrange cover, so you can rest without worry.`,
+    faqs: [
+      {
+        question: "How far ahead should I tell customers about a closure?",
+        answer:
+          "As early as you can, ideally a few weeks ahead, and again in the final week. Use a sign at the door, social media, your online listing, and chat together, and state the first and last closed days and the reopening day.",
+      },
+      {
+        question: "How do I choose closure dates?",
+        answer:
+          "Check your sales calendar for quiet periods, think about when your customers and suppliers are away, and consider shorter regular breaks as well as one long closure. Decide early, tell staff first, and confirm the dates before announcing them.",
+      },
+      {
+        question: "What should I do about online orders while I am closed?",
+        answer:
+          "You can pause the shop, switch on a notice, or accept orders with a clear dispatch date. Set a cut-off date for orders that will arrive before you close, and use an auto-reply in chat and email.",
+      },
+      {
+        question: "Who should be on call during a closure?",
+        answer:
+          "Choose one trusted person for real emergencies, agree what counts as an emergency, and share a short contact sheet with the landlord, security company, and key suppliers. Agree when you will be reachable so the break is real.",
+      },
+      {
+        question: "Do I have to pay staff when the business closes?",
+        answer:
+          "It depends on the days, your contracts, and the current employment rules. Closures that are not public holidays may mean staff use leave or are paid, so confirm what applies with the relevant authority or an adviser and put the arrangement in writing.",
+      },
+      {
+        question: "What should I check before locking up?",
+        answer:
+          "Clean and tidy, sell down or remove perishable stock, check fridge settings, secure cash and valuables, lock doors and shutters, test alarms, switch off what you can, and back up important data.",
+      },
+      {
+        question: "How do I handle payments that fall due during the break?",
+        answer:
+          "Check when rent, supplier payments, and staff pay fall due, and arrange them before you close. Plan your cash flow for the closure so there are no missed payments.",
+      },
+      {
+        question: "How do I reopen smoothly?",
+        answer:
+          "Plan the reopening day: check the premises, restock, power up equipment, and brief the team. Answer queued messages in order, check deliveries, thank customers for waiting, and note what to improve next time.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "休业与休息：马来西亚中小企业的通知、代班和顾客沟通",
+        excerpt:
+          "计划性休业能保护您的健康、团队和顾客的信任，而突然休业则恰恰相反。本指南帮助马来西亚中小企业根据节庆期间选择日期、提早告知顾客、处理订单和付款、安排代班、公平对待员工休假和薪酬，并顺利复工。",
+        body: `每家企业都需要休息。老板需要休息，员工需要假期，而像开斋节、农历新年和屠妖节这样的节庆期间，企业往往必须休业数天。妥善处理的计划性休业，能保护您的健康、您的团队和顾客的信任。
+
+处理不当的休业则是另一番景象：顾客来到紧锁的门前，订单无人回复，款项被错过，老板也从来没有真正放下。只要做一点规划，休息就能从风险变成惯例。
+
+这是一般性信息，不构成法律或雇佣意见。关于员工休假、公共假期、薪酬和通知的规定可能会改变，并取决于员工的聘用条款和您的行业类型，所以在敲定日期和薪酬安排之前，请向相关机构或顾问确认适用的规定。
+
+## 1. 了解为什么计划性休业能保护您的企业
+
+### 休息保护老板
+疲惫的老板会做出糟糕的决定。好好休息能让您有精力把企业经营好。我们关于授权和避免老板倦怠的指南解释了为什么休息是工作的一部分。
+
+### 休假让员工更忠诚
+能得到可预期休假时间的员工更可能留下来。我们关于留住最佳员工的指南解释了小事如何累积成效果。
+
+### 有计划的休业胜过突然休业
+顾客会原谅提前几周公布的休业，却不会原谅没有任何解释的紧锁大门。
+
+### 安静的时段可以善加利用
+休业也可以兼作深度清洁、维修、盘点和培训的时间，这些事在营业时很难做。
+
+### 休息也是一次测试
+如果企业没有您就撑不过几天，这是有用的信息。我们关于业务持续计划的指南解释了如何降低这种风险。
+
+## 2. 根据需求和节庆期间选择日期
+
+### 查看您自己的销售日历
+看看哪些日子和星期最清淡，哪些最繁忙。我们关于规划节庆高峰和淡季的指南解释了如何解读规律。
+
+### 了解您的顾客何时也不在
+在某些行业，顾客在节庆期间外出旅行，所以休业损失不大。在另一些行业，例如食品和礼品，节庆日子正是最忙的时候。
+
+### 查看您的供应商和配送伙伴
+如果您的供应商休业，您可能就没有东西可卖。询问他们何时休业和复工，并据此订货。
+
+### 考虑较短的定期休息
+每周一天的休息日或周中的短暂休业，可能比每年一次的长假更适合您。
+
+### 提早决定并写下来
+提早设定日期，并先告诉员工。在公布之前，请确认您将采用的日期。
+
+## 3. 提早且清楚地告知顾客
+
+### 在多个地方公布
+在门口张贴告示，在社交媒体上发帖，更新您的线上商家资料，并在聊天和结账时提及。我们关于让您的企业在网上被找到的指南解释了如何保持资料准确。
+
+### 说明日期和复工日
+一份好的通知会写明休业第一天、休业最后一天和复工日，以及营业时间。不要让顾客去猜。
+
+### 提供替代方案
+如果顾客可能有紧急需要，说明可以联系谁或去哪里。一句简短亲切的话就够了。
+
+### 再次提醒
+在最后一周和最后一个营业日再发一次提醒。人们会忘记。
+
+### 使用简单的信息模板
+保留一份可以每次调整的简短通知，使用顾客所用的语言。我们关于服务多元文化市场和游客的指南解释了为什么这很重要。
+
+## 4. 处理休业期间的订单、配送和付款
+
+### 决定如何处理网上订单
+您可以暂停网店、开启通知，或在注明清楚发货日期的情况下接受订单。我们关于在马来西亚网上销售的指南解释了如何管理。
+
+### 设定订单截止日期
+告诉顾客在您休业前能送达的订单的最后下单日。我们关于经营配送的指南解释了如何给出诚实的送达估计。
+
+### 设置自动回复
+在聊天和电邮中使用自动回复，写明日期和您何时会回复。我们关于通过 WhatsApp 服务顾客的指南解释了如何设置。
+
+### 留意付款
+检查租金、供应商付款和员工薪水是否会在休业期间到期，并提前安排。我们关于管理现金流的指南解释了如何规划。
+
+### 留意退款和退货
+告诉顾客在您不在期间如何处理退货和投诉。我们关于顾客投诉、退款和消费者权益的指南解释了您的责任。
+
+## 5. 安排代班和紧急联系人
+
+### 决定谁待命
+选一位可信赖的人，在真正紧急时能够联系上，并约定什么才算紧急情况。
+
+### 分享一份简短的联系人清单
+列出紧急联系人、房东、保安公司和主要供应商，让待命的人知道该打给谁。
+
+### 写下关键任务
+列出休业期间必须完成的事，例如检查店面和冰箱，以及由谁负责。我们关于标准作业程序和检查清单的指南解释了做法。
+
+### 让代班有限且公平
+如果有人被要求在休息期间工作，就约定他们要做什么，以及如何给予认可。请确认关于在休假和公共假期工作的规定。
+
+### 不要对所有事情都随时可联系
+约定您何时可联系、何时不可联系，让休息成为真正的休息。
+
+## 6. 妥善处理员工休假和薪酬
+
+### 提早规划休假
+询问员工的计划，并公平地分配休假，使企业不至于人手短缺。我们关于马来西亚员工休假和公共假期的指南解释了基本知识。
+
+### 说清楚休业日是否带薪
+如果企业在不属于公共假期的日子休业，要决定员工是使用年假还是照常领薪。请确认当前的雇佣规定以及您的合约是怎么写的。
+
+### 把安排写成文字
+以书面形式告知日期、休业的处理方式以及员工何时返工，避免出现意外。我们关于员工手册和人事政策的指南解释了做法。
+
+### 准时发薪
+检查发薪日是否落在休业期间，并准时支付员工薪水。我们关于薪资基础和员工排班的指南解释了如何安排。
+
+### 公平对待兼职和临时员工
+提早告知他们，并确认休业对他们的工时和薪酬有何影响。我们关于兼职员工和实习生的指南解释了他们的情况。
+
+## 7. 保护店面、存货和资料的安全
+
+### 休业前先清洁整理
+清空垃圾桶，清洁设备，清理台面，以避免虫害和异味。
+
+### 处理易腐存货
+把会变质的东西卖完或清走，并检查冰箱和冷冻柜的设定。我们关于减少浪费和变质的指南解释了做法。
+
+### 保护贵重物品和现金
+取走现金和贵重物品，锁好门和卷闸，并检查警报器和摄像头。我们关于企业保险的指南解释了该检查哪些保障。
+
+> 好的休息，是顾客预先知道、团队事先安排、老板能真正享受的休息，所以请提早公布，并在锁门之前安排好代班。
+
+### 关掉并拔掉能拔的电源
+关掉不需要运行的设备，并检查漏水、燃气和电气风险。
+
+### 备份您的资料
+保存重要文件，必要时更新密码。我们关于小型企业网络安全的指南解释了简单的保护措施。
+
+## 8. 顺利复工并从每次休业中学习
+
+### 规划复工日
+在开门前检查店面，补货，开启设备，并向团队简报。
+
+### 回复积压的消息
+按顺序回复询问和订单，并感谢顾客的等候。
+
+### 检查配送和订单
+确认哪些已到货、哪些仍未到，并告知顾客任何延误。
+
+### 欢迎顾客回来
+一个小小的感谢，例如简短的优惠或亲切的帖子，有助于重新带动势头。我们关于建立顾客忠诚度的指南解释了原因。
+
+### 检讨哪些做得好
+记下哪些顺利、哪些出了差错，以及下次要改变什么。我们关于用关键绩效指标追踪企业表现的指南解释了如何比较不同时期。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的清洁公司、保安服务和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在休业时常犯的错误
+
+- **公布得太迟。** 顾客应该提前几周得知，所以请同时利用门口、聊天和线上资料。
+- **忘了付款和易腐存货。** 休业期间账单和存货不会停下来，所以离开之前要为两者做好计划。
+- **没有留下代班或联系人。** 没有紧急联系人，小问题会变成大问题，所以请指定一位可信赖的人。
+
+## 从哪里开始
+
+- **本周：** 查看去年的销售，选定您下一次休业的日期。
+- **接下来：** 写一份注明日期和复工日的简短通知，并在三个地方发布。
+- **然后：** 安排紧急联系人、任务清单，以及员工的薪酬和休假。
+- **复工之后：** 检讨哪些做得好，并保留一份模板供下次使用。
+
+计划性的休息是经营健康企业的一部分。提早决定日期，清楚告知大家，并安排好代班，这样您才能安心休息。`,
+        faqs: [
+          {
+            question: "我应该提前多久告知顾客休业？",
+            answer:
+              "越早越好，最好提前几周，并在最后一周再提醒一次。同时利用门口告示、社交媒体、线上商家资料和聊天，并写明休业第一天、最后一天和复工日。",
+          },
+          {
+            question: "我如何选择休业日期？",
+            answer:
+              "查看销售日历中的淡季，考虑顾客和供应商何时不在，并除了一次长假之外，也考虑较短的定期休息。提早决定，先告诉员工，并在公布之前确认日期。",
+          },
+          {
+            question: "休业期间网上订单该怎么处理？",
+            answer:
+              "您可以暂停网店、开启通知，或在注明清楚发货日期的情况下接受订单。为能在休业前送达的订单设定截止日期，并在聊天和电邮中使用自动回复。",
+          },
+          {
+            question: "休业期间谁应该待命？",
+            answer:
+              "选一位可信赖的人处理真正的紧急情况，约定什么才算紧急情况，并与房东、保安公司和主要供应商分享一份简短的联系人清单。约定您何时可联系，让休息成为真正的休息。",
+          },
+          {
+            question: "企业休业时我必须给员工发薪吗？",
+            answer:
+              "这取决于休业的日子、您的合约和当前的雇佣规定。不属于公共假期的休业，可能意味着员工使用年假或照常领薪，所以请向相关机构或顾问确认适用的规定，并把安排写成文字。",
+          },
+          {
+            question: "锁门之前我应该检查什么？",
+            answer:
+              "清洁整理，把易腐存货卖完或清走，检查冰箱设定，收好现金和贵重物品，锁好门和卷闸，测试警报器，关掉能关的电源，并备份重要资料。",
+          },
+          {
+            question: "休业期间到期的付款该怎么处理？",
+            answer:
+              "检查租金、供应商付款和员工薪水何时到期，并在休业前安排好。为休业期间规划好现金流，避免错过付款。",
+          },
+          {
+            question: "我如何顺利复工？",
+            answer:
+              "规划复工日：检查店面，补货，开启设备，并向团队简报。按顺序回复积压的消息，检查配送，感谢顾客的等候，并记下下次要改进的地方。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menutup untuk Cuti dan Berehat: Notis, Pengganti dan Komunikasi Pelanggan untuk PKS Malaysia",
+        excerpt:
+          "Penutupan yang dirancang melindungi kesihatan anda, pasukan anda dan kepercayaan pelanggan, manakala penutupan mengejut melakukan sebaliknya. Panduan ini membantu PKS Malaysia memilih tarikh berdasarkan tempoh perayaan, memberitahu pelanggan awal, menguruskan pesanan dan bayaran, mengatur pengganti, melayan cuti dan gaji kakitangan dengan adil, dan membuka semula dengan lancar.",
+        body: `Setiap perniagaan memerlukan masa rehat. Pemilik perlu berehat, kakitangan perlu bercuti, dan tempoh perayaan seperti Hari Raya, Tahun Baru Cina dan Deepavali selalunya bermakna perniagaan terpaksa tutup selama beberapa hari. Penutupan yang dirancang dan diuruskan dengan baik melindungi kesihatan anda, pasukan anda dan kepercayaan pelanggan.
+
+Penutupan yang diuruskan dengan buruk kelihatan berbeza: pelanggan tiba di pintu yang berkunci, pesanan tidak berjawab, bayaran terlepas, dan pemilik tidak pernah benar-benar berehat. Sedikit perancangan mengubah rehat daripada risiko kepada rutin.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau pekerjaan. Peraturan mengenai cuti kakitangan, cuti umum, gaji dan notis boleh berubah dan bergantung pada terma kakitangan anda serta jenis perniagaan anda, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda memuktamadkan tarikh dan susunan gaji.
+
+## 1. Fahami mengapa penutupan yang dirancang melindungi perniagaan anda
+
+### Rehat melindungi pemilik
+Pemilik yang letih membuat keputusan yang buruk. Rehat yang sewajarnya memberi anda tenaga untuk menjalankan perniagaan dengan baik. Panduan kami tentang mendelegasikan dan mengelakkan keletihan pemilik menerangkan mengapa rehat sebahagian daripada tugas.
+
+### Cuti mengekalkan kesetiaan kakitangan
+Kakitangan yang mendapat masa cuti yang boleh dijangka lebih cenderung kekal. Panduan kami tentang mengekalkan orang terbaik anda menerangkan bagaimana perkara kecil terkumpul.
+
+### Penutupan yang dirancang mengatasi penutupan mengejut
+Pelanggan memaafkan penutupan yang diumumkan berminggu-minggu lebih awal, tetapi tidak pintu berkunci tanpa sebarang penjelasan.
+
+### Waktu lengang boleh digunakan dengan baik
+Penutupan boleh dijadikan masa untuk pembersihan menyeluruh, pembaikan, pengiraan stok dan latihan yang sukar dilakukan ketika buka.
+
+### Rehat juga satu ujian
+Jika perniagaan tidak dapat bertahan beberapa hari tanpa anda, itu maklumat yang berguna. Panduan kami tentang perancangan kesinambungan perniagaan menerangkan cara mengurangkan risiko itu.
+
+## 2. Pilih tarikh berdasarkan permintaan dan tempoh perayaan
+
+### Semak kalendar jualan anda sendiri
+Lihat hari dan minggu mana yang paling lengang, dan mana yang paling sibuk. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan cara membaca coraknya.
+
+### Ketahui bila pelanggan anda juga tiada
+Dalam sesetengah perniagaan, pelanggan melancong semasa tempoh perayaan, jadi penutupan tidak banyak merugikan. Dalam yang lain, seperti makanan dan hadiah, hari perayaan ialah yang paling sibuk.
+
+### Semak pembekal dan rakan penghantaran anda
+Jika pembekal anda tutup, anda mungkin tiada barang untuk dijual. Tanya bila mereka tutup dan buka semula, dan buat pesanan dengan sewajarnya.
+
+### Fikirkan rehat yang lebih pendek dan tetap
+Hari rehat mingguan atau penutupan singkat pertengahan minggu mungkin lebih sesuai untuk anda berbanding satu penutupan panjang setiap tahun.
+
+### Putuskan awal dan tuliskan
+Tetapkan tarikh anda jauh lebih awal dan kongsikannya dengan kakitangan dahulu. Sahkan tarikh yang akan anda gunakan sebelum anda mengumumkannya.
+
+## 3. Beritahu pelanggan awal dan dengan jelas
+
+### Umumkan di beberapa tempat
+Tampalkan notis di pintu, siarkan di media sosial, kemas kini penyenaraian dalam talian anda, dan sebutkannya dalam sembang dan di kaunter. Panduan kami tentang membuat perniagaan anda ditemui dalam talian menerangkan cara memastikan penyenaraian tepat.
+
+### Nyatakan tarikh dan hari dibuka semula
+Notis yang baik menyatakan hari pertama tutup, hari terakhir tutup dan hari anda dibuka semula, dengan waktu operasi. Jangan biarkan pelanggan meneka.
+
+### Berikan alternatif
+Jika pelanggan mungkin memerlukan sesuatu yang segera, nyatakan siapa untuk dihubungi atau ke mana untuk pergi. Satu baris pendek yang mesra sudah memadai.
+
+### Ingatkan sekali lagi
+Hantar peringatan pada minggu terakhir dan sekali lagi pada hari buka yang terakhir. Orang mudah lupa.
+
+### Gunakan templat mesej yang mudah
+Simpan notis pendek yang boleh diubah setiap kali, dalam bahasa yang digunakan pelanggan anda. Panduan kami tentang melayan pasaran berbilang budaya dan pelancong menerangkan mengapa ini penting.
+
+## 4. Uruskan pesanan, penghantaran dan bayaran semasa rehat
+
+### Putuskan apa yang perlu dibuat dengan pesanan dalam talian
+Anda boleh menjeda kedai anda, menghidupkan notis, atau menerima pesanan dengan tarikh penghantaran yang jelas. Panduan kami tentang menjual dalam talian di Malaysia menerangkan cara menguruskannya.
+
+### Tetapkan tarikh akhir pesanan
+Beritahu pelanggan hari terakhir untuk pesanan yang akan tiba sebelum anda tutup. Panduan kami tentang menjalankan penghantaran menerangkan cara memberi anggaran penghantaran yang jujur.
+
+### Sediakan balasan automatik
+Gunakan balasan automatik dalam sembang dan e-mel yang menyatakan tarikh dan bila anda akan membalas. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara menetapkannya.
+
+### Perhatikan bayaran
+Semak sama ada sewa, bayaran pembekal dan gaji kakitangan akan jatuh tempoh semasa penutupan, dan aturkannya lebih awal. Panduan kami tentang menguruskan aliran tunai menerangkan cara merancang.
+
+### Beri perhatian kepada bayaran balik dan pemulangan
+Beritahu pelanggan bagaimana pemulangan dan aduan akan dikendalikan semasa anda tiada. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan tanggungjawab anda.
+
+## 5. Aturkan pengganti dan hubungan kecemasan
+
+### Putuskan siapa yang bertugas
+Pilih seorang yang dipercayai yang boleh dihubungi untuk kecemasan sebenar, dan setujui apa yang dikira sebagai kecemasan.
+
+### Kongsi helaian hubungan yang ringkas
+Senaraikan hubungan kecemasan, tuan tanah, syarikat keselamatan dan pembekal utama, supaya orang yang bertugas tahu siapa untuk dihubungi.
+
+### Tuliskan tugas utama
+Senaraikan perkara yang mesti dilakukan semasa anda tutup, seperti menyemak premis dan peti sejuk, dan siapa yang akan melakukannya. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan caranya.
+
+### Pastikan penggantian terhad dan adil
+Jika seseorang diminta bekerja semasa rehat, setujui apa yang akan mereka lakukan dan bagaimana mereka akan dihargai. Sahkan peraturan mengenai bekerja semasa cuti dan cuti umum.
+
+### Jangan boleh dihubungi untuk segala-galanya
+Setujui bila anda boleh dihubungi dan bila tidak, supaya rehat itu benar-benar rehat.
+
+## 6. Uruskan cuti dan gaji kakitangan dengan betul
+
+### Rancang cuti awal
+Tanya kakitangan tentang rancangan mereka, dan agihkan cuti dengan adil supaya perniagaan tidak kekurangan orang. Panduan kami tentang cuti pekerja dan cuti umum di Malaysia menerangkan asasnya.
+
+### Jelaskan hari tutup yang berbayar dan tidak berbayar
+Jika perniagaan tutup pada hari yang bukan cuti umum, putuskan sama ada kakitangan menggunakan cuti atau dibayar. Sahkan peraturan pekerjaan semasa dan apa yang dinyatakan dalam kontrak anda.
+
+### Letakkan susunan itu secara bertulis
+Kongsikan tarikh, bagaimana penutupan dilayan dan bila kakitangan kembali, secara bertulis, supaya tiada kejutan. Panduan kami tentang buku panduan pekerja dan dasar HR menerangkan caranya.
+
+### Bayar tepat pada masanya
+Semak sama ada tarikh gaji jatuh dalam tempoh penutupan, dan bayar kakitangan tepat pada masanya. Panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan cara menjadualkan.
+
+### Berlaku adil kepada pekerja separuh masa dan kasual
+Beritahu mereka awal, dan sahkan bagaimana penutupan menjejaskan jam dan gaji mereka. Panduan kami tentang kakitangan separuh masa dan pelatih menerangkan kedudukan mereka.
+
+## 7. Selamatkan premis, stok dan maklumat
+
+### Bersihkan dan kemaskan sebelum tutup
+Kosongkan tong sampah, bersihkan peralatan dan lapangkan permukaan untuk mengelakkan perosak dan bau.
+
+### Uruskan stok mudah rosak
+Jual habis atau keluarkan barang yang akan rosak, dan semak tetapan peti sejuk dan peti beku. Panduan kami tentang mengurangkan pembaziran dan kerosakan menerangkan caranya.
+
+### Lindungi barang berharga dan wang tunai
+Keluarkan wang tunai dan barang berharga, kunci pintu dan pengatup, dan semak penggera dan kamera. Panduan kami tentang insurans perniagaan menerangkan perlindungan yang perlu disemak.
+
+> Rehat yang baik ialah yang pelanggan sudah jangka, pasukan sudah rancang, dan pemilik benar-benar dapat nikmati, jadi umumkan awal dan aturkan pengganti sebelum anda mengunci pintu.
+
+### Matikan dan cabut apa yang boleh
+Matikan peralatan yang tidak perlu berjalan, dan semak kebocoran, gas dan risiko elektrik.
+
+### Sandarkan data anda
+Simpan fail penting dan kemas kini kata laluan jika perlu. Panduan kami tentang keselamatan siber untuk perniagaan kecil menerangkan perlindungan yang mudah.
+
+## 8. Buka semula dengan lancar dan belajar daripada setiap penutupan
+
+### Rancang hari dibuka semula
+Semak premis, isi semula stok, hidupkan peralatan dan taklimat pasukan sebelum anda buka.
+
+### Balas mesej yang terkumpul
+Jawab pertanyaan dan pesanan mengikut urutan, dan berterima kasih kepada pelanggan kerana menunggu.
+
+### Semak penghantaran dan pesanan
+Sahkan apa yang telah tiba dan apa yang masih tertunggak, dan beritahu pelanggan tentang sebarang kelewatan.
+
+### Sambut pelanggan kembali
+Ucapan terima kasih kecil, seperti tawaran ringkas atau siaran mesra, membantu membina semula momentum. Panduan kami tentang membina kesetiaan pelanggan menerangkan sebabnya.
+
+### Semak apa yang berkesan
+Catat apa yang berjalan lancar, apa yang tergelincir dan apa yang perlu diubah pada kali berikutnya. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara membandingkan tempoh.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembersih, perkhidmatan keselamatan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia semasa menutup untuk rehat
+
+- **Mengumumkan terlalu lewat.** Pelanggan patut tahu berminggu-minggu lebih awal, jadi gunakan pintu, sembang dan penyenaraian dalam talian bersama-sama.
+- **Melupakan bayaran dan stok mudah rosak.** Bil dan stok tidak berhenti semasa penutupan, jadi rancang kedua-duanya sebelum anda pergi.
+- **Tidak meninggalkan pengganti atau hubungan.** Tanpa hubungan kecemasan, masalah kecil menjadi besar, jadi namakan seorang yang dipercayai.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Semak jualan tahun lepas dan pilih tarikh penutupan anda yang seterusnya.
+- **Seterusnya:** Tulis notis pendek dengan tarikh dan hari dibuka semula, dan siarkan di tiga tempat.
+- **Kemudian:** Aturkan hubungan kecemasan, senarai tugas, serta gaji dan cuti kakitangan.
+- **Selepas anda buka semula:** Semak apa yang berkesan dan simpan templat untuk kali berikutnya.
+
+Rehat yang dirancang ialah sebahagian daripada menjalankan perniagaan yang sihat. Putuskan tarikh anda awal, beritahu orang dengan jelas dan aturkan pengganti, supaya anda boleh berehat tanpa bimbang.`,
+        faqs: [
+          {
+            question: "Berapa lama lebih awal saya patut memberitahu pelanggan tentang penutupan?",
+            answer:
+              "Seawal yang boleh, sebaik-baiknya beberapa minggu lebih awal, dan sekali lagi pada minggu terakhir. Gunakan notis di pintu, media sosial, penyenaraian dalam talian dan sembang bersama-sama, dan nyatakan hari pertama dan terakhir tutup serta hari dibuka semula.",
+          },
+          {
+            question: "Bagaimana saya memilih tarikh penutupan?",
+            answer:
+              "Semak kalendar jualan anda untuk tempoh lengang, fikirkan bila pelanggan dan pembekal anda tiada, dan pertimbangkan rehat tetap yang lebih pendek selain satu penutupan panjang. Putuskan awal, beritahu kakitangan dahulu, dan sahkan tarikh sebelum mengumumkannya.",
+          },
+          {
+            question: "Apakah yang perlu saya lakukan dengan pesanan dalam talian semasa tutup?",
+            answer:
+              "Anda boleh menjeda kedai, menghidupkan notis, atau menerima pesanan dengan tarikh penghantaran yang jelas. Tetapkan tarikh akhir bagi pesanan yang akan tiba sebelum anda tutup, dan gunakan balasan automatik dalam sembang dan e-mel.",
+          },
+          {
+            question: "Siapa yang patut bertugas semasa penutupan?",
+            answer:
+              "Pilih seorang yang dipercayai untuk kecemasan sebenar, setujui apa yang dikira sebagai kecemasan, dan kongsi helaian hubungan ringkas dengan tuan tanah, syarikat keselamatan dan pembekal utama. Setujui bila anda boleh dihubungi supaya rehat itu benar-benar rehat.",
+          },
+          {
+            question: "Adakah saya perlu membayar kakitangan apabila perniagaan tutup?",
+            answer:
+              "Ia bergantung pada hari berkenaan, kontrak anda dan peraturan pekerjaan semasa. Penutupan yang bukan cuti umum mungkin bermakna kakitangan menggunakan cuti atau dibayar, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat dan letakkan susunan itu secara bertulis.",
+          },
+          {
+            question: "Apakah yang perlu saya semak sebelum mengunci?",
+            answer:
+              "Bersihkan dan kemaskan, jual habis atau keluarkan stok mudah rosak, semak tetapan peti sejuk, selamatkan wang tunai dan barang berharga, kunci pintu dan pengatup, uji penggera, matikan apa yang boleh, dan sandarkan data penting.",
+          },
+          {
+            question: "Bagaimana saya menguruskan bayaran yang jatuh tempoh semasa rehat?",
+            answer:
+              "Semak bila sewa, bayaran pembekal dan gaji kakitangan jatuh tempoh, dan aturkannya sebelum anda tutup. Rancang aliran tunai anda untuk tempoh penutupan supaya tiada bayaran yang terlepas.",
+          },
+          {
+            question: "Bagaimana saya membuka semula dengan lancar?",
+            answer:
+              "Rancang hari dibuka semula: semak premis, isi semula stok, hidupkan peralatan dan taklimat pasukan. Jawab mesej yang terkumpul mengikut urutan, semak penghantaran, berterima kasih kepada pelanggan kerana menunggu, dan catat apa yang perlu diperbaiki pada kali berikutnya.",
+          },
+        ],
+      },
+    },
+  },
 ];

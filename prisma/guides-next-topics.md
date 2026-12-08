@@ -15,20 +15,20 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Selling More to Existing Customers: Upselling, Cross-Selling, and Bundles for Malaysian SMEs**
-   — Why existing customers are the easiest sales, the difference between
-   upselling, cross-selling and bundling, spotting natural add-ons from
-   real purchases, training staff to suggest helpfully without pressure,
-   building simple bundles and tiered options with clear prices (to hedge,
-   keep claims truthful and follow current price display rules), timing
-   offers at checkout, chat and after-sales follow-up, protecting trust
-   and margins, and measuring which suggestions actually sell.
+1. **Handling Price Negotiation and Haggling with Customers: A Guide for Malaysian SMEs**
+   — Why customers ask for discounts and what they really want, deciding in
+   advance your floor price and what you can trade instead of cutting price
+   (delivery, bundles, payment terms, extras), staying friendly and firm in
+   shops, markets and chat, handling bulk and repeat-customer requests,
+   avoiding discount habits that train customers to haggle, keeping prices
+   consistent and fair across staff (to hedge, follow current price display
+   rules), recording deals, and reviewing how negotiation affects margins.
 
-2. **Closing for Holidays and Taking Breaks: Notices, Coverage, and Customer Communication for Malaysian SMEs**
-   — Why planned closures protect your business and your health, choosing
-   dates around festive periods and demand, telling customers early through
-   signs, chat and online listings, handling orders, deliveries and
-   payments during a break, arranging cover and emergency contacts,
-   leave and pay for staff (to hedge, confirm current employment rules),
-   securing the premises and stock, reopening smoothly, and learning
-   from each closure.
+2. **Customer Onboarding and Aftercare for Malaysian Service Businesses**
+   — Why the first weeks decide whether a new client stays, a simple
+   welcome message and checklist, collecting the information you need
+   without overwhelming people, setting clear expectations on scope, timing
+   and communication, a first-deliverable quick win, regular check-ins,
+   handling handover and final delivery, aftercare and follow-up that lead
+   to repeat work and referrals (to hedge, handle client data carefully and
+   confirm current data protection rules), and learning from each client.
