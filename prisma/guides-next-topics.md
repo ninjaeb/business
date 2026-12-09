@@ -15,20 +15,20 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Handling Price Negotiation and Haggling with Customers: A Guide for Malaysian SMEs**
-   — Why customers ask for discounts and what they really want, deciding in
-   advance your floor price and what you can trade instead of cutting price
-   (delivery, bundles, payment terms, extras), staying friendly and firm in
-   shops, markets and chat, handling bulk and repeat-customer requests,
-   avoiding discount habits that train customers to haggle, keeping prices
-   consistent and fair across staff (to hedge, follow current price display
-   rules), recording deals, and reviewing how negotiation affects margins.
+1. **Business Gifting, Hampers, and Corporate Hospitality for Malaysian SMEs**
+   — Why thoughtful gifts strengthen customer and supplier relationships,
+   planning around festive periods and budgets, choosing gifts that suit
+   different cultures and dietary needs, building simple hampers and
+   corporate gift packages to sell, pricing and margins, ordering and
+   packing ahead of peaks, keeping gifts ethical and within company policy
+   (to hedge, follow current anti-bribery guidance and confirm tax
+   treatment with an adviser), personal notes and delivery, and tracking
+   what actually brings customers back.
 
-2. **Customer Onboarding and Aftercare for Malaysian Service Businesses**
-   — Why the first weeks decide whether a new client stays, a simple
-   welcome message and checklist, collecting the information you need
-   without overwhelming people, setting clear expectations on scope, timing
-   and communication, a first-deliverable quick win, regular check-ins,
-   handling handover and final delivery, aftercare and follow-up that lead
-   to repeat work and referrals (to hedge, handle client data carefully and
-   confirm current data protection rules), and learning from each client.
+2. **Weekly Planning and Time Management for Busy Malaysian Business Owners**
+   — Why owners lose hours to urgent but unimportant tasks, a simple
+   weekly review and plan, separating the work only you can do from what
+   can be delegated or automated, protecting blocks of focused time,
+   handling interruptions and chat messages, a short daily start-up and
+   shutdown routine, using a basic calendar and task list, setting limits
+   for after-hours messages, and reviewing what to stop, start and keep.
