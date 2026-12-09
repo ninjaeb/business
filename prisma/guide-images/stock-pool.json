@@ -2076,6 +2076,50 @@
       ],
       "description": "Asian woman in a sleeveless turtleneck drinking from a cup in a stylish kitchen",
       "usedBy": "closing-for-holidays-and-taking-breaks-for-malaysian-smes-kitchen.webp"
+    },
+    {
+      "id": 8476593,
+      "tags": [
+        "negotiation",
+        "shop",
+        "customer",
+        "seller"
+      ],
+      "description": "Customer and seller discussing products at a grocery store",
+      "usedBy": "price-negotiation-and-haggling-with-customers-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 7642130,
+      "tags": [
+        "onboarding",
+        "client",
+        "consultant",
+        "office"
+      ],
+      "description": "Couple meeting a consultant at a table in an office",
+      "usedBy": "customer-onboarding-and-aftercare-for-malaysian-service-businesses-cover.webp"
+    },
+    {
+      "id": 8439650,
+      "tags": [
+        "onboarding",
+        "client",
+        "discussion",
+        "office"
+      ],
+      "description": "Man and woman in a business discussion on a sofa",
+      "usedBy": "customer-onboarding-and-aftercare-for-malaysian-service-businesses-welcome.webp"
+    },
+    {
+      "id": 8475205,
+      "tags": [
+        "negotiation",
+        "shop",
+        "customer",
+        "staff"
+      ],
+      "description": "Two colleagues in aprons talking in a grocery store",
+      "usedBy": "price-negotiation-and-haggling-with-customers-for-malaysian-smes-chat.webp"
     }
   ]
 }

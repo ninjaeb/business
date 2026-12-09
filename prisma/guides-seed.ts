@@ -64681,4 +64681,1344 @@ Rehat yang dirancang ialah sebahagian daripada menjalankan perniagaan yang sihat
       },
     },
   },
+  {
+    slug: "price-negotiation-and-haggling-with-customers-for-malaysian-smes",
+    title: "Handling Price Negotiation and Haggling with Customers: A Guide for Malaysian SMEs",
+    seoTitle: "Price Negotiation and Haggling Guide for Malaysian SMEs",
+    seoDescription:
+      "Handle haggling with confidence: know your floor price, trade value not price, stay friendly and firm, keep staff consistent and protect margins.",
+    coverImage: {
+      file: "price-negotiation-and-haggling-with-customers-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A bald man in a brown apron and a man in a white sweatshirt with a brown shoulder strap talking in a shop, the customer holding a box and pointing at it, with shelves of packaged goods behind them",
+      altTranslations: {
+        zh: "在一家商店里，一位身穿棕色围裙的光头男士与一位身穿白色卫衣、挎着棕色肩带包的男士交谈，顾客手里拿着一个盒子并指着它，身后是摆满包装商品的货架",
+        ms: "Seorang lelaki botak berapron coklat dan seorang lelaki berbaju sweater putih bertali bahu coklat sedang berbual di dalam kedai, pelanggan memegang sebuah kotak dan menunjuknya, dengan rak barangan berbungkus di belakang mereka",
+      },
+    },
+    contentImages: {
+      chat: {
+        file: "price-negotiation-and-haggling-with-customers-for-malaysian-smes-chat.webp",
+        mimeType: "image/webp",
+        alt: "Two men in brown aprons talking in a busy grocery shop, one in a blue checked shirt gesturing with open hands while the other in a white sweatshirt listens, with shelves of jars, boxes and bottles behind them",
+        altTranslations: {
+          zh: "在一家热闹的杂货店里，两位身穿棕色围裙的男士在交谈，其中一位穿蓝色格子衬衫的张开双手比划着，另一位穿白色卫衣的在倾听，身后是摆满罐子、盒子和瓶子的货架",
+          ms: "Dua lelaki berapron coklat sedang berbual di sebuah kedai runcit yang sibuk, seorang berkemeja kotak-kotak biru menggerakkan tangan terbuka manakala seorang lagi berbaju sweater putih mendengar, dengan rak balang, kotak dan botol di belakang mereka",
+        },
+        after: "Agree with your staff in advance what they may offer and what needs your approval.",
+        afterTranslations: {
+          zh: "提前与员工约定他们可以提供什么，以及哪些需要您批准。",
+          ms: "Setujui dengan kakitangan anda lebih awal apa yang boleh mereka tawarkan dan apa yang memerlukan kelulusan anda.",
+        },
+      },
+    },
+    excerpt:
+      "In many Malaysian shops, markets and service businesses, the price on the tag is only the start of the conversation. This guide helps SMEs understand why customers ask for discounts, set a floor price, trade value instead of cutting price, stay friendly and firm, keep staff consistent, and review how negotiation affects margins.",
+    body: `In many Malaysian shops, markets, and service businesses, the price on the tag is only the start of the conversation. Customers ask "Can give discount?", compare you with a cheaper seller, or want a better deal because they are buying more. Handled well, these moments build relationships. Handled badly, they quietly drain your margin.
+
+You do not need to be a tough negotiator. You need to know your limits, understand what the customer really wants, and have more to offer than a lower price. This guide shows how to prepare, stay friendly and firm, trade value instead of cutting price, and keep deals fair and consistent across your team.
+
+This is general information, not legal advice. Rules on price display, advertising, discounts, and consumer protection can change and may differ by what you sell, so confirm what applies to your business with the relevant authority or an adviser before you publish prices or promotional offers.
+
+## 1. Understand why customers ask for discounts
+
+### Asking is often a habit, not an attack
+In many communities, asking for a better price is a normal, even friendly, part of buying. Most customers are not trying to cheat you.
+
+### Know what they are really asking for
+Some want a lower price, some want to feel they got a good deal, and some want something extra. Listen before you answer. Our guide on understanding your customers and market research explains how to read what customers value.
+
+### Price signals can trigger the request
+A price that feels unclear, or much higher than a competitor's, invites haggling. Our guide on pricing products and services in Malaysia explains how to set prices you can defend.
+
+### Not every request deserves a yes
+Some customers will always ask for the lowest price. It is fine to say no politely and keep your margin.
+
+### A discount has a cost
+A small percentage off can remove a large share of your profit. Our guide on raising prices without losing customers explains why margin matters.
+
+## 2. Decide your limits before the conversation
+
+### Know your cost and your floor price
+Work out what the item costs you, including labour, packaging, and delivery, and decide the lowest price at which the sale is still worth it. Our guide on bookkeeping and accounting basics explains how to know your costs.
+
+### Decide who can approve what
+Agree which discounts staff may give and which need your approval, so nobody makes it up at the counter.
+
+### Plan your first answer
+Have a ready, friendly reply, such as explaining what is included, so you are not caught off guard.
+
+### Set quantity and loyalty rules
+Decide in advance what you will offer for bulk orders or loyal customers. Our guide on wholesale and bulk orders explains how to structure them.
+
+### Write it down
+A short note of your rules helps you stay consistent when it is busy or when you are tired.
+
+## 3. Trade value instead of cutting the price
+
+### List what else you can offer
+Free delivery, a small extra item, a longer warranty, faster service, or a flexible payment date can feel like a discount without cutting your price. Our guide on customer service standards and training explains how service adds value.
+
+### Offer a bundle instead
+Combining items at one price can give customers a better deal while protecting your margin. Our guide on upselling, cross-selling, and bundles explains how.
+
+### Trade, do not just give
+If you give something, ask for something in return, such as a larger order, paying today, or a review. This keeps the deal balanced.
+
+### Consider payment terms carefully
+Offering longer payment can cost you more than a small discount. Our guide on managing cash flow explains why timing matters.
+
+### Show the value behind the price
+Explain quality, materials, skill, and after-sales support, so customers understand what they are paying for.
+
+## 4. Stay friendly and firm in shops, markets, and chat
+
+### Stay calm and friendly
+Smile, listen, and keep your tone warm. A relaxed conversation makes agreement easier.
+
+### State your price once
+Say your price clearly and confidently. Repeating or apologising for it signals that it is negotiable.
+
+### Explain the value before you discuss a change
+Describe what makes your product or service worth the price before talking about any adjustment.
+
+### Use a firm but kind no
+A line such as "This is already our best price, but I can add free delivery" is polite and clear. Our guide on handling difficult customers and online reviews explains how to hold a line kindly.
+
+### Handle online chat with care
+In chat, take your time, avoid long back-and-forth, and keep screenshots of agreed prices. Our guide on serving customers on WhatsApp explains how to keep chats clear.
+
+### Let the customer walk away
+Sometimes saying thanks and letting them go is the right answer. Many come back, and you protect your margin.
+
+## 5. Handle bulk, repeat, and special requests
+
+### Treat bulk orders differently
+A larger order can justify a lower unit price, because you save on handling and delivery. Agree minimum quantities and write them down.
+
+### Reward loyal customers carefully
+A regular customer may deserve a small perk. Our guide on building customer loyalty and repeat business explains how to reward loyalty without teaching customers to expect big discounts.
+
+### Be careful with "friends and family" prices
+Keep a simple rule for who gets special pricing, so it does not become unfair or confusing.
+
+### Respond to competitor comparisons calmly
+If a customer mentions a cheaper seller, ask what they are comparing, and explain what is different. Our guide on competitor research explains how to know where you stand.
+
+### Put larger deals in writing
+For bigger orders, confirm the price and terms in a written quotation. Our guide on quotations, proposals, and written estimates explains how.
+
+## 6. Avoid habits that train customers to haggle
+
+### Do not discount at the first request
+If every request gets a yes, customers learn to ask every time.
+
+### Keep promotions clear and occasional
+Regular, planned promotions work better than random, individual deals. Our guide on running promotions and discounts explains how to run them.
+
+### Avoid inflated prices to allow a "discount"
+Setting a price high just to cut it later can mislead customers. Confirm the current rules on price display and advertising.
+
+### Be consistent across staff
+If different staff give different prices, customers will wait for the person who says yes.
+
+> The best negotiation is one where both sides feel respected, so know your floor, trade value instead of price, and be kind when you say no.
+
+### Do not let pressure rush you
+If you feel pushed, say you will check and reply. A short pause protects you from a deal you regret.
+
+## 7. Keep prices fair and consistent across your team
+
+### Set clear approval limits
+Agree with your staff in advance what they may offer and what needs your approval.
+Write the limits down, and update them when costs change. Our guide on standard operating procedures and checklists explains how to turn rules into a simple checklist.
+
+### Share the reasons, not only the rules
+Explain why the floor price exists, so staff can explain it kindly to customers instead of just saying "boss said no".
+
+### Let staff say they will check
+A simple line such as "Let me check with my manager" gives staff time and avoids on-the-spot mistakes.
+
+### Treat customers the same way
+Offer the same terms to similar customers. Our guide on customer complaints, refunds, and consumer rights explains why fair treatment matters.
+
+### Keep price displays clear
+Show prices clearly and keep them up to date, whether on shelves, menus, or online. Confirm the current price display rules that apply to what you sell.
+
+## 8. Record deals and review how negotiation affects margins
+
+### Record every special deal
+Note the customer, item, price, and what was agreed, in a notebook or chat log. Our guide on invoicing basics explains how to keep a clear paper trail.
+
+### Check your margins each month
+Compare average selling price with listed price, and see how much discounting costs you. Our guide on tracking business performance with KPIs explains how to follow it.
+
+### Look for patterns
+Do certain products, days, or staff attract more haggling? Patterns show where to clarify prices or train.
+
+### Adjust your list prices
+If almost everyone negotiates the same amount, your list price may need a review, or the value may need explaining better.
+
+### Learn from lost sales
+Note when a customer walked away, and why. Sometimes the answer is a new bundle, sometimes it is simply that the customer was not a fit.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find suppliers, trainers, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make when customers ask for discounts
+
+- **Cutting the price without knowing your floor.** Work out your costs and lowest acceptable price before you talk, not during.
+- **Giving discounts without getting anything back.** Trade value for value, such as a bigger order or payment today.
+- **Letting every staff member decide.** Inconsistent prices teach customers to wait for the easiest yes, so set clear limits.
+
+## Where to start
+
+- **This week:** Work out the cost and floor price of your top five items.
+- **Next:** Agree what staff may offer, and what needs your approval.
+- **Then:** Write a friendly first reply and two things you can offer instead of a lower price.
+- **Every month:** Review special deals and margins, and adjust your list prices if needed.
+
+Good negotiation protects both your profit and your relationships. Know your limits, offer value before price, and stay kind and consistent.`,
+    faqs: [
+      {
+        question: "Should I give a discount when a customer asks?",
+        answer:
+          "Not automatically. Know your cost and floor price first, and consider offering something else of value, such as free delivery or a small extra, rather than cutting the price. A polite no is fine if the sale would not be worth it.",
+      },
+      {
+        question: "How do I find my floor price?",
+        answer:
+          "Add up what the item costs you, including labour, packaging, and delivery, and decide the lowest price at which the sale is still worth making. Write it down so you and your staff stay consistent.",
+      },
+      {
+        question: "What can I offer instead of a lower price?",
+        answer:
+          "Free delivery, a small extra item, a longer warranty, faster service, a bundle, or a flexible payment date. Where possible, ask for something in return, such as a larger order or payment today.",
+      },
+      {
+        question: "How do I say no without losing the customer?",
+        answer:
+          "State your price once, explain the value, and say something like \"This is our best price, but I can add free delivery\". Stay friendly, and let the customer walk away if needed. Many come back.",
+      },
+      {
+        question: "How should I handle bulk or loyal customers?",
+        answer:
+          "Treat larger orders differently, because you save on handling and delivery, and agree minimum quantities in writing. Reward loyal customers with small perks and clear rules so they do not come to expect big discounts.",
+      },
+      {
+        question: "How do I stop customers from always haggling?",
+        answer:
+          "Do not discount at the first request, keep promotions clear and occasional, and make sure all staff give the same answers. Explain the value behind your price so it feels fair.",
+      },
+      {
+        question: "What rules apply to price displays and discounts?",
+        answer:
+          "Rules on price display, advertising, and consumer protection can change and depend on what you sell. Avoid inflated prices that are cut later, show prices clearly, and confirm the current requirements with the relevant authority or an adviser.",
+      },
+      {
+        question: "How do I know whether haggling is hurting my margins?",
+        answer:
+          "Record special deals, then compare your average selling price with your listed price each month. Look for patterns by product, day, or staff member, and adjust your list prices or explain the value better if almost everyone negotiates.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "处理顾客的讨价还价：马来西亚中小企业指南",
+        excerpt:
+          "在许多马来西亚的商店、市集和服务行业，标价只是对话的开始。本指南帮助中小企业了解顾客为什么要求折扣，设定底价，以价值交换取代降价，保持亲切而坚定，让员工保持一致，并检视谈判如何影响利润率。",
+        body: `在许多马来西亚的商店、市集和服务行业，标价只是对话的开始。顾客会问“可以便宜一点吗？”，拿您和更便宜的卖家比较，或者因为买得多而想要更好的价钱。处理得好，这些时刻能建立关系。处理不好，则会悄悄侵蚀您的利润率。
+
+您不需要成为强硬的谈判高手。您需要知道自己的底线，了解顾客真正想要什么，并且除了降价之外还有更多可以提供的东西。本指南将介绍如何做好准备，如何保持亲切而坚定，如何以价值交换取代降价，以及如何让交易在团队中保持公平一致。
+
+这是一般性信息，不构成法律意见。关于价格标示、广告、折扣和消费者保护的规定可能会改变，也可能因所销售的商品而异，所以在公布价格或促销优惠之前，请向相关机构或顾问确认适用于您企业的规定。
+
+## 1. 了解顾客为什么要求折扣
+
+### 开口问往往是习惯，而不是攻击
+在许多社群里，讨价还价是购物中正常甚至友好的一部分。大多数顾客并不是想占您便宜。
+
+### 弄清楚他们真正想要什么
+有些人想要更低的价钱，有些人想要感觉自己买到了好价钱，有些人想要额外的东西。先倾听，再回答。我们关于了解顾客和市场调研的指南解释了如何读懂顾客看重什么。
+
+### 价格信号可能引发这类要求
+不清楚的价格，或比竞争对手高出许多的价格，会引来讨价还价。我们关于马来西亚产品和服务定价的指南解释了如何设定站得住脚的价格。
+
+### 并非每个要求都值得答应
+有些顾客总是会要求最低价。礼貌地说不并守住利润率，是完全可以的。
+
+### 折扣是有成本的
+少少的百分比折扣，就可能抹掉很大一部分利润。我们关于在不流失顾客的情况下涨价的指南解释了为什么利润率很重要。
+
+## 2. 在对话之前先决定您的底线
+
+### 了解您的成本和底价
+算出这件商品的成本，包括人工、包装和配送，并决定在什么最低价格下这笔生意仍然值得做。我们关于簿记和会计基础的指南解释了如何掌握成本。
+
+### 决定谁可以批准什么
+约定员工可以给哪些折扣、哪些需要您批准，这样就没有人在柜台临时乱定。
+
+### 规划您的第一个回应
+准备一个现成的友善回答，例如说明包含了什么，这样您就不会措手不及。
+
+### 订下数量和忠诚度规则
+提前决定对大批量订单或忠实顾客您会提供什么。我们关于批发和大批量订单的指南解释了如何设计。
+
+### 写下来
+一份简短的规则记录，能帮助您在忙碌或疲惫时保持一致。
+
+## 3. 以价值交换取代降价
+
+### 列出您还可以提供什么
+免费配送、一件小赠品、更长的保修、更快的服务或灵活的付款日期，都可以在不降价的情况下带来折扣般的感觉。我们关于客户服务标准和培训的指南解释了服务如何增加价值。
+
+### 改为提供组合
+把商品合并为一个价格，可以在保护利润率的同时给顾客更好的交易。我们关于向上销售、交叉销售和组合销售的指南解释了做法。
+
+### 要交换，而不是只给予
+如果您给出了某样东西，就请对方回报一些东西，例如更大的订单、今天付款或一则评价。这样能让交易保持平衡。
+
+### 谨慎考虑付款条件
+提供较长的付款期，可能比小小的折扣花费您更多。我们关于管理现金流的指南解释了时间为什么重要。
+
+### 展示价格背后的价值
+说明品质、材料、技艺和售后支持，让顾客明白他们为什么付这个价钱。
+
+## 4. 在商店、市集和聊天中保持亲切而坚定
+
+### 保持冷静和友善
+微笑，倾听，保持温和的语气。轻松的对话更容易达成共识。
+
+### 只说一次您的价格
+清楚而自信地说出价格。重复或为价格道歉，会暗示它是可以商量的。
+
+### 在讨论调整之前先说明价值
+在谈任何调整之前，先描述是什么让您的产品或服务物有所值。
+
+### 用坚定而亲切的方式说不
+像“这已经是我们最好的价格，不过我可以加送免费配送”这样的话，既礼貌又清楚。我们关于处理难缠顾客和网络评价的指南解释了如何亲切地守住底线。
+
+### 谨慎处理网络聊天
+在聊天中，慢慢来，避免冗长的来回，并保存已同意价格的截图。我们关于通过 WhatsApp 服务顾客的指南解释了如何让聊天保持清晰。
+
+### 让顾客离开
+有时说声谢谢并让他们离开才是正确的答案。很多人会回来，而您也保住了利润率。
+
+## 5. 处理大批量、回头客和特殊要求
+
+### 区别对待大批量订单
+较大的订单可以让较低的单价合情合理，因为您节省了处理和配送。约定最低数量并写下来。
+
+### 谨慎地奖励忠实顾客
+常客可能值得一点小优待。我们关于建立顾客忠诚度和回头生意的指南解释了如何奖励忠诚，而不让顾客习惯期待大折扣。
+
+### 对“亲友价”要小心
+订下简单的规则，决定谁可以享有特别价格，以免变得不公平或令人困惑。
+
+### 冷静回应与竞争对手的比较
+如果顾客提到更便宜的卖家，问问他们在比较什么，并说明有什么不同。我们关于竞争对手研究的指南解释了如何了解自己的位置。
+
+### 把较大的交易写成文字
+对于较大的订单，用书面报价单确认价格和条款。我们关于报价单、提案和书面估价的指南解释了做法。
+
+## 6. 避免让顾客养成讨价还价习惯的做法
+
+### 不要在第一次要求时就打折
+如果每次要求都得到肯定的答复，顾客就学会了每次都开口。
+
+### 让促销清晰且偶尔举行
+定期、有计划的促销，比随机的个别交易效果更好。我们关于推出促销和折扣的指南解释了如何进行。
+
+### 避免为了“打折”而抬高价格
+把价格定得很高只是为了稍后削减，可能会误导顾客。请确认当前关于价格标示和广告的规定。
+
+### 让员工保持一致
+如果不同的员工给出不同的价格，顾客就会等那个会点头的人。
+
+> 最好的谈判是双方都感到被尊重的谈判，所以请了解您的底价，以价值而不是价格来交换，并在说不的时候保持亲切。
+
+### 不要让压力催促您
+如果您感到被逼迫，就说您会查一下再回复。短暂的停顿能让您避免做出后悔的交易。
+
+## 7. 让整个团队的价格公平一致
+
+### 设定清晰的批准权限
+提前与员工约定他们可以提供什么，以及哪些需要您批准。
+写下这些权限，并在成本变化时更新。我们关于标准作业程序和检查清单的指南解释了如何把规则变成简单的检查清单。
+
+### 分享原因，而不只是规则
+说明为什么有底价，这样员工就能亲切地向顾客解释，而不是只说“老板说不行”。
+
+### 让员工可以说他们会去确认
+像“我去问一下经理”这样一句简单的话，给员工时间，也避免当场犯错。
+
+### 一视同仁地对待顾客
+对类似的顾客提供相同的条件。我们关于顾客投诉、退款和消费者权益的指南解释了为什么公平对待很重要。
+
+### 保持价格标示清晰
+无论是货架上、菜单上还是网上，都要清楚展示价格并保持更新。请确认适用于您所销售商品的当前价格标示规定。
+
+## 8. 记录交易并检视谈判如何影响利润率
+
+### 记录每一笔特别交易
+在笔记本或聊天记录中记下顾客、商品、价格和约定的内容。我们关于开发票基础的指南解释了如何保留清晰的书面记录。
+
+### 每月检查利润率
+比较平均售价和标价，看看折扣让您付出多少。我们关于用关键绩效指标追踪企业表现的指南解释了如何跟踪。
+
+### 寻找规律
+是否某些产品、日子或员工会引来更多讨价还价？规律会显示在哪里需要澄清价格或培训。
+
+### 调整您的标价
+如果几乎每个人都讨价还价同样的幅度，您的标价可能需要检讨，或者需要更好地说明价值。
+
+### 从失去的生意中学习
+记下顾客离开的时候以及原因。有时答案是一个新的组合，有时只是这位顾客本来就不合适。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的供应商、培训师和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在顾客要求折扣时常犯的错误
+
+- **不知道底价就降价。** 在谈话之前，而不是谈话期间，先算出您的成本和可接受的最低价。
+- **给了折扣却没有得到任何回报。** 以价值交换价值，例如更大的订单或当天付款。
+- **让每位员工自行决定。** 不一致的价格会让顾客学会等最容易点头的人，所以请设定清晰的权限。
+
+## 从哪里开始
+
+- **本周：** 算出您最畅销的五件商品的成本和底价。
+- **接下来：** 约定员工可以提供什么，以及哪些需要您批准。
+- **然后：** 写一个友善的第一回应，以及两样可以代替降价的东西。
+- **每月：** 检视特别交易和利润率，必要时调整您的标价。
+
+好的谈判既保护您的利润，也保护您的关系。了解自己的底线，先提供价值而不是价格，并保持亲切和一致。`,
+        faqs: [
+          {
+            question: "顾客开口要求时，我应该给折扣吗？",
+            answer:
+              "不要自动答应。先了解自己的成本和底价，并考虑提供其他有价值的东西，例如免费配送或小赠品，而不是直接降价。如果这笔生意不值得做，礼貌地说不也没问题。",
+          },
+          {
+            question: "我如何找出自己的底价？",
+            answer:
+              "把这件商品的成本加起来，包括人工、包装和配送，并决定在什么最低价格下这笔生意仍然值得做。把它写下来，让您和员工保持一致。",
+          },
+          {
+            question: "除了更低的价格，我还能提供什么？",
+            answer:
+              "免费配送、小赠品、更长的保修、更快的服务、组合优惠，或灵活的付款日期。在可能的情况下，请对方回报一些东西，例如更大的订单或当天付款。",
+          },
+          {
+            question: "我如何说不而不失去顾客？",
+            answer:
+              "只说一次价格，说明价值，并说类似“这是我们最好的价格，不过我可以加送免费配送”的话。保持友善，必要时让顾客离开。很多人会回来。",
+          },
+          {
+            question: "我应该如何处理大批量或忠实顾客？",
+            answer:
+              "区别对待较大的订单，因为您节省了处理和配送，并以书面约定最低数量。以小小的优待和清晰的规则奖励忠实顾客，让他们不致期待大折扣。",
+          },
+          {
+            question: "我如何让顾客不再总是讨价还价？",
+            answer:
+              "不要在第一次要求时就打折，让促销清晰而偶尔举行，并确保所有员工给出相同的答复。说明价格背后的价值，让它显得公平。",
+          },
+          {
+            question: "价格标示和折扣适用哪些规定？",
+            answer:
+              "价格标示、广告和消费者保护方面的规定可能会改变，并取决于您所销售的商品。避免先抬高价格再削减，清楚展示价格，并向相关机构或顾问确认当前的要求。",
+          },
+          {
+            question: "我怎么知道讨价还价是否在损害我的利润率？",
+            answer:
+              "记录特别交易，然后每月比较平均售价和标价。按产品、日子或员工寻找规律，如果几乎每个人都在谈价，就调整标价或更好地说明价值。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menangani Rundingan Harga dan Tawar-Menawar dengan Pelanggan: Panduan untuk PKS Malaysia",
+        excerpt:
+          "Di banyak kedai, pasar dan perniagaan perkhidmatan di Malaysia, harga pada tanda hanyalah permulaan perbualan. Panduan ini membantu PKS memahami mengapa pelanggan meminta diskaun, menetapkan harga terendah, menukar nilai dan bukannya memotong harga, kekal mesra dan tegas, memastikan kakitangan konsisten, serta menyemak bagaimana rundingan menjejaskan margin.",
+        body: `Di banyak kedai, pasar dan perniagaan perkhidmatan di Malaysia, harga pada tanda hanyalah permulaan perbualan. Pelanggan bertanya "Boleh bagi diskaun?", membandingkan anda dengan penjual yang lebih murah, atau mahukan tawaran lebih baik kerana membeli lebih banyak. Jika diuruskan dengan baik, saat-saat ini membina hubungan. Jika diuruskan dengan buruk, ia secara senyap menyedut margin anda.
+
+Anda tidak perlu menjadi perunding yang tegas. Anda perlu tahu had anda, memahami apa yang sebenarnya pelanggan mahukan, dan mempunyai lebih banyak untuk ditawarkan daripada harga yang lebih rendah. Panduan ini menunjukkan cara bersedia, kekal mesra tetapi tegas, menukar nilai dan bukannya memotong harga, dan memastikan tawaran adil dan konsisten dalam pasukan anda.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang. Peraturan mengenai paparan harga, pengiklanan, diskaun dan perlindungan pengguna boleh berubah dan mungkin berbeza mengikut apa yang anda jual, jadi sahkan apa yang terpakai untuk perniagaan anda dengan pihak berkuasa berkaitan atau penasihat sebelum anda menerbitkan harga atau tawaran promosi.
+
+## 1. Fahami mengapa pelanggan meminta diskaun
+
+### Bertanya selalunya tabiat, bukan serangan
+Dalam banyak komuniti, meminta harga lebih baik ialah bahagian biasa, malah mesra, dalam pembelian. Kebanyakan pelanggan tidak cuba menipu anda.
+
+### Ketahui apa yang sebenarnya mereka minta
+Ada yang mahu harga lebih rendah, ada yang mahu berasa mereka mendapat tawaran baik, dan ada yang mahu sesuatu tambahan. Dengar sebelum anda menjawab. Panduan kami tentang memahami pelanggan dan penyelidikan pasaran menerangkan cara membaca apa yang dihargai pelanggan.
+
+### Isyarat harga boleh mencetuskan permintaan
+Harga yang terasa tidak jelas, atau jauh lebih tinggi daripada pesaing, mengundang tawar-menawar. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menetapkan harga yang boleh anda pertahankan.
+
+### Tidak setiap permintaan layak dijawab ya
+Sesetengah pelanggan akan sentiasa meminta harga terendah. Tidak mengapa untuk berkata tidak dengan sopan dan mengekalkan margin anda.
+
+### Diskaun ada kosnya
+Peratusan kecil yang dipotong boleh menghapuskan sebahagian besar keuntungan anda. Panduan kami tentang menaikkan harga tanpa kehilangan pelanggan menerangkan mengapa margin penting.
+
+## 2. Tentukan had anda sebelum perbualan
+
+### Ketahui kos dan harga terendah anda
+Kira berapa kos barang itu kepada anda, termasuk upah, pembungkusan dan penghantaran, dan tentukan harga terendah yang jualan itu masih berbaloi. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara mengetahui kos anda.
+
+### Putuskan siapa boleh meluluskan apa
+Setujui diskaun mana yang boleh diberikan kakitangan dan mana yang memerlukan kelulusan anda, supaya tiada orang mereka-reka di kaunter.
+
+### Rancang jawapan pertama anda
+Sediakan balasan mesra yang sedia ada, seperti menerangkan apa yang termasuk, supaya anda tidak terkejut.
+
+### Tetapkan peraturan kuantiti dan kesetiaan
+Putuskan lebih awal apa yang akan anda tawarkan untuk pesanan pukal atau pelanggan setia. Panduan kami tentang jualan borong dan pesanan pukal menerangkan cara menyusunnya.
+
+### Tuliskan
+Catatan ringkas peraturan anda membantu anda kekal konsisten apabila sibuk atau apabila anda letih.
+
+## 3. Tukar nilai dan bukannya memotong harga
+
+### Senaraikan apa lagi yang boleh anda tawarkan
+Penghantaran percuma, barang tambahan kecil, waranti lebih panjang, perkhidmatan lebih pantas atau tarikh bayaran yang fleksibel boleh terasa seperti diskaun tanpa memotong harga anda. Panduan kami tentang standard dan latihan perkhidmatan pelanggan menerangkan bagaimana perkhidmatan menambah nilai.
+
+### Tawarkan pakej sebagai gantinya
+Menggabungkan barang pada satu harga boleh memberi pelanggan tawaran lebih baik sambil melindungi margin anda. Panduan kami tentang upselling, cross-selling dan pakej menerangkan caranya.
+
+### Tukar, jangan sekadar beri
+Jika anda memberi sesuatu, minta sesuatu sebagai balasan, seperti pesanan lebih besar, bayaran hari ini atau ulasan. Ini memastikan tawaran seimbang.
+
+### Pertimbangkan terma bayaran dengan teliti
+Menawarkan bayaran lebih lama boleh merugikan anda lebih banyak daripada diskaun kecil. Panduan kami tentang menguruskan aliran tunai menerangkan mengapa masa penting.
+
+### Tunjukkan nilai di sebalik harga
+Terangkan kualiti, bahan, kemahiran dan sokongan selepas jualan, supaya pelanggan faham untuk apa mereka membayar.
+
+## 4. Kekal mesra dan tegas di kedai, pasar dan sembang
+
+### Kekal tenang dan mesra
+Senyum, dengar dan kekalkan nada yang mesra. Perbualan yang santai memudahkan persetujuan.
+
+### Nyatakan harga anda sekali sahaja
+Sebut harga anda dengan jelas dan yakin. Mengulang atau memohon maaf kerananya memberi isyarat bahawa ia boleh dirundingkan.
+
+### Terangkan nilai sebelum membincangkan perubahan
+Huraikan apa yang menjadikan produk atau perkhidmatan anda berbaloi dengan harganya sebelum bercakap tentang sebarang pelarasan.
+
+### Gunakan penolakan yang tegas tetapi baik
+Ayat seperti "Ini sudah harga terbaik kami, tetapi saya boleh tambah penghantaran percuma" sopan dan jelas. Panduan kami tentang menangani pelanggan sukar dan ulasan dalam talian menerangkan cara mempertahankan pendirian dengan baik.
+
+### Uruskan sembang dalam talian dengan berhati-hati
+Dalam sembang, ambil masa anda, elakkan berbalas-balas yang panjang, dan simpan tangkapan skrin harga yang dipersetujui. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara memastikan sembang jelas.
+
+### Biarkan pelanggan beredar
+Kadangkala mengucapkan terima kasih dan membiarkan mereka pergi ialah jawapan yang betul. Ramai yang kembali, dan anda melindungi margin anda.
+
+## 5. Uruskan permintaan pukal, berulang dan khas
+
+### Layan pesanan pukal secara berbeza
+Pesanan lebih besar boleh menjustifikasikan harga seunit yang lebih rendah, kerana anda menjimatkan pengendalian dan penghantaran. Setujui kuantiti minimum dan tuliskannya.
+
+### Beri ganjaran kepada pelanggan setia dengan berhati-hati
+Pelanggan tetap mungkin layak mendapat ganjaran kecil. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan cara memberi ganjaran kepada kesetiaan tanpa mengajar pelanggan mengharapkan diskaun besar.
+
+### Berhati-hati dengan harga "kawan dan keluarga"
+Simpan peraturan mudah tentang siapa yang mendapat harga khas, supaya ia tidak menjadi tidak adil atau mengelirukan.
+
+### Balas perbandingan dengan pesaing dengan tenang
+Jika pelanggan menyebut penjual yang lebih murah, tanya apa yang mereka bandingkan, dan terangkan apa yang berbeza. Panduan kami tentang penyelidikan pesaing menerangkan cara mengetahui kedudukan anda.
+
+### Letakkan tawaran lebih besar secara bertulis
+Untuk pesanan lebih besar, sahkan harga dan terma dalam sebut harga bertulis. Panduan kami tentang sebut harga, cadangan dan anggaran bertulis menerangkan caranya.
+
+## 6. Elakkan tabiat yang melatih pelanggan menawar
+
+### Jangan beri diskaun pada permintaan pertama
+Jika setiap permintaan mendapat jawapan ya, pelanggan belajar untuk meminta setiap kali.
+
+### Pastikan promosi jelas dan sekali-sekala
+Promosi yang tetap dan dirancang lebih berkesan daripada tawaran individu yang rawak. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara menjalankannya.
+
+### Elakkan harga yang dinaikkan untuk membolehkan "diskaun"
+Menetapkan harga tinggi sekadar untuk memotongnya kemudian boleh mengelirukan pelanggan. Sahkan peraturan semasa mengenai paparan harga dan pengiklanan.
+
+### Konsisten merentasi kakitangan
+Jika kakitangan berbeza memberi harga berbeza, pelanggan akan menunggu orang yang berkata ya.
+
+> Rundingan terbaik ialah yang kedua-dua pihak berasa dihormati, jadi ketahui harga terendah anda, tukar nilai dan bukannya harga, dan bersikap baik apabila anda berkata tidak.
+
+### Jangan biarkan tekanan mendesak anda
+Jika anda berasa ditekan, katakan anda akan menyemak dan membalas. Jeda singkat melindungi anda daripada tawaran yang anda sesali.
+
+## 7. Pastikan harga adil dan konsisten dalam pasukan anda
+
+### Tetapkan had kelulusan yang jelas
+Setujui dengan kakitangan anda lebih awal apa yang boleh mereka tawarkan dan apa yang memerlukan kelulusan anda.
+Tuliskan had itu, dan kemas kininya apabila kos berubah. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara menjadikan peraturan sebagai senarai semak yang mudah.
+
+### Kongsi sebab, bukan sekadar peraturan
+Terangkan mengapa harga terendah wujud, supaya kakitangan dapat menerangkannya dengan baik kepada pelanggan dan bukannya sekadar berkata "bos kata tidak".
+
+### Biarkan kakitangan berkata mereka akan menyemak
+Ayat mudah seperti "Biar saya semak dengan pengurus" memberi kakitangan masa dan mengelakkan kesilapan serta-merta.
+
+### Layan pelanggan dengan cara yang sama
+Tawarkan terma yang sama kepada pelanggan yang serupa. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan mengapa layanan adil penting.
+
+### Pastikan paparan harga jelas
+Tunjukkan harga dengan jelas dan pastikan ia terkini, sama ada di rak, menu atau dalam talian. Sahkan peraturan paparan harga semasa yang terpakai kepada apa yang anda jual.
+
+## 8. Rekod tawaran dan semak bagaimana rundingan menjejaskan margin
+
+### Rekodkan setiap tawaran khas
+Catat pelanggan, barang, harga dan apa yang dipersetujui, dalam buku nota atau log sembang. Panduan kami tentang asas pengeluaran invois menerangkan cara menyimpan jejak kertas yang jelas.
+
+### Semak margin anda setiap bulan
+Bandingkan harga jualan purata dengan harga senarai, dan lihat berapa kos diskaun kepada anda. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikutinya.
+
+### Cari corak
+Adakah produk, hari atau kakitangan tertentu menarik lebih banyak tawar-menawar? Corak menunjukkan di mana untuk menjelaskan harga atau melatih.
+
+### Laraskan harga senarai anda
+Jika hampir semua orang berunding jumlah yang sama, harga senarai anda mungkin perlu disemak, atau nilainya perlu diterangkan dengan lebih baik.
+
+### Belajar daripada jualan yang hilang
+Catat apabila pelanggan beredar, dan sebabnya. Kadangkala jawapannya ialah pakej baharu, kadangkala pelanggan itu memang tidak sesuai.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembekal, jurulatih dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia apabila pelanggan meminta diskaun
+
+- **Memotong harga tanpa mengetahui harga terendah anda.** Kira kos dan harga terendah yang boleh diterima sebelum anda berbual, bukan semasa.
+- **Memberi diskaun tanpa mendapat apa-apa balasan.** Tukar nilai dengan nilai, seperti pesanan lebih besar atau bayaran pada hari itu.
+- **Membiarkan setiap kakitangan memutuskan.** Harga yang tidak konsisten mengajar pelanggan menunggu jawapan ya yang paling mudah, jadi tetapkan had yang jelas.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Kira kos dan harga terendah lima barang teratas anda.
+- **Seterusnya:** Setujui apa yang boleh ditawarkan kakitangan, dan apa yang memerlukan kelulusan anda.
+- **Kemudian:** Tulis balasan pertama yang mesra dan dua perkara yang boleh anda tawarkan sebagai ganti harga yang lebih rendah.
+- **Setiap bulan:** Semak tawaran khas dan margin, dan laraskan harga senarai anda jika perlu.
+
+Rundingan yang baik melindungi keuntungan dan hubungan anda. Ketahui had anda, tawarkan nilai sebelum harga, dan kekal baik serta konsisten.`,
+        faqs: [
+          {
+            question: "Patutkah saya memberi diskaun apabila pelanggan meminta?",
+            answer:
+              "Tidak secara automatik. Ketahui kos dan harga terendah anda dahulu, dan pertimbangkan menawarkan sesuatu yang lain yang bernilai, seperti penghantaran percuma atau barang tambahan kecil, dan bukannya memotong harga. Penolakan yang sopan tidak mengapa jika jualan itu tidak berbaloi.",
+          },
+          {
+            question: "Bagaimana saya mencari harga terendah saya?",
+            answer:
+              "Jumlahkan kos barang itu kepada anda, termasuk upah, pembungkusan dan penghantaran, dan tentukan harga terendah yang jualan itu masih berbaloi. Tuliskannya supaya anda dan kakitangan kekal konsisten.",
+          },
+          {
+            question: "Apakah yang boleh saya tawarkan sebagai ganti harga yang lebih rendah?",
+            answer:
+              "Penghantaran percuma, barang tambahan kecil, waranti lebih panjang, perkhidmatan lebih pantas, pakej, atau tarikh bayaran yang fleksibel. Jika boleh, minta sesuatu sebagai balasan, seperti pesanan lebih besar atau bayaran hari ini.",
+          },
+          {
+            question: "Bagaimana saya berkata tidak tanpa kehilangan pelanggan?",
+            answer:
+              "Nyatakan harga anda sekali, terangkan nilainya, dan katakan sesuatu seperti \"Ini harga terbaik kami, tetapi saya boleh tambah penghantaran percuma\". Kekal mesra, dan biarkan pelanggan beredar jika perlu. Ramai yang kembali.",
+          },
+          {
+            question: "Bagaimana saya patut menangani pelanggan pukal atau setia?",
+            answer:
+              "Layan pesanan lebih besar secara berbeza, kerana anda menjimatkan pengendalian dan penghantaran, dan setujui kuantiti minimum secara bertulis. Beri ganjaran kepada pelanggan setia dengan ganjaran kecil dan peraturan yang jelas supaya mereka tidak mengharapkan diskaun besar.",
+          },
+          {
+            question: "Bagaimana saya menghentikan pelanggan daripada sentiasa menawar?",
+            answer:
+              "Jangan beri diskaun pada permintaan pertama, pastikan promosi jelas dan sekali-sekala, dan pastikan semua kakitangan memberi jawapan yang sama. Terangkan nilai di sebalik harga anda supaya ia terasa adil.",
+          },
+          {
+            question: "Peraturan apakah yang terpakai untuk paparan harga dan diskaun?",
+            answer:
+              "Peraturan mengenai paparan harga, pengiklanan dan perlindungan pengguna boleh berubah dan bergantung pada apa yang anda jual. Elakkan harga yang dinaikkan kemudian dipotong, tunjukkan harga dengan jelas, dan sahkan keperluan semasa dengan pihak berkuasa berkaitan atau penasihat.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada tawar-menawar menjejaskan margin saya?",
+            answer:
+              "Rekodkan tawaran khas, kemudian bandingkan harga jualan purata dengan harga senarai setiap bulan. Cari corak mengikut produk, hari atau kakitangan, dan laraskan harga senarai atau terangkan nilainya dengan lebih baik jika hampir semua orang berunding.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "customer-onboarding-and-aftercare-for-malaysian-service-businesses",
+    title: "Customer Onboarding and Aftercare for Malaysian Service Businesses",
+    seoTitle: "Customer Onboarding and Aftercare for Service Businesses",
+    seoDescription:
+      "Keep new clients and win repeat work: send a warm welcome, collect information simply, set clear scope, deliver an early win and follow up after delivery.",
+    coverImage: {
+      file: "customer-onboarding-and-aftercare-for-malaysian-service-businesses-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling man in a black shirt standing behind two women at a light wooden table with a laptop and floor plans, one woman in a grey blazer holding a clipboard and the other in a brown blazer and glasses looking at the camera",
+      altTranslations: {
+        zh: "一位身穿黑衬衫的微笑男士站在两位女士身后，她们坐在放着笔记本电脑和平面图的浅色木桌旁，一位穿灰色西装外套的女士拿着写字板，另一位穿棕色西装外套、戴眼镜的女士望向镜头",
+        ms: "Seorang lelaki berkemeja hitam yang tersenyum berdiri di belakang dua wanita di meja kayu cerah dengan komputer riba dan pelan lantai, seorang berblazer kelabu memegang papan klip dan seorang lagi berblazer coklat dan berkaca mata memandang kamera",
+      },
+    },
+    contentImages: {
+      welcome: {
+        file: "customer-onboarding-and-aftercare-for-malaysian-service-businesses-welcome.webp",
+        mimeType: "image/webp",
+        alt: "A bearded man in a dark jacket holding a clipboard and pointing at a paper while a woman in a red top reads it, seated on a sofa in a bright room with a small table beside them",
+        altTranslations: {
+          zh: "一位留着胡子、身穿深色外套的男士拿着写字板并指着一张纸，一位身穿红色上衣的女士正坐在明亮房间的沙发上阅读，旁边有一张小桌子",
+          ms: "Seorang lelaki berjanggut berjaket gelap memegang papan klip dan menunjuk sehelai kertas manakala seorang wanita berbaju merah membacanya, duduk di sofa di dalam bilik yang terang dengan meja kecil di sebelah mereka",
+        },
+        after: "Send a short welcome message within a day of the client saying yes.",
+        afterTranslations: {
+          zh: "在客户答应后一天内发送一条简短的欢迎信息。",
+          ms: "Hantar mesej alu-aluan ringkas dalam masa sehari selepas klien berkata ya.",
+        },
+      },
+    },
+    excerpt:
+      "For a service business, the sale is only the beginning, and the first few weeks decide whether a new client stays. This guide shows Malaysian SMEs how to send a warm welcome, collect information simply, set clear expectations, deliver an early win, check in regularly and follow up after delivery for repeat work and referrals.",
+    body: `For a service business, the sale is only the beginning. Whether you run a cleaning service, a tuition centre, a design studio, a repair shop, or a consultancy, the first few weeks decide whether a new client stays, refers friends, or quietly disappears.
+
+Good onboarding makes clients feel looked after from day one, and good aftercare turns a single job into repeat work and referrals. Neither needs expensive software. A clear welcome, a simple checklist, and a habit of following up are enough. This guide shows how to welcome new clients, collect what you need, set expectations, deliver an early win, and keep the relationship going after the work is done.
+
+This is general information, not legal advice. Rules on handling personal data, contracts, and consumer protection can change and may differ by your type of business, so confirm what applies to you with the relevant authority or an adviser before you collect, store, or share client information.
+
+## 1. Understand why the first weeks matter
+
+### First impressions shape the relationship
+A clear, friendly start tells clients that you are organised and reliable. A confusing start makes them doubt their choice.
+
+### Early doubts are common
+New clients often wonder whether they made the right decision. Prompt, warm communication settles that worry.
+
+### Good onboarding saves you time
+When expectations are clear from the start, you answer fewer repeat questions and avoid rework. Our guide on customer service standards and training explains why consistency matters.
+
+### Aftercare drives repeat work
+Clients who feel remembered return and recommend you. Our guide on building customer loyalty and repeat business explains how.
+
+### Keep it simple and consistent
+A basic process followed every time beats a perfect process used occasionally.
+
+## 2. Send a warm welcome and a simple checklist
+
+### Send a welcome message
+Send a short welcome message within a day of the client saying yes. Thank them, confirm what happens next, and say who their contact person is. Our guide on serving customers on WhatsApp explains how to keep chats clear.
+
+### Share a simple next-steps list
+Give the client a short list of what you will do and what you need from them, with dates where possible.
+
+### Introduce the people involved
+Tell the client who will be doing the work and how to reach them, so they know who to ask.
+
+### Confirm the basics in writing
+Repeat the agreed scope, price, and timing in a short message or document. Our guide on quotations, proposals, and written estimates explains how to write them.
+
+### Offer a short first call
+For larger jobs, a ten-minute call or visit in the first week lets the client ask questions and helps you understand their priorities and worries.
+
+### Use your own checklist
+Keep a standard onboarding checklist so nothing is forgotten. Our guide on standard operating procedures and checklists explains how to build one.
+
+## 3. Collect the information you need without overwhelming people
+
+### Ask only for what you need
+Long forms put clients off. Decide what you truly need to start, and ask for the rest later.
+
+### Explain why you are asking
+A short reason, such as "We need your address to schedule the visit", makes people comfortable sharing details.
+
+### Make it easy to reply
+Use one simple form or a short list of questions, and let clients answer by chat or phone if they prefer.
+
+### Handle personal data carefully
+Collect only what you need, keep it safe, and share it only with people who need it. Our guide on PDPA compliance for Malaysian SMEs explains the main ideas, and you should confirm the current requirements.
+
+### Record it in one place
+Save client details in a single, organised place. Our guide on simple CRM explains how to keep records tidy.
+
+## 4. Set clear expectations on scope, timing, and communication
+
+### Describe what is included and what is not
+Spell out what the price covers, and what would count as an extra, so there are no surprises later. Our guide on contracts and terms for small businesses explains how to set terms.
+
+### Give realistic timelines
+Offer dates you can meet. A slightly longer promise that you keep is better than a shorter one you miss.
+
+### Agree how you will communicate
+Decide the channel, the usual response time, and the working hours, so the client knows what to expect.
+
+### Explain what you need from the client
+If you need feedback, files, or access by certain dates, say so clearly and early.
+
+### Be open about how changes are handled
+Explain how changes are requested, priced, and approved, so a small change does not become an argument.
+
+## 5. Deliver an early quick win
+
+### Pick a small first deliverable
+Complete something visible in the first days or week, such as a draft, a first visit, or a sample.
+
+### Show progress
+Send a brief update with a photo, a summary, or a screenshot, so the client sees things moving. Our guide on product photography and content creation explains how to take clear photos.
+
+### Ask for early feedback
+A short question such as "Is this what you had in mind?" catches problems while they are still small.
+
+### Fix issues quickly and openly
+If something goes wrong, tell the client early and explain the fix. Our guide on handling difficult customers and online reviews explains how to respond.
+
+### Thank them for their trust
+A short message of thanks after the first deliverable strengthens the relationship.
+
+## 6. Check in regularly during the work
+
+### Set a simple rhythm
+Agree a regular check-in, such as a weekly message or a short call, so the client never has to chase.
+
+### Keep updates short and clear
+State what was done, what is next, and anything you need from the client.
+
+### Spot warning signs early
+Slow replies, repeated questions, or vague feedback can signal doubt. Reach out kindly and ask how it is going.
+
+### Keep a short record
+Note what was said and decided after each check-in. Our guide on invoicing basics explains how to keep a clear trail of work and payments.
+
+### Celebrate small milestones
+When a stage is finished, say so. A simple note such as "Stage one is done, and here is what comes next" shows steady progress and builds confidence.
+
+### Involve the team
+Make sure everyone working with the client knows the latest decisions. Our guide on delegating and avoiding owner burnout explains how to share the load.
+
+## 7. Handle handover and final delivery well
+
+### Confirm the work is complete
+Check the final result against what was agreed before you hand it over.
+
+### Walk the client through it
+Show how things work, hand over any files or instructions, and answer questions.
+
+### Make the invoice clear
+Send a clear invoice with agreed amounts, and make payment simple. Our guide on invoicing basics explains how.
+
+> Clients remember how you made them feel after the work was done, so finish with care, say thank you, and make the next step easy.
+
+### Ask for a review or feedback
+Ask satisfied clients for a short review or testimonial. Our guide on collecting customer feedback and surveys explains how.
+
+### Return or delete what you no longer need
+Return files or equipment, and handle client data carefully once the work ends. Confirm the current data protection requirements.
+
+## 8. Follow up with aftercare and learn from each client
+
+### Check in after delivery
+Send a message a few days later to ask whether everything is working and whether there are any questions.
+
+### Offer simple aftercare
+Share care tips, a short guide, or an easy way to reach you for small questions. Our guide on quality control and warranties explains how to support your work.
+
+### Keep in touch without pestering
+A useful message every few months, such as a reminder or a seasonal tip, keeps you in mind. Our guide on email and messaging marketing explains how to do this respectfully.
+
+### Ask for referrals at the right time
+After a good result, ask whether the client knows anyone who could use your help. Our guide on customer referrals and word of mouth explains how.
+
+### Review what you learned
+After each client, note what went well and what to change. Our guide on tracking business performance with KPIs explains how to follow results.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find suppliers, trainers, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make when onboarding new clients
+
+- **Going quiet after the sale.** New clients worry when they hear nothing, so send a welcome and next steps within a day.
+- **Leaving scope and timing vague.** Unclear expectations lead to disputes, so write down what is included, when, and how you will communicate.
+- **Disappearing after delivery.** Without aftercare there is no repeat work or referral, so follow up and ask for feedback.
+
+## Where to start
+
+- **This week:** Write a short welcome message and a simple next-steps list.
+- **Next:** Create a one-page onboarding checklist covering information, scope, timing, and contacts.
+- **Then:** Plan an early quick win and a regular check-in for each new client.
+- **After each job:** Follow up, ask for feedback, and note what to improve.
+
+Good onboarding and aftercare turn single jobs into lasting relationships. Start with a warm welcome and a simple checklist, then follow up every time.`,
+    faqs: [
+      {
+        question: "What is client onboarding?",
+        answer:
+          "It is the process of welcoming a new client and getting the work started smoothly: confirming scope and timing, collecting the information you need, introducing the people involved, and setting expectations. Good onboarding makes clients feel looked after from day one.",
+      },
+      {
+        question: "How soon should I contact a new client?",
+        answer:
+          "Ideally within a day of them saying yes. A short welcome message that thanks them, explains the next steps, and names their contact person settles early doubts and starts the relationship well.",
+      },
+      {
+        question: "What information should I collect at the start?",
+        answer:
+          "Only what you truly need to begin, such as contact details and the key facts about the job. Explain why you are asking, use one simple form or a short list of questions, and ask for the rest later.",
+      },
+      {
+        question: "How do I handle client personal data?",
+        answer:
+          "Collect only what you need, keep it safe, share it only with people who need it, and return or delete what you no longer need. Data protection rules can change, so confirm the current requirements with the relevant authority or an adviser.",
+      },
+      {
+        question: "What should I write down about scope and timing?",
+        answer:
+          "What the price includes, what counts as an extra, realistic dates, how you will communicate and how quickly you will reply, what you need from the client, and how changes are requested and priced. Put it in a short message or document.",
+      },
+      {
+        question: "What is an early quick win?",
+        answer:
+          "A small, visible first deliverable in the first days or week, such as a draft, a first visit, or a sample. It shows progress, builds confidence, and lets you catch problems while they are still small.",
+      },
+      {
+        question: "How often should I check in during the work?",
+        answer:
+          "Agree a simple rhythm, such as a weekly message or short call, and keep updates short: what was done, what is next, and what you need. Reach out kindly if replies slow down or feedback turns vague.",
+      },
+      {
+        question: "What should I do after the work is delivered?",
+        answer:
+          "Confirm completion, walk the client through it, send a clear invoice, and ask for feedback. A few days later check that everything is working, offer simple aftercare, keep in touch occasionally, and ask for referrals after a good result.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚服务型企业的客户上手流程与售后跟进",
+        excerpt:
+          "对服务型企业来说，成交只是开始，最初的几周决定了新客户是否会留下。本指南向马来西亚中小企业介绍如何发送温暖的欢迎、简单地收集信息、设定清晰的期望、交付早期成果、定期跟进，并在交付后继续联系，以争取回头生意和转介绍。",
+        body: `对服务型企业来说，成交只是开始。无论您经营的是清洁服务、补习中心、设计工作室、维修店还是顾问公司，最初的几周都决定了新客户是会留下、介绍朋友，还是悄悄消失。
+
+良好的客户上手流程让客户从第一天起就感到被照顾，而良好的售后跟进则能把一次性工作变成回头生意和转介绍。两者都不需要昂贵的软件。一个清晰的欢迎、一份简单的清单，以及跟进的习惯就足够了。本指南将介绍如何欢迎新客户、收集所需信息、设定期望、交付早期成果，以及在工作完成后继续维系关系。
+
+这是一般性信息，不构成法律意见。关于处理个人资料、合约和消费者保护的规定可能会改变，也可能因您的行业类型而异，所以在收集、储存或分享客户信息之前，请向相关机构或顾问确认适用于您的规定。
+
+## 1. 了解最初几周为什么重要
+
+### 第一印象塑造关系
+清晰、友善的开始让客户知道您有条理、可靠。混乱的开始则会让他们怀疑自己的选择。
+
+### 早期的疑虑很常见
+新客户常常会想自己是否做了正确的决定。及时、温暖的沟通能平息这种担心。
+
+### 良好的上手流程为您节省时间
+当期望从一开始就很清楚，您就会少回答重复的问题，也能避免返工。我们关于客户服务标准和培训的指南解释了为什么一致性很重要。
+
+### 售后跟进带来回头生意
+感到被记住的客户会回来，也会推荐您。我们关于建立顾客忠诚度和回头生意的指南解释了做法。
+
+### 保持简单和一致
+每次都遵循的基本流程，胜过偶尔才用的完美流程。
+
+## 2. 发送温暖的欢迎和一份简单的清单
+
+### 发送欢迎信息
+在客户答应后一天内发送一条简短的欢迎信息。感谢他们，确认接下来会发生什么，并说明谁是他们的联系人。我们关于通过 WhatsApp 服务顾客的指南解释了如何让聊天保持清晰。
+
+### 分享一份简单的后续步骤清单
+给客户一份简短的清单，列出您会做什么、需要他们提供什么，并尽量附上日期。
+
+### 介绍相关的人员
+告诉客户谁将负责这项工作以及如何联系他们，让他们知道该问谁。
+
+### 以书面确认基本事项
+用一条简短的信息或文件重申已约定的范围、价格和时间。我们关于报价单、提案和书面估价的指南解释了如何撰写。
+
+### 安排一次简短的首次通话
+对于较大的工作，在第一周安排十分钟的通话或拜访，让客户提问，也帮助您了解他们的优先事项和担忧。
+
+### 使用您自己的清单
+保留一份标准的上手清单，确保不会遗漏任何事。我们关于标准作业程序和检查清单的指南解释了如何建立。
+
+## 3. 收集所需信息，又不让人应接不暇
+
+### 只询问您需要的
+冗长的表格会让客户却步。决定开始工作真正需要什么，其余的稍后再问。
+
+### 说明您为什么要问
+一个简短的理由，例如“我们需要您的地址来安排上门时间”，会让人放心地分享详细信息。
+
+### 让回复变得容易
+使用一份简单的表格或一份简短的问题清单，并让客户在愿意的情况下通过聊天或电话回答。
+
+### 谨慎处理个人资料
+只收集您需要的，妥善保管，并且只与需要的人分享。我们关于马来西亚中小企业遵守个人资料保护法令的指南解释了主要概念，请确认当前的要求。
+
+### 把它记录在一个地方
+把客户详细信息保存在一个整齐的地方。我们关于简易客户关系管理的指南解释了如何保持记录整齐。
+
+## 4. 就范围、时间和沟通设定清晰的期望
+
+### 说明包含什么、不包含什么
+写明价格涵盖什么，以及什么算额外项目，免得日后出现意外。我们关于小型企业合约和条款的指南解释了如何订立条款。
+
+### 给出现实的时间表
+提供您能做到的日期。稍长但能兑现的承诺，胜过较短却错过的承诺。
+
+### 约定沟通方式
+决定沟通渠道、通常的回复时间和工作时间，让客户知道该期待什么。
+
+### 说明您需要客户提供什么
+如果您需要在特定日期前收到反馈、文件或权限，请清楚并尽早说明。
+
+### 坦诚说明变更如何处理
+说明变更如何提出、定价和批准，让小小的变更不致演变成争执。
+
+## 5. 交付早期的成果
+
+### 选一个小的首个交付成果
+在最初几天或第一周内完成一些看得见的东西，例如草稿、首次上门或样品。
+
+### 展示进展
+发送一份简短的更新，附上照片、摘要或截图，让客户看到事情在推进。我们关于产品摄影和内容创作的指南解释了如何拍出清晰的照片。
+
+### 尽早征求反馈
+像“这是您想要的吗？”这样简短的一个问题，能在问题还小的时候就发现它。
+
+### 迅速而坦诚地解决问题
+如果出了差错，尽早告诉客户并说明补救办法。我们关于处理难缠顾客和网络评价的指南解释了如何应对。
+
+### 感谢他们的信任
+在第一个交付成果之后发一条简短的感谢信息，能加强关系。
+
+## 6. 工作期间定期跟进
+
+### 设定简单的节奏
+约定定期跟进，例如每周一条信息或一次简短通话，让客户从不需要追问。
+
+### 保持更新简短清晰
+说明已完成什么、接下来是什么，以及您需要客户提供什么。
+
+### 及早发现警讯
+回复变慢、重复的提问或含糊的反馈，可能是怀疑的信号。亲切地联系他们，问问进展如何。
+
+### 保留简短的记录
+每次跟进后记下说过的话和做出的决定。我们关于开发票基础的指南解释了如何保留清晰的工作和付款记录。
+
+### 庆祝小小的里程碑
+当一个阶段完成时，说出来。像“第一阶段已完成，接下来是这些”这样一句简单的话，显示出稳定的进展，也能建立信心。
+
+### 让团队参与
+确保每位与客户合作的人都知道最新的决定。我们关于授权和避免老板倦怠的指南解释了如何分担工作。
+
+## 7. 妥善处理交接和最终交付
+
+### 确认工作已完成
+在交付之前，对照已约定的内容检查最终成果。
+
+### 带客户逐步了解
+展示如何运作，交付所有文件或说明，并回答问题。
+
+### 让发票清晰明了
+发送载明约定金额的清晰发票，并让付款变得简单。我们关于开发票基础的指南解释了做法。
+
+> 客户会记得您在工作完成后让他们有什么感受，所以请细心收尾，说声谢谢，并让下一步变得容易。
+
+### 请求评价或反馈
+请满意的客户写一则简短的评价或推荐语。我们关于收集顾客反馈和问卷调查的指南解释了做法。
+
+### 归还或删除不再需要的东西
+归还文件或设备，并在工作结束后谨慎处理客户资料。请确认当前的资料保护要求。
+
+## 8. 以售后跟进持续联系，并从每位客户身上学习
+
+### 交付后跟进
+几天后发一条信息，询问一切是否正常，以及是否有任何疑问。
+
+### 提供简单的售后支持
+分享保养建议、简短的指南，或让客户可以轻松联系您询问小问题的方式。我们关于质量控制和保修的指南解释了如何支持您的工作。
+
+### 保持联系而不打扰
+每隔几个月发一条有用的信息，例如提醒或季节性的小贴士，让您留在客户的心里。我们关于电邮和消息营销的指南解释了如何尊重地做到这一点。
+
+### 在合适的时机请求转介绍
+在取得良好成果之后，问问客户是否认识谁可能需要您的帮助。我们关于顾客转介绍和口碑的指南解释了做法。
+
+### 检讨您学到的东西
+每位客户结束后，记下哪些顺利、哪些要改变。我们关于用关键绩效指标追踪企业表现的指南解释了如何跟踪结果。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的供应商、培训师和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在新客户上手阶段常犯的错误
+
+- **成交后就没了声音。** 新客户听不到消息会担心，所以请在一天内发送欢迎信息和后续步骤。
+- **范围和时间含糊不清。** 不清晰的期望会导致纠纷，所以请写下包含什么、何时完成，以及您将如何沟通。
+- **交付后就消失。** 没有售后跟进就没有回头生意或转介绍，所以请跟进并征求反馈。
+
+## 从哪里开始
+
+- **本周：** 写一条简短的欢迎信息和一份简单的后续步骤清单。
+- **接下来：** 制作一份涵盖信息、范围、时间和联系人的一页式上手清单。
+- **然后：** 为每位新客户规划一个早期成果和一次定期跟进。
+- **每项工作之后：** 跟进，征求反馈，并记下要改进的地方。
+
+良好的上手流程和售后跟进，能把一次性的工作变成长久的关系。从温暖的欢迎和简单的清单开始，然后每一次都跟进。`,
+        faqs: [
+          {
+            question: "什么是客户上手流程？",
+            answer:
+              "这是欢迎新客户并顺利开展工作的过程：确认范围和时间、收集所需信息、介绍相关人员并设定期望。良好的上手流程让客户从第一天起就感到被照顾。",
+          },
+          {
+            question: "我应该多快联系新客户？",
+            answer:
+              "最好在客户答应后一天内。一条简短的欢迎信息，感谢他们、说明后续步骤并指明联系人，能平息早期的疑虑，让关系有个好的开始。",
+          },
+          {
+            question: "一开始我应该收集哪些信息？",
+            answer:
+              "只收集开始工作真正需要的，例如联系方式和工作的关键事实。说明您为什么要问，使用一份简单的表格或简短的问题清单，其余的稍后再问。",
+          },
+          {
+            question: "我如何处理客户的个人资料？",
+            answer:
+              "只收集您需要的，妥善保管，只与需要的人分享，并归还或删除不再需要的资料。资料保护规定可能会改变，所以请向相关机构或顾问确认当前的要求。",
+          },
+          {
+            question: "关于范围和时间，我应该写下什么？",
+            answer:
+              "价格包含什么、什么算额外项目、现实的日期、您将如何沟通以及多快回复、您需要客户提供什么，以及变更如何提出和定价。把它写在一条简短的信息或文件里。",
+          },
+          {
+            question: "什么是早期成果？",
+            answer:
+              "在最初几天或第一周内交付的一个小而看得见的成果，例如草稿、首次上门或样品。它显示进展，建立信心，并让您在问题还小的时候就发现它。",
+          },
+          {
+            question: "工作期间我应该多久跟进一次？",
+            answer:
+              "约定简单的节奏，例如每周一条信息或一次简短通话，并保持更新简短：做了什么、接下来是什么、需要什么。如果回复变慢或反馈变得含糊，请亲切地联系对方。",
+          },
+          {
+            question: "工作交付后我应该做什么？",
+            answer:
+              "确认完成，带客户逐步了解，发送清晰的发票，并请求反馈。几天后确认一切是否正常，提供简单的售后支持，偶尔保持联系，并在取得良好成果后请求转介绍。",
+          },
+        ],
+      },
+      ms: {
+        title: "Onboarding Pelanggan dan Penjagaan Selepas Jualan untuk Perniagaan Perkhidmatan Malaysia",
+        excerpt:
+          "Bagi perniagaan perkhidmatan, jualan hanyalah permulaan, dan beberapa minggu pertama menentukan sama ada klien baharu kekal. Panduan ini menunjukkan kepada PKS Malaysia cara menghantar sambutan mesra, mengumpul maklumat dengan mudah, menetapkan jangkaan yang jelas, menyampaikan kejayaan awal, menyemak secara berkala dan membuat susulan selepas penghantaran untuk kerja berulang dan rujukan.",
+        body: `Bagi perniagaan perkhidmatan, jualan hanyalah permulaan. Sama ada anda menjalankan perkhidmatan pembersihan, pusat tuisyen, studio reka bentuk, kedai pembaikan atau firma perunding, beberapa minggu pertama menentukan sama ada klien baharu kekal, memperkenalkan rakan, atau menghilang secara senyap.
+
+Onboarding yang baik membuatkan klien berasa dijaga dari hari pertama, dan penjagaan selepas jualan yang baik menukarkan satu kerja menjadi kerja berulang dan rujukan. Kedua-duanya tidak memerlukan perisian yang mahal. Sambutan yang jelas, senarai semak yang mudah dan tabiat membuat susulan sudah memadai. Panduan ini menunjukkan cara menyambut klien baharu, mengumpul apa yang anda perlukan, menetapkan jangkaan, menyampaikan kejayaan awal, dan meneruskan hubungan selepas kerja siap.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang. Peraturan mengenai pengendalian data peribadi, kontrak dan perlindungan pengguna boleh berubah dan mungkin berbeza mengikut jenis perniagaan anda, jadi sahkan apa yang terpakai kepada anda dengan pihak berkuasa berkaitan atau penasihat sebelum anda mengumpul, menyimpan atau berkongsi maklumat klien.
+
+## 1. Fahami mengapa minggu-minggu pertama penting
+
+### Kesan pertama membentuk hubungan
+Permulaan yang jelas dan mesra memberitahu klien bahawa anda teratur dan boleh dipercayai. Permulaan yang mengelirukan membuatkan mereka meragui pilihan mereka.
+
+### Keraguan awal adalah biasa
+Klien baharu sering tertanya-tanya sama ada mereka membuat keputusan yang betul. Komunikasi yang pantas dan mesra meredakan kebimbangan itu.
+
+### Onboarding yang baik menjimatkan masa anda
+Apabila jangkaan jelas sejak awal, anda menjawab lebih sedikit soalan berulang dan mengelakkan kerja semula. Panduan kami tentang standard dan latihan perkhidmatan pelanggan menerangkan mengapa konsistensi penting.
+
+### Penjagaan selepas jualan mendorong kerja berulang
+Klien yang berasa diingati akan kembali dan mengesyorkan anda. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan caranya.
+
+### Pastikan mudah dan konsisten
+Proses asas yang diikuti setiap kali mengatasi proses sempurna yang digunakan sekali-sekala.
+
+## 2. Hantar sambutan mesra dan senarai semak yang mudah
+
+### Hantar mesej alu-aluan
+Hantar mesej alu-aluan ringkas dalam masa sehari selepas klien berkata ya. Ucapkan terima kasih, sahkan apa yang berlaku seterusnya, dan nyatakan siapa orang untuk dihubungi. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara memastikan sembang jelas.
+
+### Kongsi senarai langkah seterusnya yang mudah
+Beri klien senarai ringkas tentang apa yang akan anda lakukan dan apa yang anda perlukan daripada mereka, dengan tarikh jika boleh.
+
+### Perkenalkan orang yang terlibat
+Beritahu klien siapa yang akan melakukan kerja itu dan cara menghubungi mereka, supaya mereka tahu siapa untuk ditanya.
+
+### Sahkan perkara asas secara bertulis
+Ulang skop, harga dan masa yang dipersetujui dalam mesej atau dokumen ringkas. Panduan kami tentang sebut harga, cadangan dan anggaran bertulis menerangkan cara menulisnya.
+
+### Tawarkan panggilan pertama yang ringkas
+Untuk kerja yang lebih besar, panggilan atau lawatan sepuluh minit dalam minggu pertama membolehkan klien bertanya dan membantu anda memahami keutamaan dan kebimbangan mereka.
+
+### Gunakan senarai semak anda sendiri
+Simpan senarai semak onboarding yang standard supaya tiada perkara yang terlupa. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara membinanya.
+
+## 3. Kumpulkan maklumat yang anda perlukan tanpa membebankan orang
+
+### Minta hanya apa yang anda perlukan
+Borang yang panjang membuatkan klien berundur. Putuskan apa yang benar-benar anda perlukan untuk bermula, dan minta selebihnya kemudian.
+
+### Terangkan mengapa anda bertanya
+Sebab ringkas, seperti "Kami memerlukan alamat anda untuk menjadualkan lawatan", membuatkan orang selesa berkongsi butiran.
+
+### Permudah balasan
+Gunakan satu borang mudah atau senarai soalan ringkas, dan benarkan klien menjawab melalui sembang atau telefon jika mereka lebih suka.
+
+### Kendalikan data peribadi dengan berhati-hati
+Kumpulkan hanya apa yang anda perlukan, simpan dengan selamat, dan kongsi hanya dengan orang yang memerlukannya. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan idea utama, dan anda patut mengesahkan keperluan semasa.
+
+### Rekodkan di satu tempat
+Simpan butiran klien di satu tempat yang teratur. Panduan kami tentang CRM mudah menerangkan cara memastikan rekod kemas.
+
+## 4. Tetapkan jangkaan yang jelas tentang skop, masa dan komunikasi
+
+### Huraikan apa yang termasuk dan apa yang tidak
+Nyatakan dengan jelas apa yang dilindungi harga, dan apa yang dikira sebagai tambahan, supaya tiada kejutan kemudian. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan cara menetapkan terma.
+
+### Beri garis masa yang realistik
+Tawarkan tarikh yang boleh anda penuhi. Janji yang sedikit lebih panjang tetapi anda tepati lebih baik daripada yang lebih pendek tetapi terlepas.
+
+### Setujui cara anda berkomunikasi
+Putuskan saluran, masa balasan biasa dan waktu bekerja, supaya klien tahu apa yang diharapkan.
+
+### Terangkan apa yang anda perlukan daripada klien
+Jika anda memerlukan maklum balas, fail atau akses pada tarikh tertentu, nyatakan dengan jelas dan awal.
+
+### Berterus terang tentang cara perubahan dikendalikan
+Terangkan bagaimana perubahan dipohon, dihargai dan diluluskan, supaya perubahan kecil tidak menjadi pertengkaran.
+
+## 5. Sampaikan kejayaan awal
+
+### Pilih hasil pertama yang kecil
+Siapkan sesuatu yang kelihatan dalam beberapa hari pertama atau minggu pertama, seperti draf, lawatan pertama atau sampel.
+
+### Tunjukkan kemajuan
+Hantar kemas kini ringkas dengan gambar, ringkasan atau tangkapan skrin, supaya klien melihat perkara bergerak. Panduan kami tentang fotografi produk dan penciptaan kandungan menerangkan cara mengambil gambar yang jelas.
+
+### Minta maklum balas awal
+Soalan ringkas seperti "Adakah ini yang anda bayangkan?" menangkap masalah semasa ia masih kecil.
+
+### Selesaikan isu dengan pantas dan terbuka
+Jika sesuatu tidak kena, beritahu klien awal dan terangkan penyelesaiannya. Panduan kami tentang menangani pelanggan sukar dan ulasan dalam talian menerangkan cara menjawab.
+
+### Terima kasih atas kepercayaan mereka
+Mesej terima kasih ringkas selepas hasil pertama mengukuhkan hubungan.
+
+## 6. Semak secara berkala semasa kerja berjalan
+
+### Tetapkan rentak yang mudah
+Setujui semakan berkala, seperti mesej mingguan atau panggilan ringkas, supaya klien tidak perlu mengejar.
+
+### Pastikan kemas kini ringkas dan jelas
+Nyatakan apa yang telah dibuat, apa yang seterusnya, dan apa-apa yang anda perlukan daripada klien.
+
+### Kesan tanda amaran awal
+Balasan yang perlahan, soalan berulang atau maklum balas yang kabur boleh menandakan keraguan. Hubungi dengan baik dan tanya bagaimana keadaannya.
+
+### Simpan rekod ringkas
+Catat apa yang dikatakan dan diputuskan selepas setiap semakan. Panduan kami tentang asas pengeluaran invois menerangkan cara menyimpan jejak kerja dan bayaran yang jelas.
+
+### Raikan pencapaian kecil
+Apabila satu peringkat selesai, katakannya. Nota mudah seperti "Peringkat pertama sudah siap, dan inilah yang seterusnya" menunjukkan kemajuan yang mantap dan membina keyakinan.
+
+### Libatkan pasukan
+Pastikan semua orang yang bekerja dengan klien tahu keputusan terkini. Panduan kami tentang mendelegasikan dan mengelakkan keletihan pemilik menerangkan cara berkongsi beban.
+
+## 7. Uruskan serah terima dan penghantaran akhir dengan baik
+
+### Sahkan kerja telah siap
+Semak hasil akhir berbanding apa yang dipersetujui sebelum anda menyerahkannya.
+
+### Bawa klien melalui hasilnya
+Tunjukkan cara ia berfungsi, serahkan sebarang fail atau arahan, dan jawab soalan.
+
+### Jadikan invois jelas
+Hantar invois yang jelas dengan jumlah yang dipersetujui, dan permudah pembayaran. Panduan kami tentang asas pengeluaran invois menerangkan caranya.
+
+> Klien mengingati bagaimana anda membuatkan mereka berasa selepas kerja siap, jadi akhiri dengan teliti, ucapkan terima kasih, dan permudah langkah seterusnya.
+
+### Minta ulasan atau maklum balas
+Minta klien yang berpuas hati memberi ulasan atau testimoni ringkas. Panduan kami tentang mengumpul maklum balas pelanggan dan tinjauan menerangkan caranya.
+
+### Pulangkan atau padam apa yang tidak lagi diperlukan
+Pulangkan fail atau peralatan, dan kendalikan data klien dengan berhati-hati selepas kerja tamat. Sahkan keperluan perlindungan data semasa.
+
+## 8. Buat susulan dengan penjagaan selepas jualan dan belajar daripada setiap klien
+
+### Semak selepas penghantaran
+Hantar mesej beberapa hari kemudian untuk bertanya sama ada semuanya berfungsi dan sama ada ada sebarang soalan.
+
+### Tawarkan penjagaan selepas jualan yang mudah
+Kongsi petua penjagaan, panduan ringkas, atau cara mudah untuk menghubungi anda bagi soalan kecil. Panduan kami tentang kawalan kualiti dan waranti menerangkan cara menyokong kerja anda.
+
+### Kekal berhubung tanpa mengganggu
+Mesej berguna setiap beberapa bulan, seperti peringatan atau petua bermusim, memastikan anda sentiasa diingati. Panduan kami tentang pemasaran e-mel dan mesej menerangkan cara melakukannya dengan hormat.
+
+### Minta rujukan pada masa yang betul
+Selepas hasil yang baik, tanya sama ada klien mengenali sesiapa yang boleh menggunakan bantuan anda. Panduan kami tentang rujukan pelanggan dan dari mulut ke mulut menerangkan caranya.
+
+### Semak apa yang anda pelajari
+Selepas setiap klien, catat apa yang berjalan lancar dan apa yang perlu diubah. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti hasil.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembekal, jurulatih dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia apabila menyambut klien baharu
+
+- **Senyap selepas jualan.** Klien baharu bimbang apabila tidak mendengar apa-apa, jadi hantar alu-aluan dan langkah seterusnya dalam masa sehari.
+- **Membiarkan skop dan masa kabur.** Jangkaan yang tidak jelas membawa kepada pertikaian, jadi tuliskan apa yang termasuk, bila, dan bagaimana anda akan berkomunikasi.
+- **Menghilang selepas penghantaran.** Tanpa penjagaan selepas jualan tiada kerja berulang atau rujukan, jadi buat susulan dan minta maklum balas.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Tulis mesej alu-aluan ringkas dan senarai langkah seterusnya yang mudah.
+- **Seterusnya:** Cipta senarai semak onboarding satu muka surat yang merangkumi maklumat, skop, masa dan hubungan.
+- **Kemudian:** Rancang kejayaan awal dan semakan berkala untuk setiap klien baharu.
+- **Selepas setiap kerja:** Buat susulan, minta maklum balas dan catat apa yang perlu diperbaiki.
+
+Onboarding dan penjagaan selepas jualan yang baik menukarkan kerja tunggal menjadi hubungan yang berkekalan. Mulakan dengan sambutan mesra dan senarai semak yang mudah, kemudian buat susulan setiap kali.`,
+        faqs: [
+          {
+            question: "Apakah itu onboarding klien?",
+            answer:
+              "Ia ialah proses menyambut klien baharu dan memulakan kerja dengan lancar: mengesahkan skop dan masa, mengumpul maklumat yang anda perlukan, memperkenalkan orang yang terlibat, dan menetapkan jangkaan. Onboarding yang baik membuatkan klien berasa dijaga dari hari pertama.",
+          },
+          {
+            question: "Berapa cepat saya patut menghubungi klien baharu?",
+            answer:
+              "Sebaik-baiknya dalam masa sehari selepas mereka berkata ya. Mesej alu-aluan ringkas yang mengucapkan terima kasih, menerangkan langkah seterusnya dan menamakan orang untuk dihubungi meredakan keraguan awal dan memulakan hubungan dengan baik.",
+          },
+          {
+            question: "Apakah maklumat yang patut saya kumpulkan pada permulaan?",
+            answer:
+              "Hanya apa yang benar-benar anda perlukan untuk bermula, seperti butiran hubungan dan fakta utama tentang kerja itu. Terangkan mengapa anda bertanya, gunakan satu borang mudah atau senarai soalan ringkas, dan minta selebihnya kemudian.",
+          },
+          {
+            question: "Bagaimana saya mengendalikan data peribadi klien?",
+            answer:
+              "Kumpulkan hanya apa yang anda perlukan, simpan dengan selamat, kongsi hanya dengan orang yang memerlukannya, dan pulangkan atau padam apa yang tidak lagi diperlukan. Peraturan perlindungan data boleh berubah, jadi sahkan keperluan semasa dengan pihak berkuasa berkaitan atau penasihat.",
+          },
+          {
+            question: "Apakah yang patut saya tuliskan tentang skop dan masa?",
+            answer:
+              "Apa yang termasuk dalam harga, apa yang dikira sebagai tambahan, tarikh yang realistik, bagaimana anda akan berkomunikasi dan berapa cepat anda akan membalas, apa yang anda perlukan daripada klien, dan bagaimana perubahan dipohon dan dihargai. Letakkannya dalam mesej atau dokumen ringkas.",
+          },
+          {
+            question: "Apakah kejayaan awal?",
+            answer:
+              "Hasil pertama yang kecil dan kelihatan dalam beberapa hari pertama atau minggu pertama, seperti draf, lawatan pertama atau sampel. Ia menunjukkan kemajuan, membina keyakinan, dan membolehkan anda menangkap masalah semasa ia masih kecil.",
+          },
+          {
+            question: "Berapa kerap saya patut menyemak semasa kerja berjalan?",
+            answer:
+              "Setujui rentak yang mudah, seperti mesej mingguan atau panggilan ringkas, dan pastikan kemas kini ringkas: apa yang telah dibuat, apa yang seterusnya dan apa yang anda perlukan. Hubungi dengan baik jika balasan menjadi perlahan atau maklum balas menjadi kabur.",
+          },
+          {
+            question: "Apakah yang perlu saya lakukan selepas kerja dihantar?",
+            answer:
+              "Sahkan penyiapan, bawa klien melalui hasilnya, hantar invois yang jelas, dan minta maklum balas. Beberapa hari kemudian semak bahawa semuanya berfungsi, tawarkan penjagaan selepas jualan yang mudah, kekal berhubung sekali-sekala, dan minta rujukan selepas hasil yang baik.",
+          },
+        ],
+      },
+    },
+  },
 ];
