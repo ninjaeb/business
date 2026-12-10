@@ -66021,4 +66021,1350 @@ Onboarding dan penjagaan selepas jualan yang baik menukarkan kerja tunggal menja
       },
     },
   },
+  {
+    slug: "business-gifting-hampers-and-corporate-hospitality-for-malaysian-smes",
+    title: "Business Gifting, Hampers, and Corporate Hospitality for Malaysian SMEs",
+    seoTitle: "Business Gifting and Hampers for Malaysian SMEs",
+    seoDescription:
+      "Plan business gifts and hampers that build relationships: set a budget, suit different cultures, price and pack well, and keep every gift ethical.",
+    coverImage: {
+      file: "business-gifting-hampers-and-corporate-hospitality-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Two cupped hands holding a small kraft gift box tied with a red velvet ribbon bow, wearing white beaded bracelets, with spools of ribbon on a wooden table below",
+      altTranslations: {
+        zh: "双手捧着一个系着红色天鹅绒蝴蝶结的牛皮纸小礼盒，手腕上戴着白色串珠手链，下方的木桌上摆着几卷丝带",
+        ms: "Dua tangan menadah sebuah kotak hadiah kraf kecil yang diikat dengan reben baldu merah, memakai gelang manik putih, dengan gulungan reben di atas meja kayu di bawahnya",
+      },
+    },
+    contentImages: {
+      boxes: {
+        file: "business-gifting-hampers-and-corporate-hospitality-for-malaysian-smes-boxes.webp",
+        mimeType: "image/webp",
+        alt: "A hand holding two small pillow-shaped gift boxes, one black and one kraft brown, each tied with red paper ribbon",
+        altTranslations: {
+          zh: "一只手拿着两个小小的枕形礼盒，一个黑色、一个牛皮纸棕色，各系着红色纸质丝带",
+          ms: "Sebuah tangan memegang dua kotak hadiah kecil berbentuk bantal, satu hitam dan satu coklat kraf, masing-masing diikat dengan reben kertas merah",
+        },
+        after: "Choose simple, sturdy boxes that protect the contents and can be tied with a ribbon.",
+        afterTranslations: {
+          zh: "选择简单而坚固、能保护内容物并可以用丝带系好的盒子。",
+          ms: "Pilih kotak yang ringkas dan kukuh yang melindungi kandungan dan boleh diikat dengan reben.",
+        },
+      },
+    },
+    excerpt:
+      "A thoughtful gift can strengthen a customer, supplier or partner relationship, and hampers can also be a seasonal product. This guide helps Malaysian SMEs plan around festive periods and budgets, choose gifts for different cultures, build and price hampers, pack ahead of peaks, and keep gifting ethical.",
+    body: `A thoughtful gift can say what a long email cannot: thank you for your business, we value this partnership, or we are glad you are part of our team. In Malaysia, gifts are woven into festive seasons, house visits, and business relationships, from Hari Raya and Chinese New Year to Deepavali, Christmas, and Gawai.
+
+For a small business, gifting works in two ways. You can give gifts to customers, suppliers, and partners to strengthen relationships, and you can sell hampers and gift packages as a product. Both need planning, a clear budget, and a few ground rules so that generosity stays genuine and does not cross a line. This guide shows how to plan, choose, price, pack, and track gifts, and how to keep everything ethical.
+
+This is general information, not legal, tax, or compliance advice. Rules on gifts and hospitality, anti-bribery, tax treatment, and food labelling can change and may differ by situation, so confirm what applies to you with the relevant authority or an adviser before you decide your gifting policy or prices.
+
+## 1. Understand why thoughtful gifts matter
+
+### Gifts build memory, not just goodwill
+A well-chosen gift makes your business stand out in a busy season. Our guide on building customer loyalty and repeat business explains why small gestures matter.
+
+### Relationships run both ways
+Gifts help with suppliers and partners too, not only customers. Our guide on managing supplier relationships and negotiating better terms explains how goodwill pays off.
+
+### A gift is a message
+The choice, the wrapping, and the note all tell the receiver how you see them. Make sure the message is the one you want.
+
+### Gifting can also be a product
+Hampers and gift boxes can be a seasonal source of income, especially for food, beauty, and craft businesses.
+
+### Keep it genuine and proportionate
+The aim is appreciation, not obligation. Gifts should never be used to pressure anyone.
+
+## 2. Plan around festive periods and your budget
+
+### Build a gifting calendar
+List the main festive dates for your customers and partners, and work backwards to decide when to order, pack, and deliver. Our guide on planning for festive peaks and slow seasons explains how to prepare.
+
+### Set a clear total budget
+Decide how much you can spend in total, and how that divides between customer groups. Our guide on budgeting and forecasting for small businesses explains how to set limits.
+
+### Tier your recipients
+Give your best customers and partners a more considered gift, and others a simple card or small token. Write down who is in which group.
+
+### Mind the timing
+Order early, because popular items and packaging run out before major festivals, and delivery slows down.
+
+### Treat it as a marketing cost
+Track gifts as a line in your budget, so you can judge whether they are worth it. Our guide on bookkeeping and accounting basics explains how to record costs.
+
+## 3. Choose gifts that suit different people and cultures
+
+### Ask about dietary needs, religious practices, and allergies
+Check before you choose what goes in a gift, especially for food. Malaysia is a multicultural market, and what is welcome for one person may not suit another. Our guide on serving a multicultural market and tourists explains how to be respectful.
+
+### Be careful with halal and dietary claims
+Do not claim an item is halal or suitable for a diet unless you can show it. Confirm what is required. Our guide on halal certification explains the basics.
+
+### Match the gift to the relationship
+A small, useful gift often works better than an expensive one. Think of items the receiver will use or share.
+
+### Avoid items that could be misunderstood
+Some items carry different meanings in different communities. If you are not sure, ask a colleague or choose something neutral.
+
+### Consider local and handmade
+A gift from a local maker adds a personal story. Our guide on building a brand on a small budget explains how to share it.
+
+## 4. Build hampers and gift packages to sell
+
+### Start with a theme
+A theme, such as a festive snack hamper, a self-care set, or a coffee-lover's box, makes the package easy to understand and market.
+
+### Combine hero items with fillers
+Include one or two items customers recognise, and complement them with lower-cost items that add variety.
+
+### Offer a few set sizes
+Three or four options at clear price points are easier to produce and sell than endless custom orders. Our guide on upselling, cross-selling, and bundles explains how to present options.
+
+### Offer simple customisation
+A choice of card message or a name label adds value without much extra work.
+
+### Check labelling and food safety
+If a hamper contains food, check the expiry dates and labelling requirements. Our guide on starting a food business in Malaysia explains the main areas, and you should confirm the current rules.
+
+## 5. Price hampers and protect your margins
+
+### Cost every component
+Add up the items, packaging, ribbon, card, labour, and delivery. Hidden costs are the usual reason hampers lose money.
+
+### Set a price that covers your time
+Pricing only on materials can leave you working for free. Our guide on pricing products and services in Malaysia explains how to price fairly.
+
+### Leave room for a corporate discount
+Companies often order in bulk, so build a margin that allows a fair discount. Our guide on wholesale and bulk orders explains how to handle large requests.
+
+### Be clear on what is included
+Show a photo, a list of contents, and the size, so customers know what they get.
+
+### Watch the minimum order and deadlines
+Set a last order date and a minimum quantity to keep production manageable.
+
+## 6. Order, pack, and deliver ahead of the peaks
+
+### Order stock early
+Buy items and packaging weeks before the season, and check quality before you commit to large volumes. Our guide on managing inventory and stock explains how to plan quantities.
+
+### Pick simple packaging
+Choose simple, sturdy boxes that protect the contents and can be tied with a ribbon. Our guide on packaging and going greener explains how to choose well.
+
+### Test one hamper first
+Pack a sample, shake it, and check how it looks and travels before you pack fifty.
+
+### Work in a production line
+Pack in batches with a checklist so each hamper is consistent. Our guide on standard operating procedures and checklists explains how.
+
+### Plan the delivery
+Give customers a clear delivery date, and allow for busy-season delays. Our guide on running deliveries explains how to give honest estimates.
+
+> The best gift is one that shows you paid attention, so choose with care, keep it proportionate, and always be transparent about why you are giving it.
+
+### Keep a few spares
+Pack a few extra items in case something is damaged or an order arrives late.
+
+## 7. Keep gifts ethical and within policy
+
+### Write a simple gifting policy
+Decide what is acceptable to give and receive, how much it may be worth, and who needs to approve. Our guide on anti-bribery and business ethics explains why this matters.
+
+### Never use a gift to influence a decision
+Avoid giving gifts at moments when a decision is pending, such as a tender, an inspection, or a licence. Be especially careful with public officials, and confirm the current rules.
+
+### Respect the receiver's own rules
+Many companies and public bodies limit gifts that staff may accept. Ask first, or send something modest and transparent.
+
+### Be open and record it
+Keep a simple list of gifts given and received, with date, value, and reason. Our guide on managing business expenses and staff claims explains how to record spending.
+
+### Check the tax treatment
+Tax treatment of gifts and hospitality can vary by situation. Confirm it with an accountant. Our guide on working with professional advisers explains how to prepare.
+
+## 8. Personalise, deliver, and track what works
+
+### Add a short personal note
+A handwritten line or a short message that mentions something specific makes a gift feel personal. Our guide on email and messaging marketing explains how to follow up respectfully.
+
+### Deliver with care
+Whether by hand or courier, make sure it arrives in good condition and at a sensible time.
+
+### Ask for a small reaction
+A simple "I hope you enjoyed it" message opens the door to feedback.
+
+### Track what returns
+Note which recipients ordered again or referred others after a gift. Our guide on tracking business performance with KPIs explains how to follow results.
+
+### Review and refine each season
+Keep what worked, drop what did not, and update your list for next time.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find suppliers, packaging services, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with business gifts
+
+- **Ordering too late.** Popular items and packaging sell out and deliveries slow before major festivals, so plan weeks ahead.
+- **Ignoring dietary, cultural, and policy rules.** A gift that does not suit the receiver or breaks their rules can backfire, so ask first.
+- **Not counting every cost.** Packaging, labour, and delivery erase profit on hampers, so cost every component.
+
+## Where to start
+
+- **This week:** List your main festive dates, your recipient groups, and a total budget.
+- **Next:** Decide your gift tiers and write a short gifting policy.
+- **Then:** Design one or two hampers, cost them fully, and pack a test sample.
+- **After each season:** Review what worked and keep a list for next year.
+
+Good gifting is generous, thoughtful, and transparent. Plan early, count your costs, and keep every gift honest.`,
+    faqs: [
+      {
+        question: "Why give business gifts at all?",
+        answer:
+          "A thoughtful gift shows appreciation and helps a customer, supplier or partner remember you, especially in busy festive seasons. It works best when it is genuine, proportionate, and not tied to any expectation.",
+      },
+      {
+        question: "How do I plan a gifting budget?",
+        answer:
+          "Decide a total amount, divide it between groups such as top customers, regular customers, and suppliers, and treat it as a marketing cost you track. Give your best relationships a more considered gift and others a card or small token.",
+      },
+      {
+        question: "How do I choose gifts for different cultures and dietary needs?",
+        answer:
+          "Ask about dietary needs, religious practices, and allergies before choosing food items, avoid items that could be misunderstood, and match the gift to the relationship. Never claim an item is halal or suitable for a diet unless you can show it.",
+      },
+      {
+        question: "What makes a good hamper to sell?",
+        answer:
+          "A clear theme, one or two recognisable hero items, lower-cost fillers for variety, a few set sizes at clear prices, and simple customisation such as a card message. Make sure the contents, expiry dates, and labelling are right.",
+      },
+      {
+        question: "How should I price a hamper?",
+        answer:
+          "Cost every component, including items, packaging, ribbon, card, labour, and delivery, and set a price that covers your time. Leave room for a fair corporate bulk discount, and set a last order date and a minimum quantity.",
+      },
+      {
+        question: "When should I order and pack?",
+        answer:
+          "Order stock and packaging weeks before the season, because popular items run out and deliveries slow before major festivals. Pack a sample first, work in batches with a checklist, and keep a few spares.",
+      },
+      {
+        question: "How do I keep gifts ethical?",
+        answer:
+          "Write a simple gifting policy, never use a gift to influence a pending decision such as a tender, inspection, or licence, and respect the receiver's own rules. Be especially careful with public officials and confirm the current rules with the relevant authority.",
+      },
+      {
+        question: "Are business gifts tax-deductible?",
+        answer:
+          "It depends on the situation, and the rules can change. Keep a record of what you give, with date, value, and reason, and confirm the tax treatment with an accountant before you rely on it.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "商业送礼、礼篮与企业款待：马来西亚中小企业指南",
+        excerpt:
+          "一份用心的礼物可以加强与顾客、供应商或合作伙伴的关系，而礼篮也可以成为季节性产品。本指南帮助马来西亚中小企业根据节庆期间和预算规划，为不同文化挑选礼物，设计礼篮并定价，在高峰之前完成包装，并让送礼保持合乎道德。",
+        body: `一份用心的礼物，可以表达长篇电邮说不出的话：谢谢您的惠顾，我们珍惜这份合作，或者很高兴您是我们团队的一员。在马来西亚，送礼融入了节庆、拜访和商业关系之中，从开斋节、农历新年到屠妖节、圣诞节和丰收节，都是如此。
+
+对小型企业来说，送礼有两种用途。您可以向顾客、供应商和合作伙伴赠送礼物来加强关系，也可以把礼篮和礼品组合当作产品来销售。两者都需要规划、清晰的预算和一些基本原则，让慷慨保持真诚，而不会越界。本指南将介绍如何规划、挑选、定价、包装和追踪礼物，以及如何让一切保持合乎道德。
+
+这是一般性信息，不构成法律、税务或合规意见。关于礼品和款待、反贿赂、税务处理和食品标签的规定可能会改变，并因情况而异，所以在决定您的送礼政策或价格之前，请向相关机构或顾问确认适用于您的规定。
+
+## 1. 了解用心的礼物为什么重要
+
+### 礼物留下的是记忆，而不只是好感
+一份精心挑选的礼物，能让您的企业在繁忙的季节中脱颖而出。我们关于建立顾客忠诚度和回头生意的指南解释了小小心意为什么重要。
+
+### 关系是双向的
+礼物对供应商和合作伙伴同样有帮助，不只是顾客。我们关于管理供应商关系和争取更好条款的指南解释了善意如何带来回报。
+
+### 礼物是一种信息
+礼物的选择、包装和附上的字条，都在告诉收礼者您如何看待他们。请确保传达的是您想要的信息。
+
+### 送礼也可以是一种产品
+礼篮和礼盒可以成为季节性的收入来源，尤其适合食品、美容和手工艺企业。
+
+### 保持真诚和适度
+目的是表达感谢，而不是制造义务。礼物绝不应被用来向任何人施压。
+
+## 2. 根据节庆期间和预算规划
+
+### 建立送礼日历
+列出顾客和合作伙伴的主要节庆日期，并倒推决定何时订货、包装和送出。我们关于规划节庆高峰和淡季的指南解释了如何准备。
+
+### 设定清晰的总预算
+决定您总共可以花多少，以及如何在不同顾客群之间分配。我们关于小型企业预算和预测的指南解释了如何设定限额。
+
+### 为收礼对象分级
+给最好的顾客和合作伙伴一份更用心的礼物，其他人则送一张简单的卡片或小小的心意。写下谁属于哪一组。
+
+### 留意时间
+提早订货，因为热门商品和包装材料会在重大节日前售罄，配送也会变慢。
+
+### 把它当作营销成本
+把礼物作为预算中的一项来追踪，这样您才能判断是否值得。我们关于簿记和会计基础的指南解释了如何记录成本。
+
+## 3. 挑选适合不同人群和文化的礼物
+
+### 在挑选礼物内容之前，先询问饮食需要、宗教习惯和过敏情况
+尤其是食品，要先确认。马来西亚是一个多元文化的市场，一个人欢迎的东西，对另一个人可能并不合适。我们关于服务多元文化市场和游客的指南解释了如何表示尊重。
+
+### 对清真和饮食声明要小心
+除非能够证明，否则不要声称某件商品是清真的或适合某种饮食。请确认有什么要求。我们关于清真认证的指南解释了基本知识。
+
+### 让礼物与关系相称
+小而实用的礼物往往比昂贵的礼物更有效。想想收礼者会使用或分享的东西。
+
+### 避免可能被误解的物品
+有些物品在不同社群里有不同的含义。如果不确定，请询问同事，或选择中性的东西。
+
+### 考虑本地和手工制品
+来自本地工匠的礼物带有个人故事。我们关于以小预算建立品牌的指南解释了如何分享这个故事。
+
+## 4. 设计要销售的礼篮和礼品组合
+
+### 从一个主题开始
+一个主题，例如节庆零食礼篮、护理套装或咖啡爱好者礼盒，让礼品组合容易理解和营销。
+
+### 把主打商品与配搭商品结合
+放入一两样顾客熟悉的商品，并以成本较低的商品作为补充，增添多样性。
+
+### 提供几种固定规格
+三四个价位清晰的选项，比无尽的定制订单更容易生产和销售。我们关于向上销售、交叉销售和组合销售的指南解释了如何展示选项。
+
+### 提供简单的定制
+可选的卡片留言或姓名标签，不必花太多功夫就能增加价值。
+
+### 检查标签和食品安全
+如果礼篮里有食品，请检查有效日期和标签要求。我们关于在马来西亚创办食品业务的指南解释了主要方面，请确认当前的规定。
+
+## 5. 为礼篮定价并保护利润率
+
+### 为每个组成部分计算成本
+把商品、包装、丝带、卡片、人工和配送加起来。隐藏的成本通常是礼篮亏本的原因。
+
+### 设定能涵盖您时间的价格
+只按材料定价，可能让您白做工。我们关于马来西亚产品和服务定价的指南解释了如何公平定价。
+
+### 为企业折扣留出空间
+公司常常大批量订购，所以请预留一个允许合理折扣的利润率。我们关于批发和大批量订单的指南解释了如何处理大型要求。
+
+### 说清楚包含什么
+展示照片、内容清单和尺寸，让顾客知道自己得到什么。
+
+### 留意最低订购量和截止日期
+设定最后订购日期和最低数量，让生产保持在可管理的范围内。
+
+## 6. 在高峰之前订货、包装和配送
+
+### 提早订购存货
+在季节来临前几周购买商品和包装，并在大量订购之前检查质量。我们关于管理库存和存货的指南解释了如何规划数量。
+
+### 选择简单的包装
+选择简单而坚固、能保护内容物并可以用丝带系好的盒子。我们关于包装和更环保做法的指南解释了如何选择。
+
+### 先测试一份礼篮
+先包装一份样品，摇一摇，检查它的外观和运送情况，然后再包装五十份。
+
+### 以生产线方式工作
+分批包装并使用清单，让每份礼篮保持一致。我们关于标准作业程序和检查清单的指南解释了做法。
+
+### 规划配送
+给顾客清晰的送达日期，并考虑旺季的延误。我们关于经营配送的指南解释了如何给出诚实的估计。
+
+> 最好的礼物是让对方看到您用了心思的礼物，所以请用心挑选，保持适度，并始终坦诚说明您送礼的原因。
+
+### 多备几份
+多包装几份，以防有东西损坏或订单迟到。
+
+## 7. 让送礼保持合乎道德并遵守政策
+
+### 写一份简单的送礼政策
+决定哪些礼物可以送出和收下、价值上限是多少，以及谁需要批准。我们关于反贿赂和商业道德的指南解释了为什么这很重要。
+
+### 绝不用礼物来影响决定
+避免在有待决定的时刻送礼，例如投标、检查或牌照审批期间。对公职人员尤其要小心，并请确认当前的规定。
+
+### 尊重收礼者自己的规定
+许多公司和公共机构限制员工可以接受的礼物。请先询问，或送出适度而透明的东西。
+
+### 公开并记录
+保留一份简单的送出和收到的礼物清单，注明日期、价值和原因。我们关于管理企业开支和员工报销的指南解释了如何记录开支。
+
+### 查证税务处理
+礼品和款待的税务处理可能因情况而异。请向会计师确认。我们关于与专业顾问合作的指南解释了如何准备。
+
+## 8. 个性化、配送并追踪什么有效
+
+### 附上简短的亲笔字条
+一行手写的话，或提到某个具体事情的简短信息，会让礼物更有个人色彩。我们关于电邮和消息营销的指南解释了如何尊重地跟进。
+
+### 用心配送
+无论是亲自送还是由快递送，都要确保礼物完好地、在合适的时间送到。
+
+### 询问一个小小的回应
+一句简单的“希望您喜欢”，就能打开反馈的大门。
+
+### 追踪回头的收礼者
+记下哪些收礼者在收到礼物后再次下单或推荐了他人。我们关于用关键绩效指标追踪企业表现的指南解释了如何跟踪结果。
+
+### 每个季节检讨并改进
+保留有效的，放弃无效的，并为下次更新您的名单。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的供应商、包装服务和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在商业送礼时常犯的错误
+
+- **订货太迟。** 在重大节日前，热门商品和包装会售罄，配送也会变慢，所以请提前几周规划。
+- **忽视饮食、文化和政策规定。** 不适合收礼者或违反其规定的礼物可能适得其反，所以请先询问。
+- **没有计算每一项成本。** 包装、人工和配送会抹掉礼篮的利润，所以请为每个组成部分计算成本。
+
+## 从哪里开始
+
+- **本周：** 列出主要节庆日期、收礼对象分组和总预算。
+- **接下来：** 决定礼物的分级，并写一份简短的送礼政策。
+- **然后：** 设计一两款礼篮，完整计算成本，并包装一份测试样品。
+- **每个季节之后：** 检讨哪些有效，并为明年保留一份清单。
+
+好的送礼是慷慨、用心和透明的。提早规划，计算成本，让每一份礼物都保持诚实。`,
+        faqs: [
+          {
+            question: "为什么要送商业礼物？",
+            answer:
+              "一份用心的礼物表达感谢，并帮助顾客、供应商或合作伙伴记住您，尤其是在繁忙的节庆季节。当它是真诚的、适度的，并且不附带任何期待时，效果最好。",
+          },
+          {
+            question: "我如何规划送礼预算？",
+            answer:
+              "决定一个总金额，把它分配给最佳顾客、一般顾客和供应商等群体，并把它当作需要追踪的营销成本。给最重要的关系一份更用心的礼物，其他人则送卡片或小小的心意。",
+          },
+          {
+            question: "我如何为不同文化和饮食需要挑选礼物？",
+            answer:
+              "在挑选食品之前，先询问饮食需要、宗教习惯和过敏情况，避免可能被误解的物品，并让礼物与关系相称。除非能够证明，否则不要声称某件商品是清真的或适合某种饮食。",
+          },
+          {
+            question: "怎样的礼篮适合销售？",
+            answer:
+              "有清晰的主题，一两样大家熟悉的主打商品，成本较低的配搭商品增添多样性，几种价位清晰的固定规格，以及像卡片留言这样简单的定制。确保内容、有效日期和标签都没有问题。",
+          },
+          {
+            question: "我应该如何为礼篮定价？",
+            answer:
+              "计算每个组成部分的成本，包括商品、包装、丝带、卡片、人工和配送，并设定能涵盖您时间的价格。为合理的企业大批量折扣留出空间，并设定最后订购日期和最低数量。",
+          },
+          {
+            question: "我应该什么时候订货和包装？",
+            answer:
+              "在季节来临前几周订购存货和包装，因为在重大节日之前，热门商品会售罄，配送也会变慢。先包装一份样品，分批并使用清单工作，并多备几份。",
+          },
+          {
+            question: "我如何让送礼保持合乎道德？",
+            answer:
+              "写一份简单的送礼政策，绝不用礼物来影响待决的事项，例如投标、检查或牌照，并尊重收礼者自己的规定。对公职人员要特别小心，并向相关机构确认当前的规定。",
+          },
+          {
+            question: "商业礼物可以扣税吗？",
+            answer:
+              "这取决于具体情况，而且规定可能会改变。请记录您送出的礼物，包括日期、价值和原因，并在依赖之前向会计师确认税务处理。",
+          },
+        ],
+      },
+      ms: {
+        title: "Pemberian Hadiah Perniagaan, Hamper dan Layanan Korporat untuk PKS Malaysia",
+        excerpt:
+          "Hadiah yang bertimbang rasa boleh mengukuhkan hubungan dengan pelanggan, pembekal atau rakan kongsi, dan hamper juga boleh menjadi produk bermusim. Panduan ini membantu PKS Malaysia merancang berdasarkan tempoh perayaan dan bajet, memilih hadiah untuk budaya yang berbeza, membina dan menetapkan harga hamper, membungkus sebelum kemuncak, dan memastikan pemberian hadiah beretika.",
+        body: `Hadiah yang bertimbang rasa boleh menyampaikan apa yang tidak dapat disampaikan oleh e-mel yang panjang: terima kasih atas perniagaan anda, kami menghargai kerjasama ini, atau kami gembira anda sebahagian daripada pasukan kami. Di Malaysia, hadiah terjalin dalam musim perayaan, lawatan ke rumah dan hubungan perniagaan, daripada Hari Raya dan Tahun Baru Cina hingga Deepavali, Krismas dan Gawai.
+
+Bagi perniagaan kecil, pemberian hadiah berfungsi dalam dua cara. Anda boleh memberi hadiah kepada pelanggan, pembekal dan rakan kongsi untuk mengukuhkan hubungan, dan anda boleh menjual hamper serta pakej hadiah sebagai produk. Kedua-duanya memerlukan perancangan, bajet yang jelas dan beberapa peraturan asas supaya kemurahan hati kekal ikhlas dan tidak melangkaui batas. Panduan ini menunjukkan cara merancang, memilih, menetapkan harga, membungkus dan menjejaki hadiah, serta cara memastikan semuanya beretika.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau pematuhan. Peraturan mengenai hadiah dan layanan, antirasuah, layanan cukai dan pelabelan makanan boleh berubah dan mungkin berbeza mengikut keadaan, jadi sahkan apa yang terpakai kepada anda dengan pihak berkuasa berkaitan atau penasihat sebelum anda memutuskan dasar pemberian hadiah atau harga anda.
+
+## 1. Fahami mengapa hadiah yang bertimbang rasa penting
+
+### Hadiah membina ingatan, bukan sekadar muhibah
+Hadiah yang dipilih dengan baik menjadikan perniagaan anda menonjol dalam musim yang sibuk. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan mengapa gerak kecil itu penting.
+
+### Hubungan berjalan dua hala
+Hadiah membantu dengan pembekal dan rakan kongsi juga, bukan hanya pelanggan. Panduan kami tentang menguruskan hubungan pembekal dan merundingkan terma yang lebih baik menerangkan bagaimana muhibah memberi pulangan.
+
+### Hadiah ialah satu mesej
+Pilihan, bungkusan dan nota semuanya memberitahu penerima bagaimana anda melihat mereka. Pastikan mesej itu ialah yang anda mahukan.
+
+### Pemberian hadiah juga boleh menjadi produk
+Hamper dan kotak hadiah boleh menjadi sumber pendapatan bermusim, terutamanya untuk perniagaan makanan, kecantikan dan kraf.
+
+### Pastikan ia ikhlas dan sederhana
+Matlamatnya ialah penghargaan, bukan kewajipan. Hadiah tidak boleh sekali-kali digunakan untuk menekan sesiapa.
+
+## 2. Rancang berdasarkan tempoh perayaan dan bajet anda
+
+### Bina kalendar pemberian hadiah
+Senaraikan tarikh perayaan utama bagi pelanggan dan rakan kongsi anda, dan kira ke belakang untuk memutuskan bila hendak memesan, membungkus dan menghantar. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan cara bersedia.
+
+### Tetapkan jumlah bajet yang jelas
+Putuskan berapa banyak yang boleh anda belanjakan secara keseluruhan, dan bagaimana ia dibahagikan antara kumpulan pelanggan. Panduan kami tentang belanjawan dan ramalan untuk perniagaan kecil menerangkan cara menetapkan had.
+
+### Peringkatkan penerima anda
+Beri pelanggan dan rakan kongsi terbaik anda hadiah yang lebih dipertimbangkan, dan yang lain kad ringkas atau tanda mata kecil. Tuliskan siapa dalam kumpulan mana.
+
+### Beri perhatian kepada masa
+Buat pesanan awal, kerana barangan popular dan bahan pembungkusan kehabisan sebelum perayaan besar, dan penghantaran menjadi perlahan.
+
+### Anggap ia sebagai kos pemasaran
+Jejaki hadiah sebagai satu baris dalam bajet anda, supaya anda dapat menilai sama ada ia berbaloi. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara merekod kos.
+
+## 3. Pilih hadiah yang sesuai dengan orang dan budaya yang berbeza
+
+### Tanya tentang keperluan pemakanan, amalan agama dan alahan sebelum anda memilih isi hadiah
+Semak terlebih dahulu, terutamanya untuk makanan. Malaysia ialah pasaran pelbagai budaya, dan apa yang dialu-alukan oleh seseorang mungkin tidak sesuai untuk orang lain. Panduan kami tentang melayan pasaran berbilang budaya dan pelancong menerangkan cara menunjukkan rasa hormat.
+
+### Berhati-hati dengan dakwaan halal dan pemakanan
+Jangan mendakwa sesuatu barang itu halal atau sesuai untuk diet tertentu melainkan anda boleh menunjukkannya. Sahkan apa yang diperlukan. Panduan kami tentang pensijilan halal menerangkan asasnya.
+
+### Padankan hadiah dengan hubungan
+Hadiah kecil yang berguna selalunya lebih berkesan daripada yang mahal. Fikirkan barang yang akan digunakan atau dikongsi oleh penerima.
+
+### Elakkan barang yang boleh disalah faham
+Sesetengah barang membawa maksud berbeza dalam komuniti yang berbeza. Jika anda tidak pasti, tanya rakan sekerja atau pilih sesuatu yang neutral.
+
+### Pertimbangkan buatan tempatan dan buatan tangan
+Hadiah daripada pembuat tempatan menambah kisah peribadi. Panduan kami tentang membina jenama dengan bajet kecil menerangkan cara berkongsinya.
+
+## 4. Bina hamper dan pakej hadiah untuk dijual
+
+### Mulakan dengan tema
+Tema, seperti hamper snek perayaan, set penjagaan diri atau kotak pencinta kopi, menjadikan pakej mudah difahami dan dipasarkan.
+
+### Gabungkan barang utama dengan barang pelengkap
+Sertakan satu atau dua barang yang dikenali pelanggan, dan lengkapkannya dengan barang berkos lebih rendah yang menambah kepelbagaian.
+
+### Tawarkan beberapa saiz tetap
+Tiga atau empat pilihan pada harga yang jelas lebih mudah dihasilkan dan dijual daripada pesanan tersuai yang tidak berkesudahan. Panduan kami tentang upselling, cross-selling dan pakej menerangkan cara membentangkan pilihan.
+
+### Tawarkan penyesuaian yang mudah
+Pilihan mesej kad atau label nama menambah nilai tanpa banyak kerja tambahan.
+
+### Semak pelabelan dan keselamatan makanan
+Jika hamper mengandungi makanan, semak tarikh luput dan keperluan pelabelan. Panduan kami tentang memulakan perniagaan makanan di Malaysia menerangkan bidang utama, dan anda patut mengesahkan peraturan semasa.
+
+## 5. Tetapkan harga hamper dan lindungi margin anda
+
+### Kira kos setiap komponen
+Jumlahkan barang, pembungkusan, reben, kad, upah dan penghantaran. Kos tersembunyi biasanya sebab hamper mengalami kerugian.
+
+### Tetapkan harga yang meliputi masa anda
+Menetapkan harga hanya berdasarkan bahan boleh membuatkan anda bekerja percuma. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menetapkan harga dengan adil.
+
+### Tinggalkan ruang untuk diskaun korporat
+Syarikat sering memesan secara pukal, jadi bina margin yang membenarkan diskaun yang adil. Panduan kami tentang jualan borong dan pesanan pukal menerangkan cara mengendalikan permintaan besar.
+
+### Jelaskan apa yang termasuk
+Tunjukkan gambar, senarai kandungan dan saiz, supaya pelanggan tahu apa yang mereka dapat.
+
+### Perhatikan pesanan minimum dan tarikh akhir
+Tetapkan tarikh pesanan terakhir dan kuantiti minimum untuk memastikan pengeluaran dapat diurus.
+
+## 6. Pesan, bungkus dan hantar sebelum kemuncak
+
+### Pesan stok awal
+Beli barang dan bahan pembungkusan beberapa minggu sebelum musim, dan semak kualiti sebelum anda komited kepada jumlah besar. Panduan kami tentang menguruskan inventori dan stok menerangkan cara merancang kuantiti.
+
+### Pilih pembungkusan yang mudah
+Pilih kotak yang ringkas dan kukuh yang melindungi kandungan dan boleh diikat dengan reben. Panduan kami tentang pembungkusan dan menjadi lebih hijau menerangkan cara memilih dengan baik.
+
+### Uji satu hamper dahulu
+Bungkus satu sampel, goncangkannya, dan semak bagaimana rupa dan perjalanannya sebelum anda membungkus lima puluh.
+
+### Bekerja dalam barisan pengeluaran
+Bungkus secara kelompok dengan senarai semak supaya setiap hamper konsisten. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan caranya.
+
+### Rancang penghantaran
+Beri pelanggan tarikh penghantaran yang jelas, dan ambil kira kelewatan musim sibuk. Panduan kami tentang menjalankan penghantaran menerangkan cara memberi anggaran yang jujur.
+
+> Hadiah terbaik ialah yang menunjukkan anda mengambil berat, jadi pilih dengan teliti, pastikan ia sederhana, dan sentiasa telus tentang sebab anda memberinya.
+
+### Simpan beberapa lebihan
+Bungkus beberapa barang tambahan sekiranya ada yang rosak atau pesanan tiba lewat.
+
+## 7. Pastikan hadiah beretika dan mematuhi dasar
+
+### Tulis dasar pemberian hadiah yang mudah
+Putuskan apa yang boleh diberi dan diterima, berapa nilainya, dan siapa yang perlu meluluskan. Panduan kami tentang antirasuah dan etika perniagaan menerangkan mengapa ini penting.
+
+### Jangan sekali-kali menggunakan hadiah untuk mempengaruhi keputusan
+Elakkan memberi hadiah pada saat keputusan belum dibuat, seperti tender, pemeriksaan atau lesen. Berhati-hati terutamanya dengan pegawai awam, dan sahkan peraturan semasa.
+
+### Hormati peraturan penerima sendiri
+Banyak syarikat dan badan awam menghadkan hadiah yang boleh diterima kakitangan. Tanya dahulu, atau hantar sesuatu yang sederhana dan telus.
+
+### Bersikap terbuka dan rekodkan
+Simpan senarai ringkas hadiah yang diberi dan diterima, dengan tarikh, nilai dan sebab. Panduan kami tentang menguruskan perbelanjaan perniagaan dan tuntutan kakitangan menerangkan cara merekod perbelanjaan.
+
+### Semak layanan cukai
+Layanan cukai untuk hadiah dan layanan boleh berbeza mengikut keadaan. Sahkan dengan akauntan. Panduan kami tentang bekerja dengan penasihat profesional menerangkan cara bersedia.
+
+## 8. Peribadikan, hantar dan jejaki apa yang berkesan
+
+### Tambah nota peribadi yang ringkas
+Satu baris tulisan tangan atau mesej ringkas yang menyebut sesuatu yang khusus menjadikan hadiah terasa peribadi. Panduan kami tentang pemasaran e-mel dan mesej menerangkan cara membuat susulan dengan hormat.
+
+### Hantar dengan teliti
+Sama ada dengan tangan atau kurier, pastikan ia tiba dalam keadaan baik dan pada masa yang sesuai.
+
+### Minta reaksi kecil
+Mesej mudah "Harap anda suka" membuka pintu kepada maklum balas.
+
+### Jejaki siapa yang kembali
+Catat penerima mana yang memesan semula atau merujuk orang lain selepas hadiah. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti hasil.
+
+### Semak dan baiki setiap musim
+Simpan yang berkesan, buang yang tidak, dan kemas kini senarai anda untuk kali berikutnya.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembekal, perkhidmatan pembungkusan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan hadiah perniagaan
+
+- **Memesan terlalu lewat.** Barangan popular dan pembungkusan habis dan penghantaran menjadi perlahan sebelum perayaan besar, jadi rancang beberapa minggu lebih awal.
+- **Mengabaikan peraturan pemakanan, budaya dan dasar.** Hadiah yang tidak sesuai dengan penerima atau melanggar peraturan mereka boleh memakan diri, jadi tanya dahulu.
+- **Tidak mengira setiap kos.** Pembungkusan, upah dan penghantaran menghapuskan keuntungan hamper, jadi kira kos setiap komponen.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Senaraikan tarikh perayaan utama anda, kumpulan penerima dan jumlah bajet.
+- **Seterusnya:** Putuskan peringkat hadiah anda dan tulis dasar pemberian hadiah yang ringkas.
+- **Kemudian:** Reka satu atau dua hamper, kira kosnya sepenuhnya, dan bungkus sampel ujian.
+- **Selepas setiap musim:** Semak apa yang berkesan dan simpan senarai untuk tahun depan.
+
+Pemberian hadiah yang baik adalah pemurah, bertimbang rasa dan telus. Rancang awal, kira kos anda, dan pastikan setiap hadiah jujur.`,
+        faqs: [
+          {
+            question: "Mengapa memberi hadiah perniagaan?",
+            answer:
+              "Hadiah yang bertimbang rasa menunjukkan penghargaan dan membantu pelanggan, pembekal atau rakan kongsi mengingati anda, terutamanya dalam musim perayaan yang sibuk. Ia paling berkesan apabila ia ikhlas, sederhana, dan tidak dikaitkan dengan sebarang jangkaan.",
+          },
+          {
+            question: "Bagaimana saya merancang bajet pemberian hadiah?",
+            answer:
+              "Tetapkan jumlah keseluruhan, bahagikannya antara kumpulan seperti pelanggan utama, pelanggan tetap dan pembekal, dan anggapnya sebagai kos pemasaran yang anda jejaki. Beri hubungan terbaik anda hadiah yang lebih dipertimbangkan dan yang lain kad atau tanda mata kecil.",
+          },
+          {
+            question: "Bagaimana saya memilih hadiah untuk budaya dan keperluan pemakanan yang berbeza?",
+            answer:
+              "Tanya tentang keperluan pemakanan, amalan agama dan alahan sebelum memilih barang makanan, elakkan barang yang boleh disalah faham, dan padankan hadiah dengan hubungan. Jangan sekali-kali mendakwa sesuatu barang itu halal atau sesuai untuk diet tertentu melainkan anda boleh menunjukkannya.",
+          },
+          {
+            question: "Apakah yang menjadikan hamper yang baik untuk dijual?",
+            answer:
+              "Tema yang jelas, satu atau dua barang utama yang dikenali, barang pelengkap berkos lebih rendah untuk kepelbagaian, beberapa saiz tetap pada harga yang jelas, dan penyesuaian mudah seperti mesej kad. Pastikan kandungan, tarikh luput dan pelabelan betul.",
+          },
+          {
+            question: "Bagaimana saya patut menetapkan harga hamper?",
+            answer:
+              "Kira kos setiap komponen, termasuk barang, pembungkusan, reben, kad, upah dan penghantaran, dan tetapkan harga yang meliputi masa anda. Tinggalkan ruang untuk diskaun pukal korporat yang adil, dan tetapkan tarikh pesanan terakhir serta kuantiti minimum.",
+          },
+          {
+            question: "Bila saya patut memesan dan membungkus?",
+            answer:
+              "Pesan stok dan pembungkusan beberapa minggu sebelum musim, kerana barangan popular kehabisan dan penghantaran menjadi perlahan sebelum perayaan besar. Bungkus sampel dahulu, bekerja secara kelompok dengan senarai semak, dan simpan beberapa lebihan.",
+          },
+          {
+            question: "Bagaimana saya memastikan hadiah beretika?",
+            answer:
+              "Tulis dasar pemberian hadiah yang mudah, jangan sekali-kali menggunakan hadiah untuk mempengaruhi perkara yang belum diputuskan seperti tender, pemeriksaan atau lesen, dan hormati peraturan penerima sendiri. Berhati-hati terutamanya dengan pegawai awam dan sahkan peraturan semasa dengan pihak berkuasa berkaitan.",
+          },
+          {
+            question: "Adakah hadiah perniagaan boleh ditolak cukai?",
+            answer:
+              "Ia bergantung pada keadaan, dan peraturan boleh berubah. Simpan rekod apa yang anda beri, dengan tarikh, nilai dan sebab, dan sahkan layanan cukai dengan akauntan sebelum anda bergantung padanya.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "weekly-planning-and-time-management-for-malaysian-business-owners",
+    title: "Weekly Planning and Time Management for Busy Malaysian Business Owners",
+    seoTitle: "Weekly Planning and Time Management for Business Owners",
+    seoDescription:
+      "Take back your week: track where time goes, plan three priorities, delegate or automate, protect focus time, handle interruptions and set healthy limits.",
+    coverImage: {
+      file: "weekly-planning-and-time-management-for-malaysian-business-owners-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman writing with a blue marker on a large monthly desk calendar in an office, with a black keyboard, monitor and office chair in the background",
+      altTranslations: {
+        zh: "一位女士在办公室里用蓝色记号笔在一张大型桌面月历上书写，背景中有黑色键盘、显示器和办公椅",
+        ms: "Seorang wanita menulis dengan pen penanda biru pada kalendar meja bulanan yang besar di pejabat, dengan papan kekunci hitam, monitor dan kerusi pejabat di latar belakang",
+      },
+    },
+    contentImages: {
+      planner: {
+        file: "weekly-planning-and-time-management-for-malaysian-business-owners-planner.webp",
+        mimeType: "image/webp",
+        alt: "A hand holding an orange pencil over a blank weekly planner pad on a dark green background, with a to-do pad, a notes pad and coloured envelopes around it",
+        altTranslations: {
+          zh: "一只手握着橙色铅笔，悬在深绿色背景上一本空白的每周计划本上方，周围摆放着待办事项本、笔记本和彩色信封",
+          ms: "Sebuah tangan memegang pensel oren di atas pad perancang mingguan kosong di atas latar hijau gelap, dengan pad senarai tugasan, pad nota dan sampul surat berwarna di sekelilingnya",
+        },
+        after: "Block out an hour at the start of the week to look at what is coming and decide what matters most.",
+        afterTranslations: {
+          zh: "在每周开始时预留一小时，查看即将发生的事，并决定什么最重要。",
+          ms: "Sediakan satu jam pada permulaan minggu untuk melihat apa yang akan datang dan memutuskan apa yang paling penting.",
+        },
+      },
+    },
+    excerpt:
+      "Time management for a business owner is not about squeezing in more hours, but about deciding what deserves your attention. This guide shows Malaysian SMEs how to track where time goes, run a short weekly plan, delegate or automate, protect focus time, handle interruptions and set healthy limits for after-hours messages.",
+    body: `Running a small business often feels like being pulled in ten directions at once. Customers message, suppliers call, staff need answers, and the day disappears into small urgent tasks, leaving the important work, such as improving sales, planning cash flow, or training your team, undone.
+
+Time management for an owner is not about squeezing more hours out of the day. It is about deciding what deserves your attention, protecting time for it, and letting go of the rest. This guide shows how to run a simple weekly plan, separate your own work from work that others can do, protect focused time, handle interruptions, build a short daily routine, and set healthy limits.
+
+This is general information, not legal or employment advice. Rules on working hours, rest days, and staff contact after hours can change and depend on your staff's terms, so confirm what applies with the relevant authority or an adviser before you set expectations for your team.
+
+## 1. Understand where your time really goes
+
+### Urgent is not the same as important
+Messages and small fires feel urgent, but the work that grows your business is often quiet and easy to postpone. Our guide on delegating and avoiding owner burnout explains the cost of staying in firefighting mode.
+
+### Track your time for a week
+Note what you do in half-hour blocks for five to seven days. You will quickly see where hours leak away.
+
+### Group the time into a few categories
+Sort your notes into selling, serving customers, managing people, money, admin, and improving the business. The balance will often surprise you.
+
+### Spot your time thieves
+Common ones are constant chat checking, unplanned visitors, doing tasks that others could do, and switching between tasks.
+
+### Count the cost of your time
+Divide what you hope to earn in a month by the hours you work, and compare it with the tasks you do. If you spend hours on a job that costs far less to hire out, you are paying too much for it.
+
+### Know your own energy
+Notice when you think best and when you are tired. Plan the hardest work for your best hours.
+
+## 2. Hold a short weekly review and plan
+
+### Hold a weekly review
+Block out an hour at the start of the week to look at what is coming and decide what matters most. Do it at the same time each week so it becomes a habit.
+
+### Look back first
+Check what you finished, what slipped, and why. Our guide on tracking business performance with KPIs explains how to follow a few simple numbers.
+
+### Choose three priorities
+Pick the three outcomes that would make the week a success, such as closing a quote, fixing a process, or following up with key customers.
+
+### Break priorities into tasks
+Turn each priority into small, specific tasks with a day beside them. Vague tasks stay undone.
+
+### Share the plan with your team
+Tell key staff your priorities for the week, so they know what to protect and what can wait. A shared plan also stops people from interrupting you about things you have already decided.
+
+### Leave space for the unexpected
+Do not plan every hour. Leave gaps for surprises, so a single problem does not wreck the entire week.
+
+## 3. Separate your own work from work others can do
+
+### List what only you can do
+Examples include setting direction, key relationships, big decisions, and approving money. These deserve your best time.
+
+### Delegate what others can do
+Pass on routine tasks, with clear instructions. Our guide on standard operating procedures and checklists explains how to make delegating easier.
+
+### Automate repeat tasks
+Reminders, standard replies, and recurring invoices can run without you. Our guide on using AI tools in your small business explains how to save time safely.
+
+### Stop low-value tasks
+Some tasks give little return. Ask whether anyone would notice if you stopped.
+
+### Trust your team and check results
+Agree what good looks like, and review the outcome rather than watching the process. Our guide on giving employee feedback and performance reviews explains how.
+
+## 4. Protect blocks of focused time
+
+### Schedule your most important task first
+Place your top priority in the calendar as a block, so other tasks do not take its place.
+
+### Use blocks of 60 to 90 minutes
+Long, uninterrupted stretches are better for deep work than short scattered ones.
+
+### Batch similar tasks
+Do invoices, calls, or replies in batches rather than all day. Our guide on invoicing basics explains how a regular rhythm helps.
+
+### Choose a quiet place
+If your shop or office is noisy, use a quiet corner, headphones, or an off-site hour, so you can think.
+
+### Tell people when you are focusing
+Let staff know when you are not to be disturbed, and what counts as urgent.
+
+## 5. Handle interruptions and chat messages
+
+### Decide when you check messages
+Check chat and email at set times, such as late morning and mid-afternoon, rather than every minute. Our guide on serving customers on WhatsApp explains how to keep chats under control.
+
+### Use quick replies and templates
+Standard answers to common questions save minutes many times a day.
+
+### Let staff handle common questions
+Give your team the information and authority to answer, so they do not need to ask you each time.
+
+### Say a polite "not now"
+You can tell a visitor or colleague that you will get back to them at a set time. Most people accept it.
+
+### Handle walk-in requests kindly
+For customers, always make time. For staff and suppliers, ask whether it can wait until a set time, and note it down so it is not forgotten.
+
+### Keep a short "parking list"
+Write down random ideas and requests as they come, and deal with them in your weekly review instead of switching tasks.
+
+## 6. Build a simple daily start and shutdown routine
+
+### Start with a five-minute plan
+Look at your calendar and your three priorities for the day, and decide what you will do first.
+
+### Do the hardest task early
+Before messages pile up, make progress on your top priority.
+
+### Check in with your team briefly
+A short huddle or message can set the day and prevent many interruptions. Our guide on payroll basics and staff scheduling explains how to plan shifts around it.
+
+### End with a five-minute shutdown
+Note what is finished, what carries over, and the first task for tomorrow. Close the day with a clear list.
+
+> You cannot do everything, but you can choose what to do first, so protect the few hours that move the business forward and let the rest wait or be handed on.
+
+### Keep your lunch and breaks
+Rest improves decisions. Our guide on closing for holidays and taking breaks explains why planned rest protects your business.
+
+## 7. Use a basic calendar and task list
+
+### Pick one calendar and one list
+Use a phone calendar and a simple task list, and avoid scattering tasks across notebooks, chats, and sticky notes.
+
+### Put tasks in the calendar
+A task with a time is more likely to be done than one on a long list.
+
+### Keep the list short
+Show only this week's tasks, and keep the rest in a separate "later" list.
+
+### Review and tidy every week
+Delete what is done or no longer matters, and move what remains.
+
+### Share what needs sharing
+For tasks that involve staff, agree on one shared place to track them. Our guide on simple CRM explains how to keep records in one place.
+
+## 8. Set limits for after-hours messages and review what to change
+
+### Decide your availability
+Choose the hours when you will reply to customers and staff, and tell them. Our guide on remote work and hybrid arrangements explains how to set clear expectations.
+
+### Be fair to your staff
+Avoid expecting quick replies at night or on rest days. Confirm the current rules on working hours and rest days.
+
+### Use auto-replies
+An automatic message that states your hours and when you will reply reduces pressure for everyone.
+
+### Protect one day or evening
+Choose a regular time for family, rest, or study, and treat it as fixed.
+
+### Review what to stop, start, and keep
+Each month, ask what you should stop doing, start doing, and keep doing, then adjust.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find bookkeepers, virtual assistants, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian business owners make with their time
+
+- **Letting urgent tasks crowd out important ones.** Choose three weekly priorities and put them in your calendar first.
+- **Doing everything yourself.** List what only you can do, then delegate, automate, or stop the rest.
+- **Being always available.** Constant messages break your focus and tire your team, so set hours and use auto-replies.
+
+## Where to start
+
+- **This week:** Track your time for a few days and note your biggest time thieves.
+- **Next:** Hold a one-hour weekly review and choose three priorities.
+- **Then:** Block one focused hour a day and set two times to check messages.
+- **Every month:** Review what to stop, start, and keep, and adjust your routine.
+
+Good time management is not about doing more, but about doing what matters. Plan weekly, protect your focus, and let go of what others can handle.`,
+    faqs: [
+      {
+        question: "Why do I never have enough time as a business owner?",
+        answer:
+          "Urgent tasks such as messages, questions, and small problems crowd out important work that grows the business. Tracking your time for a week usually shows where hours leak away and which tasks others could handle.",
+      },
+      {
+        question: "How do I track where my time goes?",
+        answer:
+          "Note what you do in half-hour blocks for five to seven days, then group the notes into categories such as selling, customers, people, money, admin, and improving the business. Look for repeated interruptions and tasks that others could do.",
+      },
+      {
+        question: "What should a weekly review include?",
+        answer:
+          "About an hour at the start of the week to look back at what you finished and what slipped, choose three priorities, break them into small tasks with days attached, and leave space for surprises. Do it at the same time each week.",
+      },
+      {
+        question: "What should I delegate or automate?",
+        answer:
+          "List what only you can do, such as direction, key relationships, and big decisions, and pass on routine tasks with clear instructions. Automate reminders, standard replies, and recurring invoices, and stop low-value tasks.",
+      },
+      {
+        question: "How do I protect focused time?",
+        answer:
+          "Schedule your most important task as a block of 60 to 90 minutes, batch similar tasks, choose a quiet place, and tell staff when you are focusing and what counts as urgent.",
+      },
+      {
+        question: "How do I deal with constant chat messages and interruptions?",
+        answer:
+          "Check messages at set times, use quick replies and templates, let staff answer common questions, say a polite \"not now\", and keep a parking list for random requests to deal with in your weekly review.",
+      },
+      {
+        question: "What should my daily routine look like?",
+        answer:
+          "A five-minute plan at the start, your hardest task early, a short check-in with the team, a five-minute shutdown that notes what carries over, and proper breaks. Use one calendar and one short task list.",
+      },
+      {
+        question: "How should I handle after-hours messages with staff?",
+        answer:
+          "Decide your availability, tell people, and use auto-replies. Avoid expecting quick replies at night or on rest days, and confirm the current rules on working hours and rest days with the relevant authority or an adviser.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "忙碌的马来西亚企业主的每周规划与时间管理",
+        excerpt:
+          "对企业主来说，时间管理不是要挤出更多小时，而是决定什么值得您投入注意力。本指南向马来西亚中小企业介绍如何追踪时间花在哪里，制定简短的每周计划，委派或自动化，保护专注时间，处理打扰，并为下班后的信息设定健康的界限。",
+        body: `经营小型企业，常常感觉像同时被十个方向拉扯。顾客发来信息，供应商打来电话，员工需要答复，一天就消失在一件件小而紧急的事情里，而重要的工作，例如提升销售、规划现金流或培训团队，却一直没做。
+
+对老板来说，时间管理不是要从一天里挤出更多小时，而是决定什么值得您投入注意力，为它保护时间，并放下其余的事情。本指南将介绍如何制定简单的每周计划，把自己的工作与别人可以做的工作分开，保护专注时间，处理打扰，建立简短的每日例行流程，并设定健康的界限。
+
+这是一般性信息，不构成法律或雇佣意见。关于工作时间、休息日和下班后联系员工的规定可能会改变，并取决于员工的聘用条款，所以在为团队设定期望之前，请向相关机构或顾问确认适用的规定。
+
+## 1. 了解您的时间究竟花在哪里
+
+### 紧急不等于重要
+信息和小状况让人觉得紧急，但推动企业成长的工作往往静悄悄的，也很容易被拖延。我们关于授权和避免老板倦怠的指南解释了一直处于救火模式的代价。
+
+### 追踪一周的时间
+连续五到七天，以半小时为单位记下您做了什么。您很快就会看到时间在哪里流失。
+
+### 把时间归入几个类别
+把记录分成销售、服务顾客、管理人员、财务、行政和改善业务。这个比例往往会让您感到意外。
+
+### 找出偷走时间的因素
+常见的有不停地查看聊天、没有预约的访客、做别人也能做的事，以及在不同任务之间来回切换。
+
+### 计算您时间的成本
+把您希望每月赚取的金额除以您工作的小时数，再与您所做的任务比较。如果您花好几个小时做一件外包成本低得多的工作，那就是付出了太多。
+
+### 了解自己的精力
+留意自己什么时候思路最好、什么时候疲倦。把最难的工作安排在您状态最好的时段。
+
+## 2. 进行简短的每周检视和计划
+
+### 进行每周检视
+在每周开始时预留一小时，查看即将发生的事，并决定什么最重要。每周在同一时间进行，让它成为习惯。
+
+### 先回顾
+检查您完成了什么、什么被耽搁了以及原因。我们关于用关键绩效指标追踪企业表现的指南解释了如何追踪几个简单的数字。
+
+### 选出三个重点
+挑选能让这一周成功的三个成果，例如完成一份报价、修正一个流程，或跟进重要顾客。
+
+### 把重点分解成任务
+把每个重点变成小而具体的任务，并在旁边写上日期。含糊的任务往往完成不了。
+
+### 与团队分享计划
+告诉关键员工您本周的重点，让他们知道要保护什么、什么可以等。共享的计划也能避免别人就您已经决定的事情来打扰您。
+
+### 为意外留出空间
+不要把每个小时都排满。留出空档应对意外，这样一个问题就不会毁掉整个星期。
+
+## 3. 把自己的工作与别人可以做的工作分开
+
+### 列出只有您能做的事
+例如确定方向、关键关系、重大决定和批准款项。这些值得您最好的时间。
+
+### 把别人可以做的事委派出去
+把例行工作交出去，并给出清晰的指示。我们关于标准作业程序和检查清单的指南解释了如何让授权更容易。
+
+### 把重复的任务自动化
+提醒、标准回复和定期发票都可以在没有您的情况下运行。我们关于在小型企业中使用人工智能工具的指南解释了如何安全地节省时间。
+
+### 停止低价值的任务
+有些任务回报很少。问问自己，如果您不做了，会有人注意到吗。
+
+### 信任团队并检查结果
+约定什么是好的成果，并检查结果而不是盯着过程。我们关于给予员工反馈和绩效评估的指南解释了做法。
+
+## 4. 保护专注的时间段
+
+### 先安排最重要的任务
+把您最重要的事项作为一个时间段放进日历，这样其他任务就不会取代它的位置。
+
+### 使用60至90分钟的时间段
+对于深度工作，长时间不被打断的时段比短暂零散的时段更好。
+
+### 把相似的任务集中处理
+把发票、通话或回复集中分批处理，而不是整天都在做。我们关于开发票基础的指南解释了固定节奏如何有帮助。
+
+### 选择安静的地方
+如果您的店面或办公室很吵，就找一个安静的角落、戴上耳机，或安排一小时在外面，让自己能够思考。
+
+### 告诉别人您什么时候在专注
+让员工知道您什么时候不能被打扰，以及什么才算紧急。
+
+## 5. 处理打扰和聊天信息
+
+### 决定什么时候查看信息
+在固定的时间查看聊天和电邮，例如接近中午和下午中段，而不是每分钟都看。我们关于通过 WhatsApp 服务顾客的指南解释了如何控制聊天。
+
+### 使用快速回复和模板
+对常见问题的标准答复，每天可以多次节省几分钟。
+
+### 让员工处理常见问题
+给团队资料和权限去回答，这样他们就不必每次都来问您。
+
+### 礼貌地说“现在不方便”
+您可以告诉访客或同事，您会在某个时间再答复他们。大多数人都会接受。
+
+### 亲切地处理临时上门的要求
+对顾客，永远要抽出时间。对员工和供应商，问问是否可以等到某个时间，并把它记下来以免忘记。
+
+### 保留一份简短的“暂存清单”
+随时写下突然冒出的想法和要求，并在每周检视时处理，而不是中途切换任务。
+
+## 6. 建立简单的每日开始和收尾流程
+
+### 以五分钟的计划开始
+查看日历和当天的三个重点，并决定先做什么。
+
+### 及早做最难的任务
+在信息堆积之前，先在最重要的事项上取得进展。
+
+### 简短地与团队碰头
+一次简短的碰头或一条信息，能够定下一天的节奏，并避免许多打扰。我们关于薪资基础和员工排班的指南解释了如何据此安排班次。
+
+### 以五分钟的收尾结束
+记下已完成什么、什么要延续，以及明天的第一件事。用一份清晰的清单结束这一天。
+
+> 您无法做完所有事情，但可以选择先做什么，所以请保护那几个推动企业前进的小时，让其余的事情等一等或交给别人。
+
+### 保留午餐和休息
+休息能改善决策。我们关于休业与休息的指南解释了为什么有计划的休息能保护您的企业。
+
+## 7. 使用基本的日历和任务清单
+
+### 选一个日历和一份清单
+使用手机日历和一份简单的任务清单，避免把任务散落在笔记本、聊天记录和便利贴里。
+
+### 把任务放进日历
+有时间的任务，比躺在长清单上的任务更有可能完成。
+
+### 保持清单简短
+只显示本周的任务，其余的放在一个单独的“以后”清单里。
+
+### 每周检视并整理
+删除已完成或不再重要的事项，并把剩下的往后移。
+
+### 分享需要分享的
+对于涉及员工的任务，约定一个共享的地方来追踪。我们关于简易客户关系管理的指南解释了如何把记录保存在一个地方。
+
+## 8. 为下班后的信息设定界限，并检视要改变什么
+
+### 决定您可联系的时间
+选定您会回复顾客和员工的时段并告知他们。我们关于远程工作和混合办公的指南解释了如何设定清晰的期望。
+
+### 对员工公平
+避免期望他们在夜间或休息日迅速回复。请确认当前关于工作时间和休息日的规定。
+
+### 使用自动回复
+一条写明您的时间和回复时间的自动信息，能减轻每个人的压力。
+
+### 保护一天或一个晚上
+选择一个固定的时间留给家人、休息或学习，并把它当作不可更改的安排。
+
+### 检视什么该停止、开始和保留
+每个月问问自己应该停止做什么、开始做什么以及继续做什么，然后调整。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的记账员、虚拟助理和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚企业主在时间管理上常犯的错误
+
+- **让紧急的事挤掉重要的事。** 选出每周三个重点，并先把它们放进日历。
+- **什么都自己做。** 列出只有您能做的事，然后把其余的委派、自动化或停止。
+- **随时都能被找到。** 不断的信息会打断您的专注并让团队疲惫，所以请设定时间并使用自动回复。
+
+## 从哪里开始
+
+- **本周：** 追踪几天的时间，并记下最大的时间窃贼。
+- **接下来：** 进行一小时的每周检视，并选出三个重点。
+- **然后：** 每天安排一个专注的小时，并设定两个查看信息的时间。
+- **每个月：** 检视该停止、开始和保留什么，并调整您的流程。
+
+良好的时间管理不是为了做得更多，而是为了做重要的事。每周规划，保护您的专注，并放下别人可以处理的事情。`,
+        faqs: [
+          {
+            question: "为什么我作为企业主总是时间不够？",
+            answer:
+              "紧急的任务，例如信息、问题和小状况，会挤掉推动企业成长的重要工作。追踪一周的时间通常能看出时间在哪里流失，以及哪些任务别人也能处理。",
+          },
+          {
+            question: "我如何追踪时间花在哪里？",
+            answer:
+              "连续五到七天以半小时为单位记下您做了什么，然后把记录归入销售、顾客、人员、财务、行政和改善业务等类别。留意重复的打扰和别人也能做的任务。",
+          },
+          {
+            question: "每周检视应该包含什么？",
+            answer:
+              "在每周开始时用约一小时回顾您完成了什么、什么被耽搁了，选出三个重点，把它们分解成附有日期的小任务，并留出应对意外的空间。每周在同一时间进行。",
+          },
+          {
+            question: "我应该委派或自动化什么？",
+            answer:
+              "列出只有您能做的事，例如方向、关键关系和重大决定，并把例行任务连同清晰的指示交出去。把提醒、标准回复和定期发票自动化，并停止低价值的任务。",
+          },
+          {
+            question: "我如何保护专注的时间？",
+            answer:
+              "把您最重要的任务安排为60至90分钟的时间段，集中处理相似的任务，选择安静的地方，并告诉员工您什么时候在专注以及什么才算紧急。",
+          },
+          {
+            question: "我如何应对不断的聊天信息和打扰？",
+            answer:
+              "在固定的时间查看信息，使用快速回复和模板，让员工回答常见问题，礼貌地说“现在不方便”，并保留一份暂存清单，把随机的要求留到每周检视时处理。",
+          },
+          {
+            question: "我的每日流程应该是什么样的？",
+            answer:
+              "开始时做五分钟的计划，及早做最难的任务，与团队简短碰头，以五分钟的收尾记下延续的事项，并好好休息。使用一个日历和一份简短的任务清单。",
+          },
+          {
+            question: "我应该如何处理员工下班后的信息？",
+            answer:
+              "决定您可联系的时间，告知大家，并使用自动回复。避免期望他们在夜间或休息日迅速回复，并向相关机构或顾问确认当前关于工作时间和休息日的规定。",
+          },
+        ],
+      },
+      ms: {
+        title: "Perancangan Mingguan dan Pengurusan Masa untuk Pemilik Perniagaan Malaysia yang Sibuk",
+        excerpt:
+          "Pengurusan masa bagi pemilik perniagaan bukanlah tentang menyelitkan lebih banyak jam, tetapi tentang memutuskan apa yang layak mendapat perhatian anda. Panduan ini menunjukkan kepada PKS Malaysia cara menjejaki ke mana masa pergi, menjalankan pelan mingguan yang ringkas, mendelegasikan atau mengautomasikan, melindungi masa fokus, menangani gangguan dan menetapkan had yang sihat untuk mesej selepas waktu kerja.",
+        body: `Menjalankan perniagaan kecil selalunya terasa seperti ditarik ke sepuluh arah serentak. Pelanggan menghantar mesej, pembekal menelefon, kakitangan memerlukan jawapan, dan hari itu hilang dalam tugas kecil yang mendesak, meninggalkan kerja penting, seperti meningkatkan jualan, merancang aliran tunai atau melatih pasukan anda, tidak dibuat.
+
+Pengurusan masa bagi seorang pemilik bukanlah tentang memerah lebih banyak jam daripada sehari. Ia tentang memutuskan apa yang layak mendapat perhatian anda, melindungi masa untuknya, dan melepaskan yang selebihnya. Panduan ini menunjukkan cara menjalankan pelan mingguan yang mudah, memisahkan kerja anda sendiri daripada kerja yang boleh dilakukan orang lain, melindungi masa fokus, menangani gangguan, membina rutin harian yang ringkas, dan menetapkan had yang sihat.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau pekerjaan. Peraturan mengenai waktu bekerja, hari rehat dan menghubungi kakitangan selepas waktu kerja boleh berubah dan bergantung pada terma kakitangan anda, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda menetapkan jangkaan untuk pasukan anda.
+
+## 1. Fahami ke mana masa anda sebenarnya pergi
+
+### Mendesak tidak sama dengan penting
+Mesej dan masalah kecil terasa mendesak, tetapi kerja yang mengembangkan perniagaan anda selalunya senyap dan mudah ditangguhkan. Panduan kami tentang mendelegasikan dan mengelakkan keletihan pemilik menerangkan kos kekal dalam mod memadam api.
+
+### Jejaki masa anda selama seminggu
+Catat apa yang anda lakukan dalam blok setengah jam selama lima hingga tujuh hari. Anda akan cepat melihat di mana jam-jam itu bocor.
+
+### Kumpulkan masa ke dalam beberapa kategori
+Susun catatan anda kepada jualan, melayan pelanggan, menguruskan orang, wang, pentadbiran dan menambah baik perniagaan. Imbangannya sering mengejutkan anda.
+
+### Kenal pasti pencuri masa anda
+Yang biasa ialah kerap menyemak sembang, pelawat yang tidak dirancang, melakukan tugas yang boleh dilakukan orang lain, dan bertukar-tukar antara tugas.
+
+### Kira kos masa anda
+Bahagikan apa yang anda harap perolehi dalam sebulan dengan jam yang anda bekerja, dan bandingkan dengan tugas yang anda lakukan. Jika anda menghabiskan berjam-jam untuk kerja yang jauh lebih murah jika diupahkan, anda membayar terlalu mahal untuknya.
+
+### Kenali tenaga anda sendiri
+Perhatikan bila anda berfikir paling baik dan bila anda letih. Rancang kerja yang paling sukar pada waktu terbaik anda.
+
+## 2. Adakan semakan dan pelan mingguan yang ringkas
+
+### Adakan semakan mingguan
+Sediakan satu jam pada permulaan minggu untuk melihat apa yang akan datang dan memutuskan apa yang paling penting. Lakukannya pada masa yang sama setiap minggu supaya ia menjadi tabiat.
+
+### Lihat ke belakang dahulu
+Semak apa yang anda siapkan, apa yang tergelincir dan sebabnya. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti beberapa angka mudah.
+
+### Pilih tiga keutamaan
+Pilih tiga hasil yang akan menjadikan minggu itu berjaya, seperti menutup satu sebut harga, membetulkan satu proses, atau membuat susulan dengan pelanggan utama.
+
+### Pecahkan keutamaan kepada tugas
+Tukarkan setiap keutamaan kepada tugas kecil yang khusus dengan hari di sebelahnya. Tugas yang kabur kekal tidak siap.
+
+### Kongsi pelan dengan pasukan anda
+Beritahu kakitangan utama keutamaan anda untuk minggu itu, supaya mereka tahu apa yang perlu dilindungi dan apa yang boleh menunggu. Pelan yang dikongsi juga menghalang orang daripada mengganggu anda tentang perkara yang telah anda putuskan.
+
+### Tinggalkan ruang untuk perkara tidak dijangka
+Jangan rancang setiap jam. Tinggalkan ruang kosong untuk kejutan, supaya satu masalah tidak merosakkan seluruh minggu.
+
+## 3. Pisahkan kerja anda sendiri daripada kerja yang boleh dilakukan orang lain
+
+### Senaraikan apa yang hanya anda boleh lakukan
+Contohnya menetapkan hala tuju, hubungan utama, keputusan besar dan meluluskan wang. Ini layak mendapat masa terbaik anda.
+
+### Delegasikan apa yang boleh dilakukan orang lain
+Serahkan tugas rutin, dengan arahan yang jelas. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara memudahkan pendelegasian.
+
+### Automasikan tugas berulang
+Peringatan, balasan standard dan invois berulang boleh berjalan tanpa anda. Panduan kami tentang menggunakan alat AI dalam perniagaan kecil anda menerangkan cara menjimatkan masa dengan selamat.
+
+### Hentikan tugas bernilai rendah
+Sesetengah tugas memberi pulangan yang sedikit. Tanya sama ada sesiapa akan perasan jika anda berhenti.
+
+### Percayai pasukan anda dan semak hasil
+Setujui rupa hasil yang baik, dan semak hasilnya dan bukannya memerhati prosesnya. Panduan kami tentang memberi maklum balas kakitangan dan penilaian prestasi menerangkan caranya.
+
+## 4. Lindungi blok masa yang fokus
+
+### Jadualkan tugas paling penting dahulu
+Letakkan keutamaan teratas anda dalam kalendar sebagai satu blok, supaya tugas lain tidak mengambil tempatnya.
+
+### Gunakan blok 60 hingga 90 minit
+Tempoh panjang tanpa gangguan lebih baik untuk kerja mendalam daripada yang pendek dan bertaburan.
+
+### Kelompokkan tugas yang serupa
+Lakukan invois, panggilan atau balasan secara kelompok dan bukannya sepanjang hari. Panduan kami tentang asas pengeluaran invois menerangkan bagaimana rentak tetap membantu.
+
+### Pilih tempat yang sunyi
+Jika kedai atau pejabat anda bising, gunakan sudut yang sunyi, fon kepala, atau satu jam di luar tapak, supaya anda boleh berfikir.
+
+### Beritahu orang bila anda sedang fokus
+Beritahu kakitangan bila anda tidak boleh diganggu, dan apa yang dikira mendesak.
+
+## 5. Tangani gangguan dan mesej sembang
+
+### Putuskan bila anda menyemak mesej
+Semak sembang dan e-mel pada waktu yang ditetapkan, seperti lewat pagi dan pertengahan petang, dan bukannya setiap minit. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara mengawal sembang.
+
+### Gunakan balasan pantas dan templat
+Jawapan standard kepada soalan biasa menjimatkan beberapa minit berkali-kali sehari.
+
+### Biarkan kakitangan mengendalikan soalan biasa
+Beri pasukan anda maklumat dan kuasa untuk menjawab, supaya mereka tidak perlu bertanya anda setiap kali.
+
+### Katakan "bukan sekarang" dengan sopan
+Anda boleh memberitahu pelawat atau rakan sekerja bahawa anda akan menghubungi mereka pada masa yang ditetapkan. Kebanyakan orang menerimanya.
+
+### Layan permintaan datang sendiri dengan baik
+Untuk pelanggan, sentiasa luangkan masa. Untuk kakitangan dan pembekal, tanya sama ada ia boleh menunggu sehingga masa tertentu, dan catatkannya supaya tidak terlupa.
+
+### Simpan "senarai letak" yang ringkas
+Tuliskan idea dan permintaan rawak apabila ia muncul, dan uruskannya dalam semakan mingguan anda dan bukannya bertukar tugas.
+
+## 6. Bina rutin permulaan dan penutup harian yang mudah
+
+### Mulakan dengan pelan lima minit
+Lihat kalendar dan tiga keutamaan anda untuk hari itu, dan putuskan apa yang akan anda lakukan dahulu.
+
+### Lakukan tugas paling sukar awal
+Sebelum mesej bertimbun, buat kemajuan pada keutamaan teratas anda.
+
+### Berhubung dengan pasukan anda secara ringkas
+Perjumpaan atau mesej ringkas boleh menetapkan hari dan mencegah banyak gangguan. Panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan cara merancang syif berdasarkannya.
+
+### Akhiri dengan penutupan lima minit
+Catat apa yang telah selesai, apa yang disambung, dan tugas pertama untuk esok. Tutup hari dengan senarai yang jelas.
+
+> Anda tidak boleh melakukan semuanya, tetapi anda boleh memilih apa yang dilakukan dahulu, jadi lindungi beberapa jam yang menggerakkan perniagaan ke hadapan dan biarkan yang selebihnya menunggu atau diserahkan.
+
+### Kekalkan makan tengah hari dan rehat anda
+Rehat memperbaiki keputusan. Panduan kami tentang menutup untuk cuti dan berehat menerangkan mengapa rehat yang dirancang melindungi perniagaan anda.
+
+## 7. Gunakan kalendar dan senarai tugas yang asas
+
+### Pilih satu kalendar dan satu senarai
+Gunakan kalendar telefon dan senarai tugas yang mudah, dan elakkan menaburkan tugas dalam buku nota, sembang dan nota lekat.
+
+### Letakkan tugas dalam kalendar
+Tugas yang mempunyai masa lebih mungkin dibuat daripada yang berada dalam senarai panjang.
+
+### Pastikan senarai ringkas
+Tunjukkan hanya tugas minggu ini, dan simpan selebihnya dalam senarai "kemudian" yang berasingan.
+
+### Semak dan kemaskan setiap minggu
+Padamkan apa yang sudah siap atau tidak lagi penting, dan alihkan apa yang tinggal.
+
+### Kongsi apa yang perlu dikongsi
+Untuk tugas yang melibatkan kakitangan, setujui satu tempat bersama untuk menjejakinya. Panduan kami tentang CRM mudah menerangkan cara menyimpan rekod di satu tempat.
+
+## 8. Tetapkan had untuk mesej selepas waktu kerja dan semak apa yang perlu diubah
+
+### Putuskan waktu anda boleh dihubungi
+Pilih waktu anda akan membalas pelanggan dan kakitangan, dan beritahu mereka. Panduan kami tentang kerja jauh dan susunan hibrid menerangkan cara menetapkan jangkaan yang jelas.
+
+### Berlaku adil kepada kakitangan anda
+Elakkan mengharapkan balasan pantas pada waktu malam atau hari rehat. Sahkan peraturan semasa mengenai waktu bekerja dan hari rehat.
+
+### Gunakan balasan automatik
+Mesej automatik yang menyatakan waktu anda dan bila anda akan membalas mengurangkan tekanan untuk semua orang.
+
+### Lindungi satu hari atau petang
+Pilih masa tetap untuk keluarga, rehat atau belajar, dan anggapnya sebagai tetap.
+
+### Semak apa yang perlu dihentikan, dimulakan dan dikekalkan
+Setiap bulan, tanya apa yang patut anda berhenti lakukan, mula lakukan dan terus lakukan, kemudian laraskan.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pegawai simpan kira, pembantu maya dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa pemilik perniagaan Malaysia dengan masa mereka
+
+- **Membiarkan tugas mendesak menyisihkan yang penting.** Pilih tiga keutamaan mingguan dan letakkannya dalam kalendar dahulu.
+- **Melakukan segala-galanya sendiri.** Senaraikan apa yang hanya anda boleh lakukan, kemudian delegasikan, automasikan atau hentikan selebihnya.
+- **Sentiasa boleh dihubungi.** Mesej berterusan memecahkan fokus anda dan memenatkan pasukan, jadi tetapkan waktu dan gunakan balasan automatik.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Jejaki masa anda selama beberapa hari dan catat pencuri masa terbesar anda.
+- **Seterusnya:** Adakan semakan mingguan selama satu jam dan pilih tiga keutamaan.
+- **Kemudian:** Sediakan satu jam fokus setiap hari dan tetapkan dua waktu untuk menyemak mesej.
+- **Setiap bulan:** Semak apa yang perlu dihentikan, dimulakan dan dikekalkan, dan laraskan rutin anda.
+
+Pengurusan masa yang baik bukan tentang melakukan lebih banyak, tetapi tentang melakukan apa yang penting. Rancang setiap minggu, lindungi fokus anda, dan lepaskan apa yang boleh dikendalikan orang lain.`,
+        faqs: [
+          {
+            question: "Mengapa saya tidak pernah cukup masa sebagai pemilik perniagaan?",
+            answer:
+              "Tugas mendesak seperti mesej, soalan dan masalah kecil menyisihkan kerja penting yang mengembangkan perniagaan. Menjejaki masa anda selama seminggu biasanya menunjukkan di mana jam-jam bocor dan tugas mana yang boleh dikendalikan orang lain.",
+          },
+          {
+            question: "Bagaimana saya menjejaki ke mana masa saya pergi?",
+            answer:
+              "Catat apa yang anda lakukan dalam blok setengah jam selama lima hingga tujuh hari, kemudian kumpulkan catatan itu ke dalam kategori seperti jualan, pelanggan, orang, wang, pentadbiran dan menambah baik perniagaan. Cari gangguan berulang dan tugas yang boleh dilakukan orang lain.",
+          },
+          {
+            question: "Apakah yang patut ada dalam semakan mingguan?",
+            answer:
+              "Kira-kira satu jam pada permulaan minggu untuk melihat ke belakang apa yang anda siapkan dan apa yang tergelincir, memilih tiga keutamaan, memecahkannya kepada tugas kecil dengan hari yang dilampirkan, dan meninggalkan ruang untuk kejutan. Lakukannya pada masa yang sama setiap minggu.",
+          },
+          {
+            question: "Apakah yang patut saya delegasikan atau automasikan?",
+            answer:
+              "Senaraikan apa yang hanya anda boleh lakukan, seperti hala tuju, hubungan utama dan keputusan besar, dan serahkan tugas rutin dengan arahan yang jelas. Automasikan peringatan, balasan standard dan invois berulang, dan hentikan tugas bernilai rendah.",
+          },
+          {
+            question: "Bagaimana saya melindungi masa yang fokus?",
+            answer:
+              "Jadualkan tugas paling penting anda sebagai blok 60 hingga 90 minit, kelompokkan tugas yang serupa, pilih tempat yang sunyi, dan beritahu kakitangan bila anda sedang fokus dan apa yang dikira mendesak.",
+          },
+          {
+            question: "Bagaimana saya menangani mesej sembang dan gangguan yang berterusan?",
+            answer:
+              "Semak mesej pada waktu yang ditetapkan, gunakan balasan pantas dan templat, biarkan kakitangan menjawab soalan biasa, katakan \"bukan sekarang\" dengan sopan, dan simpan senarai letak untuk permintaan rawak yang diuruskan dalam semakan mingguan anda.",
+          },
+          {
+            question: "Bagaimanakah rupa rutin harian saya?",
+            answer:
+              "Pelan lima minit pada permulaan, tugas paling sukar awal, perjumpaan ringkas dengan pasukan, penutupan lima minit yang mencatat apa yang disambung, dan rehat yang sewajarnya. Gunakan satu kalendar dan satu senarai tugas yang ringkas.",
+          },
+          {
+            question: "Bagaimana saya patut menangani mesej selepas waktu kerja dengan kakitangan?",
+            answer:
+              "Putuskan waktu anda boleh dihubungi, beritahu orang, dan gunakan balasan automatik. Elakkan mengharapkan balasan pantas pada waktu malam atau hari rehat, dan sahkan peraturan semasa mengenai waktu bekerja dan hari rehat dengan pihak berkuasa berkaitan atau penasihat.",
+          },
+        ],
+      },
+    },
+  },
 ];

@@ -15,20 +15,21 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Business Gifting, Hampers, and Corporate Hospitality for Malaysian SMEs**
-   — Why thoughtful gifts strengthen customer and supplier relationships,
-   planning around festive periods and budgets, choosing gifts that suit
-   different cultures and dietary needs, building simple hampers and
-   corporate gift packages to sell, pricing and margins, ordering and
-   packing ahead of peaks, keeping gifts ethical and within company policy
-   (to hedge, follow current anti-bribery guidance and confirm tax
-   treatment with an adviser), personal notes and delivery, and tracking
-   what actually brings customers back.
+1. **Preventing Theft, Fraud, and Shrinkage in Malaysian Small Businesses**
+   — Why small losses add up, the common forms of shop theft, staff
+   dishonesty, supplier and invoice fraud and online payment scams, simple
+   cash-handling and stock-count routines, separating duties so one person
+   cannot control a whole process, basic CCTV and access controls (to
+   hedge, follow current privacy and data protection rules for cameras),
+   handling a suspected case fairly and calmly, when to involve the
+   police or an adviser, insurance considerations, and building an
+   honest, well-run workplace culture.
 
-2. **Weekly Planning and Time Management for Busy Malaysian Business Owners**
-   — Why owners lose hours to urgent but unimportant tasks, a simple
-   weekly review and plan, separating the work only you can do from what
-   can be delegated or automated, protecting blocks of focused time,
-   handling interruptions and chat messages, a short daily start-up and
-   shutdown routine, using a basic calendar and task list, setting limits
-   for after-hours messages, and reviewing what to stop, start and keep.
+2. **Preparing for Inspections and Spot Checks by Authorities: A Practical Guide for Malaysian SMEs**
+   — Why inspections happen and what officers usually look for, keeping
+   licences, permits and records in one place, a simple readiness checklist
+   for premises, staff and documents, training staff on who to call and
+   how to respond politely, what to do on the day, requesting
+   identification and keeping notes, handling findings and deadlines,
+   fixing issues and following up (to hedge, requirements differ by
+   industry and authority, so confirm what applies with each authority).
