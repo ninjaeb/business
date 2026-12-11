@@ -67367,4 +67367,1332 @@ Pengurusan masa yang baik bukan tentang melakukan lebih banyak, tetapi tentang m
       },
     },
   },
+  {
+    slug: "preventing-theft-fraud-and-shrinkage-in-malaysian-small-businesses",
+    title: "Preventing Theft, Fraud, and Shrinkage in Malaysian Small Businesses",
+    seoTitle: "Preventing Theft, Fraud and Shrinkage for Malaysian SMEs",
+    seoDescription:
+      "Protect your profit from theft, fraud and shrinkage: simple cash and stock routines, separated duties, responsible CCTV and a fair way to handle suspicion.",
+    coverImage: {
+      file: "preventing-theft-fraud-and-shrinkage-in-malaysian-small-businesses-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with long dark curly hair in a grey work jacket holding a black clipboard and looking at the camera between tall red-and-grey storage shelves in a dim warehouse",
+      altTranslations: {
+        zh: "一位留着深色长卷发、身穿灰色工作外套的女士拿着黑色写字板，站在昏暗仓库里红灰色的高大货架之间望向镜头",
+        ms: "Seorang wanita berambut ikal panjang gelap berjaket kerja kelabu memegang papan klip hitam dan memandang kamera di antara rak penyimpanan tinggi berwarna merah dan kelabu di sebuah gudang yang malap",
+      },
+    },
+    contentImages: {
+      stock: {
+        file: "preventing-theft-fraud-and-shrinkage-in-malaysian-small-businesses-stock.webp",
+        mimeType: "image/webp",
+        alt: "A blonde woman in a grey striped top holding a tablet beside a clothing rail in a boutique, looking down at the screen",
+        altTranslations: {
+          zh: "一位金发女士身穿灰色条纹上衣，站在精品店的衣架旁拿着平板电脑，低头看着屏幕",
+          ms: "Seorang wanita berambut perang berbaju belang kelabu memegang tablet di sebelah rak pakaian di sebuah butik sambil memandang ke skrin",
+        },
+        after: "Count a small set of fast-moving or high-value items every week, not just once a year.",
+        afterTranslations: {
+          zh: "每周清点一小批畅销或高价值的商品，而不是一年只清点一次。",
+          ms: "Kira sekumpulan kecil barang yang laju terjual atau bernilai tinggi setiap minggu, bukan hanya sekali setahun.",
+        },
+      },
+    },
+    excerpt:
+      "Most small businesses lose money quietly, through shop theft, staff dishonesty, supplier fraud and payment scams, rather than dramatic robberies. This guide shows Malaysian SMEs how to set up simple cash and stock routines, separate duties, use cameras responsibly, handle a suspected case fairly, and build an honest workplace.",
+    body: `Most small business owners do not lose money to dramatic robberies. They lose it quietly: a few items walk out of the shop, a till is a little short, a supplier invoice is paid twice, or a customer's payment turns out to be fake. Each loss looks small, but together they can erase the profit from a good month.
+
+You do not need a security team or expensive equipment to protect your business. A few simple habits, a clear division of tasks, and a culture where honesty is normal will prevent most losses, and help you spot the rest early. This guide shows the common forms of theft and fraud, how to set up simple cash and stock routines, how to use cameras and access controls responsibly, and how to handle a suspected case fairly.
+
+This is general information, not legal advice. Rules on employment, discipline, privacy, CCTV, personal data, and reporting crimes can change and depend on the facts, so confirm what applies with the relevant authority or an adviser before you act on a suspicion, install cameras, or take action against anyone.
+
+## 1. Understand how small losses add up
+
+### Shrinkage is more than theft
+Shrinkage means stock or money you cannot account for. It includes theft, but also damage, counting mistakes, supplier errors, and waste. Our guide on reducing waste and spoilage explains how to measure the last of these.
+
+### Small leaks matter
+A few ringgit a day can add up to a large sum over a year, and the cost is in profit, not just revenue.
+
+### Most losses are opportunities, not plans
+Many cases happen because a chance was there, such as one person handling all the cash, rather than because someone planned for months. Removing the chance removes much of the risk.
+
+### Trust and controls go together
+Checking systems is not an insult to your team. Good controls protect honest staff from suspicion too.
+
+### Know your starting point
+Before changing anything, note how often your counts are out and where. Our guide on bookkeeping and accounting basics explains how to keep records you can compare.
+
+## 2. Know the common forms of theft and fraud
+
+### Shop theft by customers
+Typical forms include hiding items, switching price tags, and distraction by a group. Layout and staff presence matter most here.
+
+### Staff dishonesty
+This can mean taking cash, giving unauthorised discounts to friends, "forgetting" to ring up sales, or taking stock. It is usually small at first.
+
+### Supplier and invoice fraud
+Watch for duplicate invoices, short deliveries, invoices for goods never received, and sudden changes to a supplier's bank details. Our guide on managing supplier relationships and negotiating better terms explains how to build clear routines.
+
+### Online payment scams
+Examples include fake transfer slips, payment screenshots that are not real, and overpayment tricks. Our guide on accepting digital payments in Malaysia explains how to confirm that money has actually arrived.
+
+### Delivery and refund abuse
+Claiming an item never arrived, or returning a different item, can be genuine or abusive. Clear records help you tell the difference. Our guide on customer complaints, refunds, and consumer rights explains how to handle these fairly.
+
+## 3. Set up simple cash-handling routines
+
+### Count the till at the start and end of each shift
+Record the opening float and closing total, and let the person who counts sign the sheet.
+
+### Use the till for every sale
+Ring up every sale, and give a receipt or confirmation. Cash taken outside the till is hard to trace.
+
+### Bank cash regularly
+Do not leave large sums on the premises. Deposit often, and vary the time and route if you carry cash.
+
+### Keep personal money out of the till
+Mixing staff or owner money with takings makes errors and theft hard to spot.
+
+### Make refunds and voids visible
+Require a note and a second person's approval for refunds and voided sales above a set amount. Our guide on invoicing basics explains how to keep a clear paper trail.
+
+## 4. Count and control stock
+
+### Do regular spot counts
+Count a small set of fast-moving or high-value items every week, not just once a year. Differences show up early and are easier to explain.
+
+### Receive deliveries carefully
+Check quantities and quality against the order on arrival, and sign only for what you received. Our guide on managing inventory and stock explains how to plan counts.
+
+### Tag and place valuable items wisely
+Keep small, high-value items in view of the counter or in a locked display. Our guide on store layout and visual merchandising explains how layout reduces losses.
+
+### Control stock room access
+Limit who has keys, and keep a simple record of who enters and takes items.
+
+### Record damaged and sample items
+Write down stock that is damaged, given as samples, or used for staff, so that missing items have an explanation.
+
+## 5. Separate duties so one person cannot control everything
+
+### Do not let one person do it all
+The person who orders stock should not also receive it, and the person who handles cash should not also reconcile the books. Our guide on delegating and avoiding owner burnout explains how to share tasks safely.
+
+### Add a second pair of eyes
+A simple review by another person, such as checking invoices before payment, catches many errors and frauds.
+
+### Rotate tasks and take leave
+Fraud is often discovered when the usual person is away. Encourage staff to take their leave, and rotate key tasks occasionally.
+
+### Approve payments yourself, or in two steps
+Check the payee and amount before releasing money, especially for new suppliers or changed bank details.
+
+### Review the numbers regularly
+Compare sales, stock, and cash each week. Our guide on tracking business performance with KPIs explains which figures to watch.
+
+## 6. Use cameras and access controls responsibly
+
+### Consider simple deterrents first
+Good lighting, clear sightlines, mirrors, and visible staff reduce theft without any equipment.
+
+### Use CCTV with care
+Cameras can deter and help investigations, but they involve personal data. Our guide on PDPA compliance for Malaysian SMEs explains the main ideas, and you should confirm the current rules on cameras, signage, and storing footage.
+
+### Place cameras where they make sense
+Cover entrances, tills, and stock areas, and never in private spaces such as toilets or changing rooms.
+
+### Tell people they are being recorded
+Put up a clear notice, and explain to staff what is recorded and why.
+
+### Protect keys, codes, and passwords
+Change codes when staff leave, and give each person their own login. Our guide on cybersecurity for small businesses explains simple protections.
+
+> Most losses are prevented not by catching someone, but by making honesty the easy path, so count regularly, divide tasks, and check the numbers.
+
+### Lock up properly
+Secure doors, shutters, and the safe, and check the premises at closing.
+
+## 7. Handle a suspected case fairly and calmly
+
+### Stay calm and gather facts
+Write down what you saw, when, and what records support it. Avoid accusing anyone before you know what happened.
+
+### Keep it confidential
+Limit who knows, to protect the person if they are innocent, and the investigation if they are not.
+
+### Talk to the person fairly
+Give them a chance to explain, and listen. Our guide on workplace conflict and staff complaints explains how to handle these conversations.
+
+### Get advice before taking action
+Rules on discipline and termination apply, so check what is required. Our guide on terminating an employee in Malaysia explains the main areas, and you should confirm the current rules.
+
+### Know when to involve the authorities
+For serious theft, fraud, or threats, consider making a police report, and keep copies of your evidence. Confirm the right steps with an adviser.
+
+## 8. Build an honest, well-run workplace
+
+### Set clear rules and share them
+Explain what is not acceptable, such as taking stock or giving unauthorised discounts, and put it in writing. Our guide on employee handbook and HR policies explains how.
+
+### Treat staff fairly
+Fair pay, respect, and clear expectations reduce the temptation to cheat. Our guide on keeping your best people explains what keeps staff engaged.
+
+### Make it safe to speak up
+Let staff raise concerns about errors or suspicious behaviour, and thank them when they do.
+
+### Consider insurance
+Some policies cover theft or employee dishonesty, with conditions. Our guide on business insurance for Malaysian SMEs explains what to check.
+
+### Review and improve
+After any incident, ask what chance allowed it, and fix the process rather than only the person.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find security providers, accountants, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make about theft and fraud
+
+- **Letting one person handle everything.** One person ordering, receiving, handling cash, and reconciling creates easy opportunities, so divide the tasks.
+- **Never counting or checking.** You cannot fix losses you do not measure, so do regular spot counts and review the numbers.
+- **Acting on suspicion without facts or advice.** Wrongful accusations can create legal and morale problems, so gather facts and get advice first.
+
+## Where to start
+
+- **This week:** Count the till at shift start and end, and do a spot count of ten key items.
+- **Next:** Divide one task, such as ordering and receiving, between two people.
+- **Then:** Add a simple approval step for refunds, voids, and supplier bank-detail changes.
+- **Every month:** Review sales, stock, and cash differences, and fix the process behind any gap.
+
+Preventing loss is mostly about routines and fairness, not suspicion. Count regularly, divide the tasks, and make honesty the easy path.`,
+    faqs: [
+      {
+        question: "What is shrinkage?",
+        answer:
+          "Shrinkage is stock or money you cannot account for. It includes theft by customers or staff, but also damage, counting mistakes, supplier errors, and waste. Measuring it is the first step to reducing it.",
+      },
+      {
+        question: "What are the most common forms of theft and fraud in small businesses?",
+        answer:
+          "Shop theft by customers, staff dishonesty such as taking cash or giving unauthorised discounts, supplier and invoice fraud, online payment scams such as fake transfer slips, and delivery or refund abuse.",
+      },
+      {
+        question: "How can I handle cash more safely?",
+        answer:
+          "Count the till at the start and end of each shift, ring up every sale, bank cash regularly, keep personal money out of the till, and require a note and a second person's approval for refunds and voids above a set amount.",
+      },
+      {
+        question: "How often should I count stock?",
+        answer:
+          "Count a small set of fast-moving or high-value items every week rather than only once a year, receive deliveries carefully, limit stock room access, and record damaged and sample items so missing stock has an explanation.",
+      },
+      {
+        question: "What does separating duties mean?",
+        answer:
+          "Make sure no single person controls a whole process, for example the person who orders stock does not also receive it, and the person who handles cash does not also reconcile the books. Add a second pair of eyes to payments and rotate key tasks.",
+      },
+      {
+        question: "Can I install CCTV in my shop?",
+        answer:
+          "Often yes, but cameras involve personal data. Put up a clear notice, cover entrances, tills, and stock areas, never private spaces like toilets, and confirm the current rules on cameras, signage, and storing footage with the relevant authority or an adviser.",
+      },
+      {
+        question: "What should I do if I suspect an employee of stealing?",
+        answer:
+          "Stay calm, gather facts and records, keep it confidential, and give the person a fair chance to explain. Get advice on employment and discipline rules before taking action, and consider a police report for serious cases.",
+      },
+      {
+        question: "How do I spot online payment scams?",
+        answer:
+          "Confirm that money has actually arrived in your account rather than trusting a screenshot or slip, be wary of overpayment tricks, and check changed bank details with the supplier through a known number before paying.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "预防马来西亚小型企业的盗窃、欺诈和存货损耗",
+        excerpt:
+          "大多数小企业是悄悄地亏损，原因是店内盗窃、员工不诚实、供应商欺诈和付款骗局，而不是惊天动地的抢劫。本指南向马来西亚中小企业介绍如何建立简单的现金和库存流程，分开职责，负责任地使用摄像头，公平地处理疑似案件，并建立诚实的工作环境。",
+        body: `大多数小企业主并不是因为惊天动地的抢劫而亏损。他们是悄悄地亏损：几件商品从店里不翼而飞，收银机里少了一点钱，供应商的发票被付了两次，或者顾客的付款原来是假的。每一笔损失看起来都很小，但加起来可以抹掉一个好月份的利润。
+
+您不需要保安团队或昂贵的设备来保护企业。几个简单的习惯、清晰的任务分工，以及把诚实当作常态的文化，就能防止大部分损失，并帮助您及早发现其余的问题。本指南将介绍常见的盗窃和欺诈形式，如何建立简单的现金和库存流程，如何负责任地使用摄像头和门禁，以及如何公平地处理疑似案件。
+
+这是一般性信息，不构成法律意见。关于雇佣、纪律处分、隐私、闭路电视、个人资料和报案的规定可能会改变，并取决于事实情况，所以在对怀疑采取行动、安装摄像头或对任何人采取措施之前，请向相关机构或顾问确认适用的规定。
+
+## 1. 了解小额损失如何累积
+
+### 损耗不只是盗窃
+损耗是指您无法交代去向的存货或金钱。它包括盗窃，也包括损坏、点数错误、供应商出错和浪费。我们关于减少浪费和变质的指南解释了如何衡量最后这一项。
+
+### 小漏洞也很重要
+每天几令吉，一年下来可能累积成一大笔钱，而且损失的是利润，不只是营业额。
+
+### 大多数损失源于机会，而不是预谋
+许多案件的发生，是因为有机会，例如由一个人经手所有现金，而不是因为有人谋划了几个月。消除机会就消除了大部分风险。
+
+### 信任和控制是并存的
+检查系统并不是对团队的侮辱。良好的控制也能保护诚实的员工免受怀疑。
+
+### 了解您的起点
+在做任何改变之前，记下您的盘点多久出现一次差异，以及出在哪里。我们关于簿记和会计基础的指南解释了如何保存可供比较的记录。
+
+## 2. 认识常见的盗窃和欺诈形式
+
+### 顾客的店内盗窃
+典型的形式包括藏匿商品、调换价签，以及团体分散注意力。在这方面，店面布局和员工在场最为重要。
+
+### 员工不诚实
+这可能意味着拿走现金、给朋友未经授权的折扣、“忘了”输入销售，或拿走存货。一开始通常金额很小。
+
+### 供应商和发票欺诈
+留意重复的发票、短少的送货、为从未收到的货物开出的发票，以及供应商银行资料的突然更改。我们关于管理供应商关系和争取更好条款的指南解释了如何建立清晰的流程。
+
+### 网络付款骗局
+例子包括假的转账单、不真实的付款截图和多付款项的骗术。我们关于在马来西亚接受数码付款的指南解释了如何确认款项确实已经到账。
+
+### 配送和退款滥用
+声称商品没有送到，或退回不同的商品，可能是真实的，也可能是滥用。清晰的记录能帮助您分辨。我们关于顾客投诉、退款和消费者权益的指南解释了如何公平处理这些情况。
+
+## 3. 建立简单的现金处理流程
+
+### 在每个班次开始和结束时清点收银机
+记录开始时的零钱和结束时的总额，并让清点的人在表上签名。
+
+### 每笔销售都通过收银机
+输入每一笔销售，并提供收据或确认。在收银机之外收取的现金很难追查。
+
+### 定期把现金存入银行
+不要在店内留下大笔款项。经常存款，如果您自己携带现金，要变换时间和路线。
+
+### 不要把个人的钱放进收银机
+把员工或老板的钱与营业款混在一起，会使错误和盗窃难以发现。
+
+### 让退款和作废可见
+对超过一定金额的退款和作废销售，要求附上说明并由第二个人批准。我们关于开发票基础的指南解释了如何保留清晰的书面记录。
+
+## 4. 清点并控制存货
+
+### 定期抽查清点
+每周清点一小批畅销或高价值的商品，而不是一年只清点一次。差异会及早显现，也更容易解释。
+
+### 仔细验收送货
+到货时对照订单检查数量和质量，只为实际收到的东西签收。我们关于管理库存和存货的指南解释了如何规划清点。
+
+### 明智地标示和摆放贵重物品
+把小而贵重的物品放在收银台的视线范围内或上锁的展示柜里。我们关于店铺布局和视觉陈列的指南解释了布局如何减少损失。
+
+### 控制库房的出入
+限制谁拥有钥匙，并简单记录谁进入以及拿走了什么。
+
+### 记录损坏品和样品
+写下损坏、当作样品送出或供员工使用的存货，让缺少的物品有个说明。
+
+## 5. 分开职责，让任何一个人都无法掌控一切
+
+### 不要让一个人包办所有事情
+订购存货的人不应该同时验收，经手现金的人不应该同时核对账目。我们关于授权和避免老板倦怠的指南解释了如何安全地分担工作。
+
+### 增加第二双眼睛
+由另一个人做一次简单的复核，例如付款前检查发票，就能发现许多错误和欺诈。
+
+### 轮换任务并让员工休假
+欺诈往往在惯常负责的人不在时被发现。鼓励员工休假，并偶尔轮换关键任务。
+
+### 亲自批准付款，或分两步批准
+在放款之前检查收款人和金额，尤其是对新供应商或更改了银行资料的情况。
+
+### 定期检视数字
+每周比较销售、存货和现金。我们关于用关键绩效指标追踪企业表现的指南解释了应该关注哪些数字。
+
+## 6. 负责任地使用摄像头和门禁
+
+### 先考虑简单的威慑办法
+良好的照明、清晰的视线、镜子和看得见的员工，不需要任何设备就能减少盗窃。
+
+### 谨慎使用闭路电视
+摄像头可以起到威慑和协助调查的作用，但它们涉及个人资料。我们关于马来西亚中小企业遵守个人资料保护法令的指南解释了主要概念，您应该确认当前关于摄像头、标示和储存录像的规定。
+
+### 把摄像头安装在合理的位置
+覆盖入口、收银台和存货区，绝不要安装在厕所或更衣室等私密空间。
+
+### 告知人们他们正被录像
+张贴清晰的告示，并向员工说明录下什么以及原因。
+
+### 保护钥匙、密码和登录资料
+员工离职时更换密码，并让每个人拥有自己的登录账号。我们关于小型企业网络安全的指南解释了简单的保护措施。
+
+> 大多数损失不是靠抓到某个人来防止的，而是靠让诚实成为最容易走的路，所以请定期清点、分工，并检查数字。
+
+### 妥善上锁
+锁好门、卷闸和保险箱，并在打烊时检查店面。
+
+## 7. 公平而冷静地处理疑似案件
+
+### 保持冷静并收集事实
+写下您看到了什么、什么时候，以及有哪些记录可以佐证。在弄清楚发生了什么之前，避免指控任何人。
+
+### 保密
+限制知情的人，以便在对方无辜时保护他们，在对方有问题时保护调查。
+
+### 公平地与当事人谈话
+给他们解释的机会，并认真倾听。我们关于职场冲突和员工投诉的指南解释了如何处理这类谈话。
+
+### 在采取行动之前先征求意见
+纪律处分和终止雇佣有相关的规定，所以请查清楚需要什么。我们关于在马来西亚终止雇佣员工的指南解释了主要方面，您应该确认当前的规定。
+
+### 知道何时通知有关当局
+对于严重的盗窃、欺诈或威胁，可以考虑报警，并保留证据的副本。请向顾问确认正确的步骤。
+
+## 8. 建立诚实、管理良好的工作环境
+
+### 订立清晰的规则并告知大家
+说明什么是不可接受的，例如拿走存货或给予未经授权的折扣，并写成书面文字。我们关于员工手册和人事政策的指南解释了做法。
+
+### 公平对待员工
+公平的薪酬、尊重和清晰的期望，会减少作弊的诱惑。我们关于留住最佳员工的指南解释了什么能让员工保持投入。
+
+### 让人们敢于开口
+让员工可以提出关于错误或可疑行为的疑虑，并在他们这样做时表示感谢。
+
+### 考虑保险
+有些保单涵盖盗窃或员工不诚实行为，但附有条件。我们关于马来西亚中小企业商业保险的指南解释了该检查什么。
+
+### 检讨并改进
+在任何事件之后，问问是什么机会让它发生，并修正流程，而不只是处理那个人。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的保安服务商、会计师和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在盗窃和欺诈问题上常犯的错误
+
+- **让一个人包办所有事情。** 一个人同时订货、验收、经手现金并核对账目，会制造轻易得手的机会，所以请分开任务。
+- **从不清点或检查。** 无法衡量的损失就无法修正，所以请定期抽查清点并检视数字。
+- **在没有事实或意见的情况下就根据怀疑采取行动。** 错误的指控可能带来法律和士气问题，所以请先收集事实并征求意见。
+
+## 从哪里开始
+
+- **本周：** 在班次开始和结束时清点收银机，并抽查清点十件关键商品。
+- **接下来：** 把一项任务，例如订货和验收，分给两个人。
+- **然后：** 为退款、作废和供应商银行资料更改增加一个简单的批准步骤。
+- **每个月：** 检视销售、存货和现金的差异，并修正任何缺口背后的流程。
+
+防止损失主要靠流程和公平，而不是猜疑。定期清点，分开任务，让诚实成为最容易走的路。`,
+        faqs: [
+          {
+            question: "什么是存货损耗？",
+            answer:
+              "损耗是指您无法交代去向的存货或金钱。它包括顾客或员工的盗窃，也包括损坏、点数错误、供应商出错和浪费。衡量它是减少损耗的第一步。",
+          },
+          {
+            question: "小型企业中最常见的盗窃和欺诈形式有哪些？",
+            answer:
+              "顾客的店内盗窃、员工不诚实（例如拿走现金或给予未经授权的折扣）、供应商和发票欺诈、假转账单之类的网络付款骗局，以及配送或退款滥用。",
+          },
+          {
+            question: "我如何更安全地处理现金？",
+            answer:
+              "在每个班次开始和结束时清点收银机，输入每一笔销售，定期把现金存入银行，不要把个人的钱放进收银机，并对超过一定金额的退款和作废要求附上说明并由第二个人批准。",
+          },
+          {
+            question: "我应该多久清点一次存货？",
+            answer:
+              "每周清点一小批畅销或高价值的商品，而不是一年只清点一次，仔细验收送货，限制库房的出入，并记录损坏品和样品，让缺少的存货有个说明。",
+          },
+          {
+            question: "分开职责是什么意思？",
+            answer:
+              "确保没有任何一个人掌控整个流程，例如订购存货的人不同时验收，经手现金的人不同时核对账目。为付款增加第二双眼睛，并轮换关键任务。",
+          },
+          {
+            question: "我可以在店里安装闭路电视吗？",
+            answer:
+              "通常可以，但摄像头涉及个人资料。张贴清晰的告示，覆盖入口、收银台和存货区，绝不要安装在厕所等私密空间，并向相关机构或顾问确认当前关于摄像头、标示和储存录像的规定。",
+          },
+          {
+            question: "如果我怀疑员工偷窃，应该怎么做？",
+            answer:
+              "保持冷静，收集事实和记录，保密，并给当事人公平的解释机会。在采取行动之前先就雇佣和纪律规定征求意见，严重的情况可以考虑报警。",
+          },
+          {
+            question: "我如何识别网络付款骗局？",
+            answer:
+              "确认款项确实已经到您的账户，而不是相信截图或单据，提防多付款项的骗术，并在付款之前通过已知的电话号码向供应商核实更改过的银行资料。",
+          },
+        ],
+      },
+      ms: {
+        title: "Mencegah Kecurian, Penipuan dan Susutan dalam Perniagaan Kecil Malaysia",
+        excerpt:
+          "Kebanyakan perniagaan kecil kehilangan wang secara senyap, melalui kecurian di kedai, ketidakjujuran kakitangan, penipuan pembekal dan penipuan pembayaran, dan bukan rompakan yang dramatik. Panduan ini menunjukkan kepada PKS Malaysia cara menyediakan rutin tunai dan stok yang mudah, mengasingkan tugas, menggunakan kamera dengan bertanggungjawab, menangani kes yang disyaki dengan adil, dan membina tempat kerja yang jujur.",
+        body: `Kebanyakan pemilik perniagaan kecil tidak kerugian akibat rompakan yang dramatik. Mereka kehilangan wang secara senyap: beberapa barang hilang dari kedai, mesin tunai sedikit kurang, invois pembekal dibayar dua kali, atau bayaran pelanggan rupa-rupanya palsu. Setiap kerugian kelihatan kecil, tetapi bersama-sama ia boleh menghapuskan keuntungan sebulan yang baik.
+
+Anda tidak memerlukan pasukan keselamatan atau peralatan mahal untuk melindungi perniagaan anda. Beberapa tabiat mudah, pembahagian tugas yang jelas, dan budaya di mana kejujuran adalah perkara biasa akan mencegah kebanyakan kerugian, dan membantu anda mengesan yang selebihnya lebih awal. Panduan ini menunjukkan bentuk kecurian dan penipuan yang biasa, cara menyediakan rutin tunai dan stok yang mudah, cara menggunakan kamera dan kawalan akses dengan bertanggungjawab, dan cara menangani kes yang disyaki dengan adil.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang. Peraturan mengenai pekerjaan, tindakan disiplin, privasi, CCTV, data peribadi dan melaporkan jenayah boleh berubah dan bergantung pada fakta, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda bertindak atas syak wasangka, memasang kamera atau mengambil tindakan terhadap sesiapa.
+
+## 1. Fahami bagaimana kerugian kecil terkumpul
+
+### Susutan lebih daripada kecurian
+Susutan bermaksud stok atau wang yang anda tidak dapat jelaskan. Ia termasuk kecurian, tetapi juga kerosakan, kesilapan pengiraan, kesilapan pembekal dan pembaziran. Panduan kami tentang mengurangkan pembaziran dan kerosakan menerangkan cara mengukur yang terakhir.
+
+### Kebocoran kecil pun penting
+Beberapa ringgit sehari boleh terkumpul menjadi jumlah besar dalam setahun, dan kosnya ialah pada keuntungan, bukan sekadar hasil.
+
+### Kebanyakan kerugian ialah peluang, bukan rancangan
+Banyak kes berlaku kerana ada peluang, seperti satu orang mengendalikan semua wang tunai, dan bukan kerana seseorang merancang berbulan-bulan. Menghapuskan peluang menghapuskan banyak risiko.
+
+### Kepercayaan dan kawalan berjalan seiring
+Menyemak sistem bukan satu penghinaan kepada pasukan anda. Kawalan yang baik juga melindungi kakitangan yang jujur daripada syak wasangka.
+
+### Ketahui titik permulaan anda
+Sebelum mengubah apa-apa, catat berapa kerap kiraan anda tidak tepat dan di mana. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara menyimpan rekod yang boleh dibandingkan.
+
+## 2. Kenali bentuk kecurian dan penipuan yang biasa
+
+### Kecurian di kedai oleh pelanggan
+Bentuk biasa termasuk menyembunyikan barang, menukar tanda harga, dan mengalihkan perhatian oleh sekumpulan orang. Susun atur dan kehadiran kakitangan paling penting di sini.
+
+### Ketidakjujuran kakitangan
+Ini boleh bermaksud mengambil wang tunai, memberi diskaun tanpa kebenaran kepada kawan, "terlupa" merekod jualan, atau mengambil stok. Ia biasanya kecil pada mulanya.
+
+### Penipuan pembekal dan invois
+Perhatikan invois pendua, penghantaran yang kurang, invois untuk barang yang tidak pernah diterima, dan perubahan mendadak pada butiran bank pembekal. Panduan kami tentang menguruskan hubungan pembekal dan merundingkan terma yang lebih baik menerangkan cara membina rutin yang jelas.
+
+### Penipuan pembayaran dalam talian
+Contohnya termasuk slip pindahan palsu, tangkapan skrin bayaran yang tidak sebenar, dan helah pembayaran berlebihan. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan cara mengesahkan bahawa wang benar-benar telah tiba.
+
+### Penyalahgunaan penghantaran dan bayaran balik
+Mendakwa barang tidak pernah tiba, atau memulangkan barang yang berbeza, boleh jadi tulen atau penyalahgunaan. Rekod yang jelas membantu anda membezakannya. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan cara menanganinya dengan adil.
+
+## 3. Sediakan rutin pengendalian tunai yang mudah
+
+### Kira mesin tunai pada permulaan dan akhir setiap syif
+Rekodkan wang kecil permulaan dan jumlah penutup, dan biarkan orang yang mengira menandatangani helaian itu.
+
+### Gunakan mesin tunai untuk setiap jualan
+Rekodkan setiap jualan, dan beri resit atau pengesahan. Wang tunai yang diambil di luar mesin tunai sukar dijejaki.
+
+### Bankkan wang tunai dengan kerap
+Jangan tinggalkan jumlah besar di premis. Buat deposit dengan kerap, dan ubah masa dan laluan jika anda membawa wang tunai.
+
+### Jauhkan wang peribadi daripada mesin tunai
+Mencampurkan wang kakitangan atau pemilik dengan hasil jualan menjadikan kesilapan dan kecurian sukar dikesan.
+
+### Jadikan bayaran balik dan pembatalan kelihatan
+Memerlukan nota dan kelulusan orang kedua untuk bayaran balik dan jualan yang dibatalkan melebihi jumlah tertentu. Panduan kami tentang asas pengeluaran invois menerangkan cara menyimpan jejak kertas yang jelas.
+
+## 4. Kira dan kawal stok
+
+### Lakukan kiraan semak secara berkala
+Kira sekumpulan kecil barang yang laju terjual atau bernilai tinggi setiap minggu, bukan hanya sekali setahun. Perbezaan kelihatan awal dan lebih mudah dijelaskan.
+
+### Terima penghantaran dengan teliti
+Semak kuantiti dan kualiti berbanding pesanan semasa tiba, dan tandatangan hanya untuk apa yang anda terima. Panduan kami tentang menguruskan inventori dan stok menerangkan cara merancang kiraan.
+
+### Tanda dan letak barang berharga dengan bijak
+Simpan barang kecil bernilai tinggi dalam pandangan kaunter atau dalam paparan berkunci. Panduan kami tentang susun atur kedai dan paparan visual menerangkan bagaimana susun atur mengurangkan kerugian.
+
+### Kawal akses ke bilik stok
+Hadkan siapa yang memegang kunci, dan simpan rekod mudah tentang siapa yang masuk dan mengambil barang.
+
+### Rekodkan barang rosak dan sampel
+Tuliskan stok yang rosak, diberi sebagai sampel atau digunakan oleh kakitangan, supaya barang yang hilang mempunyai penjelasan.
+
+## 5. Asingkan tugas supaya tiada seorang pun mengawal segala-galanya
+
+### Jangan biarkan seorang melakukan semuanya
+Orang yang memesan stok tidak patut juga menerimanya, dan orang yang mengendalikan wang tunai tidak patut juga menyemak akaun. Panduan kami tentang mendelegasikan dan mengelakkan keletihan pemilik menerangkan cara berkongsi tugas dengan selamat.
+
+### Tambah sepasang mata kedua
+Semakan mudah oleh orang lain, seperti menyemak invois sebelum bayaran, mengesan banyak kesilapan dan penipuan.
+
+### Pusingkan tugas dan ambil cuti
+Penipuan sering ditemui apabila orang yang biasa tiada. Galakkan kakitangan mengambil cuti, dan pusingkan tugas utama sekali-sekala.
+
+### Luluskan bayaran sendiri, atau dalam dua langkah
+Semak penerima dan jumlah sebelum melepaskan wang, terutamanya untuk pembekal baharu atau butiran bank yang berubah.
+
+### Semak angka secara berkala
+Bandingkan jualan, stok dan wang tunai setiap minggu. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan angka mana yang perlu diperhatikan.
+
+## 6. Gunakan kamera dan kawalan akses dengan bertanggungjawab
+
+### Pertimbangkan pencegah yang mudah dahulu
+Pencahayaan yang baik, pandangan yang jelas, cermin dan kakitangan yang kelihatan mengurangkan kecurian tanpa sebarang peralatan.
+
+### Gunakan CCTV dengan berhati-hati
+Kamera boleh mencegah dan membantu siasatan, tetapi ia melibatkan data peribadi. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan idea utama, dan anda patut mengesahkan peraturan semasa mengenai kamera, papan tanda dan penyimpanan rakaman.
+
+### Letakkan kamera di tempat yang sesuai
+Liputi pintu masuk, mesin tunai dan kawasan stok, dan jangan sekali-kali di ruang peribadi seperti tandas atau bilik persalinan.
+
+### Beritahu orang bahawa mereka dirakam
+Tampalkan notis yang jelas, dan terangkan kepada kakitangan apa yang dirakam dan sebabnya.
+
+### Lindungi kunci, kod dan kata laluan
+Tukar kod apabila kakitangan berhenti, dan beri setiap orang log masuk sendiri. Panduan kami tentang keselamatan siber untuk perniagaan kecil menerangkan perlindungan yang mudah.
+
+> Kebanyakan kerugian dicegah bukan dengan menangkap seseorang, tetapi dengan menjadikan kejujuran jalan yang mudah, jadi kira dengan kerap, bahagikan tugas dan semak angka.
+
+### Kunci dengan betul
+Selamatkan pintu, pengatup dan peti besi, dan semak premis semasa menutup.
+
+## 7. Tangani kes yang disyaki dengan adil dan tenang
+
+### Kekal tenang dan kumpulkan fakta
+Tuliskan apa yang anda lihat, bila, dan rekod apa yang menyokongnya. Elakkan menuduh sesiapa sebelum anda tahu apa yang berlaku.
+
+### Rahsiakan
+Hadkan siapa yang tahu, untuk melindungi orang itu jika dia tidak bersalah, dan siasatan jika dia bersalah.
+
+### Bercakap dengan orang itu secara adil
+Beri mereka peluang untuk menjelaskan, dan dengar. Panduan kami tentang konflik tempat kerja dan aduan kakitangan menerangkan cara mengendalikan perbualan ini.
+
+### Dapatkan nasihat sebelum mengambil tindakan
+Peraturan tentang disiplin dan penamatan terpakai, jadi semak apa yang diperlukan. Panduan kami tentang menamatkan perkhidmatan pekerja di Malaysia menerangkan bidang utama, dan anda patut mengesahkan peraturan semasa.
+
+### Ketahui bila untuk melibatkan pihak berkuasa
+Untuk kecurian, penipuan atau ugutan yang serius, pertimbangkan membuat laporan polis, dan simpan salinan bukti anda. Sahkan langkah yang betul dengan penasihat.
+
+## 8. Bina tempat kerja yang jujur dan diurus dengan baik
+
+### Tetapkan peraturan yang jelas dan kongsikannya
+Terangkan apa yang tidak boleh diterima, seperti mengambil stok atau memberi diskaun tanpa kebenaran, dan tuliskannya. Panduan kami tentang buku panduan pekerja dan dasar HR menerangkan caranya.
+
+### Layan kakitangan dengan adil
+Gaji yang adil, rasa hormat dan jangkaan yang jelas mengurangkan godaan untuk menipu. Panduan kami tentang mengekalkan orang terbaik anda menerangkan apa yang memastikan kakitangan terlibat.
+
+### Jadikan ia selamat untuk bersuara
+Biarkan kakitangan membangkitkan kebimbangan tentang kesilapan atau tingkah laku yang mencurigakan, dan berterima kasih kepada mereka apabila mereka berbuat demikian.
+
+### Pertimbangkan insurans
+Sesetengah polisi meliputi kecurian atau ketidakjujuran pekerja, dengan syarat. Panduan kami tentang insurans perniagaan untuk PKS Malaysia menerangkan apa yang perlu disemak.
+
+### Semak dan baiki
+Selepas sebarang insiden, tanya peluang apa yang membenarkannya, dan baiki proses dan bukannya hanya orangnya.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari penyedia keselamatan, akauntan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia tentang kecurian dan penipuan
+
+- **Membiarkan seorang mengendalikan segala-galanya.** Seorang yang memesan, menerima, mengendalikan wang tunai dan menyemak akaun mewujudkan peluang mudah, jadi bahagikan tugas.
+- **Tidak pernah mengira atau menyemak.** Anda tidak dapat membaiki kerugian yang tidak diukur, jadi lakukan kiraan semak berkala dan semak angka.
+- **Bertindak atas syak wasangka tanpa fakta atau nasihat.** Tuduhan yang salah boleh mewujudkan masalah undang-undang dan semangat, jadi kumpulkan fakta dan dapatkan nasihat dahulu.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Kira mesin tunai pada permulaan dan akhir syif, dan lakukan kiraan semak sepuluh barang utama.
+- **Seterusnya:** Bahagikan satu tugas, seperti memesan dan menerima, antara dua orang.
+- **Kemudian:** Tambah langkah kelulusan yang mudah untuk bayaran balik, pembatalan dan perubahan butiran bank pembekal.
+- **Setiap bulan:** Semak perbezaan jualan, stok dan wang tunai, dan baiki proses di sebalik sebarang jurang.
+
+Mencegah kerugian kebanyakannya tentang rutin dan keadilan, bukan syak wasangka. Kira dengan kerap, bahagikan tugas, dan jadikan kejujuran jalan yang mudah.`,
+        faqs: [
+          {
+            question: "Apakah itu susutan?",
+            answer:
+              "Susutan ialah stok atau wang yang anda tidak dapat jelaskan. Ia termasuk kecurian oleh pelanggan atau kakitangan, tetapi juga kerosakan, kesilapan pengiraan, kesilapan pembekal dan pembaziran. Mengukurnya ialah langkah pertama untuk mengurangkannya.",
+          },
+          {
+            question: "Apakah bentuk kecurian dan penipuan yang paling biasa dalam perniagaan kecil?",
+            answer:
+              "Kecurian di kedai oleh pelanggan, ketidakjujuran kakitangan seperti mengambil wang tunai atau memberi diskaun tanpa kebenaran, penipuan pembekal dan invois, penipuan pembayaran dalam talian seperti slip pindahan palsu, dan penyalahgunaan penghantaran atau bayaran balik.",
+          },
+          {
+            question: "Bagaimana saya boleh mengendalikan wang tunai dengan lebih selamat?",
+            answer:
+              "Kira mesin tunai pada permulaan dan akhir setiap syif, rekod setiap jualan, bankkan wang tunai dengan kerap, jauhkan wang peribadi daripada mesin tunai, dan memerlukan nota serta kelulusan orang kedua untuk bayaran balik dan pembatalan melebihi jumlah tertentu.",
+          },
+          {
+            question: "Berapa kerap saya patut mengira stok?",
+            answer:
+              "Kira sekumpulan kecil barang yang laju terjual atau bernilai tinggi setiap minggu dan bukannya hanya sekali setahun, terima penghantaran dengan teliti, hadkan akses ke bilik stok, dan rekodkan barang rosak dan sampel supaya stok yang hilang mempunyai penjelasan.",
+          },
+          {
+            question: "Apakah maksud mengasingkan tugas?",
+            answer:
+              "Pastikan tiada seorang pun mengawal keseluruhan proses, contohnya orang yang memesan stok tidak juga menerimanya, dan orang yang mengendalikan wang tunai tidak juga menyemak akaun. Tambah sepasang mata kedua pada bayaran dan pusingkan tugas utama.",
+          },
+          {
+            question: "Bolehkah saya memasang CCTV di kedai saya?",
+            answer:
+              "Selalunya boleh, tetapi kamera melibatkan data peribadi. Tampalkan notis yang jelas, liputi pintu masuk, mesin tunai dan kawasan stok, jangan sekali-kali di ruang peribadi seperti tandas, dan sahkan peraturan semasa mengenai kamera, papan tanda dan penyimpanan rakaman dengan pihak berkuasa berkaitan atau penasihat.",
+          },
+          {
+            question: "Apakah yang perlu saya lakukan jika saya mengesyaki seorang pekerja mencuri?",
+            answer:
+              "Kekal tenang, kumpulkan fakta dan rekod, rahsiakan, dan beri orang itu peluang yang adil untuk menjelaskan. Dapatkan nasihat tentang peraturan pekerjaan dan disiplin sebelum mengambil tindakan, dan pertimbangkan laporan polis untuk kes yang serius.",
+          },
+          {
+            question: "Bagaimana saya mengesan penipuan pembayaran dalam talian?",
+            answer:
+              "Sahkan bahawa wang benar-benar telah masuk ke akaun anda dan bukannya mempercayai tangkapan skrin atau slip, berwaspada dengan helah pembayaran berlebihan, dan semak butiran bank yang berubah dengan pembekal melalui nombor yang diketahui sebelum membayar.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "preparing-for-inspections-and-spot-checks-by-authorities-for-malaysian-smes",
+    title: "Preparing for Inspections and Spot Checks by Authorities: A Practical Guide for Malaysian SMEs",
+    seoTitle: "Preparing for Inspections and Spot Checks: Malaysian SMEs",
+    seoDescription:
+      "Be ready when an officer visits: keep licences and records in one folder, run a checklist, train staff, handle the day calmly and follow up findings.",
+    coverImage: {
+      file: "preparing-for-inspections-and-spot-checks-by-authorities-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A bearded man in a white chef's jacket, black apron and black hat turning pages on a clipboard of papers against a plain grey background",
+      altTranslations: {
+        zh: "一位留着胡子的男士身穿白色厨师服、黑色围裙，戴着黑色帽子，在纯灰色背景前翻看写字板上的文件",
+        ms: "Seorang lelaki berjanggut berjaket tukang masak putih, apron hitam dan topi hitam membuka helaian kertas pada papan klip dengan latar belakang kelabu biasa",
+      },
+    },
+    contentImages: {
+      documents: {
+        file: "preparing-for-inspections-and-spot-checks-by-authorities-for-malaysian-smes-documents.webp",
+        mimeType: "image/webp",
+        alt: "A man in a grey waistcoat and loosened tie and a woman in a light blue blazer sitting on a teal sofa, looking at papers in an open red folder",
+        altTranslations: {
+          zh: "一位身穿灰色马甲、领带松开的男士与一位身穿浅蓝色西装外套的女士坐在青绿色沙发上，一起查看一个打开的红色文件夹里的文件",
+          ms: "Seorang lelaki berwaistcoat kelabu dan tali leher yang dilonggarkan serta seorang wanita berblazer biru muda duduk di sofa biru kehijauan, melihat kertas dalam fail merah yang terbuka",
+        },
+        after: "Keep your licences, permits, and key records together in one folder that anyone on shift can find.",
+        afterTranslations: {
+          zh: "把您的牌照、许可证和关键记录放在同一个文件夹里，让当班的任何人都能找到。",
+          ms: "Simpan lesen, permit dan rekod utama anda bersama dalam satu fail yang boleh ditemui oleh sesiapa yang bertugas.",
+        },
+      },
+    },
+    excerpt:
+      "Sooner or later an officer may visit your business, and preparation is mostly about habits you should have anyway. This guide helps Malaysian SMEs understand why inspections happen, keep licences and records in one place, run a readiness checklist, train staff, handle the day calmly, and follow up on findings.",
+    body: `Sooner or later, an officer may walk into your business. It could be a routine visit from the local council, a health or safety check, a licensing or labour inspection, a tax officer asking for records, or an enforcement operation in your area. For an unprepared owner, even a friendly visit can feel stressful, and a disorganised one can turn small gaps into big problems.
+
+The good news is that preparation is mostly about habits you should have anyway: keeping documents in one place, running the premises properly, and making sure your team knows what to do. This guide shows why inspections happen, how to build a simple readiness routine, how to handle the day itself, and how to follow up on findings.
+
+This is general information, not legal advice. Which authorities may inspect you, what they may ask for, and what you must provide depend on your industry, location, and the law at the time, and these rules can change, so confirm what applies to you with each relevant authority or an adviser. Never use this guide as a reason to hide or alter anything.
+
+## 1. Understand why inspections happen and what officers look for
+
+### Inspections are usually routine
+Authorities check businesses to confirm that licences, safety, hygiene, and records meet the rules. A visit does not always mean there is a complaint.
+
+### Different authorities look at different things
+A local council may look at your licence and signage, a health authority at hygiene and food handling, and other bodies at labour, safety, or tax records. Our guide on business licenses and permits in Malaysia explains what many businesses need.
+
+### Some visits follow a complaint or tip
+A customer, a competitor, or a former employee may raise an issue. Treat every visit seriously and respectfully.
+
+### Officers usually look for the basics
+Valid licences on display, a clean and safe premises, correct records, and staff who know the rules are common areas.
+
+### Being ready protects you
+A well-prepared business finds inspections easier, and fixes problems before they are found.
+
+## 2. Keep licences, permits, and records in one place
+
+### Keep one inspection folder
+Keep your licences, permits, and key records together in one folder that anyone on shift can find. Include copies in a clearly marked place, and note the original's location.
+
+### Know your expiry dates
+List each licence and permit with its renewal date, and set reminders well ahead. Our guide on the small business tax calendar explains how to track dates.
+
+### Keep your registration papers handy
+Your business registration and basic company records should be easy to find. Our guide on how to register a business in Malaysia explains the main documents.
+
+### Organise staff records
+Keep contracts, payroll, and statutory records tidy, because officers may ask for them. Our guide on hiring your first employee explains the main records, and our guide on payroll basics and staff scheduling explains how to keep them.
+
+### Keep financial records in order
+Keep invoices, receipts, and accounts organised. Our guide on bookkeeping and accounting basics explains how, and our guide on handling a tax audit by LHDN explains what to expect from that kind of review.
+
+## 3. Run a simple readiness checklist for premises, staff, and documents
+
+### Walk through your premises as an officer would
+Look at signage, cleanliness, storage, exits, equipment, and displays. Fix small issues before anyone points them out. Our guide on workplace safety for Malaysian SMEs explains the main areas.
+
+### Check food, safety, and hygiene routines
+If you handle food, check labelling, storage, cleaning, and staff hygiene. Our guide on starting a food business in Malaysia explains the main areas, and you should confirm the current requirements.
+
+### Check displays and prices
+Make sure prices, labels, and notices are clear and accurate. Confirm the rules on price display and labelling that apply to what you sell.
+
+### Check your team's records and training
+Make sure staff have what they need, and that training and safety records are up to date. Our guide on training your team with HRD Corp explains how to record training.
+
+### Use a written checklist
+A monthly checklist makes this routine. Our guide on standard operating procedures and checklists explains how to build one.
+
+## 4. Train your team on who to call and how to respond
+
+### Decide who deals with officers
+Choose a manager and a backup who will speak to officers, and make sure all staff know who they are.
+
+### Teach polite and calm responses
+Staff should greet the officer, ask for identification, and call the manager. Rudeness or panic helps nobody.
+
+### Share a short contact list
+List the owner, manager, adviser, and landlord numbers so that anyone on shift can reach them quickly.
+
+### Explain what staff should not do
+Staff should not hide, move, or alter items, argue, or give guesses. If they do not know an answer, they should say so and ask the manager.
+
+### Practise once or twice a year
+A short role-play helps the team feel confident. Our guide on customer service standards and training explains how to build these habits.
+
+## 5. Handle the day of the inspection
+
+### Greet the officer politely
+Welcome them, ask them to wait if you must call the manager, and offer a place to sit.
+
+### Check identification
+Ask to see their identification and note their name, authority, and the purpose of the visit.
+
+### Understand what they want
+Ask politely what they are checking, and whether they have a notice or a list of documents. Do not volunteer more than asked, but never mislead.
+
+### Accompany the officer
+Walk with them, answer clearly, and take notes of what they check and what they say.
+
+### Ask for time if you need to find something
+If a document is not at hand, say you will locate it, and ask when it can be provided. Do not guess.
+
+> A calm, organised business turns an inspection into a routine conversation, so prepare early, stay honest, and treat the officer with respect.
+
+### Be honest and consistent
+Answer truthfully. If you are unsure whether something is required, say so and confirm it after.
+
+## 6. Handle findings, notices, and deadlines
+
+### Ask what was found
+At the end, ask the officer to explain any issues, and what you need to do next.
+
+### Get the details in writing
+Ask for a copy of any notice, report, or compound, and read it carefully. Note any deadlines.
+
+### Do not ignore deadlines
+Missing a deadline can make things worse. Write each date in your calendar with a reminder.
+
+### Get advice for serious matters
+If the finding is serious, such as a possible penalty or a dispute, speak to an adviser before you respond. Our guide on working with professional advisers explains how to find one.
+
+### Respond politely and in writing
+If you disagree, or need more time, reply respectfully and in writing, with supporting records.
+
+## 7. Fix issues and follow up
+
+### List what needs fixing
+Break each finding into tasks with an owner and a date.
+
+### Fix the cause, not just the symptom
+Ask why the issue happened, and change the routine or training so it does not return.
+
+### Keep proof of what you fixed
+Take photos and keep receipts, certificates, or records that show you fixed the issue.
+
+### Confirm closure when needed
+If the authority needs to re-check or confirm, ask how, and follow up on time.
+
+### Tell your team
+Share what happened and what changed, without blame. Our guide on workplace conflict and staff complaints explains how to keep the tone constructive.
+
+## 8. Build an ongoing culture of readiness
+
+### Review your readiness regularly
+Check your folder, expiry dates, and checklist every month. Our guide on tracking business performance with KPIs explains how to follow simple measures.
+
+### Keep a good relationship with the local community
+Good relations with neighbours and local offices can prevent complaints. Our guide on working with local councils and neighbours explains how.
+
+### Keep records of past inspections
+Note the date, authority, findings, and fixes, so you can see patterns over time.
+
+### Consider insurance and continuity
+Some disruptions can affect operations. Our guide on business continuity planning explains how to prepare.
+
+### Update when rules change
+Rules change, so check official sources regularly or ask your adviser. Never rely on old information.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find advisers, trainers, and service providers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make before and during inspections
+
+- **Scattering documents.** Licences and records spread across drawers and phones are hard to produce, so keep one inspection folder.
+- **Not training staff.** Panic or rudeness at the door makes a routine visit worse, so teach who to call and how to respond.
+- **Missing follow-up deadlines.** Ignoring a notice or deadline can lead to bigger problems, so record every date and respond in time.
+
+## Where to start
+
+- **This week:** Gather your licences, permits, and key records into one folder.
+- **Next:** List every expiry date and set reminders.
+- **Then:** Walk through your premises with a checklist, and fix small issues.
+- **Every quarter:** Brief your team on who to call and how to respond, and review the checklist.
+
+Inspections are far less stressful when you are organised and honest. Keep your records together, train your team, and follow up on every finding.`,
+    faqs: [
+      {
+        question: "Why do authorities inspect businesses?",
+        answer:
+          "Usually to confirm that licences, safety, hygiene, and records meet the rules. A visit is often routine and does not always mean there has been a complaint, although some visits follow a tip or a complaint.",
+      },
+      {
+        question: "What do officers usually look at?",
+        answer:
+          "The basics: valid licences on display, a clean and safe premises, correct records, accurate prices and labels, and staff who understand the rules. What applies to you depends on your industry, location, and the current law, so confirm with each authority.",
+      },
+      {
+        question: "How should I organise my documents?",
+        answer:
+          "Keep your licences, permits, and key records together in one folder that anyone on shift can find, list each expiry date with a reminder, and keep registration, staff, and financial records tidy and easy to produce.",
+      },
+      {
+        question: "Who should deal with the officer?",
+        answer:
+          "Choose a manager and a backup who will speak to officers, make sure all staff know who they are, and share a short contact list of the owner, manager, adviser, and landlord.",
+      },
+      {
+        question: "What should staff do when an officer arrives?",
+        answer:
+          "Greet the officer politely, ask for identification, and call the manager. Staff should not hide, move, or alter anything, argue, or guess answers. If they do not know, they should say so and ask the manager.",
+      },
+      {
+        question: "What should I do during the inspection?",
+        answer:
+          "Check the officer's identification, ask what they are checking, accompany them, answer honestly, and take notes. If you cannot find a document, say you will locate it and ask when it can be provided.",
+      },
+      {
+        question: "What if the officer issues a notice or finds a problem?",
+        answer:
+          "Ask for the details in writing, read it carefully, and note every deadline. For serious matters such as a possible penalty, speak to an adviser before responding, and respond politely and in writing.",
+      },
+      {
+        question: "How do I stay ready between inspections?",
+        answer:
+          "Review your folder, expiry dates, and checklist every month, fix small issues early, brief staff regularly, keep records of past inspections, and check official sources or ask an adviser when rules change.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "应对有关当局的检查和抽查：马来西亚中小企业实用指南",
+        excerpt:
+          "迟早会有官员来到您的企业，而准备工作主要是靠一些您本来就应该有的习惯。本指南帮助马来西亚中小企业了解检查为什么会发生，把牌照和记录放在一个地方，进行准备清单检查，训练员工，冷静应对当天的情况，并跟进检查的发现。",
+        body: `迟早会有官员走进您的企业。这可能是地方议会的例行拜访、卫生或安全检查、牌照或劳工检查、税务官员要求查看记录，或者是您所在地区的执法行动。对没有准备的老板来说，即使是友善的拜访也会让人紧张，而混乱无序则可能让小小的漏洞变成大问题。
+
+好消息是，准备工作主要是靠一些您本来就应该有的习惯：把文件放在一个地方，妥善经营店面，并确保团队知道该怎么做。本指南将介绍检查为什么会发生，如何建立简单的准备流程，如何应对当天的情况，以及如何跟进检查的发现。
+
+这是一般性信息，不构成法律意见。哪些机构可以检查您、可以要求什么以及您必须提供什么，取决于您的行业、所在地和当时的法律，而且这些规定可能会改变，所以请向每个相关机构或顾问确认适用于您的规定。切勿把本指南当作隐藏或篡改任何东西的理由。
+
+## 1. 了解检查为什么会发生以及官员会看什么
+
+### 检查通常是例行的
+有关当局检查企业，是为了确认牌照、安全、卫生和记录符合规定。一次拜访并不一定意味着有人投诉。
+
+### 不同机构关注不同的事项
+地方议会可能查看您的牌照和招牌，卫生部门查看卫生和食品处理，其他机构则查看劳工、安全或税务记录。我们关于马来西亚商业执照和许可证的指南解释了许多企业需要什么。
+
+### 有些拜访是因为投诉或举报
+顾客、竞争对手或前员工可能提出问题。对每一次拜访都要认真并保持尊重。
+
+### 官员通常查看基本事项
+常见的方面包括有效的牌照是否张贴出来、店面是否整洁安全、记录是否正确，以及员工是否了解规定。
+
+### 做好准备能保护您
+准备充分的企业更容易应付检查，也会在问题被发现之前先把它解决。
+
+## 2. 把牌照、许可证和记录放在一个地方
+
+### 准备一个检查文件夹
+把您的牌照、许可证和关键记录放在同一个文件夹里，让当班的任何人都能找到。把副本放在标示清楚的地方，并注明原件存放的位置。
+
+### 了解您的到期日期
+列出每一张牌照和许可证及其续期日期，并提前很久设定提醒。我们关于小型企业税务日历的指南解释了如何追踪日期。
+
+### 备妥您的注册文件
+您的企业注册和基本公司记录应该容易找到。我们关于如何在马来西亚注册企业的指南解释了主要文件。
+
+### 整理员工记录
+保持合约、薪资和法定记录整齐，因为官员可能会要求查看。我们关于聘请第一名员工的指南解释了主要记录，而我们关于薪资基础和员工排班的指南解释了如何保存。
+
+### 让财务记录井井有条
+保持发票、收据和账目有条理。我们关于簿记和会计基础的指南解释了做法，而我们关于应对税务局审计的指南解释了这类审查会有什么预期。
+
+## 3. 针对店面、员工和文件进行简单的准备清单检查
+
+### 像官员一样走一遍您的店面
+查看招牌、清洁、储存、出口、设备和陈列。在别人指出之前先修正小问题。我们关于马来西亚中小企业工作场所安全的指南解释了主要方面。
+
+### 检查食品、安全和卫生流程
+如果您处理食品，请检查标签、储存、清洁和员工卫生。我们关于在马来西亚创办食品业务的指南解释了主要方面，请确认当前的要求。
+
+### 检查陈列和价格
+确保价格、标签和告示清晰准确。请确认适用于您所销售商品的价格标示和标签规定。
+
+### 检查团队的记录和培训
+确保员工拥有所需的东西，并且培训和安全记录是最新的。我们关于通过人力资源发展局培训团队的指南解释了如何记录培训。
+
+### 使用书面清单
+每月一次的清单可以让这成为例行工作。我们关于标准作业程序和检查清单的指南解释了如何建立。
+
+## 4. 训练团队知道该找谁以及如何应对
+
+### 决定由谁接待官员
+选定一位经理和一位后备人选负责与官员交谈，并确保所有员工都知道他们是谁。
+
+### 教导礼貌而冷静的应对
+员工应该问候官员、要求出示身份证明，并通知经理。无礼或慌张对谁都没有帮助。
+
+### 分享一份简短的联系人清单
+列出老板、经理、顾问和房东的电话，让当班的任何人都能迅速联系到他们。
+
+### 说明员工不应该做什么
+员工不应该隐藏、移动或篡改物品，不应该争辩，也不应该猜测着回答。如果不知道答案，他们应该直说并询问经理。
+
+### 每年练习一两次
+一次简短的角色扮演能让团队更有信心。我们关于客户服务标准和培训的指南解释了如何养成这些习惯。
+
+## 5. 应对检查当天
+
+### 礼貌地问候官员
+欢迎他们，如果必须叫经理就请他们稍候，并提供一个座位。
+
+### 查看身份证明
+请他们出示身份证明，并记下他们的姓名、所属机构和拜访的目的。
+
+### 弄清楚他们想要什么
+礼貌地询问他们在检查什么，以及是否有通知或文件清单。不要主动提供超出所问的内容，但绝不要误导。
+
+### 陪同官员
+与他们同行，清楚地回答，并记下他们检查了什么以及说了什么。
+
+### 如果需要找东西，请求一点时间
+如果文件不在手边，就说您会去找，并询问何时可以提供。不要猜测。
+
+> 冷静、有条理的企业能把检查变成一次例行的谈话，所以请提早准备，保持诚实，并尊重官员。
+
+### 诚实并保持一致
+如实回答。如果不确定某样东西是否必需，就直说，并在事后确认。
+
+## 6. 处理检查结果、通知和期限
+
+### 询问发现了什么
+在结束时，请官员说明任何问题，以及您接下来需要做什么。
+
+### 取得书面的详细内容
+索取任何通知、报告或罚单的副本，并仔细阅读。记下所有期限。
+
+### 不要忽视期限
+错过期限可能让情况更糟。把每个日期写进日历并设定提醒。
+
+### 对严重的事情寻求意见
+如果发现的问题很严重，例如可能受罚或出现争议，请在回复之前先咨询顾问。我们关于与专业顾问合作的指南解释了如何找到顾问。
+
+### 礼貌地以书面回复
+如果您不同意，或需要更多时间，请以尊重的态度书面回复，并附上佐证记录。
+
+## 7. 修正问题并跟进
+
+### 列出需要修正的事项
+把每项发现分解成任务，并指定负责人和日期。
+
+### 修正原因，而不只是表面症状
+问问问题为什么会发生，并改变流程或培训，让它不再重现。
+
+### 保留您已修正的证明
+拍照并保留收据、证书或能显示您已修正问题的记录。
+
+### 在需要时确认结案
+如果有关当局需要复查或确认，请询问方式，并按时跟进。
+
+### 告知您的团队
+分享发生了什么以及有什么改变，不要指责。我们关于职场冲突和员工投诉的指南解释了如何保持建设性的语气。
+
+## 8. 建立持续做好准备的文化
+
+### 定期检视您的准备情况
+每个月检查您的文件夹、到期日期和清单。我们关于用关键绩效指标追踪企业表现的指南解释了如何追踪简单的指标。
+
+### 与当地社区保持良好关系
+与邻居和地方机构的良好关系可以预防投诉。我们关于与地方议会和邻居合作的指南解释了做法。
+
+### 保存过往检查的记录
+记下日期、机构、发现和修正的内容，让您能看出长期的规律。
+
+### 考虑保险和业务持续性
+有些中断会影响营运。我们关于业务持续计划的指南解释了如何准备。
+
+### 规定变化时及时更新
+规定会变化，所以请定期查看官方来源或询问您的顾问。切勿依赖旧的信息。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的顾问、培训师和服务供应商，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在检查前后常犯的错误
+
+- **文件散落各处。** 分散在抽屉和手机里的牌照和记录很难拿出来，所以请准备一个检查文件夹。
+- **没有训练员工。** 门口的慌张或无礼会让例行拜访变得更糟，所以请教导他们该找谁以及如何应对。
+- **错过后续的期限。** 忽视通知或期限可能导致更大的问题，所以请记录每个日期并按时回应。
+
+## 从哪里开始
+
+- **本周：** 把您的牌照、许可证和关键记录集中到一个文件夹里。
+- **接下来：** 列出每个到期日期并设定提醒。
+- **然后：** 用清单走一遍您的店面，并修正小问题。
+- **每个季度：** 向团队说明该找谁以及如何应对，并检视清单。
+
+当您有条理又诚实时，检查就不会那么令人紧张。把记录集中在一起，训练您的团队，并跟进每一项发现。`,
+        faqs: [
+          {
+            question: "为什么有关当局要检查企业？",
+            answer:
+              "通常是为了确认牌照、安全、卫生和记录符合规定。拜访往往是例行的，并不一定意味着有投诉，不过有些拜访是因为举报或投诉。",
+          },
+          {
+            question: "官员通常会检查什么？",
+            answer:
+              "基本事项：张贴出来的有效牌照、整洁安全的店面、正确的记录、准确的价格和标签，以及了解规定的员工。适用于您的规定取决于您的行业、所在地和当时的法律，所以请向各个机构确认。",
+          },
+          {
+            question: "我应该如何整理文件？",
+            answer:
+              "把您的牌照、许可证和关键记录放在同一个文件夹里，让当班的任何人都能找到，列出每个到期日期并设定提醒，并让注册、员工和财务记录保持整齐、方便出示。",
+          },
+          {
+            question: "应该由谁接待官员？",
+            answer:
+              "选定一位经理和一位后备人选负责与官员交谈，确保所有员工都知道他们是谁，并分享一份简短的联系人清单，列出老板、经理、顾问和房东。",
+          },
+          {
+            question: "官员到来时员工应该怎么做？",
+            answer:
+              "礼貌地问候官员，要求出示身份证明，并通知经理。员工不应该隐藏、移动或篡改任何东西，不应该争辩，也不应该猜测答案。如果不知道，他们应该直说并询问经理。",
+          },
+          {
+            question: "检查期间我应该怎么做？",
+            answer:
+              "查看官员的身份证明，询问他们在检查什么，陪同他们，诚实回答，并做笔记。如果找不到某份文件，就说您会去找，并询问何时可以提供。",
+          },
+          {
+            question: "如果官员发出通知或发现问题怎么办？",
+            answer:
+              "要求提供书面的详细内容，仔细阅读，并记下每一个期限。对于可能受罚等严重的事情，请在回复之前先咨询顾问，并以礼貌的态度书面回复。",
+          },
+          {
+            question: "两次检查之间我如何保持准备就绪？",
+            answer:
+              "每个月检视您的文件夹、到期日期和清单，及早修正小问题，定期向员工简报，保存过往检查的记录，并在规定变化时查看官方来源或询问顾问。",
+          },
+        ],
+      },
+      ms: {
+        title: "Bersedia untuk Pemeriksaan dan Pemeriksaan Mengejut oleh Pihak Berkuasa: Panduan Praktikal untuk PKS Malaysia",
+        excerpt:
+          "Lambat laun seorang pegawai mungkin melawat perniagaan anda, dan persediaan kebanyakannya tentang tabiat yang memang patut anda ada. Panduan ini membantu PKS Malaysia memahami mengapa pemeriksaan berlaku, menyimpan lesen dan rekod di satu tempat, menjalankan senarai semak kesediaan, melatih kakitangan, mengendalikan hari itu dengan tenang, dan membuat susulan terhadap dapatan.",
+        body: `Lambat laun, seorang pegawai mungkin akan masuk ke perniagaan anda. Ia mungkin lawatan rutin daripada pihak berkuasa tempatan, pemeriksaan kesihatan atau keselamatan, pemeriksaan pelesenan atau buruh, pegawai cukai yang meminta rekod, atau operasi penguatkuasaan di kawasan anda. Bagi pemilik yang tidak bersedia, malah lawatan yang mesra boleh terasa menekan, dan keadaan yang tidak teratur boleh menjadikan jurang kecil masalah besar.
+
+Berita baiknya ialah persediaan kebanyakannya tentang tabiat yang memang patut anda ada: menyimpan dokumen di satu tempat, menjalankan premis dengan betul, dan memastikan pasukan anda tahu apa yang perlu dilakukan. Panduan ini menunjukkan mengapa pemeriksaan berlaku, cara membina rutin kesediaan yang mudah, cara mengendalikan hari itu sendiri, dan cara membuat susulan terhadap dapatan.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang. Pihak berkuasa mana yang boleh memeriksa anda, apa yang boleh mereka minta dan apa yang anda mesti sediakan bergantung pada industri, lokasi dan undang-undang pada masa itu, dan peraturan ini boleh berubah, jadi sahkan apa yang terpakai kepada anda dengan setiap pihak berkuasa berkaitan atau penasihat. Jangan sekali-kali menggunakan panduan ini sebagai alasan untuk menyembunyikan atau mengubah apa-apa.
+
+## 1. Fahami mengapa pemeriksaan berlaku dan apa yang dicari pegawai
+
+### Pemeriksaan biasanya rutin
+Pihak berkuasa memeriksa perniagaan untuk mengesahkan bahawa lesen, keselamatan, kebersihan dan rekod memenuhi peraturan. Lawatan tidak semestinya bermakna ada aduan.
+
+### Pihak berkuasa berbeza melihat perkara berbeza
+Pihak berkuasa tempatan mungkin melihat lesen dan papan tanda anda, pihak berkuasa kesihatan melihat kebersihan dan pengendalian makanan, dan badan lain melihat rekod buruh, keselamatan atau cukai. Panduan kami tentang lesen dan permit perniagaan di Malaysia menerangkan apa yang diperlukan oleh banyak perniagaan.
+
+### Sesetengah lawatan mengikuti aduan atau maklumat
+Pelanggan, pesaing atau bekas pekerja mungkin membangkitkan sesuatu isu. Layan setiap lawatan dengan serius dan hormat.
+
+### Pegawai biasanya melihat perkara asas
+Lesen sah yang dipamerkan, premis yang bersih dan selamat, rekod yang betul dan kakitangan yang tahu peraturan ialah bidang yang biasa.
+
+### Bersedia melindungi anda
+Perniagaan yang bersedia dengan baik mendapati pemeriksaan lebih mudah, dan membaiki masalah sebelum ia ditemui.
+
+## 2. Simpan lesen, permit dan rekod di satu tempat
+
+### Simpan satu fail pemeriksaan
+Simpan lesen, permit dan rekod utama anda bersama dalam satu fail yang boleh ditemui oleh sesiapa yang bertugas. Letakkan salinan di tempat yang ditandakan dengan jelas, dan catat lokasi yang asal.
+
+### Ketahui tarikh luput anda
+Senaraikan setiap lesen dan permit dengan tarikh pembaharuannya, dan tetapkan peringatan jauh lebih awal. Panduan kami tentang kalendar cukai perniagaan kecil menerangkan cara menjejaki tarikh.
+
+### Sediakan dokumen pendaftaran anda
+Pendaftaran perniagaan dan rekod syarikat asas anda patut mudah ditemui. Panduan kami tentang cara mendaftar perniagaan di Malaysia menerangkan dokumen utama.
+
+### Susun rekod kakitangan
+Pastikan kontrak, gaji dan rekod berkanun kemas, kerana pegawai mungkin memintanya. Panduan kami tentang mengambil pekerja pertama anda menerangkan rekod utama, dan panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan cara menyimpannya.
+
+### Pastikan rekod kewangan teratur
+Pastikan invois, resit dan akaun tersusun. Panduan kami tentang asas simpan kira dan perakaunan menerangkan caranya, dan panduan kami tentang menangani audit cukai oleh LHDN menerangkan apa yang dijangka daripada semakan jenis itu.
+
+## 3. Jalankan senarai semak kesediaan yang mudah untuk premis, kakitangan dan dokumen
+
+### Berjalan melalui premis anda seperti seorang pegawai
+Lihat papan tanda, kebersihan, penyimpanan, pintu keluar, peralatan dan paparan. Baiki isu kecil sebelum sesiapa menunjukkannya. Panduan kami tentang keselamatan tempat kerja untuk PKS Malaysia menerangkan bidang utama.
+
+### Semak rutin makanan, keselamatan dan kebersihan
+Jika anda mengendalikan makanan, semak pelabelan, penyimpanan, pembersihan dan kebersihan kakitangan. Panduan kami tentang memulakan perniagaan makanan di Malaysia menerangkan bidang utama, dan anda patut mengesahkan keperluan semasa.
+
+### Semak paparan dan harga
+Pastikan harga, label dan notis jelas dan tepat. Sahkan peraturan paparan harga dan pelabelan yang terpakai kepada apa yang anda jual.
+
+### Semak rekod dan latihan pasukan anda
+Pastikan kakitangan mempunyai apa yang mereka perlukan, dan rekod latihan serta keselamatan terkini. Panduan kami tentang melatih pasukan anda dengan HRD Corp menerangkan cara merekod latihan.
+
+### Gunakan senarai semak bertulis
+Senarai semak bulanan menjadikan ini rutin. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara membinanya.
+
+## 4. Latih pasukan anda tentang siapa untuk dihubungi dan cara bertindak balas
+
+### Putuskan siapa yang berurusan dengan pegawai
+Pilih seorang pengurus dan seorang pengganti yang akan bercakap dengan pegawai, dan pastikan semua kakitangan tahu siapa mereka.
+
+### Ajar tindak balas yang sopan dan tenang
+Kakitangan patut menyambut pegawai, meminta pengenalan diri dan memanggil pengurus. Kekasaran atau panik tidak membantu sesiapa.
+
+### Kongsi senarai hubungan yang ringkas
+Senaraikan nombor pemilik, pengurus, penasihat dan tuan tanah supaya sesiapa yang bertugas dapat menghubungi mereka dengan cepat.
+
+### Terangkan apa yang tidak patut dilakukan kakitangan
+Kakitangan tidak patut menyembunyikan, mengalihkan atau mengubah barang, berhujah atau memberi tekaan. Jika mereka tidak tahu jawapannya, mereka patut berkata demikian dan bertanya kepada pengurus.
+
+### Berlatih sekali atau dua kali setahun
+Lakonan peranan yang ringkas membantu pasukan berasa yakin. Panduan kami tentang standard dan latihan perkhidmatan pelanggan menerangkan cara membina tabiat ini.
+
+## 5. Kendalikan hari pemeriksaan
+
+### Sambut pegawai dengan sopan
+Alu-alukan mereka, minta mereka menunggu jika anda perlu memanggil pengurus, dan sediakan tempat duduk.
+
+### Semak pengenalan diri
+Minta untuk melihat pengenalan diri mereka dan catat nama, pihak berkuasa dan tujuan lawatan.
+
+### Fahami apa yang mereka mahu
+Tanya dengan sopan apa yang mereka periksa, dan sama ada mereka mempunyai notis atau senarai dokumen. Jangan menawarkan lebih daripada yang ditanya, tetapi jangan sekali-kali mengelirukan.
+
+### Iringi pegawai
+Berjalan bersama mereka, jawab dengan jelas, dan catat apa yang mereka periksa dan apa yang mereka katakan.
+
+### Minta masa jika anda perlu mencari sesuatu
+Jika dokumen tidak ada di tangan, katakan anda akan mencarinya, dan tanya bila ia boleh diberikan. Jangan meneka.
+
+> Perniagaan yang tenang dan teratur menjadikan pemeriksaan satu perbualan rutin, jadi bersedia awal, kekal jujur dan hormati pegawai.
+
+### Bersikap jujur dan konsisten
+Jawab dengan benar. Jika anda tidak pasti sama ada sesuatu diperlukan, katakan demikian dan sahkannya selepas itu.
+
+## 6. Tangani dapatan, notis dan tarikh akhir
+
+### Tanya apa yang ditemui
+Pada akhirnya, minta pegawai menerangkan sebarang isu, dan apa yang perlu anda lakukan seterusnya.
+
+### Dapatkan butirannya secara bertulis
+Minta salinan sebarang notis, laporan atau kompaun, dan baca dengan teliti. Catat sebarang tarikh akhir.
+
+### Jangan abaikan tarikh akhir
+Terlepas tarikh akhir boleh memburukkan keadaan. Tuliskan setiap tarikh dalam kalendar dengan peringatan.
+
+### Dapatkan nasihat untuk perkara serius
+Jika dapatan itu serius, seperti kemungkinan penalti atau pertikaian, bercakap dengan penasihat sebelum anda membalas. Panduan kami tentang bekerja dengan penasihat profesional menerangkan cara mencari seorang.
+
+### Balas dengan sopan dan secara bertulis
+Jika anda tidak bersetuju, atau memerlukan lebih masa, balas dengan hormat dan secara bertulis, dengan rekod sokongan.
+
+## 7. Baiki isu dan buat susulan
+
+### Senaraikan apa yang perlu dibaiki
+Pecahkan setiap dapatan kepada tugas dengan pemilik dan tarikh.
+
+### Baiki puncanya, bukan sekadar simptom
+Tanya mengapa isu itu berlaku, dan ubah rutin atau latihan supaya ia tidak kembali.
+
+### Simpan bukti apa yang anda baiki
+Ambil gambar dan simpan resit, sijil atau rekod yang menunjukkan anda telah membaiki isu itu.
+
+### Sahkan penutupan apabila perlu
+Jika pihak berkuasa perlu menyemak semula atau mengesahkan, tanya caranya, dan buat susulan tepat pada masanya.
+
+### Beritahu pasukan anda
+Kongsikan apa yang berlaku dan apa yang berubah, tanpa menyalahkan. Panduan kami tentang konflik tempat kerja dan aduan kakitangan menerangkan cara mengekalkan nada yang membina.
+
+## 8. Bina budaya kesediaan yang berterusan
+
+### Semak kesediaan anda secara berkala
+Semak fail, tarikh luput dan senarai semak anda setiap bulan. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti ukuran yang mudah.
+
+### Jaga hubungan baik dengan komuniti tempatan
+Hubungan baik dengan jiran dan pejabat tempatan boleh mencegah aduan. Panduan kami tentang bekerja dengan pihak berkuasa tempatan dan jiran menerangkan caranya.
+
+### Simpan rekod pemeriksaan lepas
+Catat tarikh, pihak berkuasa, dapatan dan pembaikan, supaya anda dapat melihat corak dari semasa ke semasa.
+
+### Pertimbangkan insurans dan kesinambungan
+Sesetengah gangguan boleh menjejaskan operasi. Panduan kami tentang perancangan kesinambungan perniagaan menerangkan cara bersedia.
+
+### Kemas kini apabila peraturan berubah
+Peraturan berubah, jadi semak sumber rasmi secara berkala atau tanya penasihat anda. Jangan sekali-kali bergantung pada maklumat lama.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari penasihat, jurulatih dan penyedia perkhidmatan berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia sebelum dan semasa pemeriksaan
+
+- **Menyerakkan dokumen.** Lesen dan rekod yang tersebar di dalam laci dan telefon sukar dikemukakan, jadi simpan satu fail pemeriksaan.
+- **Tidak melatih kakitangan.** Panik atau kekasaran di pintu menjadikan lawatan rutin lebih buruk, jadi ajar siapa untuk dihubungi dan cara bertindak balas.
+- **Terlepas tarikh akhir susulan.** Mengabaikan notis atau tarikh akhir boleh membawa kepada masalah lebih besar, jadi rekodkan setiap tarikh dan balas tepat pada masanya.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Kumpulkan lesen, permit dan rekod utama anda ke dalam satu fail.
+- **Seterusnya:** Senaraikan setiap tarikh luput dan tetapkan peringatan.
+- **Kemudian:** Berjalan melalui premis anda dengan senarai semak, dan baiki isu kecil.
+- **Setiap suku tahun:** Taklimat pasukan anda tentang siapa untuk dihubungi dan cara bertindak balas, dan semak senarai semak.
+
+Pemeriksaan jauh kurang menekan apabila anda teratur dan jujur. Simpan rekod bersama, latih pasukan anda, dan buat susulan terhadap setiap dapatan.`,
+        faqs: [
+          {
+            question: "Mengapa pihak berkuasa memeriksa perniagaan?",
+            answer:
+              "Biasanya untuk mengesahkan bahawa lesen, keselamatan, kebersihan dan rekod memenuhi peraturan. Lawatan selalunya rutin dan tidak semestinya bermakna ada aduan, walaupun sesetengah lawatan mengikuti maklumat atau aduan.",
+          },
+          {
+            question: "Apakah yang biasanya dilihat oleh pegawai?",
+            answer:
+              "Perkara asas: lesen sah yang dipamerkan, premis yang bersih dan selamat, rekod yang betul, harga dan label yang tepat, dan kakitangan yang memahami peraturan. Apa yang terpakai kepada anda bergantung pada industri, lokasi dan undang-undang semasa, jadi sahkan dengan setiap pihak berkuasa.",
+          },
+          {
+            question: "Bagaimana saya patut menyusun dokumen saya?",
+            answer:
+              "Simpan lesen, permit dan rekod utama anda bersama dalam satu fail yang boleh ditemui oleh sesiapa yang bertugas, senaraikan setiap tarikh luput dengan peringatan, dan pastikan rekod pendaftaran, kakitangan dan kewangan kemas serta mudah dikemukakan.",
+          },
+          {
+            question: "Siapa yang patut berurusan dengan pegawai?",
+            answer:
+              "Pilih seorang pengurus dan seorang pengganti yang akan bercakap dengan pegawai, pastikan semua kakitangan tahu siapa mereka, dan kongsi senarai hubungan ringkas pemilik, pengurus, penasihat dan tuan tanah.",
+          },
+          {
+            question: "Apakah yang patut dilakukan kakitangan apabila pegawai tiba?",
+            answer:
+              "Sambut pegawai dengan sopan, minta pengenalan diri, dan panggil pengurus. Kakitangan tidak patut menyembunyikan, mengalihkan atau mengubah apa-apa, berhujah atau meneka jawapan. Jika mereka tidak tahu, mereka patut berkata demikian dan bertanya kepada pengurus.",
+          },
+          {
+            question: "Apakah yang perlu saya lakukan semasa pemeriksaan?",
+            answer:
+              "Semak pengenalan diri pegawai, tanya apa yang mereka periksa, iringi mereka, jawab dengan jujur, dan buat catatan. Jika anda tidak dapat mencari sesuatu dokumen, katakan anda akan mencarinya dan tanya bila ia boleh diberikan.",
+          },
+          {
+            question: "Bagaimana jika pegawai mengeluarkan notis atau menemui masalah?",
+            answer:
+              "Minta butirannya secara bertulis, baca dengan teliti, dan catat setiap tarikh akhir. Untuk perkara serius seperti kemungkinan penalti, bercakap dengan penasihat sebelum membalas, dan balas dengan sopan serta secara bertulis.",
+          },
+          {
+            question: "Bagaimana saya kekal bersedia di antara pemeriksaan?",
+            answer:
+              "Semak fail, tarikh luput dan senarai semak anda setiap bulan, baiki isu kecil awal, taklimat kakitangan secara berkala, simpan rekod pemeriksaan lepas, dan semak sumber rasmi atau tanya penasihat apabila peraturan berubah.",
+          },
+        ],
+      },
+    },
+  },
 ];
