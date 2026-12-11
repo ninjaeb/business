@@ -15,21 +15,24 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Preventing Theft, Fraud, and Shrinkage in Malaysian Small Businesses**
-   — Why small losses add up, the common forms of shop theft, staff
-   dishonesty, supplier and invoice fraud and online payment scams, simple
-   cash-handling and stock-count routines, separating duties so one person
-   cannot control a whole process, basic CCTV and access controls (to
-   hedge, follow current privacy and data protection rules for cameras),
-   handling a suspected case fairly and calmly, when to involve the
-   police or an adviser, insurance considerations, and building an
-   honest, well-run workplace culture.
+1. **Paid Online Advertising on a Small Budget for Malaysian SMEs**
+   — Why paid ads can help and when they are a waste, setting a goal and a
+   daily budget you can afford, choosing between social media, search and
+   marketplace ads, defining a simple audience (location, interests,
+   language), writing clear ad copy and choosing honest photos, sending
+   clicks to a WhatsApp chat or product page that converts, tracking cost
+   per enquiry and per sale, testing one change at a time, avoiding
+   misleading claims (to hedge, follow current advertising rules and
+   platform policies, and confirm fees on each platform), and knowing when
+   to stop or scale.
 
-2. **Preparing for Inspections and Spot Checks by Authorities: A Practical Guide for Malaysian SMEs**
-   — Why inspections happen and what officers usually look for, keeping
-   licences, permits and records in one place, a simple readiness checklist
-   for premises, staff and documents, training staff on who to call and
-   how to respond politely, what to do on the day, requesting
-   identification and keeping notes, handling findings and deadlines,
-   fixing issues and following up (to hedge, requirements differ by
-   industry and authority, so confirm what applies with each authority).
+2. **Creating a Simple Business Website: Domain, Hosting, and Content Basics for Malaysian SMEs**
+   — Why a basic website builds trust beyond social media, what pages a
+   small business really needs (home, products or services, about,
+   contact), choosing and registering a domain name and a builder or
+   hosting option (to hedge, confirm current prices and terms), writing
+   clear content in the languages customers use, adding photos, contact
+   buttons and a WhatsApp link, basic search visibility and Google
+   Business Profile, privacy notice and cookies basics (confirm current
+   data protection rules), mobile speed and security, and keeping it
+   updated.

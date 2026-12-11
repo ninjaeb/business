@@ -2164,6 +2164,50 @@
       ],
       "description": "Hand over a weekly planner and colored stationery",
       "usedBy": "weekly-planning-and-time-management-for-malaysian-business-owners-planner.webp"
+    },
+    {
+      "id": 36730435,
+      "tags": [
+        "stock",
+        "inventory",
+        "tablet",
+        "retail"
+      ],
+      "description": "Retail employee using a tablet for inventory in a clothing store",
+      "usedBy": "preventing-theft-fraud-and-shrinkage-in-malaysian-small-businesses-stock.webp"
+    },
+    {
+      "id": 6050335,
+      "tags": [
+        "inspection",
+        "checklist",
+        "kitchen",
+        "clipboard"
+      ],
+      "description": "Chef in uniform reviewing notes on a clipboard",
+      "usedBy": "preparing-for-inspections-and-spot-checks-by-authorities-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 7580949,
+      "tags": [
+        "inspection",
+        "documents",
+        "records",
+        "office"
+      ],
+      "description": "Man and woman reviewing documents together in an office",
+      "usedBy": "preparing-for-inspections-and-spot-checks-by-authorities-for-malaysian-smes-documents.webp"
+    },
+    {
+      "id": 7018659,
+      "tags": [
+        "theft",
+        "stock",
+        "clipboard",
+        "warehouse"
+      ],
+      "description": "Woman with a clipboard conducting an inventory check in a warehouse aisle",
+      "usedBy": "preventing-theft-fraud-and-shrinkage-in-malaysian-small-businesses-cover.webp"
     }
   ]
 }
