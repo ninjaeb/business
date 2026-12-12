@@ -15,24 +15,22 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Paid Online Advertising on a Small Budget for Malaysian SMEs**
-   — Why paid ads can help and when they are a waste, setting a goal and a
-   daily budget you can afford, choosing between social media, search and
-   marketplace ads, defining a simple audience (location, interests,
-   language), writing clear ad copy and choosing honest photos, sending
-   clicks to a WhatsApp chat or product page that converts, tracking cost
-   per enquiry and per sale, testing one change at a time, avoiding
-   misleading claims (to hedge, follow current advertising rules and
-   platform policies, and confirm fees on each platform), and knowing when
-   to stop or scale.
+1. **Staff Incentives, Commissions, and Bonuses for Malaysian SMEs**
+   — Why well-designed rewards motivate and badly designed ones backfire,
+   choosing between fixed pay, commission, bonuses and non-cash recognition,
+   setting clear, measurable and fair targets, tying rewards to profit and
+   customer satisfaction rather than sales alone, writing the scheme down
+   and explaining it, paying on time and handling disputes, budgeting so the
+   scheme is affordable, avoiding unintended behaviour (to hedge, confirm
+   current employment, wage and tax treatment of commissions and bonuses
+   with an adviser), and reviewing the scheme each quarter.
 
-2. **Creating a Simple Business Website: Domain, Hosting, and Content Basics for Malaysian SMEs**
-   — Why a basic website builds trust beyond social media, what pages a
-   small business really needs (home, products or services, about,
-   contact), choosing and registering a domain name and a builder or
-   hosting option (to hedge, confirm current prices and terms), writing
-   clear content in the languages customers use, adding photos, contact
-   buttons and a WhatsApp link, basic search visibility and Google
-   Business Profile, privacy notice and cookies basics (confirm current
-   data protection rules), mobile speed and security, and keeping it
-   updated.
+2. **Keeping Business Records: What to Keep, for How Long, and How to Store It**
+   — Why good records protect you in audits, disputes and loans, the main
+   record groups (sales and purchases, bank and payment records, payroll
+   and staff files, contracts, licences, tax and company records),
+   simple filing for paper and digital copies, naming and folder habits,
+   scanning and backups, access and confidentiality (to hedge, confirm
+   current retention periods and data protection rules with the relevant
+   authority or an adviser), what to do when records are lost, and a
+   yearly tidy-up routine.

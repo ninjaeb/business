@@ -68695,4 +68695,1314 @@ Pemeriksaan jauh kurang menekan apabila anda teratur dan jujur. Simpan rekod ber
       },
     },
   },
+  {
+    slug: "paid-online-advertising-on-a-small-budget-for-malaysian-smes",
+    title: "Paid Online Advertising on a Small Budget for Malaysian SMEs",
+    seoTitle: "Paid Online Advertising on a Small Budget for SMEs",
+    seoDescription:
+      "Run paid ads without wasting money: set one goal and a daily cap, pick one platform, write honest ads, track cost per enquiry and scale only what pays.",
+    coverImage: {
+      file: "paid-online-advertising-on-a-small-budget-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with a high ponytail and long dark curls in a lilac knit sweater leaning forward to adjust a smartphone mounted on a stand in front of a ring light",
+      altTranslations: {
+        zh: "一位扎着高马尾、留着深色长卷发、身穿淡紫色针织衫的女士身体前倾，调整架在补光环灯前支架上的智能手机",
+        ms: "Seorang wanita berambut ekor kuda tinggi dan ikal panjang gelap berbaju sweater kait ungu cair mencondongkan badan untuk melaraskan telefon pintar pada pendiri di hadapan lampu cincin",
+      },
+    },
+    contentImages: {
+      phone: {
+        file: "paid-online-advertising-on-a-small-budget-for-malaysian-smes-phone.webp",
+        mimeType: "image/webp",
+        alt: "A smiling woman with short blonde hair, a red hat and a magenta cardigan taking a photo with a smartphone above a tray of colourful sculpted candles beside a window",
+        altTranslations: {
+          zh: "一位留着金色短发、戴红色帽子、身穿洋红色开衫的微笑女士，在窗边用智能手机拍摄一托盘五颜六色的造型蜡烛",
+          ms: "Seorang wanita tersenyum berambut pendek perang, bertopi merah dan berkardigan magenta mengambil gambar dengan telefon pintar di atas dulang lilin berukir berwarna-warni di tepi tingkap",
+        },
+        after: "Start with a small daily budget that you can afford to lose while you learn.",
+        afterTranslations: {
+          zh: "从一个您输得起的小额每日预算开始，在学习过程中控制风险。",
+          ms: "Mulakan dengan bajet harian yang kecil yang mampu anda rugikan semasa belajar.",
+        },
+      },
+    },
+    excerpt:
+      "Paid ads can bring steady enquiries, but they can also quietly burn through a small budget when there is no plan. This guide shows Malaysian SMEs how to decide whether ads suit them, set one goal and a daily cap, choose a platform and a simple audience, write honest ads, track cost per enquiry and sale, and know when to stop or scale.",
+    body: `Posting on social media is free, but reaching new customers with it is getting harder. More Malaysian businesses now pay to put their products in front of the right people, from a small bakery boosting a post to an online shop running a full campaign. Paid advertising can bring steady enquiries, but it can also quietly burn through a small budget if it is set up without a plan.
+
+You do not need a large budget or a marketing degree. You need a clear goal, a daily spending limit you can afford, a simple audience, an honest ad, and the habit of checking results. This guide shows how to decide whether ads suit your business, choose where to advertise, build your first campaign, track what it costs to win an enquiry or a sale, and know when to stop or scale.
+
+This is general information, not legal or financial advice. Platform fees, ad policies, targeting options, and advertising and consumer rules can change often, so confirm the current details on each platform and with the relevant authority or an adviser before you spend money or publish claims.
+
+## 1. Decide whether paid ads suit your business
+
+### Ads amplify what already works
+If people already like your product and your chats convert well, ads can reach more of them. If your offer, price, or service is unclear, ads will only make the problem more expensive.
+
+### Know when ads are a waste
+Ads rarely help when you cannot handle more orders, when your product page or chat is confusing, or when you have no idea of your margins. Fix those first.
+
+### Compare with free options
+Organic posts, referrals, and listings cost nothing but time. Our guide on social media marketing for Malaysian SMEs and our guide on getting your business found online explain these.
+
+### Check your margins
+Work out how much profit you make on one sale. That tells you how much you can spend to win a customer. Our guide on pricing products and services in Malaysia explains how.
+
+### Treat ads as a test
+Think of your first month as a learning exercise, not a guaranteed source of sales.
+
+## 2. Set a clear goal and a daily budget
+
+### Choose one goal
+Pick a single goal, such as chat enquiries, website visits, or sales of one product. Mixed goals make results hard to read.
+
+### Start small and set a daily cap
+Start with a small daily budget that you can afford to lose while you learn. Most platforms let you set a daily limit, so a mistake cannot drain your account.
+
+### Work out what an enquiry is worth
+If one in five enquiries becomes a sale and each sale earns you a certain profit, you can work out the most you can pay for an enquiry. Our guide on budgeting and forecasting for small businesses explains how to plan spending.
+
+### Keep ad money separate
+Track ad spending as its own line so you can see its return. Our guide on bookkeeping and accounting basics explains how to record it.
+
+### Be ready for fees and taxes
+Platform charges and taxes can change and may apply on top of your budget, so check the current details on each platform and with an adviser.
+
+## 3. Choose where to advertise
+
+### Social media ads
+Platforms where your customers already scroll can work well for products people see and want. Our guide on product photography and content creation explains how to make eye-catching content.
+
+### Search ads
+People searching for what you sell are already interested, so search ads can suit services and urgent needs, though clicks can be costly.
+
+### Marketplace ads
+If you sell on a marketplace, its own ads can push your listings higher. Our guide on selling through marketplaces and social commerce explains how these work.
+
+### Messaging ads
+Ads that open a chat can suit businesses that sell by conversation. Our guide on serving customers on WhatsApp explains how to handle those chats.
+
+### Start with one channel
+Master one platform before adding another, so you can tell what is working.
+
+## 4. Define a simple audience
+
+### Start with location
+Choose the areas you can serve or deliver to, so you do not pay for clicks you cannot use.
+
+### Choose language and basic interests
+Match the language of your ad to your customers, and pick a few interests related to what you sell. Our guide on serving a multicultural market and tourists explains how to speak to different groups.
+
+### Use a broad audience first
+Very narrow targeting can raise costs and limit learning. Start broad enough for the platform to find buyers.
+
+### Reach people who already know you
+Re-showing ads to people who visited your page or chat can be cost-effective, but confirm the current privacy and platform rules on tracking and audiences. Our guide on PDPA compliance for Malaysian SMEs explains the main ideas.
+
+### Exclude existing customers when it makes sense
+If an ad is for new customers, avoid showing it to people who just bought.
+
+## 5. Write clear ads and choose honest photos
+
+### Lead with one benefit
+Say what the customer gets in one short line, such as fast delivery, handmade quality, or a useful bundle.
+
+### Use real, clear photos or short videos
+Show your real product in good light. Do not use misleading images. Our guide on product photography and content creation explains how to take them.
+
+### Add a simple call to action
+Tell people what to do next, such as "Chat with us" or "Order today", and make it easy.
+
+### Keep claims truthful
+Avoid exaggerated or false claims, fake discounts, and unproven promises. Confirm the current advertising rules and each platform's policies, especially for food, health, and finance. Our guide on running promotions and discounts explains how to present offers honestly.
+
+### Write in your customers' language
+A short ad in the language your customers use is more likely to be read than a long, formal one.
+
+## 6. Send clicks to a page or chat that converts
+
+### Match the ad to the destination
+If the ad promises a product, the link should open that product, not a general homepage.
+
+### Make the first step easy
+A clear price, a photo, and one button to chat or buy reduce drop-off.
+
+### Reply quickly
+Slow replies lose enquiries. Set up quick replies and an auto-greeting. Our guide on serving customers on WhatsApp explains how.
+
+### Capture the lead
+Note the name, interest, and source of each enquiry. Our guide on simple CRM for Malaysian SMEs explains how to keep track.
+
+### Follow up politely
+A short follow-up can turn an enquiry into a sale. Our guide on email and messaging marketing explains how to do it respectfully.
+
+## 7. Track what each enquiry and sale costs
+
+### Count the numbers that matter
+Record the amount spent, the number of enquiries, the number of sales, and the revenue from each.
+
+### Work out cost per enquiry and per sale
+Divide the spend by enquiries and by sales. Compare it with the profit you make. Our guide on tracking business performance with KPIs explains how.
+
+> Ads do not fix a weak offer, they only make it more expensive, so measure what each enquiry costs and keep spending only where it pays.
+
+### Give each ad time to learn
+Avoid changing things every few hours. Let an ad run for several days before judging, unless it is clearly wasting money.
+
+### Test one change at a time
+Change one thing, such as the photo, the headline, or the audience, and compare. Our guide on launching a new product with small batches and pre-orders explains the same test-and-learn approach.
+
+### Watch for fatigue
+If results drop after weeks, people may be tired of seeing the same ad, so refresh the photo or message.
+
+## 8. Know when to stop or scale
+
+### Stop what loses money
+If an ad costs more than it earns after a fair test, pause it and learn from it.
+
+### Scale gradually
+When something works, raise the budget in small steps rather than doubling overnight.
+
+### Keep a record of what worked
+Note the photos, wording, and audiences that performed best, so you can reuse them.
+
+### Do not depend only on ads
+Keep building organic content, reviews, and referrals so that sales do not stop when ads do. Our guide on customer referrals and word of mouth explains how.
+
+### Review every month
+Compare spend, enquiries, sales, and profit, and decide where to put next month's budget.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find marketing helpers, photographers, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with paid ads
+
+- **Spending without a goal or a limit.** Set one goal and a daily cap so a test cannot drain your cash.
+- **Sending clicks to a confusing page or slow chat.** Match the ad to its destination and reply quickly, or you pay for clicks that go nowhere.
+- **Never checking cost per enquiry or sale.** Without numbers you cannot tell what works, so track spend against profit.
+
+## Where to start
+
+- **This week:** Work out your profit per sale and pick one goal.
+- **Next:** Prepare one honest photo, one clear line, and a chat or product page that is ready.
+- **Then:** Run one small campaign with a daily cap on a single platform.
+- **Every month:** Compare cost per enquiry and per sale with your profit, and keep, change, or stop each ad.
+
+Paid ads work best as a careful experiment. Start small, measure honestly, and spend only where it pays.`,
+    faqs: [
+      {
+        question: "Are paid ads worth it for a small business?",
+        answer:
+          "They can be, if your offer, price, and chat or product page already work, because ads amplify what is working. If you cannot handle more orders or your margins are unclear, fix those first. Treat the first month as a test.",
+      },
+      {
+        question: "How much should I spend on ads?",
+        answer:
+          "Start with a small daily budget that you can afford to lose while you learn, and set a daily cap on the platform. Work out how much profit you make per sale to know the most you can spend to win an enquiry. Platform fees and taxes change, so confirm current details.",
+      },
+      {
+        question: "Which platform should I start with?",
+        answer:
+          "Pick one where your customers already spend time: social media ads for products people see and want, search ads for services and urgent needs, marketplace ads if you sell there, or ads that open a chat. Master one before adding another.",
+      },
+      {
+        question: "How do I choose an audience?",
+        answer:
+          "Start with the locations you can serve, the language your customers use, and a few basic interests, and keep it fairly broad so the platform can find buyers. Check current privacy and platform rules before re-targeting people who visited your page.",
+      },
+      {
+        question: "What makes a good ad?",
+        answer:
+          "One clear benefit, a real, clear photo or short video, a simple call to action such as \"Chat with us\", and truthful claims. Avoid exaggerated promises and fake discounts, and confirm the current advertising rules and platform policies.",
+      },
+      {
+        question: "Where should an ad send people?",
+        answer:
+          "To the exact product page or chat the ad promises, with a clear price, a photo, and one button to chat or buy. Reply quickly, record each enquiry, and follow up politely, because slow replies waste ad money.",
+      },
+      {
+        question: "How do I know whether my ads are working?",
+        answer:
+          "Record spend, enquiries, sales, and revenue, then work out the cost per enquiry and per sale and compare it with your profit. Give each ad several days to learn, and change one thing at a time.",
+      },
+      {
+        question: "When should I stop or scale an ad?",
+        answer:
+          "Pause an ad that costs more than it earns after a fair test. When something works, raise the budget in small steps, keep a record of what worked, and keep building organic content, reviews, and referrals so you do not depend only on ads.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的小预算付费网络广告",
+        excerpt:
+          "付费广告可以带来稳定的询问，但在没有计划时也可能悄悄烧光小小的预算。本指南向马来西亚中小企业介绍如何判断广告是否适合自己，设定一个目标和每日上限，选择平台和简单的受众，撰写诚实的广告，追踪每个询问和每笔销售的成本，并知道何时停止或扩大。",
+        body: `在社交媒体上发帖是免费的，但要靠它接触新顾客却越来越难。如今有越来越多马来西亚企业付费把产品推到合适的人面前，从推广一则帖子的小面包店，到投放完整广告活动的网店。付费广告可以带来稳定的询问，但如果没有计划就开始投放，也可能悄悄烧光小小的预算。
+
+您不需要大笔预算，也不需要营销学位。您需要的是清晰的目标、您负担得起的每日花费上限、简单的受众、诚实的广告，以及检查成果的习惯。本指南将介绍如何判断广告是否适合您的企业，选择在哪里投放，建立您的第一个广告活动，追踪赢得一个询问或一笔销售的成本，以及何时停止或扩大。
+
+这是一般性信息，不构成法律或财务意见。平台的费用、广告政策、投放选项，以及广告和消费者方面的规定可能经常变化，所以在花钱或发布宣称之前，请在各个平台上以及向相关机构或顾问确认最新的详情。
+
+## 1. 判断付费广告是否适合您的企业
+
+### 广告放大的是已经有效的东西
+如果人们已经喜欢您的产品，而且您的聊天转化率不错，广告可以让更多人看到。如果您的优惠、价格或服务不清晰，广告只会让这个问题变得更昂贵。
+
+### 知道什么时候广告是浪费
+当您无法处理更多订单、产品页面或聊天令人困惑，或者您完全不知道自己的利润率时，广告很少有帮助。请先解决这些问题。
+
+### 与免费的方式比较
+自然发布的帖子、转介绍和商家列表除了时间之外不花钱。我们关于马来西亚中小企业社交媒体营销的指南和关于让您的企业在网上被找到的指南解释了这些。
+
+### 检查您的利润率
+算出您每卖一件的利润。这告诉您可以花多少钱去赢得一位顾客。我们关于马来西亚产品和服务定价的指南解释了做法。
+
+### 把广告当作一次测试
+把第一个月当作学习的练习，而不是有保证的销售来源。
+
+## 2. 设定清晰的目标和每日预算
+
+### 选择一个目标
+选择单一目标，例如聊天询问、网站访问或某一产品的销售。混合的目标会让结果难以解读。
+
+### 从小额开始并设定每日上限
+从一个您输得起的小额每日预算开始，在学习过程中控制风险。大多数平台允许您设定每日上限，这样即使出错也不会耗尽您的账户。
+
+### 算出一个询问值多少钱
+如果五个询问有一个变成销售，而每笔销售给您带来一定的利润，您就能算出为一个询问最多可以付多少。我们关于小型企业预算和预测的指南解释了如何规划开支。
+
+### 把广告费分开记录
+把广告开支作为单独一项来追踪，这样才能看到它的回报。我们关于簿记和会计基础的指南解释了如何记录。
+
+### 为费用和税项做好准备
+平台收费和税项可能会变化，并且可能在您的预算之外另外收取，所以请在各个平台上并向顾问确认最新的详情。
+
+## 3. 选择在哪里投放广告
+
+### 社交媒体广告
+顾客本来就在浏览的平台，对于人们看到就想要的产品效果可能很好。我们关于产品摄影和内容创作的指南解释了如何制作吸引人的内容。
+
+### 搜索广告
+正在搜索您所销售商品的人本来就有兴趣，所以搜索广告可能适合服务和紧急需求，不过点击的成本可能较高。
+
+### 电商平台广告
+如果您在电商平台上销售，平台自己的广告可以把您的商品推到更靠前的位置。我们关于通过电商平台和社交商务销售的指南解释了它们如何运作。
+
+### 消息类广告
+点击后会打开聊天的广告，可能适合通过对话成交的企业。我们关于通过 WhatsApp 服务顾客的指南解释了如何处理这些聊天。
+
+### 从一个渠道开始
+先熟练掌握一个平台，再加入另一个，这样您才能看出什么有效。
+
+## 4. 定义简单的受众
+
+### 从地点开始
+选择您能服务或配送的地区，这样就不会为您用不上的点击付费。
+
+### 选择语言和基本兴趣
+让广告的语言与顾客相配，并选几个与您所销售商品相关的兴趣。我们关于服务多元文化市场和游客的指南解释了如何对不同群体说话。
+
+### 先使用较宽的受众
+过窄的定位可能抬高成本并限制学习。先从足够宽的范围开始，让平台去找到买家。
+
+### 触达已经认识您的人
+向访问过您页面或聊天的人再次展示广告可能很划算，但请确认当前关于追踪和受众的隐私及平台规定。我们关于马来西亚中小企业遵守个人资料保护法令的指南解释了主要概念。
+
+### 在合适时排除现有顾客
+如果某则广告是针对新顾客的，就避免展示给刚买过东西的人。
+
+## 5. 撰写清晰的广告并选用诚实的照片
+
+### 以一个好处开头
+用一句简短的话说明顾客能得到什么，例如快速配送、手工品质或实用的组合。
+
+### 使用真实、清晰的照片或短视频
+在良好的光线下展示您真实的产品。不要使用误导性的图片。我们关于产品摄影和内容创作的指南解释了如何拍摄。
+
+### 加入简单的行动号召
+告诉人们下一步该做什么，例如“与我们聊聊”或“今天下单”，并让这件事变得容易。
+
+### 保持宣称真实
+避免夸大或虚假的宣称、假折扣和没有根据的承诺。请确认当前的广告规定和各平台的政策，尤其是食品、健康和金融方面。我们关于推出促销和折扣的指南解释了如何诚实地展示优惠。
+
+### 用顾客的语言书写
+一则用顾客所用语言写成的简短广告，比冗长正式的更有可能被阅读。
+
+## 6. 把点击引导到能成交的页面或聊天
+
+### 让广告与目的地相符
+如果广告承诺的是某件产品，链接就应该打开那件产品，而不是一个泛泛的主页。
+
+### 让第一步变得容易
+清晰的价格、一张照片和一个聊天或购买的按钮，可以减少流失。
+
+### 迅速回复
+回复缓慢会流失询问。设置快速回复和自动问候。我们关于通过 WhatsApp 服务顾客的指南解释了做法。
+
+### 记下潜在客户
+记下每个询问的姓名、兴趣和来源。我们关于马来西亚中小企业简易客户关系管理的指南解释了如何追踪。
+
+### 礼貌地跟进
+一条简短的跟进信息可以把询问变成销售。我们关于电邮和消息营销的指南解释了如何尊重地做到这一点。
+
+## 7. 追踪每个询问和每笔销售的成本
+
+### 统计重要的数字
+记录花费的金额、询问的数量、销售的数量，以及每一项带来的收入。
+
+### 算出每个询问和每笔销售的成本
+用花费除以询问数和销售数，并与您赚取的利润比较。我们关于用关键绩效指标追踪企业表现的指南解释了做法。
+
+> 广告无法弥补薄弱的优惠，只会让它更昂贵，所以请衡量每个询问的成本，只在有回报的地方继续花钱。
+
+### 给每则广告学习的时间
+避免每隔几个小时就改动。除非它明显在浪费钱，否则让广告运行几天再做判断。
+
+### 一次只测试一个改变
+改变一样东西，例如照片、标题或受众，然后比较。我们关于以小批量和预购推出新产品的指南解释了同样的边测试边学习的做法。
+
+### 留意疲劳
+如果几周后效果下降，可能是人们看腻了同一则广告，所以请更新照片或信息。
+
+## 8. 知道何时停止或扩大
+
+### 停止亏钱的广告
+如果经过公平的测试后，一则广告的花费超过了它的收入，就暂停它并从中学习。
+
+### 逐步扩大
+当某样东西有效时，以小幅度提高预算，而不是一夜之间翻倍。
+
+### 记录什么有效
+记下表现最好的照片、文字和受众，以便重复使用。
+
+### 不要只依赖广告
+继续建立自然内容、评价和转介绍，这样广告停了销售也不会停。我们关于顾客转介绍和口碑的指南解释了做法。
+
+### 每个月检视
+比较花费、询问、销售和利润，并决定下个月的预算放在哪里。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的营销帮手、摄影师和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在付费广告上常犯的错误
+
+- **没有目标和上限就花钱。** 设定一个目标和每日上限，让测试不会耗尽您的现金。
+- **把点击引导到令人困惑的页面或缓慢的聊天。** 让广告与目的地相符并迅速回复，否则您就是在为无果的点击付费。
+- **从不检查每个询问或每笔销售的成本。** 没有数字就无法知道什么有效，所以请对照利润追踪花费。
+
+## 从哪里开始
+
+- **本周：** 算出每笔销售的利润，并选定一个目标。
+- **接下来：** 准备一张诚实的照片、一句清晰的话，以及一个准备好的聊天或产品页面。
+- **然后：** 在单一平台上以每日上限投放一个小型广告活动。
+- **每个月：** 把每个询问和每笔销售的成本与您的利润比较，并决定保留、更改或停止每则广告。
+
+付费广告最适合当作一次谨慎的实验。从小处开始，诚实地衡量，只在有回报的地方花钱。`,
+        faqs: [
+          {
+            question: "付费广告对小型企业值得吗？",
+            answer:
+              "可以值得，前提是您的优惠、价格以及聊天或产品页面本来就运作良好，因为广告放大的是有效的东西。如果您无法处理更多订单或利润率不明确，请先解决这些问题。把第一个月当作测试。",
+          },
+          {
+            question: "我应该花多少钱投放广告？",
+            answer:
+              "从一个您输得起的小额每日预算开始，并在平台上设定每日上限。算出每笔销售的利润，就知道为赢得一个询问最多可以花多少。平台费用和税项会变化，所以请确认最新的详情。",
+          },
+          {
+            question: "我应该从哪个平台开始？",
+            answer:
+              "选一个顾客本来就花时间的平台：社交媒体广告适合人们看到就想要的产品，搜索广告适合服务和紧急需求，如果您在电商平台销售就用平台广告，或者使用会打开聊天的广告。先熟练一个再加入另一个。",
+          },
+          {
+            question: "我如何选择受众？",
+            answer:
+              "从您能服务的地点、顾客使用的语言和几个基本兴趣开始，并保持相当宽泛，让平台去找到买家。在向访问过您页面的人再次投放之前，请确认当前的隐私和平台规定。",
+          },
+          {
+            question: "怎样的广告才算好？",
+            answer:
+              "一个清晰的好处、真实清晰的照片或短视频、像“与我们聊聊”这样简单的行动号召，以及真实的宣称。避免夸大的承诺和虚假折扣，并确认当前的广告规定和平台政策。",
+          },
+          {
+            question: "广告应该把人们引导到哪里？",
+            answer:
+              "引导到广告所承诺的确切产品页面或聊天，附上清晰的价格、一张照片和一个聊天或购买的按钮。迅速回复，记录每个询问并礼貌地跟进，因为回复缓慢会浪费广告费。",
+          },
+          {
+            question: "我怎么知道广告有没有效果？",
+            answer:
+              "记录花费、询问、销售和收入，然后算出每个询问和每笔销售的成本，并与您的利润比较。给每则广告几天时间学习，并且一次只改变一样东西。",
+          },
+          {
+            question: "我什么时候应该停止或扩大一则广告？",
+            answer:
+              "经过公平的测试后，如果一则广告的花费超过了收入，就暂停它。当某样东西有效时，以小幅度提高预算，记录什么有效，并继续建立自然内容、评价和转介绍，这样就不会只依赖广告。",
+          },
+        ],
+      },
+      ms: {
+        title: "Pengiklanan Dalam Talian Berbayar dengan Bajet Kecil untuk PKS Malaysia",
+        excerpt:
+          "Iklan berbayar boleh membawa pertanyaan yang stabil, tetapi ia juga boleh menghabiskan bajet yang kecil secara senyap apabila tiada pelan. Panduan ini menunjukkan kepada PKS Malaysia cara memutuskan sama ada iklan sesuai, menetapkan satu matlamat dan had harian, memilih platform dan khalayak yang mudah, menulis iklan yang jujur, menjejaki kos setiap pertanyaan dan jualan, serta mengetahui bila hendak berhenti atau meningkatkan.",
+        body: `Menyiarkan di media sosial adalah percuma, tetapi menjangkau pelanggan baharu dengannya semakin sukar. Semakin banyak perniagaan Malaysia kini membayar untuk meletakkan produk mereka di hadapan orang yang tepat, daripada sebuah kedai roti kecil yang menggalakkan siaran hingga kedai dalam talian yang menjalankan kempen penuh. Pengiklanan berbayar boleh membawa pertanyaan yang stabil, tetapi ia juga boleh menghabiskan bajet yang kecil secara senyap jika disediakan tanpa pelan.
+
+Anda tidak memerlukan bajet yang besar atau ijazah pemasaran. Anda memerlukan matlamat yang jelas, had perbelanjaan harian yang mampu anda tanggung, khalayak yang mudah, iklan yang jujur, dan tabiat menyemak hasil. Panduan ini menunjukkan cara memutuskan sama ada iklan sesuai untuk perniagaan anda, memilih di mana hendak mengiklan, membina kempen pertama anda, menjejaki kos untuk memenangi pertanyaan atau jualan, dan mengetahui bila hendak berhenti atau meningkatkan.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau kewangan. Yuran platform, dasar iklan, pilihan penyasaran, serta peraturan pengiklanan dan pengguna boleh sering berubah, jadi sahkan butiran semasa pada setiap platform dan dengan pihak berkuasa berkaitan atau penasihat sebelum anda membelanjakan wang atau menerbitkan dakwaan.
+
+## 1. Putuskan sama ada iklan berbayar sesuai untuk perniagaan anda
+
+### Iklan membesarkan apa yang sudah berkesan
+Jika orang sudah menyukai produk anda dan sembang anda menukar dengan baik, iklan boleh menjangkau lebih ramai daripada mereka. Jika tawaran, harga atau perkhidmatan anda tidak jelas, iklan hanya akan menjadikan masalah itu lebih mahal.
+
+### Ketahui bila iklan membazir
+Iklan jarang membantu apabila anda tidak dapat mengendalikan lebih banyak pesanan, apabila halaman produk atau sembang anda mengelirukan, atau apabila anda tidak tahu margin anda. Baiki perkara itu dahulu.
+
+### Bandingkan dengan pilihan percuma
+Siaran organik, rujukan dan penyenaraian tidak menelan kos selain masa. Panduan kami tentang pemasaran media sosial untuk PKS Malaysia dan panduan kami tentang membuat perniagaan anda ditemui dalam talian menerangkan perkara ini.
+
+### Semak margin anda
+Kira berapa keuntungan yang anda peroleh pada satu jualan. Itu memberitahu anda berapa banyak yang boleh anda belanjakan untuk memenangi seorang pelanggan. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan caranya.
+
+### Anggap iklan sebagai ujian
+Anggap bulan pertama anda sebagai latihan pembelajaran, bukan sumber jualan yang terjamin.
+
+## 2. Tetapkan matlamat yang jelas dan bajet harian
+
+### Pilih satu matlamat
+Pilih satu matlamat, seperti pertanyaan sembang, lawatan laman web atau jualan satu produk. Matlamat bercampur menjadikan hasil sukar dibaca.
+
+### Mulakan kecil dan tetapkan had harian
+Mulakan dengan bajet harian yang kecil yang mampu anda rugikan semasa belajar. Kebanyakan platform membolehkan anda menetapkan had harian, jadi kesilapan tidak dapat menghabiskan akaun anda.
+
+### Kira berapa nilai satu pertanyaan
+Jika satu daripada lima pertanyaan menjadi jualan dan setiap jualan memberi anda keuntungan tertentu, anda boleh mengira jumlah paling banyak yang boleh anda bayar untuk satu pertanyaan. Panduan kami tentang belanjawan dan ramalan untuk perniagaan kecil menerangkan cara merancang perbelanjaan.
+
+### Asingkan wang iklan
+Jejaki perbelanjaan iklan sebagai baris tersendiri supaya anda dapat melihat pulangannya. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara merekodkannya.
+
+### Bersedia untuk yuran dan cukai
+Caj platform dan cukai boleh berubah dan mungkin dikenakan selain bajet anda, jadi semak butiran semasa pada setiap platform dan dengan penasihat.
+
+## 3. Pilih di mana hendak mengiklan
+
+### Iklan media sosial
+Platform tempat pelanggan anda sudah menatal boleh berkesan untuk produk yang orang lihat dan mahu. Panduan kami tentang fotografi produk dan penciptaan kandungan menerangkan cara membuat kandungan yang menarik perhatian.
+
+### Iklan carian
+Orang yang mencari apa yang anda jual sudah berminat, jadi iklan carian boleh sesuai untuk perkhidmatan dan keperluan segera, walaupun klik boleh mahal.
+
+### Iklan pasar raya dalam talian
+Jika anda menjual di pasar raya dalam talian, iklannya sendiri boleh menolak penyenaraian anda lebih tinggi. Panduan kami tentang menjual melalui pasar raya dalam talian dan dagang sosial menerangkan cara ia berfungsi.
+
+### Iklan pemesejan
+Iklan yang membuka sembang boleh sesuai untuk perniagaan yang menjual melalui perbualan. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara mengendalikan sembang itu.
+
+### Mulakan dengan satu saluran
+Kuasai satu platform sebelum menambah yang lain, supaya anda dapat tahu apa yang berkesan.
+
+## 4. Tentukan khalayak yang mudah
+
+### Mulakan dengan lokasi
+Pilih kawasan yang boleh anda layani atau hantar, supaya anda tidak membayar untuk klik yang tidak dapat anda gunakan.
+
+### Pilih bahasa dan minat asas
+Padankan bahasa iklan anda dengan pelanggan anda, dan pilih beberapa minat yang berkaitan dengan apa yang anda jual. Panduan kami tentang melayan pasaran berbilang budaya dan pelancong menerangkan cara bercakap kepada kumpulan yang berbeza.
+
+### Gunakan khalayak yang luas dahulu
+Penyasaran yang sangat sempit boleh menaikkan kos dan menghadkan pembelajaran. Mulakan cukup luas supaya platform dapat mencari pembeli.
+
+### Jangkau orang yang sudah mengenali anda
+Menunjukkan semula iklan kepada orang yang melawat halaman atau sembang anda boleh jadi menjimatkan, tetapi sahkan peraturan privasi dan platform semasa mengenai penjejakan dan khalayak. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan idea utama.
+
+### Kecualikan pelanggan sedia ada apabila sesuai
+Jika iklan itu untuk pelanggan baharu, elakkan menunjukkannya kepada orang yang baru membeli.
+
+## 5. Tulis iklan yang jelas dan pilih gambar yang jujur
+
+### Mulakan dengan satu faedah
+Nyatakan apa yang pelanggan dapat dalam satu baris ringkas, seperti penghantaran pantas, kualiti buatan tangan atau pakej yang berguna.
+
+### Gunakan gambar atau video ringkas yang sebenar dan jelas
+Tunjukkan produk sebenar anda dalam cahaya yang baik. Jangan gunakan imej yang mengelirukan. Panduan kami tentang fotografi produk dan penciptaan kandungan menerangkan cara mengambilnya.
+
+### Tambah seruan tindakan yang mudah
+Beritahu orang apa yang perlu dilakukan seterusnya, seperti "Sembang dengan kami" atau "Pesan hari ini", dan permudahkannya.
+
+### Pastikan dakwaan benar
+Elakkan dakwaan yang keterlaluan atau palsu, diskaun palsu dan janji yang tidak terbukti. Sahkan peraturan pengiklanan semasa dan dasar setiap platform, terutamanya untuk makanan, kesihatan dan kewangan. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara membentangkan tawaran dengan jujur.
+
+### Tulis dalam bahasa pelanggan anda
+Iklan ringkas dalam bahasa yang digunakan pelanggan anda lebih berkemungkinan dibaca daripada yang panjang dan formal.
+
+## 6. Hantar klik ke halaman atau sembang yang menukar
+
+### Padankan iklan dengan destinasinya
+Jika iklan menjanjikan sesuatu produk, pautan patut membuka produk itu, bukan laman utama yang umum.
+
+### Permudah langkah pertama
+Harga yang jelas, gambar dan satu butang untuk bersembang atau membeli mengurangkan keciciran.
+
+### Balas dengan pantas
+Balasan yang lambat menghilangkan pertanyaan. Sediakan balasan pantas dan sapaan automatik. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan caranya.
+
+### Rekod prospek
+Catat nama, minat dan sumber setiap pertanyaan. Panduan kami tentang CRM mudah untuk PKS Malaysia menerangkan cara menjejaki.
+
+### Buat susulan dengan sopan
+Susulan ringkas boleh menukar pertanyaan menjadi jualan. Panduan kami tentang pemasaran e-mel dan mesej menerangkan cara melakukannya dengan hormat.
+
+## 7. Jejaki kos setiap pertanyaan dan jualan
+
+### Kira angka yang penting
+Rekodkan jumlah yang dibelanjakan, bilangan pertanyaan, bilangan jualan dan hasil daripada setiap satu.
+
+### Kira kos setiap pertanyaan dan setiap jualan
+Bahagikan perbelanjaan dengan pertanyaan dan dengan jualan. Bandingkan dengan keuntungan yang anda peroleh. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan caranya.
+
+> Iklan tidak membaiki tawaran yang lemah, ia hanya menjadikannya lebih mahal, jadi ukur kos setiap pertanyaan dan teruskan berbelanja hanya di tempat yang memberi pulangan.
+
+### Beri setiap iklan masa untuk belajar
+Elakkan mengubah sesuatu setiap beberapa jam. Biarkan iklan berjalan selama beberapa hari sebelum menilai, melainkan ia jelas membazirkan wang.
+
+### Uji satu perubahan pada satu masa
+Ubah satu perkara, seperti gambar, tajuk atau khalayak, dan bandingkan. Panduan kami tentang melancarkan produk baharu dengan kelompok kecil dan pra-tempahan menerangkan pendekatan uji-dan-belajar yang sama.
+
+### Perhatikan keletihan
+Jika hasil menurun selepas beberapa minggu, orang mungkin sudah jemu melihat iklan yang sama, jadi segarkan gambar atau mesej.
+
+## 8. Ketahui bila untuk berhenti atau meningkatkan
+
+### Hentikan apa yang merugikan
+Jika iklan menelan kos lebih banyak daripada pendapatannya selepas ujian yang adil, jedakannya dan belajar daripadanya.
+
+### Tingkatkan secara beransur-ansur
+Apabila sesuatu berkesan, naikkan bajet dalam langkah kecil dan bukannya menggandakan dalam semalam.
+
+### Simpan rekod apa yang berkesan
+Catat gambar, kata-kata dan khalayak yang paling baik prestasinya, supaya anda dapat menggunakannya semula.
+
+### Jangan bergantung pada iklan sahaja
+Teruskan membina kandungan organik, ulasan dan rujukan supaya jualan tidak berhenti apabila iklan berhenti. Panduan kami tentang rujukan pelanggan dan dari mulut ke mulut menerangkan caranya.
+
+### Semak setiap bulan
+Bandingkan perbelanjaan, pertanyaan, jualan dan keuntungan, dan putuskan di mana hendak meletakkan bajet bulan depan.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembantu pemasaran, jurugambar dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan iklan berbayar
+
+- **Berbelanja tanpa matlamat atau had.** Tetapkan satu matlamat dan had harian supaya ujian tidak menghabiskan wang tunai anda.
+- **Menghantar klik ke halaman yang mengelirukan atau sembang yang lambat.** Padankan iklan dengan destinasinya dan balas dengan pantas, atau anda membayar untuk klik yang tidak ke mana-mana.
+- **Tidak pernah menyemak kos setiap pertanyaan atau jualan.** Tanpa angka anda tidak dapat tahu apa yang berkesan, jadi jejaki perbelanjaan berbanding keuntungan.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Kira keuntungan setiap jualan dan pilih satu matlamat.
+- **Seterusnya:** Sediakan satu gambar yang jujur, satu baris yang jelas, dan halaman sembang atau produk yang sedia.
+- **Kemudian:** Jalankan satu kempen kecil dengan had harian pada satu platform.
+- **Setiap bulan:** Bandingkan kos setiap pertanyaan dan jualan dengan keuntungan anda, dan simpan, ubah atau hentikan setiap iklan.
+
+Iklan berbayar paling berkesan sebagai eksperimen yang berhati-hati. Mulakan kecil, ukur dengan jujur, dan berbelanja hanya di tempat yang memberi pulangan.`,
+        faqs: [
+          {
+            question: "Adakah iklan berbayar berbaloi untuk perniagaan kecil?",
+            answer:
+              "Boleh jadi, jika tawaran, harga dan sembang atau halaman produk anda sudah berfungsi, kerana iklan membesarkan apa yang berkesan. Jika anda tidak dapat mengendalikan lebih banyak pesanan atau margin anda tidak jelas, baiki perkara itu dahulu. Anggap bulan pertama sebagai ujian.",
+          },
+          {
+            question: "Berapa banyak yang patut saya belanjakan untuk iklan?",
+            answer:
+              "Mulakan dengan bajet harian yang kecil yang mampu anda rugikan semasa belajar, dan tetapkan had harian pada platform. Kira berapa keuntungan anda setiap jualan untuk mengetahui jumlah paling banyak yang boleh anda belanjakan untuk memenangi satu pertanyaan. Yuran platform dan cukai berubah, jadi sahkan butiran semasa.",
+          },
+          {
+            question: "Platform mana yang patut saya mulakan?",
+            answer:
+              "Pilih satu tempat pelanggan anda sudah meluangkan masa: iklan media sosial untuk produk yang orang lihat dan mahu, iklan carian untuk perkhidmatan dan keperluan segera, iklan pasar raya dalam talian jika anda menjual di sana, atau iklan yang membuka sembang. Kuasai satu sebelum menambah yang lain.",
+          },
+          {
+            question: "Bagaimana saya memilih khalayak?",
+            answer:
+              "Mulakan dengan lokasi yang boleh anda layani, bahasa yang digunakan pelanggan anda, dan beberapa minat asas, dan pastikan agak luas supaya platform dapat mencari pembeli. Sahkan peraturan privasi dan platform semasa sebelum menyasar semula orang yang melawat halaman anda.",
+          },
+          {
+            question: "Apakah yang menjadikan iklan yang baik?",
+            answer:
+              "Satu faedah yang jelas, gambar atau video ringkas yang sebenar dan jelas, seruan tindakan yang mudah seperti \"Sembang dengan kami\", dan dakwaan yang benar. Elakkan janji yang keterlaluan dan diskaun palsu, dan sahkan peraturan pengiklanan semasa serta dasar platform.",
+          },
+          {
+            question: "Ke mana iklan patut menghantar orang?",
+            answer:
+              "Ke halaman produk atau sembang yang tepat seperti yang dijanjikan iklan, dengan harga yang jelas, gambar dan satu butang untuk bersembang atau membeli. Balas dengan pantas, rekod setiap pertanyaan, dan buat susulan dengan sopan, kerana balasan yang lambat membazirkan wang iklan.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada iklan saya berkesan?",
+            answer:
+              "Rekodkan perbelanjaan, pertanyaan, jualan dan hasil, kemudian kira kos setiap pertanyaan dan setiap jualan dan bandingkan dengan keuntungan anda. Beri setiap iklan beberapa hari untuk belajar, dan ubah satu perkara pada satu masa.",
+          },
+          {
+            question: "Bilakah saya patut menghentikan atau meningkatkan iklan?",
+            answer:
+              "Jedakan iklan yang menelan kos lebih banyak daripada pendapatannya selepas ujian yang adil. Apabila sesuatu berkesan, naikkan bajet dalam langkah kecil, simpan rekod apa yang berkesan, dan teruskan membina kandungan organik, ulasan dan rujukan supaya anda tidak bergantung pada iklan sahaja.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "creating-a-simple-business-website-for-malaysian-smes",
+    title: "Creating a Simple Business Website: Domain, Hosting, and Content Basics for Malaysian SMEs",
+    seoTitle: "Creating a Simple Business Website for Malaysian SMEs",
+    seoDescription:
+      "Build a simple business website: pick your pages, a domain and a builder, write clear content, add chat buttons, protect privacy and keep it fresh.",
+    coverImage: {
+      file: "creating-a-simple-business-website-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A young woman in a black leather jacket typing on a silver laptop with HTML and PHP stickers, sitting on a grey chair beside a glass-block window in a modern industrial space",
+      altTranslations: {
+        zh: "一位身穿黑色皮夹克的年轻女士坐在灰色椅子上，在现代工业风空间的玻璃砖窗边，用一台贴有 HTML 和 PHP 贴纸的银色笔记本电脑打字",
+        ms: "Seorang wanita muda berjaket kulit hitam menaip pada komputer riba perak yang bertampal pelekat HTML dan PHP, duduk di kerusi kelabu di tepi tingkap blok kaca dalam ruang industri moden",
+      },
+    },
+    contentImages: {
+      counter: {
+        file: "creating-a-simple-business-website-for-malaysian-smes-counter.webp",
+        mimeType: "image/webp",
+        alt: "A woman with curly auburn hair in a beige shirt typing on a laptop behind a glass pastry case with croissants at a café counter, with a blue folder beside her",
+        altTranslations: {
+          zh: "一位留着红褐色卷发、身穿米色衬衫的女士，在咖啡馆柜台后面、放着牛角面包的玻璃糕点柜旁用笔记本电脑打字，旁边有一个蓝色文件夹",
+          ms: "Seorang wanita berambut ikal perang kemerahan berkemeja beige menaip pada komputer riba di belakang kabinet kaca pastri berisi croissant di kaunter kafe, dengan fail biru di sebelahnya",
+        },
+        after: "Choose a short, easy-to-spell domain name that matches your business name.",
+        afterTranslations: {
+          zh: "选择一个简短、容易拼写且与您的企业名称相符的域名。",
+          ms: "Pilih nama domain yang pendek, mudah dieja dan sepadan dengan nama perniagaan anda.",
+        },
+      },
+    },
+    excerpt:
+      "A simple website gives your business a permanent home online where customers can see what you offer, check that you are real, and contact you. This guide helps Malaysian SMEs choose the pages they need, a domain and a way to build, write clear content, add photos and a WhatsApp link, handle privacy, and keep the site secure and up to date.",
+    body: `For many Malaysian customers, the first step before buying is to search for your business on their phone. If all they find is a social media page that is out of date, or nothing at all, some will simply move on. A simple website gives your business a permanent home online, one place where customers can see what you offer, check that you are real, and contact you.
+
+You do not need a large budget, coding skills, or dozens of pages. A clear site with a few pages, good photos, and an easy way to reach you can do a great deal. This guide shows what a small business website needs, how to choose a domain name and a way to build the site, what to write, how to help people find it, and how to keep it safe and up to date.
+
+This is general information, not legal or technical advice. Prices, terms, domain rules, platform features, and rules on privacy, online selling, and advertising can change, so confirm current details with each provider and with the relevant authority or an adviser before you buy, publish, or collect customer information.
+
+## 1. Understand why a simple website still matters
+
+### A website is a place you own
+Social media pages can change their rules or reach overnight. A website is yours, and customers can find it even if they do not use the same app. Our guide on getting your business found online explains how a website fits with your other listings.
+
+### It builds trust
+A website with clear contact details, real photos, and an about page shows that your business is real. This matters when customers are deciding whether to pay a new seller.
+
+### It works while you are busy
+Customers can read your prices, hours, and answers to common questions at any time, which saves you repeated chats. Our guide on serving customers on WhatsApp explains how a website can support them.
+
+### It supports other marketing
+Ads, listings, and business cards all need somewhere to send people. Our guide on social media marketing for Malaysian SMEs explains how to link them.
+
+### Keep it simple at first
+A small, accurate site beats a large, outdated one. You can add pages later.
+
+## 2. Decide what pages your business really needs
+
+### Home page
+Say in one or two lines what you sell, who it is for, and where you operate, then give a clear button to contact you.
+
+### Products or services
+List what you offer with a photo and a short description. Prices can be shown, or you can say how to ask for a quote. Our guide on pricing products and services in Malaysia explains how to present prices.
+
+### About page
+Explain who you are, your story, and why customers can trust you. Real photos of you and your team help.
+
+### Contact page
+Give your address or service area, opening hours, phone, WhatsApp, and email. Our guide on getting your business found online explains why consistent details matter.
+
+### Optional pages
+Add a frequently asked questions page, a gallery, or a short blog only if you will keep them updated.
+
+## 3. Choose a domain name and a way to build your site
+
+### Pick a domain name
+Choose a short, easy-to-spell domain name that matches your business name. Avoid hyphens, numbers, and confusing spellings, and say it aloud to check that it is easy to share.
+
+### Check the name is available and safe
+Search before you buy, and avoid names that copy another business or a registered brand. Our guide on trademark registration in Malaysia explains why this matters.
+
+### Choose a domain ending
+Different endings have different rules and prices, so confirm the current requirements and costs with the registrar before you choose.
+
+### Choose how to build
+Many small businesses use a website builder with ready-made templates, while others hire a freelancer or agency. Compare features, support, and total yearly costs, because prices and terms change.
+
+### Keep control of your accounts
+Register the domain and the website account in your own name and your business email, and store the passwords safely. Our guide on cybersecurity for small businesses explains simple protections.
+
+## 4. Write clear content in your customers' languages
+
+### Write for your customer, not for yourself
+Use simple words and short sentences, and answer the questions customers most often ask.
+
+### Use the languages your customers use
+Many Malaysian customers prefer English, Malay, or Chinese. Offer the languages you can maintain well. Our guide on serving a multicultural market and tourists explains how to choose.
+
+### Put the most important information first
+Make prices, location, hours, and how to order easy to find without scrolling.
+
+### Be honest and specific
+Describe your products accurately, and avoid exaggerated claims. Confirm the rules on advertising and online selling that apply to you.
+
+### Add a clear call to action
+Tell visitors what to do next, such as "Order on WhatsApp", "Request a quote", or "Visit us".
+
+## 5. Add photos, contact buttons, and a WhatsApp link
+
+### Use real, clear photos
+Photos of your real products, shop, and team build trust. Our guide on product photography and content creation explains how to take them.
+
+### Keep photos light
+Large images slow the site down, so compress them before you upload.
+
+### Add a click-to-chat link
+A button that opens a WhatsApp chat or a call is the easiest way to turn a visit into an enquiry. Make sure someone replies quickly.
+
+### Show a map and hours
+If customers visit, add a map link, parking notes, and hours, including public holiday changes. Our guide on closing for holidays and taking breaks explains how to announce closures.
+
+### Add reviews and proof
+Short, genuine customer comments, with permission, help new visitors decide. Our guide on handling difficult customers and online reviews explains how to manage feedback.
+
+## 6. Help people find your website
+
+### Use clear page titles and descriptions
+Each page should say what it is about, with your business name and location in plain words.
+
+### Set up a business profile on maps
+A free business profile helps people nearby find you. Keep its name, address, phone, and hours the same as your website.
+
+### Link your website everywhere
+Add your web address to your social media pages, your listings, your invoices, your packaging, and your email signature. Our guide on building a brand on a small budget explains why consistency matters.
+
+### Ask for links and mentions
+Local directories, partners, and suppliers may link to you. You can [browse the directory](/en) for places that list local businesses.
+
+### Be patient
+Search visibility builds over weeks and months, so keep your content accurate and useful.
+
+## 7. Handle privacy, cookies, and trust signals
+
+### Collect only the information you need
+If a form asks for names, phone numbers, or emails, collect only what you need and explain why.
+
+### Add a simple privacy notice
+Tell visitors what information you collect, how you use it, and how to contact you. Our guide on PDPA compliance for Malaysian SMEs explains the main ideas, and you should confirm the current data protection requirements.
+
+### Be careful with cookies and trackers
+Analytics and ad tools can collect visitor data. Check how your tools work, and confirm the current rules on notice and consent.
+
+> A website does not need to be fancy, it needs to be clear, honest, and easy to act on, so say what you offer, show proof, and make contacting you effortless.
+
+### Show your business details
+Include your business name and registration details where appropriate, so customers know who they are dealing with. Our guide on how to register a business in Malaysia explains what to keep handy.
+
+### Be clear about prices, delivery, and returns
+If you sell online, state the terms clearly. Our guide on selling online in Malaysia and our guide on customer complaints, refunds, and consumer rights explain the main points.
+
+## 8. Keep your website fast, secure, and updated
+
+### Test on a phone
+Most visitors will use a phone, so check that pages load quickly and the buttons are easy to tap.
+
+### Use secure connections and strong logins
+Make sure the site uses a secure connection, and use strong, unique passwords and extra login protection. Our guide on cybersecurity for small businesses explains how.
+
+### Back up regularly
+Keep a copy of your site and content, so you can restore it if something goes wrong.
+
+### Update prices, hours, and offers
+Out-of-date information frustrates customers. Set a monthly reminder to check every page.
+
+### Review the numbers
+Check how many people visit, which pages they use, and how many contact you. Our guide on tracking business performance with KPIs explains how to follow results.
+
+### Ask for help when needed
+You can [create a free business listing](/en/signup) so that customers can find your business and its contact details, and ask a freelancer or adviser to help with the technical parts.
+
+## Common mistakes Malaysian SMEs make with business websites
+
+- **Building too much, too soon.** A large site you cannot maintain goes stale, so start with a few accurate pages.
+- **Losing control of the domain or logins.** If a freelancer owns your domain, you may lose your site, so register everything in your own name.
+- **Making it hard to contact you.** Hidden or outdated contact details lose enquiries, so put a clear chat or call button on every page.
+
+## Where to start
+
+- **This week:** List the pages you need and gather your best photos and contact details.
+- **Next:** Choose a domain name and a builder, and compare the total yearly costs.
+- **Then:** Write clear content, add a chat button, and test it on a phone.
+- **Every month:** Check that prices, hours, and links are correct, and review who is visiting.
+
+A simple website is one of the most useful things a small business can own. Start with a few clear pages, make it easy to contact you, and keep it up to date.`,
+    faqs: [
+      {
+        question: "Does my small business really need a website?",
+        answer:
+          "It helps. A website is a place you own, builds trust with clear contact details and real photos, answers common questions while you are busy, and gives your ads and listings somewhere to send people. A small, accurate site is enough to start.",
+      },
+      {
+        question: "Which pages do I need?",
+        answer:
+          "A home page that says what you sell and how to contact you, a products or services page with photos, an about page, and a contact page with address or service area, hours, phone, WhatsApp, and email. Add extra pages only if you will keep them updated.",
+      },
+      {
+        question: "How do I choose a domain name?",
+        answer:
+          "Choose a short, easy-to-spell name that matches your business name, avoid hyphens, numbers, and copying another brand, and check availability before you buy. Rules and prices differ by domain ending, so confirm current requirements and costs with the registrar.",
+      },
+      {
+        question: "How should I build the site?",
+        answer:
+          "Many small businesses use a website builder with ready-made templates, and others hire a freelancer or agency. Compare features, support, and total yearly costs, and register the domain and accounts in your own name with your business email.",
+      },
+      {
+        question: "What language should I write in?",
+        answer:
+          "The languages your customers use, such as English, Malay, or Chinese, as long as you can maintain them well. Use simple words, put prices, location, hours, and how to order first, and avoid exaggerated claims.",
+      },
+      {
+        question: "How do I turn visits into enquiries?",
+        answer:
+          "Add real, light photos, a click-to-chat WhatsApp or call button on every page, a map and opening hours, and genuine customer comments with permission. Make sure someone replies quickly.",
+      },
+      {
+        question: "How do I handle privacy and cookies?",
+        answer:
+          "Collect only the information you need, add a simple privacy notice, and check how analytics and ad tools collect data. Rules on data protection, notice, and consent can change, so confirm current requirements with the relevant authority or an adviser.",
+      },
+      {
+        question: "How do I keep the website secure and up to date?",
+        answer:
+          "Test it on a phone, use a secure connection and strong unique passwords with extra login protection, back it up regularly, and check prices, hours, and offers every month. Review how many people visit and contact you.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "创建简单的企业网站：马来西亚中小企业的域名、主机和内容基础",
+        excerpt:
+          "一个简单的网站为您的企业提供了永久的网上落脚点，顾客可以在这里看到您提供什么，确认您是真实存在的，并与您联系。本指南帮助马来西亚中小企业选择所需的页面、域名和建站方式，撰写清晰的内容，加入照片和 WhatsApp 链接，处理隐私问题，并让网站保持安全和更新。",
+        body: `对许多马来西亚顾客来说，购买之前的第一步，是在手机上搜索您的企业。如果他们找到的只是一个过时的社交媒体页面，或者什么也没有，有些人就会直接转身离开。一个简单的网站为您的企业提供了永久的网上落脚点：顾客可以在这里看到您提供什么，确认您是真实存在的，并与您联系。
+
+您不需要庞大的预算、编程技能或几十个页面。一个只有几个页面、有好照片、又容易联系到您的清晰网站，就能发挥很大作用。本指南将介绍小型企业网站需要什么，如何选择域名和建站方式，该写什么内容，如何让人们找到它，以及如何保持它的安全和更新。
+
+这是一般性信息，不构成法律或技术意见。价格、条款、域名规则、平台功能，以及关于隐私、网上销售和广告的规定可能会改变，所以在购买、发布或收集顾客信息之前，请向各个服务供应商以及相关机构或顾问确认最新的详情。
+
+## 1. 了解简单的网站为什么仍然重要
+
+### 网站是您自己拥有的地方
+社交媒体页面可能在一夜之间改变规则或覆盖范围。网站是属于您的，即使顾客不使用同一个应用程序，也能找到它。我们关于让您的企业在网上被找到的指南解释了网站如何与您的其他商家列表配合。
+
+### 它能建立信任
+一个有清晰联系方式、真实照片和关于我们页面的网站，显示您的企业是真实存在的。当顾客在决定是否向新卖家付款时，这一点很重要。
+
+### 它在您忙碌时也在工作
+顾客可以随时查看您的价格、营业时间和常见问题的答案，这能为您省去重复的聊天。我们关于通过 WhatsApp 服务顾客的指南解释了网站如何配合这些聊天。
+
+### 它支持其他营销
+广告、商家列表和名片都需要有个地方让人们前往。我们关于马来西亚中小企业社交媒体营销的指南解释了如何把它们连接起来。
+
+### 一开始保持简单
+一个小而准确的网站，胜过一个大而过时的网站。您以后可以再增加页面。
+
+## 2. 决定您的企业真正需要哪些页面
+
+### 首页
+用一两句话说明您卖什么、卖给谁、在哪里营业，然后给出一个清晰的联系按钮。
+
+### 产品或服务
+列出您提供的东西，附上照片和简短的说明。可以展示价格，也可以说明如何索取报价。我们关于马来西亚产品和服务定价的指南解释了如何展示价格。
+
+### 关于我们页面
+说明您是谁、您的故事，以及顾客为什么可以信任您。您和团队的真实照片很有帮助。
+
+### 联系页面
+提供您的地址或服务区域、营业时间、电话、WhatsApp 和电邮。我们关于让您的企业在网上被找到的指南解释了为什么一致的资料很重要。
+
+### 可选页面
+只有在您会持续更新的情况下，才加入常见问题页面、图库或简短的博客。
+
+## 3. 选择域名和建站方式
+
+### 选择域名
+选择一个简短、容易拼写且与您的企业名称相符的域名。避免使用连字符、数字和容易混淆的拼写，并大声念出来，确认它容易分享。
+
+### 检查名称是否可用且安全
+购买前先搜索，并避免使用抄袭其他企业或已注册品牌的名称。我们关于马来西亚商标注册的指南解释了为什么这很重要。
+
+### 选择域名后缀
+不同的后缀有不同的规则和价格，所以在选择之前，请向域名注册商确认当前的要求和费用。
+
+### 选择如何建站
+许多小型企业使用带有现成模板的网站建设工具，也有些聘请自由工作者或代理公司。请比较功能、支持和每年的总费用，因为价格和条款会变化。
+
+### 掌控您的账户
+以您自己的名义和企业电邮注册域名和网站账户，并妥善保管密码。我们关于小型企业网络安全的指南解释了简单的保护措施。
+
+## 4. 用顾客使用的语言撰写清晰的内容
+
+### 为顾客而写，而不是为自己而写
+使用简单的词语和短句，并回答顾客最常问的问题。
+
+### 使用顾客所用的语言
+许多马来西亚顾客偏好英文、马来文或中文。请提供您能够妥善维护的语言。我们关于服务多元文化市场和游客的指南解释了如何选择。
+
+### 把最重要的信息放在最前面
+让价格、地点、营业时间和订购方式不必滚动页面就能找到。
+
+### 诚实而具体
+准确描述您的产品，避免夸大的宣称。请确认适用于您的广告和网上销售规定。
+
+### 加入清晰的行动号召
+告诉访客下一步该做什么，例如“通过 WhatsApp 下单”、“索取报价”或“欢迎光临”。
+
+## 5. 加入照片、联系按钮和 WhatsApp 链接
+
+### 使用真实、清晰的照片
+您真实的产品、店面和团队的照片能建立信任。我们关于产品摄影和内容创作的指南解释了如何拍摄。
+
+### 让照片保持轻量
+大图会拖慢网站，所以上传之前请先压缩。
+
+### 加入一键聊天的链接
+一个能打开 WhatsApp 聊天或拨打电话的按钮，是把一次访问变成一个询问最简单的方法。请确保有人迅速回复。
+
+### 显示地图和营业时间
+如果顾客会亲自光顾，请加入地图链接、停车说明和营业时间，包括公共假期的变动。我们关于休业与休息的指南解释了如何公布休业。
+
+### 加入评价和证明
+征得同意后，加入简短而真实的顾客评语，能帮助新访客做决定。我们关于处理难缠顾客和网络评价的指南解释了如何管理反馈。
+
+## 6. 帮助人们找到您的网站
+
+### 使用清晰的页面标题和说明
+每个页面都应该用平实的语言说明它的内容，并写上您的企业名称和地点。
+
+### 在地图上建立商家资料
+免费的商家资料能帮助附近的人找到您。让它的名称、地址、电话和营业时间与您的网站保持一致。
+
+### 到处链接您的网站
+把网址加到您的社交媒体页面、商家列表、发票、包装和电邮签名里。我们关于以小预算建立品牌的指南解释了为什么一致性很重要。
+
+### 争取链接和提及
+本地名录、合作伙伴和供应商也许愿意链接到您。您可以[浏览名录](/zh)，寻找列出本地企业的地方。
+
+### 保持耐心
+搜索可见度需要几周甚至几个月才能建立，所以请保持内容准确而有用。
+
+## 7. 处理隐私、Cookie 和信任标志
+
+### 只收集您需要的信息
+如果表格要求填写姓名、电话号码或电邮，只收集您需要的，并说明原因。
+
+### 加入简单的隐私声明
+告诉访客您收集什么信息、如何使用，以及如何联系您。我们关于马来西亚中小企业遵守个人资料保护法令的指南解释了主要概念，您应该确认当前的资料保护要求。
+
+### 谨慎对待 Cookie 和追踪工具
+分析和广告工具可能收集访客资料。请查明您的工具如何运作，并确认当前关于通知和同意的规定。
+
+> 网站不需要华丽，需要的是清晰、诚实、容易采取行动，所以请说明您提供什么，展示证明，并让联系您毫不费力。
+
+### 显示您的企业资料
+在适当的地方列出您的企业名称和注册资料，让顾客知道他们在与谁打交道。我们关于如何在马来西亚注册企业的指南解释了应该备妥什么。
+
+### 说清楚价格、配送和退货
+如果您在网上销售，请清楚列明条款。我们关于在马来西亚网上销售的指南和关于顾客投诉、退款和消费者权益的指南解释了要点。
+
+## 8. 让您的网站保持快速、安全和更新
+
+### 在手机上测试
+大多数访客会使用手机，所以请检查页面加载是否迅速、按钮是否容易点击。
+
+### 使用安全连接和强密码登录
+确保网站使用安全连接，并使用强而独特的密码和额外的登录保护。我们关于小型企业网络安全的指南解释了做法。
+
+### 定期备份
+保留一份网站和内容的副本，以便在出问题时恢复。
+
+### 更新价格、营业时间和优惠
+过时的信息会让顾客沮丧。设定每月提醒，检查每一个页面。
+
+### 检视数字
+查看有多少人访问、他们使用哪些页面，以及有多少人联系您。我们关于用关键绩效指标追踪企业表现的指南解释了如何跟踪结果。
+
+### 需要时寻求帮助
+您可以[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式，并请自由工作者或顾问协助处理技术方面的部分。
+
+## 马来西亚中小企业在企业网站上常犯的错误
+
+- **一下子建得太多。** 您无法维护的大型网站会变得过时，所以请从几个准确的页面开始。
+- **失去对域名或登录账号的控制。** 如果域名属于自由工作者，您可能会失去网站，所以请全部以您自己的名义注册。
+- **让人难以联系您。** 隐藏或过时的联系方式会流失询问，所以请在每个页面放一个清晰的聊天或通话按钮。
+
+## 从哪里开始
+
+- **本周：** 列出您需要的页面，并收集最好的照片和联系资料。
+- **接下来：** 选择域名和建站工具，并比较每年的总费用。
+- **然后：** 撰写清晰的内容，加入聊天按钮，并在手机上测试。
+- **每个月：** 检查价格、营业时间和链接是否正确，并检视谁在访问。
+
+简单的网站是小型企业可以拥有的最有用的东西之一。从几个清晰的页面开始，让人容易联系您，并保持更新。`,
+        faqs: [
+          {
+            question: "我的小型企业真的需要网站吗？",
+            answer:
+              "有帮助。网站是您自己拥有的地方，通过清晰的联系方式和真实的照片建立信任，在您忙碌时回答常见问题，并让您的广告和商家列表有个可以引导人们前往的地方。一个小而准确的网站就足以开始。",
+          },
+          {
+            question: "我需要哪些页面？",
+            answer:
+              "一个说明您卖什么以及如何联系您的首页，一个附有照片的产品或服务页面，一个关于我们页面，以及一个列明地址或服务区域、营业时间、电话、WhatsApp 和电邮的联系页面。只有在您会持续更新的情况下才增加其他页面。",
+          },
+          {
+            question: "我如何选择域名？",
+            answer:
+              "选择一个简短、容易拼写且与企业名称相符的名称，避免使用连字符、数字和抄袭其他品牌，并在购买前检查是否可用。规则和价格因域名后缀而异，所以请向注册商确认当前的要求和费用。",
+          },
+          {
+            question: "我应该如何建站？",
+            answer:
+              "许多小型企业使用带有现成模板的网站建设工具，也有些聘请自由工作者或代理公司。请比较功能、支持和每年的总费用，并以您自己的名义和企业电邮注册域名和账户。",
+          },
+          {
+            question: "我应该用什么语言撰写？",
+            answer:
+              "使用顾客所用的语言，例如英文、马来文或中文，前提是您能妥善维护。使用简单的词语，把价格、地点、营业时间和订购方式放在最前面，并避免夸大的宣称。",
+          },
+          {
+            question: "我如何把访问变成询问？",
+            answer:
+              "加入真实而轻量的照片，在每个页面放一个一键聊天的 WhatsApp 或通话按钮，加入地图和营业时间，并在征得同意后加入真实的顾客评语。确保有人迅速回复。",
+          },
+          {
+            question: "我如何处理隐私和 Cookie？",
+            answer:
+              "只收集您需要的信息，加入简单的隐私声明，并查明分析和广告工具如何收集资料。资料保护、通知和同意方面的规定可能会改变，所以请向相关机构或顾问确认当前的要求。",
+          },
+          {
+            question: "我如何让网站保持安全和更新？",
+            answer:
+              "在手机上测试，使用安全连接和强而独特的密码并加上额外的登录保护，定期备份，并每个月检查价格、营业时间和优惠。检视有多少人访问和联系您。",
+          },
+        ],
+      },
+      ms: {
+        title: "Mencipta Laman Web Perniagaan yang Mudah: Asas Domain, Pengehosan dan Kandungan untuk PKS Malaysia",
+        excerpt:
+          "Laman web yang mudah memberi perniagaan anda rumah tetap dalam talian di mana pelanggan boleh melihat apa yang anda tawarkan, memastikan anda wujud, dan menghubungi anda. Panduan ini membantu PKS Malaysia memilih halaman yang diperlukan, domain dan cara membina, menulis kandungan yang jelas, menambah gambar dan pautan WhatsApp, menangani privasi, dan memastikan laman selamat dan terkini.",
+        body: `Bagi ramai pelanggan Malaysia, langkah pertama sebelum membeli ialah mencari perniagaan anda di telefon mereka. Jika yang mereka temui hanyalah halaman media sosial yang lapuk, atau tiada apa-apa, sesetengah daripada mereka akan terus beralih. Laman web yang mudah memberi perniagaan anda rumah tetap dalam talian, satu tempat di mana pelanggan boleh melihat apa yang anda tawarkan, memastikan anda wujud, dan menghubungi anda.
+
+Anda tidak memerlukan bajet yang besar, kemahiran pengekodan atau berpuluh-puluh halaman. Laman yang jelas dengan beberapa halaman, gambar yang baik dan cara yang mudah untuk menghubungi anda boleh memberi banyak manfaat. Panduan ini menunjukkan apa yang diperlukan oleh laman web perniagaan kecil, cara memilih nama domain dan cara membina laman, apa yang perlu ditulis, cara membantu orang menemuinya, dan cara memastikannya selamat dan terkini.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau teknikal. Harga, terma, peraturan domain, ciri platform, serta peraturan mengenai privasi, jualan dalam talian dan pengiklanan boleh berubah, jadi sahkan butiran semasa dengan setiap penyedia dan dengan pihak berkuasa berkaitan atau penasihat sebelum anda membeli, menerbitkan atau mengumpul maklumat pelanggan.
+
+## 1. Fahami mengapa laman web yang mudah masih penting
+
+### Laman web ialah tempat yang anda miliki
+Halaman media sosial boleh mengubah peraturan atau capaian dalam semalam. Laman web ialah milik anda, dan pelanggan boleh menemuinya walaupun mereka tidak menggunakan aplikasi yang sama. Panduan kami tentang membuat perniagaan anda ditemui dalam talian menerangkan bagaimana laman web sesuai dengan penyenaraian anda yang lain.
+
+### Ia membina kepercayaan
+Laman web dengan butiran hubungan yang jelas, gambar sebenar dan halaman tentang kami menunjukkan bahawa perniagaan anda wujud. Ini penting apabila pelanggan memutuskan sama ada hendak membayar kepada penjual baharu.
+
+### Ia berfungsi semasa anda sibuk
+Pelanggan boleh membaca harga, waktu operasi dan jawapan kepada soalan biasa pada bila-bila masa, yang menjimatkan sembang berulang anda. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan bagaimana laman web boleh menyokongnya.
+
+### Ia menyokong pemasaran lain
+Iklan, penyenaraian dan kad perniagaan semuanya memerlukan tempat untuk menghantar orang. Panduan kami tentang pemasaran media sosial untuk PKS Malaysia menerangkan cara memautkannya.
+
+### Pastikan ia mudah pada mulanya
+Laman yang kecil dan tepat lebih baik daripada yang besar dan lapuk. Anda boleh menambah halaman kemudian.
+
+## 2. Putuskan halaman apa yang sebenarnya diperlukan oleh perniagaan anda
+
+### Halaman utama
+Nyatakan dalam satu atau dua baris apa yang anda jual, untuk siapa, dan di mana anda beroperasi, kemudian berikan butang yang jelas untuk menghubungi anda.
+
+### Produk atau perkhidmatan
+Senaraikan apa yang anda tawarkan dengan gambar dan penerangan ringkas. Harga boleh ditunjukkan, atau anda boleh menyatakan cara meminta sebut harga. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara membentangkan harga.
+
+### Halaman tentang kami
+Terangkan siapa anda, kisah anda, dan mengapa pelanggan boleh mempercayai anda. Gambar sebenar anda dan pasukan anda membantu.
+
+### Halaman hubungan
+Berikan alamat atau kawasan perkhidmatan, waktu operasi, telefon, WhatsApp dan e-mel anda. Panduan kami tentang membuat perniagaan anda ditemui dalam talian menerangkan mengapa butiran yang konsisten penting.
+
+### Halaman pilihan
+Tambah halaman soalan lazim, galeri atau blog ringkas hanya jika anda akan terus mengemas kininya.
+
+## 3. Pilih nama domain dan cara membina laman anda
+
+### Pilih nama domain
+Pilih nama domain yang pendek, mudah dieja dan sepadan dengan nama perniagaan anda. Elakkan sengkang, nombor dan ejaan yang mengelirukan, dan sebutkannya dengan kuat untuk memastikan ia mudah dikongsi.
+
+### Semak nama itu tersedia dan selamat
+Cari sebelum anda membeli, dan elakkan nama yang meniru perniagaan lain atau jenama berdaftar. Panduan kami tentang pendaftaran tanda dagangan di Malaysia menerangkan mengapa ini penting.
+
+### Pilih akhiran domain
+Akhiran yang berbeza mempunyai peraturan dan harga yang berbeza, jadi sahkan keperluan dan kos semasa dengan pendaftar sebelum anda memilih.
+
+### Pilih cara untuk membina
+Ramai perniagaan kecil menggunakan pembina laman web dengan templat sedia ada, manakala yang lain mengupah pekerja bebas atau agensi. Bandingkan ciri, sokongan dan jumlah kos tahunan, kerana harga dan terma berubah.
+
+### Kekalkan kawalan ke atas akaun anda
+Daftarkan domain dan akaun laman web atas nama anda sendiri dan e-mel perniagaan anda, dan simpan kata laluan dengan selamat. Panduan kami tentang keselamatan siber untuk perniagaan kecil menerangkan perlindungan yang mudah.
+
+## 4. Tulis kandungan yang jelas dalam bahasa pelanggan anda
+
+### Tulis untuk pelanggan anda, bukan untuk diri sendiri
+Gunakan perkataan yang mudah dan ayat yang pendek, dan jawab soalan yang paling kerap ditanya pelanggan.
+
+### Gunakan bahasa yang digunakan pelanggan anda
+Ramai pelanggan Malaysia lebih suka bahasa Inggeris, Melayu atau Cina. Tawarkan bahasa yang boleh anda kekalkan dengan baik. Panduan kami tentang melayan pasaran berbilang budaya dan pelancong menerangkan cara memilih.
+
+### Letakkan maklumat paling penting dahulu
+Pastikan harga, lokasi, waktu operasi dan cara membuat pesanan mudah ditemui tanpa menatal.
+
+### Bersikap jujur dan khusus
+Huraikan produk anda dengan tepat, dan elakkan dakwaan yang keterlaluan. Sahkan peraturan pengiklanan dan jualan dalam talian yang terpakai kepada anda.
+
+### Tambah seruan tindakan yang jelas
+Beritahu pelawat apa yang perlu dilakukan seterusnya, seperti "Pesan di WhatsApp", "Minta sebut harga" atau "Kunjungi kami".
+
+## 5. Tambah gambar, butang hubungan dan pautan WhatsApp
+
+### Gunakan gambar yang sebenar dan jelas
+Gambar produk, kedai dan pasukan sebenar anda membina kepercayaan. Panduan kami tentang fotografi produk dan penciptaan kandungan menerangkan cara mengambilnya.
+
+### Pastikan gambar ringan
+Imej besar memperlahankan laman, jadi mampatkannya sebelum anda memuat naik.
+
+### Tambah pautan klik untuk bersembang
+Butang yang membuka sembang WhatsApp atau panggilan ialah cara paling mudah untuk menukar lawatan kepada pertanyaan. Pastikan seseorang membalas dengan pantas.
+
+### Tunjukkan peta dan waktu operasi
+Jika pelanggan berkunjung, tambah pautan peta, nota tempat letak kereta dan waktu operasi, termasuk perubahan cuti umum. Panduan kami tentang menutup untuk cuti dan berehat menerangkan cara mengumumkan penutupan.
+
+### Tambah ulasan dan bukti
+Komen pelanggan yang ringkas dan tulen, dengan kebenaran, membantu pelawat baharu membuat keputusan. Panduan kami tentang menangani pelanggan sukar dan ulasan dalam talian menerangkan cara menguruskan maklum balas.
+
+## 6. Bantu orang menemui laman web anda
+
+### Gunakan tajuk dan penerangan halaman yang jelas
+Setiap halaman patut menyatakan tentang apa ia, dengan nama perniagaan dan lokasi anda dalam bahasa yang mudah.
+
+### Sediakan profil perniagaan pada peta
+Profil perniagaan percuma membantu orang berdekatan menemui anda. Pastikan nama, alamat, telefon dan waktu operasinya sama dengan laman web anda.
+
+### Pautkan laman web anda di mana-mana
+Tambah alamat web anda pada halaman media sosial, penyenaraian, invois, pembungkusan dan tandatangan e-mel anda. Panduan kami tentang membina jenama dengan bajet kecil menerangkan mengapa konsistensi penting.
+
+### Minta pautan dan sebutan
+Direktori tempatan, rakan kongsi dan pembekal mungkin memaut kepada anda. Anda boleh [layari direktori](/ms) untuk mencari tempat yang menyenaraikan perniagaan tempatan.
+
+### Bersabar
+Keterlihatan carian terbina selama berminggu-minggu dan berbulan-bulan, jadi pastikan kandungan anda tepat dan berguna.
+
+## 7. Uruskan privasi, kuki dan isyarat kepercayaan
+
+### Kumpulkan hanya maklumat yang anda perlukan
+Jika borang meminta nama, nombor telefon atau e-mel, kumpulkan hanya apa yang anda perlukan dan terangkan sebabnya.
+
+### Tambah notis privasi yang mudah
+Beritahu pelawat maklumat apa yang anda kumpulkan, bagaimana anda menggunakannya dan cara menghubungi anda. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan idea utama, dan anda patut mengesahkan keperluan perlindungan data semasa.
+
+### Berhati-hati dengan kuki dan penjejak
+Alat analitik dan iklan boleh mengumpul data pelawat. Semak bagaimana alat anda berfungsi, dan sahkan peraturan semasa mengenai notis dan persetujuan.
+
+> Laman web tidak perlu mewah, ia perlu jelas, jujur dan mudah untuk bertindak, jadi nyatakan apa yang anda tawarkan, tunjukkan bukti, dan jadikan menghubungi anda mudah.
+
+### Tunjukkan butiran perniagaan anda
+Sertakan nama perniagaan dan butiran pendaftaran anda jika sesuai, supaya pelanggan tahu dengan siapa mereka berurusan. Panduan kami tentang cara mendaftar perniagaan di Malaysia menerangkan apa yang perlu disediakan.
+
+### Jelaskan harga, penghantaran dan pemulangan
+Jika anda menjual dalam talian, nyatakan terma dengan jelas. Panduan kami tentang menjual dalam talian di Malaysia dan panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan perkara utama.
+
+## 8. Pastikan laman web anda pantas, selamat dan terkini
+
+### Uji di telefon
+Kebanyakan pelawat akan menggunakan telefon, jadi semak bahawa halaman dimuatkan dengan pantas dan butang mudah diketik.
+
+### Gunakan sambungan selamat dan log masuk yang kukuh
+Pastikan laman menggunakan sambungan selamat, dan gunakan kata laluan yang kukuh dan unik serta perlindungan log masuk tambahan. Panduan kami tentang keselamatan siber untuk perniagaan kecil menerangkan caranya.
+
+### Sandarkan secara berkala
+Simpan salinan laman dan kandungan anda, supaya anda dapat memulihkannya jika ada sesuatu yang tidak kena.
+
+### Kemas kini harga, waktu operasi dan tawaran
+Maklumat yang lapuk mengecewakan pelanggan. Tetapkan peringatan bulanan untuk menyemak setiap halaman.
+
+### Semak angka
+Semak berapa ramai orang melawat, halaman mana yang mereka gunakan, dan berapa ramai yang menghubungi anda. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti hasil.
+
+### Minta bantuan apabila perlu
+Anda boleh [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda, dan minta pekerja bebas atau penasihat membantu dengan bahagian teknikal.
+
+## Kesilapan biasa PKS Malaysia dengan laman web perniagaan
+
+- **Membina terlalu banyak, terlalu cepat.** Laman besar yang tidak dapat anda selenggara menjadi lapuk, jadi mulakan dengan beberapa halaman yang tepat.
+- **Kehilangan kawalan ke atas domain atau log masuk.** Jika pekerja bebas memiliki domain anda, anda mungkin kehilangan laman anda, jadi daftarkan semuanya atas nama anda sendiri.
+- **Menyukarkan orang menghubungi anda.** Butiran hubungan yang tersembunyi atau lapuk menghilangkan pertanyaan, jadi letakkan butang sembang atau panggilan yang jelas pada setiap halaman.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Senaraikan halaman yang anda perlukan dan kumpulkan gambar terbaik serta butiran hubungan anda.
+- **Seterusnya:** Pilih nama domain dan pembina, dan bandingkan jumlah kos tahunan.
+- **Kemudian:** Tulis kandungan yang jelas, tambah butang sembang, dan uji di telefon.
+- **Setiap bulan:** Semak bahawa harga, waktu operasi dan pautan betul, dan semak siapa yang melawat.
+
+Laman web yang mudah ialah salah satu perkara paling berguna yang boleh dimiliki oleh perniagaan kecil. Mulakan dengan beberapa halaman yang jelas, jadikan mudah untuk menghubungi anda, dan pastikan ia terkini.`,
+        faqs: [
+          {
+            question: "Adakah perniagaan kecil saya benar-benar memerlukan laman web?",
+            answer:
+              "Ia membantu. Laman web ialah tempat yang anda miliki, membina kepercayaan dengan butiran hubungan yang jelas dan gambar sebenar, menjawab soalan biasa semasa anda sibuk, dan memberi iklan serta penyenaraian anda tempat untuk menghantar orang. Laman yang kecil dan tepat sudah memadai untuk bermula.",
+          },
+          {
+            question: "Halaman apa yang saya perlukan?",
+            answer:
+              "Halaman utama yang menyatakan apa yang anda jual dan cara menghubungi anda, halaman produk atau perkhidmatan dengan gambar, halaman tentang kami, dan halaman hubungan dengan alamat atau kawasan perkhidmatan, waktu operasi, telefon, WhatsApp dan e-mel. Tambah halaman lain hanya jika anda akan terus mengemas kininya.",
+          },
+          {
+            question: "Bagaimana saya memilih nama domain?",
+            answer:
+              "Pilih nama yang pendek dan mudah dieja yang sepadan dengan nama perniagaan anda, elakkan sengkang, nombor dan meniru jenama lain, dan semak ketersediaan sebelum anda membeli. Peraturan dan harga berbeza mengikut akhiran domain, jadi sahkan keperluan dan kos semasa dengan pendaftar.",
+          },
+          {
+            question: "Bagaimana saya patut membina laman itu?",
+            answer:
+              "Ramai perniagaan kecil menggunakan pembina laman web dengan templat sedia ada, dan yang lain mengupah pekerja bebas atau agensi. Bandingkan ciri, sokongan dan jumlah kos tahunan, dan daftarkan domain serta akaun atas nama anda sendiri dengan e-mel perniagaan anda.",
+          },
+          {
+            question: "Dalam bahasa apa saya patut menulis?",
+            answer:
+              "Bahasa yang digunakan pelanggan anda, seperti Inggeris, Melayu atau Cina, selagi anda boleh mengekalkannya dengan baik. Gunakan perkataan yang mudah, letakkan harga, lokasi, waktu operasi dan cara membuat pesanan dahulu, dan elakkan dakwaan yang keterlaluan.",
+          },
+          {
+            question: "Bagaimana saya menukar lawatan kepada pertanyaan?",
+            answer:
+              "Tambah gambar yang sebenar dan ringan, butang WhatsApp atau panggilan klik-untuk-bersembang pada setiap halaman, peta dan waktu operasi, serta komen pelanggan yang tulen dengan kebenaran. Pastikan seseorang membalas dengan pantas.",
+          },
+          {
+            question: "Bagaimana saya mengendalikan privasi dan kuki?",
+            answer:
+              "Kumpulkan hanya maklumat yang anda perlukan, tambah notis privasi yang mudah, dan semak bagaimana alat analitik dan iklan mengumpul data. Peraturan perlindungan data, notis dan persetujuan boleh berubah, jadi sahkan keperluan semasa dengan pihak berkuasa berkaitan atau penasihat.",
+          },
+          {
+            question: "Bagaimana saya memastikan laman web selamat dan terkini?",
+            answer:
+              "Uji di telefon, gunakan sambungan selamat dan kata laluan yang kukuh dan unik dengan perlindungan log masuk tambahan, sandarkan secara berkala, dan semak harga, waktu operasi dan tawaran setiap bulan. Semak berapa ramai orang melawat dan menghubungi anda.",
+          },
+        ],
+      },
+    },
+  },
 ];
