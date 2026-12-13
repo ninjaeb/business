@@ -70005,4 +70005,1332 @@ Laman web yang mudah ialah salah satu perkara paling berguna yang boleh dimiliki
       },
     },
   },
+  {
+    slug: "staff-incentives-commissions-and-bonuses-for-malaysian-smes",
+    title: "Staff Incentives, Commissions, and Bonuses for Malaysian SMEs",
+    seoTitle: "Staff Incentives, Commissions and Bonuses for SMEs",
+    seoDescription:
+      "Design a fair staff reward scheme: pick pay, commission or bonus, set measurable targets, link rewards to profit, write it down, pay on time and review.",
+    coverImage: {
+      file: "staff-incentives-commissions-and-bonuses-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Four women in dark blazers cheering and laughing around a round white table in a bright office, two of them raising black folders in the air",
+      altTranslations: {
+        zh: "四位身穿深色西装外套的女士在明亮的办公室里围着白色圆桌欢呼大笑，其中两人把黑色文件夹高高举起",
+        ms: "Empat wanita berblazer gelap bersorak dan ketawa di sekeliling meja bulat putih di pejabat yang terang, dua daripadanya mengangkat fail hitam ke udara",
+      },
+    },
+    contentImages: {
+      team: {
+        file: "staff-incentives-commissions-and-bonuses-for-malaysian-smes-team.webp",
+        mimeType: "image/webp",
+        alt: "Three colleagues in an office giving each other a high five, a man in a white t-shirt, a woman in a white blouse with a ponytail and a man in a light blue shirt, with sticky notes on a glass wall behind them",
+        altTranslations: {
+          zh: "办公室里三位同事互相击掌，一位穿白色T恤的男士、一位穿白色衬衫扎着马尾的女士和一位穿浅蓝色衬衫的男士，身后的玻璃墙上贴着便利贴",
+          ms: "Tiga rakan sekerja di pejabat bertepuk tangan antara satu sama lain, seorang lelaki berbaju-T putih, seorang wanita berblaus putih berambut ekor kuda dan seorang lelaki berkemeja biru muda, dengan nota lekat pada dinding kaca di belakang mereka",
+        },
+        after: "Write the scheme on one page in plain language, and explain it to every person it affects.",
+        afterTranslations: {
+          zh: "用通俗易懂的语言把方案写在一页纸上，并向每一位受影响的人解释。",
+          ms: "Tulis skim itu pada satu muka surat dalam bahasa yang mudah, dan terangkan kepada setiap orang yang terlibat.",
+        },
+      },
+    },
+    excerpt:
+      "A good incentive scheme makes staff feel recognised and points their effort in the right direction, while a poor one creates pressure, unfairness and surprising costs. This guide helps Malaysian SMEs choose between fixed pay, commission, bonuses and recognition, set fair targets, write the scheme down, pay on time, keep it affordable, and review it each quarter.",
+    body: `Every owner wants staff who care about the results. Many reach for rewards, such as a sales commission, a monthly bonus, or a festive angpow, to get them. Done well, an incentive scheme makes people feel recognised and points effort in the right direction. Done badly, it creates pressure, unfairness, or surprising costs, and can even push people to cut corners.
+
+You do not need a complicated scheme. A few clear rules, a fair target, and a way to check that the reward is affordable are enough for most small businesses. This guide shows how to choose between fixed pay, commission, bonuses, and non-cash recognition, how to set targets that are fair, how to write the scheme down, and how to review it so it keeps working.
+
+This is general information, not legal, employment, or tax advice. Rules on wages, commissions, bonuses, deductions, and the tax and statutory treatment of incentives can change and depend on your staff's contracts, so confirm what applies with the relevant authority or an adviser before you launch or change a scheme.
+
+## 1. Understand what rewards can and cannot do
+
+### Rewards point effort in a direction
+People tend to do more of what is rewarded. That is useful when the target is right, and harmful when it is not.
+
+### Rewards do not fix a weak job or weak pay
+If pay is unfair or the work is chaotic, a bonus will not fix it. Our guide on keeping your best people explains what keeps staff engaged beyond money.
+
+### Recognition matters too
+Many people value a sincere thank-you, more responsibility, or a chance to learn as much as extra cash. Our guide on giving employee feedback and performance reviews explains how to recognise good work.
+
+### Schemes can backfire
+Reward only speed, and quality drops. Reward only sales, and staff may push items customers do not want. Plan for what people might do to win the reward.
+
+### Start with your goal
+Ask what behaviour you actually want, such as more repeat customers, fewer errors, or steady attendance, and design the reward around that.
+
+## 2. Choose the right mix of fixed pay, commission, bonuses, and recognition
+
+### Fixed pay gives stability
+A reliable base lets staff plan their lives. Our guide on payroll basics and staff scheduling explains how to run pay.
+
+### Commission suits sales roles
+Paying a share of sales can motivate sales staff, but it needs clear rules on what counts as a sale and when it is paid.
+
+### Bonuses suit team or business results
+A bonus can be tied to a team goal, a profitable month, or a year-end result. Be clear whether it is guaranteed or discretionary, and confirm how your contracts and the rules treat it.
+
+### Non-cash rewards can help
+Extra leave, a meal, training, a flexible shift, or public recognition can motivate without a large cost. Confirm how benefits and leave are treated. Our guide on employee leave and public holidays in Malaysia explains the basics.
+
+### Keep the mix simple
+Two or three elements are easier to explain and run than a long menu of schemes.
+
+## 3. Set clear, measurable, and fair targets
+
+### Choose measures staff can influence
+Pick targets that people can affect through their own work, rather than ones that depend on luck or other teams.
+
+### Use a few measures
+Two or three measures, such as sales, customer ratings, and errors, are easier to track than ten. Our guide on tracking business performance with KPIs explains how to choose them.
+
+### Set targets that are challenging but reachable
+A target nobody can reach demotivates, and one everybody hits has no effect. Use past results to set a realistic level.
+
+### Consider differences between roles and territories
+A fair target for a new hire or a quiet branch may differ from a veteran's. Explain how you set each one.
+
+### Balance sales with quality
+Include customer satisfaction, returns, or repeat business so staff do not chase sales at any cost. Our guide on customer service standards and training explains how to set standards.
+
+## 4. Tie rewards to profit and customer satisfaction
+
+### Reward results that keep the business healthy
+A sale that loses money or leads to a complaint should not earn the same as a good one. Our guide on pricing products and services in Malaysia explains how to know your margins.
+
+### Count returns and refunds
+If commission is paid on sales that are later returned, decide how it is handled and say so in advance.
+
+### Include a team element
+A small team reward encourages sharing and cooperation, instead of competing over customers.
+
+### Link rewards to your upselling approach
+If staff are rewarded for add-on sales, keep the focus on honest, helpful suggestions. Our guide on upselling, cross-selling, and bundles explains how.
+
+### Protect against gaming
+Make sure sales records are accurate and checked, so nobody can inflate figures.
+
+## 5. Write the scheme down and explain it clearly
+
+### Put it in writing
+Write the scheme on one page in plain language, and explain it to every person it affects. Include who is eligible, what is measured, how the reward is worked out, and when it is paid.
+
+### Give examples
+A worked example, with real numbers, avoids misunderstandings. Show how a month with strong sales and a month with weak sales would be paid.
+
+### State what happens when things change
+Say how targets or rules may be changed, and how much notice staff will get. Confirm what your contracts require. Our guide on employee handbook and HR policies explains how to record policies.
+
+### Handle leavers, leave, and part-timers
+Decide how the scheme treats staff who leave, take leave, or work part-time. Our guide on part-time staff and interns explains their position.
+
+### Have a person who can answer questions
+Name who explains the scheme and handles queries, so staff are not guessing.
+
+## 6. Pay on time and handle disputes fairly
+
+### Pay when you said you would
+Late payment destroys trust faster than no scheme at all. Put the payment date in your calendar.
+
+### Show how the amount was calculated
+A simple statement of the figures lets staff check it. Keep a copy for your records. Our guide on bookkeeping and accounting basics explains how.
+
+### Handle errors quickly
+If you or the system made a mistake, correct it promptly and explain. Our guide on workplace conflict and staff complaints explains how to handle disagreements.
+
+### Keep rules consistent
+Apply the same rules to everyone, so nobody feels the scheme is arbitrary.
+
+### Get advice for tricky cases
+For disputes about entitlement, deductions, or termination, speak to an adviser and confirm the current rules.
+
+## 7. Budget so the scheme is affordable
+
+### Work out the maximum cost
+Add up what you would pay if everyone hit every target, and check that you could afford it. Our guide on budgeting and forecasting for small businesses explains how.
+
+### Set a cap or a pool
+A fixed bonus pool or a cap on commission prevents costs from growing faster than profit.
+
+### Fund it from results
+Link the pool to profit so that rewards rise when the business does well and fall when it does not.
+
+### Check cash flow
+Make sure you can pay the reward when it is due. Our guide on managing cash flow explains how to plan.
+
+> A good incentive is simple, fair, and affordable, and it rewards the behaviour you actually want, so keep the rules clear and check what people do to earn it.
+
+### Check the tax and statutory treatment
+Rewards may have tax and contribution consequences. Our guide on tax deductions and incentives for Malaysian SMEs explains the wider picture, and you should confirm the current treatment with an accountant.
+
+## 8. Review the scheme each quarter and keep improving
+
+### Look at the results
+Check whether the measure you reward is improving, and at what cost.
+
+### Look for side effects
+Ask staff and customers whether the scheme is causing pressure, shortcuts, or complaints.
+
+### Ask staff for feedback
+People who live with the scheme can see problems you cannot. Thank them for honesty.
+
+### Adjust and announce changes
+Change one thing at a time and explain why, with notice. Confirm what your contracts require before changing terms.
+
+### Celebrate wins
+A simple thank-you, in person or in the team chat, keeps motivation up between payouts.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants, HR advisers, and trainers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with staff incentives
+
+- **Rewarding sales alone.** Staff may push unwanted items or ignore quality, so include customer satisfaction and returns.
+- **Keeping the rules vague.** Unclear schemes cause arguments, so write a one-page plan with a worked example.
+- **Ignoring cost and cash flow.** A scheme you cannot afford will be cut, and trust suffers, so work out the maximum cost and set a cap.
+
+## Where to start
+
+- **This week:** Decide the one behaviour you most want to reward.
+- **Next:** Choose two or three measures staff can influence, and set a fair target.
+- **Then:** Write the scheme on one page with a worked example and share it.
+- **Every quarter:** Review the results and side effects, and adjust with notice.
+
+Incentives work best when they are simple, fair, and affordable. Reward what matters, explain it clearly, and keep checking that it does what you want.`,
+    faqs: [
+      {
+        question: "Should I pay commission, a bonus, or a fixed salary?",
+        answer:
+          "Most small businesses use a mix. Fixed pay gives stability, commission suits sales roles with clear rules on what counts as a sale, and bonuses suit team or business results. Non-cash rewards such as extra leave, training, or recognition can also motivate.",
+      },
+      {
+        question: "How do I set fair targets?",
+        answer:
+          "Choose two or three measures staff can influence, set challenging but reachable levels using past results, and allow for differences between roles. Balance sales with quality measures such as customer satisfaction, returns, and errors.",
+      },
+      {
+        question: "How do I stop staff from chasing sales at any cost?",
+        answer:
+          "Tie rewards to profit and customer satisfaction, not sales alone, count returns and refunds, add a small team element, and check sales records so figures cannot be inflated. Keep the focus on honest, helpful selling.",
+      },
+      {
+        question: "Should the scheme be in writing?",
+        answer:
+          "Yes. Write it on one page in plain language with who is eligible, what is measured, how the reward is calculated, and when it is paid, and explain it to every person it affects. Include a worked example.",
+      },
+      {
+        question: "What if I need to change the scheme?",
+        answer:
+          "Say in advance how targets and rules may change and how much notice staff will get, and confirm what your contracts require before changing terms. Change one thing at a time and explain why.",
+      },
+      {
+        question: "How do I make sure I can afford the scheme?",
+        answer:
+          "Work out the maximum cost if everyone hits every target, set a cap or a bonus pool linked to profit, and check your cash flow so you can pay when it is due.",
+      },
+      {
+        question: "Are bonuses and commissions affected by employment or tax rules?",
+        answer:
+          "Yes, they can be. Rules on wages, commissions, bonuses, deductions, and tax and statutory treatment can change and depend on your contracts, so confirm the current position with the relevant authority or an accountant before you launch or change a scheme.",
+      },
+      {
+        question: "How often should I review the scheme?",
+        answer:
+          "Each quarter. Check whether the measure you reward is improving and at what cost, look for side effects such as pressure or shortcuts, ask staff for feedback, and adjust with notice.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的员工激励、佣金和奖金",
+        excerpt:
+          "好的激励方案能让员工感到被认可，并把努力引向正确的方向，而差的方案则会带来压力、不公平和意想不到的成本。本指南帮助马来西亚中小企业在固定薪资、佣金、奖金和表彰之间做出选择，设定公平的目标，把方案写下来，准时支付，保持负担得起，并每个季度检视。",
+        body: `每位老板都希望员工关心成果。许多人会借助奖励来做到这一点，例如销售佣金、每月奖金或节庆红包。如果做得好，激励方案能让人感到被认可，并把努力引向正确的方向。如果做得不好，则会带来压力、不公平或意想不到的成本，甚至促使人走捷径。
+
+您不需要复杂的方案。对大多数小企业来说，几条清晰的规则、一个公平的目标，以及确认奖励负担得起的方法就足够了。本指南将介绍如何在固定薪资、佣金、奖金和非现金表彰之间做出选择，如何设定公平的目标，如何把方案写下来，以及如何检视它，让它持续发挥作用。
+
+这是一般性信息，不构成法律、雇佣或税务意见。关于工资、佣金、奖金、扣款，以及激励的税务和法定处理的规定可能会改变，并取决于员工的合约，所以在推出或更改方案之前，请向相关机构或顾问确认适用的规定。
+
+## 1. 了解奖励能做什么、不能做什么
+
+### 奖励把努力引向某个方向
+人们往往会多做被奖励的事。当目标正确时这很有用，目标错误时则有害。
+
+### 奖励无法弥补薄弱的工作或不公的薪酬
+如果薪酬不公平或工作混乱，奖金也解决不了。我们关于留住最佳员工的指南解释了除金钱之外，什么能让员工保持投入。
+
+### 表彰也很重要
+许多人看重真诚的感谢、更多的责任或学习的机会，不亚于额外的现金。我们关于给予员工反馈和绩效评估的指南解释了如何表彰出色的工作。
+
+### 方案可能适得其反
+只奖励速度，质量就会下降。只奖励销售，员工可能会推销顾客不想要的东西。请预想人们为了赢得奖励可能会做什么。
+
+### 从您的目标开始
+问问自己真正想要的行为是什么，例如更多的回头客、更少的错误或稳定的出勤，并围绕它来设计奖励。
+
+## 2. 选择固定薪资、佣金、奖金和表彰的合适组合
+
+### 固定薪资带来稳定
+可靠的底薪让员工能规划自己的生活。我们关于薪资基础和员工排班的指南解释了如何处理薪资。
+
+### 佣金适合销售岗位
+按销售额的一定比例付酬可以激励销售人员，但需要明确规定什么算一笔销售以及何时支付。
+
+### 奖金适合团队或企业的成果
+奖金可以与团队目标、盈利的月份或年终成果挂钩。要说清楚它是保证的还是酌情的，并确认您的合约和规定如何看待它。
+
+### 非现金奖励也有帮助
+额外的假期、一顿饭、培训、弹性班次或公开表彰，可以在不花大钱的情况下激励员工。请确认福利和休假如何处理。我们关于马来西亚员工休假和公共假期的指南解释了基本知识。
+
+### 让组合保持简单
+两三个元素比一长串的方案更容易解释和运作。
+
+## 3. 设定清晰、可衡量且公平的目标
+
+### 选择员工能够影响的指标
+挑选人们可以通过自己的工作来影响的目标，而不是取决于运气或其他团队的目标。
+
+### 使用少数几个指标
+两三个指标，例如销售、顾客评分和错误，比十个更容易追踪。我们关于用关键绩效指标追踪企业表现的指南解释了如何选择。
+
+### 设定有挑战性但可达到的目标
+没有人能达到的目标会打击士气，人人都能达到的目标则没有作用。请根据过去的成绩设定现实的水平。
+
+### 考虑岗位和区域之间的差异
+对新员工或淡季分店来说公平的目标，可能与资深员工的不同。请说明您如何设定每一个。
+
+### 平衡销售和质量
+加入顾客满意度、退货或回头生意，让员工不会不惜一切代价追逐销售。我们关于客户服务标准和培训的指南解释了如何设定标准。
+
+## 4. 把奖励与利润和顾客满意度挂钩
+
+### 奖励能让企业保持健康的成果
+一笔亏钱或引来投诉的销售，不应该与一笔好的销售得到同样的奖励。我们关于马来西亚产品和服务定价的指南解释了如何了解利润率。
+
+### 计入退货和退款
+如果佣金是按之后被退回的销售来支付的，请决定如何处理，并提前说明。
+
+### 加入团队元素
+小小的团队奖励鼓励分享与合作，而不是为了顾客而互相竞争。
+
+### 把奖励与您的向上销售做法相连
+如果员工因为加购销售而获得奖励，请让重点放在诚实、有帮助的建议上。我们关于向上销售、交叉销售和组合销售的指南解释了做法。
+
+### 防止钻空子
+确保销售记录准确并有人核查，这样就没有人能虚报数字。
+
+## 5. 把方案写下来并解释清楚
+
+### 写成书面
+用通俗易懂的语言把方案写在一页纸上，并向每一位受影响的人解释。内容包括谁有资格、衡量什么、奖励如何计算以及何时支付。
+
+### 给出例子
+用真实数字做的计算示例可以避免误会。展示销售强劲的月份和销售疲弱的月份分别会怎样支付。
+
+### 说明情况变化时会怎样
+说明目标或规则可能如何更改，以及员工会获得多长的通知期。请确认您的合约有什么要求。我们关于员工手册和人事政策的指南解释了如何记录政策。
+
+### 处理离职者、休假和兼职员工
+决定方案如何对待离职、休假或兼职的员工。我们关于兼职员工和实习生的指南解释了他们的情况。
+
+### 指定一位能回答问题的人
+指明谁负责解释方案和处理询问，让员工不必靠猜。
+
+## 6. 准时支付并公平处理争议
+
+### 说什么时候付就什么时候付
+拖欠付款比根本没有方案更快地毁掉信任。把支付日期写进日历。
+
+### 说明金额是怎么算出来的
+一份简单的数字说明能让员工自己核对。保留一份副本作记录。我们关于簿记和会计基础的指南解释了做法。
+
+### 迅速处理错误
+如果是您或系统出了错，请及时更正并解释。我们关于职场冲突和员工投诉的指南解释了如何处理分歧。
+
+### 保持规则一致
+对每个人适用相同的规则，这样就没有人觉得方案是随意的。
+
+### 对棘手的情况寻求意见
+对于涉及权益、扣款或终止雇佣的争议，请咨询顾问并确认当前的规定。
+
+## 7. 做好预算，让方案负担得起
+
+### 算出最高成本
+把每个人都达成每个目标时您要付出的金额加起来，并检查您是否负担得起。我们关于小型企业预算和预测的指南解释了做法。
+
+### 设定上限或奖金池
+固定的奖金池或佣金上限可以防止成本增长得比利润更快。
+
+### 以成果作为资金来源
+让奖金池与利润挂钩，这样企业表现好时奖励上升，表现不好时奖励下降。
+
+### 检查现金流
+确保到期时您有能力支付奖励。我们关于管理现金流的指南解释了如何规划。
+
+> 好的激励方案简单、公平且负担得起，并奖励您真正想要的行为，所以请让规则保持清晰，并留意人们为了赢得奖励在做什么。
+
+### 查证税务和法定处理
+奖励可能带来税务和供款方面的后果。我们关于马来西亚中小企业税务扣除和优惠的指南解释了更大的图景，您应该向会计师确认当前的处理方式。
+
+## 8. 每个季度检视方案并持续改进
+
+### 查看成果
+检查您所奖励的指标是否在改善，以及付出了什么成本。
+
+### 寻找副作用
+询问员工和顾客，方案是否造成了压力、走捷径或投诉。
+
+### 征求员工的意见
+身处方案之中的人能看到您看不到的问题。感谢他们的坦诚。
+
+### 调整并公布更改
+一次只改变一样东西，并附上原因和通知期。在更改条款之前，请确认您的合约有什么要求。
+
+### 庆祝成果
+一句简单的感谢，无论是当面说还是在团队聊天里，都能在两次发放之间保持士气。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的会计师、人事顾问和培训师，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在员工激励上常犯的错误
+
+- **只奖励销售。** 员工可能会推销不想要的东西或忽视质量，所以请加入顾客满意度和退货。
+- **让规则含糊不清。** 不清晰的方案会引起争吵，所以请写一份附有计算示例的一页计划。
+- **忽视成本和现金流。** 负担不起的方案会被削减，信任也会受损，所以请算出最高成本并设定上限。
+
+## 从哪里开始
+
+- **本周：** 决定您最想奖励的那一种行为。
+- **接下来：** 选择两三个员工能够影响的指标，并设定公平的目标。
+- **然后：** 把方案写在一页纸上，附上计算示例并与大家分享。
+- **每个季度：** 检视成果和副作用，并在发出通知后做出调整。
+
+激励在简单、公平和负担得起时效果最好。奖励重要的事，解释清楚，并持续检查它是否达到了您想要的效果。`,
+        faqs: [
+          {
+            question: "我应该付佣金、奖金还是固定薪资？",
+            answer:
+              "大多数小型企业采用混合方式。固定薪资带来稳定，佣金适合销售岗位并需明确规定什么算一笔销售，奖金适合团队或企业的成果。额外的假期、培训或表彰等非现金奖励也能起到激励作用。",
+          },
+          {
+            question: "我如何设定公平的目标？",
+            answer:
+              "选择两三个员工能够影响的指标，根据过去的成绩设定有挑战性但可达到的水平，并考虑岗位之间的差异。把销售与顾客满意度、退货和错误等质量指标结合起来。",
+          },
+          {
+            question: "我如何避免员工不惜一切代价追逐销售？",
+            answer:
+              "把奖励与利润和顾客满意度挂钩，而不只是销售，计入退货和退款，加入小小的团队元素，并核查销售记录以免数字被虚报。让重点保持在诚实而有帮助的销售上。",
+          },
+          {
+            question: "方案应该写成书面吗？",
+            answer:
+              "应该。用通俗易懂的语言把它写在一页纸上，列明谁有资格、衡量什么、奖励如何计算以及何时支付，并向每一位受影响的人解释。附上一个计算示例。",
+          },
+          {
+            question: "如果我需要更改方案怎么办？",
+            answer:
+              "提前说明目标和规则可能如何更改以及员工会获得多长的通知期，并在更改条款之前确认您的合约有什么要求。一次只改变一样东西，并说明原因。",
+          },
+          {
+            question: "我如何确保自己负担得起这个方案？",
+            answer:
+              "算出每个人都达成每个目标时的最高成本，设定与利润挂钩的上限或奖金池，并检查现金流，确保到期时能够支付。",
+          },
+          {
+            question: "奖金和佣金会受雇佣或税务规定影响吗？",
+            answer:
+              "会的。关于工资、佣金、奖金、扣款以及税务和法定处理的规定可能会改变，并取决于您的合约，所以在推出或更改方案之前，请向相关机构或会计师确认当前的情况。",
+          },
+          {
+            question: "我应该多久检视一次方案？",
+            answer:
+              "每个季度一次。检查您所奖励的指标是否在改善以及付出了什么成本，寻找压力或走捷径等副作用，征求员工的意见，并在发出通知后做出调整。",
+          },
+        ],
+      },
+      ms: {
+        title: "Insentif, Komisen dan Bonus Kakitangan untuk PKS Malaysia",
+        excerpt:
+          "Skim insentif yang baik membuatkan kakitangan berasa dihargai dan mengarahkan usaha mereka ke arah yang betul, manakala yang lemah mewujudkan tekanan, ketidakadilan dan kos yang mengejutkan. Panduan ini membantu PKS Malaysia memilih antara gaji tetap, komisen, bonus dan pengiktirafan, menetapkan sasaran yang adil, menulis skim itu, membayar tepat pada masanya, memastikan ia mampu ditanggung, dan menyemaknya setiap suku tahun.",
+        body: `Setiap pemilik mahukan kakitangan yang mengambil berat tentang hasil. Ramai yang menggunakan ganjaran, seperti komisen jualan, bonus bulanan atau angpau perayaan, untuk mencapainya. Jika dilakukan dengan baik, skim insentif membuatkan orang berasa dihargai dan mengarahkan usaha ke arah yang betul. Jika dilakukan dengan buruk, ia mewujudkan tekanan, ketidakadilan atau kos yang mengejutkan, malah boleh mendorong orang mengambil jalan pintas.
+
+Anda tidak memerlukan skim yang rumit. Beberapa peraturan yang jelas, sasaran yang adil dan cara untuk memastikan ganjaran itu mampu ditanggung sudah memadai bagi kebanyakan perniagaan kecil. Panduan ini menunjukkan cara memilih antara gaji tetap, komisen, bonus dan pengiktirafan bukan tunai, cara menetapkan sasaran yang adil, cara menulis skim itu, dan cara menyemaknya supaya ia terus berfungsi.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, pekerjaan atau cukai. Peraturan mengenai gaji, komisen, bonus, potongan, serta layanan cukai dan berkanun bagi insentif boleh berubah dan bergantung pada kontrak kakitangan anda, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda melancarkan atau mengubah skim.
+
+## 1. Fahami apa yang boleh dan tidak boleh dilakukan oleh ganjaran
+
+### Ganjaran mengarahkan usaha ke satu arah
+Orang cenderung melakukan lebih banyak perkara yang diberi ganjaran. Itu berguna apabila sasaran betul, dan memudaratkan apabila tidak.
+
+### Ganjaran tidak membaiki kerja yang lemah atau gaji yang lemah
+Jika gaji tidak adil atau kerja bercelaru, bonus tidak akan membaikinya. Panduan kami tentang mengekalkan orang terbaik anda menerangkan apa yang memastikan kakitangan terlibat selain wang.
+
+### Pengiktirafan juga penting
+Ramai orang menghargai ucapan terima kasih yang ikhlas, tanggungjawab lebih atau peluang belajar sama seperti wang tunai tambahan. Panduan kami tentang memberi maklum balas kakitangan dan penilaian prestasi menerangkan cara mengiktiraf kerja yang baik.
+
+### Skim boleh memakan diri
+Ganjaran kelajuan sahaja, dan kualiti menurun. Ganjaran jualan sahaja, dan kakitangan mungkin menolak barang yang tidak dikehendaki pelanggan. Rancang untuk apa yang mungkin dilakukan orang untuk memenangi ganjaran.
+
+### Mulakan dengan matlamat anda
+Tanya apakah tingkah laku yang sebenarnya anda mahukan, seperti lebih ramai pelanggan berulang, kurang kesilapan atau kehadiran yang stabil, dan reka ganjaran berdasarkannya.
+
+## 2. Pilih gabungan gaji tetap, komisen, bonus dan pengiktirafan yang sesuai
+
+### Gaji tetap memberi kestabilan
+Gaji asas yang boleh dipercayai membolehkan kakitangan merancang kehidupan mereka. Panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan cara menguruskan gaji.
+
+### Komisen sesuai untuk jawatan jualan
+Membayar bahagian daripada jualan boleh memotivasikan kakitangan jualan, tetapi ia memerlukan peraturan yang jelas tentang apa yang dikira sebagai jualan dan bila ia dibayar.
+
+### Bonus sesuai untuk hasil pasukan atau perniagaan
+Bonus boleh dikaitkan dengan sasaran pasukan, bulan yang menguntungkan atau hasil akhir tahun. Jelaskan sama ada ia dijamin atau mengikut budi bicara, dan sahkan bagaimana kontrak anda dan peraturan melayannya.
+
+### Ganjaran bukan tunai boleh membantu
+Cuti tambahan, makan bersama, latihan, syif fleksibel atau pengiktirafan umum boleh memotivasikan tanpa kos yang besar. Sahkan bagaimana faedah dan cuti dilayan. Panduan kami tentang cuti pekerja dan cuti umum di Malaysia menerangkan asasnya.
+
+### Pastikan gabungan itu mudah
+Dua atau tiga elemen lebih mudah diterangkan dan dijalankan daripada senarai skim yang panjang.
+
+## 3. Tetapkan sasaran yang jelas, boleh diukur dan adil
+
+### Pilih ukuran yang boleh dipengaruhi oleh kakitangan
+Pilih sasaran yang boleh dipengaruhi oleh orang melalui kerja mereka sendiri, dan bukannya yang bergantung pada nasib atau pasukan lain.
+
+### Gunakan beberapa ukuran
+Dua atau tiga ukuran, seperti jualan, penilaian pelanggan dan kesilapan, lebih mudah dijejaki daripada sepuluh. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara memilihnya.
+
+### Tetapkan sasaran yang mencabar tetapi boleh dicapai
+Sasaran yang tiada siapa dapat capai menyurutkan semangat, dan yang semua orang capai tidak memberi kesan. Gunakan hasil lepas untuk menetapkan tahap yang realistik.
+
+### Pertimbangkan perbezaan antara peranan dan kawasan
+Sasaran yang adil untuk pekerja baharu atau cawangan yang lengang mungkin berbeza daripada yang veteran. Terangkan bagaimana anda menetapkan setiap satu.
+
+### Imbangkan jualan dengan kualiti
+Sertakan kepuasan pelanggan, pemulangan atau perniagaan berulang supaya kakitangan tidak mengejar jualan dengan apa jua cara. Panduan kami tentang standard dan latihan perkhidmatan pelanggan menerangkan cara menetapkan standard.
+
+## 4. Kaitkan ganjaran dengan keuntungan dan kepuasan pelanggan
+
+### Beri ganjaran kepada hasil yang memastikan perniagaan sihat
+Jualan yang merugikan atau membawa kepada aduan tidak patut mendapat ganjaran yang sama seperti jualan yang baik. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara mengetahui margin anda.
+
+### Kira pemulangan dan bayaran balik
+Jika komisen dibayar atas jualan yang kemudian dipulangkan, putuskan bagaimana ia dikendalikan dan nyatakan terlebih dahulu.
+
+### Sertakan elemen pasukan
+Ganjaran pasukan yang kecil menggalakkan perkongsian dan kerjasama, dan bukannya bersaing untuk pelanggan.
+
+### Kaitkan ganjaran dengan pendekatan upselling anda
+Jika kakitangan diberi ganjaran untuk jualan tambahan, kekalkan tumpuan pada cadangan yang jujur dan membantu. Panduan kami tentang upselling, cross-selling dan pakej menerangkan caranya.
+
+### Lindungi daripada penyalahgunaan
+Pastikan rekod jualan tepat dan disemak, supaya tiada sesiapa dapat menokok angka.
+
+## 5. Tulis skim itu dan terangkan dengan jelas
+
+### Letakkan secara bertulis
+Tulis skim itu pada satu muka surat dalam bahasa yang mudah, dan terangkan kepada setiap orang yang terlibat. Sertakan siapa yang layak, apa yang diukur, bagaimana ganjaran dikira dan bila ia dibayar.
+
+### Beri contoh
+Contoh kiraan dengan angka sebenar mengelakkan salah faham. Tunjukkan bagaimana bulan dengan jualan kukuh dan bulan dengan jualan lemah akan dibayar.
+
+### Nyatakan apa yang berlaku apabila keadaan berubah
+Nyatakan bagaimana sasaran atau peraturan boleh diubah, dan berapa lama notis yang akan diterima kakitangan. Sahkan apa yang diperlukan oleh kontrak anda. Panduan kami tentang buku panduan pekerja dan dasar HR menerangkan cara merekod dasar.
+
+### Kendalikan yang berhenti, cuti dan pekerja separuh masa
+Putuskan bagaimana skim melayan kakitangan yang berhenti, mengambil cuti atau bekerja separuh masa. Panduan kami tentang kakitangan separuh masa dan pelatih menerangkan kedudukan mereka.
+
+### Ada seorang yang boleh menjawab soalan
+Namakan siapa yang menerangkan skim dan mengendalikan pertanyaan, supaya kakitangan tidak meneka.
+
+## 6. Bayar tepat pada masanya dan kendalikan pertikaian dengan adil
+
+### Bayar apabila anda kata anda akan membayar
+Bayaran yang lewat memusnahkan kepercayaan lebih cepat daripada tiada skim langsung. Letakkan tarikh bayaran dalam kalendar anda.
+
+### Tunjukkan bagaimana jumlah itu dikira
+Penyata angka yang mudah membolehkan kakitangan menyemaknya. Simpan salinan untuk rekod anda. Panduan kami tentang asas simpan kira dan perakaunan menerangkan caranya.
+
+### Tangani kesilapan dengan cepat
+Jika anda atau sistem membuat kesilapan, betulkan dengan segera dan terangkan. Panduan kami tentang konflik tempat kerja dan aduan kakitangan menerangkan cara mengendalikan perselisihan.
+
+### Pastikan peraturan konsisten
+Gunakan peraturan yang sama untuk semua orang, supaya tiada sesiapa merasakan skim itu sewenang-wenangnya.
+
+### Dapatkan nasihat untuk kes yang rumit
+Untuk pertikaian tentang hak, potongan atau penamatan, bercakap dengan penasihat dan sahkan peraturan semasa.
+
+## 7. Buat bajet supaya skim itu mampu ditanggung
+
+### Kira kos maksimum
+Jumlahkan apa yang akan anda bayar jika semua orang mencapai setiap sasaran, dan semak bahawa anda mampu menanggungnya. Panduan kami tentang belanjawan dan ramalan untuk perniagaan kecil menerangkan caranya.
+
+### Tetapkan had atau kumpulan wang
+Kumpulan bonus tetap atau had pada komisen mencegah kos daripada meningkat lebih cepat daripada keuntungan.
+
+### Biayai daripada hasil
+Kaitkan kumpulan wang dengan keuntungan supaya ganjaran meningkat apabila perniagaan berjaya dan menurun apabila tidak.
+
+### Semak aliran tunai
+Pastikan anda boleh membayar ganjaran apabila ia sampai tempoh. Panduan kami tentang menguruskan aliran tunai menerangkan cara merancang.
+
+> Insentif yang baik adalah mudah, adil dan mampu ditanggung, dan ia memberi ganjaran kepada tingkah laku yang sebenarnya anda mahukan, jadi pastikan peraturan jelas dan semak apa yang dilakukan orang untuk memperolehnya.
+
+### Semak layanan cukai dan berkanun
+Ganjaran mungkin mempunyai akibat cukai dan caruman. Panduan kami tentang potongan dan insentif cukai untuk PKS Malaysia menerangkan gambaran yang lebih luas, dan anda patut mengesahkan layanan semasa dengan akauntan.
+
+## 8. Semak skim setiap suku tahun dan terus baiki
+
+### Lihat hasilnya
+Semak sama ada ukuran yang anda beri ganjaran bertambah baik, dan pada kos berapa.
+
+### Cari kesan sampingan
+Tanya kakitangan dan pelanggan sama ada skim itu menyebabkan tekanan, jalan pintas atau aduan.
+
+### Minta maklum balas kakitangan
+Orang yang menjalani skim itu dapat melihat masalah yang anda tidak nampak. Berterima kasih kepada mereka atas kejujuran.
+
+### Laraskan dan umumkan perubahan
+Ubah satu perkara pada satu masa dan terangkan sebabnya, dengan notis. Sahkan apa yang diperlukan oleh kontrak anda sebelum mengubah terma.
+
+### Raikan kejayaan
+Ucapan terima kasih yang mudah, secara bersemuka atau dalam sembang pasukan, mengekalkan motivasi di antara pembayaran.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan, penasihat HR dan jurulatih berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan insentif kakitangan
+
+- **Memberi ganjaran kepada jualan sahaja.** Kakitangan mungkin menolak barang yang tidak dikehendaki atau mengabaikan kualiti, jadi sertakan kepuasan pelanggan dan pemulangan.
+- **Membiarkan peraturan kabur.** Skim yang tidak jelas menyebabkan pertengkaran, jadi tulis pelan satu muka surat dengan contoh kiraan.
+- **Mengabaikan kos dan aliran tunai.** Skim yang tidak mampu anda tanggung akan dipotong, dan kepercayaan terjejas, jadi kira kos maksimum dan tetapkan had.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Putuskan satu tingkah laku yang paling anda mahu beri ganjaran.
+- **Seterusnya:** Pilih dua atau tiga ukuran yang boleh dipengaruhi kakitangan, dan tetapkan sasaran yang adil.
+- **Kemudian:** Tulis skim pada satu muka surat dengan contoh kiraan dan kongsikannya.
+- **Setiap suku tahun:** Semak hasil dan kesan sampingan, dan laraskan dengan notis.
+
+Insentif paling berkesan apabila ia mudah, adil dan mampu ditanggung. Beri ganjaran kepada apa yang penting, terangkan dengan jelas, dan terus semak bahawa ia melakukan apa yang anda mahu.`,
+        faqs: [
+          {
+            question: "Patutkah saya membayar komisen, bonus atau gaji tetap?",
+            answer:
+              "Kebanyakan perniagaan kecil menggunakan gabungan. Gaji tetap memberi kestabilan, komisen sesuai untuk jawatan jualan dengan peraturan yang jelas tentang apa yang dikira sebagai jualan, dan bonus sesuai untuk hasil pasukan atau perniagaan. Ganjaran bukan tunai seperti cuti tambahan, latihan atau pengiktirafan juga boleh memotivasikan.",
+          },
+          {
+            question: "Bagaimana saya menetapkan sasaran yang adil?",
+            answer:
+              "Pilih dua atau tiga ukuran yang boleh dipengaruhi kakitangan, tetapkan tahap yang mencabar tetapi boleh dicapai menggunakan hasil lepas, dan ambil kira perbezaan antara peranan. Imbangkan jualan dengan ukuran kualiti seperti kepuasan pelanggan, pemulangan dan kesilapan.",
+          },
+          {
+            question: "Bagaimana saya menghalang kakitangan daripada mengejar jualan dengan apa jua cara?",
+            answer:
+              "Kaitkan ganjaran dengan keuntungan dan kepuasan pelanggan, bukan jualan sahaja, kira pemulangan dan bayaran balik, tambah elemen pasukan yang kecil, dan semak rekod jualan supaya angka tidak dapat ditokok. Kekalkan tumpuan pada jualan yang jujur dan membantu.",
+          },
+          {
+            question: "Patutkah skim itu ditulis?",
+            answer:
+              "Ya. Tulis pada satu muka surat dalam bahasa yang mudah dengan siapa yang layak, apa yang diukur, bagaimana ganjaran dikira dan bila ia dibayar, dan terangkan kepada setiap orang yang terlibat. Sertakan contoh kiraan.",
+          },
+          {
+            question: "Bagaimana jika saya perlu mengubah skim itu?",
+            answer:
+              "Nyatakan terlebih dahulu bagaimana sasaran dan peraturan boleh berubah dan berapa lama notis yang akan diterima kakitangan, dan sahkan apa yang diperlukan oleh kontrak anda sebelum mengubah terma. Ubah satu perkara pada satu masa dan terangkan sebabnya.",
+          },
+          {
+            question: "Bagaimana saya memastikan saya mampu menanggung skim itu?",
+            answer:
+              "Kira kos maksimum jika semua orang mencapai setiap sasaran, tetapkan had atau kumpulan bonus yang dikaitkan dengan keuntungan, dan semak aliran tunai anda supaya anda boleh membayar apabila sampai tempoh.",
+          },
+          {
+            question: "Adakah bonus dan komisen terjejas oleh peraturan pekerjaan atau cukai?",
+            answer:
+              "Ya, boleh. Peraturan mengenai gaji, komisen, bonus, potongan, serta layanan cukai dan berkanun boleh berubah dan bergantung pada kontrak anda, jadi sahkan kedudukan semasa dengan pihak berkuasa berkaitan atau akauntan sebelum anda melancarkan atau mengubah skim.",
+          },
+          {
+            question: "Berapa kerap saya patut menyemak skim itu?",
+            answer:
+              "Setiap suku tahun. Semak sama ada ukuran yang anda beri ganjaran bertambah baik dan pada kos berapa, cari kesan sampingan seperti tekanan atau jalan pintas, minta maklum balas kakitangan, dan laraskan dengan notis.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "keeping-business-records-for-malaysian-smes",
+    title: "Keeping Business Records: What to Keep, for How Long, and How to Store It",
+    seoTitle: "Keeping Business Records: What to Keep and How to Store It",
+    seoDescription:
+      "Keep records that protect you: know the main groups, file simply, name files consistently, store copies safely, back up and confirm retention.",
+    coverImage: {
+      file: "keeping-business-records-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with dark hair swept back and silver eyeshadow, in a black vest over a beige blouse, leaning over a row of cream and black archive boxes with both hands resting on them and looking at the camera",
+      altTranslations: {
+        zh: "一位黑发向后梳起、眼影银色、黑色背心里穿着米色衬衫的女士，双手搭在一排奶油色和黑色的档案盒上，身体前倾望向镜头",
+        ms: "Seorang wanita berambut gelap disisir ke belakang dengan pembayang mata perak, berbaju vest hitam di atas blaus beige, mencondongkan badan ke atas sebaris kotak arkib krim dan hitam dengan kedua-dua tangan di atasnya sambil memandang kamera",
+      },
+    },
+    contentImages: {
+      documents: {
+        file: "keeping-business-records-for-malaysian-smes-documents.webp",
+        mimeType: "image/webp",
+        alt: "A woman in a black blazer and cream blouse holding a yellow archive box up to a wooden shelf of coloured box files with one hand and a sheet of paper in the other, beside a large green plant",
+        altTranslations: {
+          zh: "一位身穿黑色西装外套和奶油色衬衫的女士，一手把黄色档案盒举向放着彩色文件盒的木架，另一只手拿着一张纸，旁边是一株大绿植",
+          ms: "Seorang wanita berblazer hitam dan blaus krim memegang kotak arkib kuning ke arah rak kayu berisi fail kotak berwarna dengan sebelah tangan dan sehelai kertas di tangan yang lain, di sebelah pokok hijau yang besar",
+        },
+        after: "Name every file the same way, starting with the date, then the type, then the other party.",
+        afterTranslations: {
+          zh: "每个文件都用同样的方式命名，先写日期，再写类型，最后写对方名称。",
+          ms: "Namakan setiap fail dengan cara yang sama, bermula dengan tarikh, kemudian jenis, kemudian pihak yang satu lagi.",
+        },
+      },
+    },
+    excerpt:
+      "Records are the part of a business nobody enjoys, until a bank, a customer, an officer or a tax review asks for them. This guide helps Malaysian SMEs know the main record groups, file paper and digital copies simply, decide how long to keep things, protect personal information, recover from losses, and run a yearly tidy-up.",
+    body: `Records are the part of a business nobody enjoys, until the day they are needed. A bank asks for statements before approving a loan. A customer disputes a payment. An officer asks for your licence or your payroll file. A tax review looks back at past years. In each case, the owner who can produce the right paper quickly has a calm day, and the one who cannot has a stressful one.
+
+Good record keeping does not require a filing room or expensive software. It needs a clear idea of what to keep, a simple way to store it, a habit of filing regularly, and a safe backup. This guide shows the main groups of records, how to organise paper and digital copies, how long to keep things, how to protect them, and what to do when something goes missing.
+
+This is general information, not legal, tax, or compliance advice. How long you must keep each type of record, and the rules on data protection and storing personal information, can change and differ by record type and your industry, so confirm current requirements with the relevant authority or an adviser before you discard anything.
+
+## 1. Understand why good records protect you
+
+### Records prove what happened
+A receipt, an invoice, or a signed agreement is your proof in a dispute, an audit, or a loan application. Our guide on handling a tax audit by LHDN explains why records matter in a review.
+
+### They save time
+When everything is in one place, tax time, loan applications, and staff queries take hours instead of days. Our guide on bookkeeping and accounting basics explains how records feed your accounts.
+
+### They support better decisions
+Sales, costs, and customer history show you what is working. Our guide on tracking business performance with KPIs explains how to use them.
+
+### They protect you in disputes
+Contracts, quotations, and messages can settle disagreements with customers, suppliers, and staff. Our guide on contracts and terms for small businesses explains what to keep.
+
+### They are part of staying compliant
+Many rules require businesses to keep certain records. Our guide on staying compliant with SSM annual returns and company records covers the company side.
+
+## 2. Know the main groups of records
+
+### Sales and purchase records
+Invoices, receipts, delivery orders, quotations, and credit notes. Our guide on invoicing basics explains how to issue and keep them.
+
+### Bank and payment records
+Bank statements, payment confirmations, cash books, and e-wallet or card payment reports. Our guide on opening a business bank account in Malaysia explains how to keep these tidy.
+
+### Payroll and staff records
+Contracts, payslips, leave records, statutory contribution records, and training records. Our guide on payroll basics and staff scheduling explains the main records.
+
+### Contracts and agreements
+Leases, supplier agreements, customer terms, insurance policies, and loan documents. Our guide on renting commercial premises in Malaysia explains what to keep for a lease.
+
+### Licences, tax, and company records
+Business registration, licences and permits, tax filings, and company records. Our guide on business licenses and permits in Malaysia explains what many businesses hold.
+
+## 3. Set up a simple filing system
+
+### Choose one home for each group
+Use one clearly labelled folder or drawer for each group, and one matching folder on your computer or cloud storage.
+
+### Use a simple naming habit
+Name every file the same way, starting with the date, then the type, then the other party. A name such as "2026-03-15 invoice supplier-name" is easy to sort and search.
+
+### File little and often
+Set aside ten minutes a week to file new papers and scans. A small habit beats a yearly panic.
+
+### Keep a "to file" tray
+Put loose papers in one tray, so they do not scatter across desks and bags.
+
+### Save important emails and chats
+Quotes, approvals, and agreements are often made by email or chat. Save the important ones to the matching folder, so they are not lost when a phone changes or an account is closed.
+
+### Separate business from personal
+Keep personal papers and receipts apart from business ones. Our guide on managing business expenses and staff claims explains how to keep expenses clean.
+
+## 4. Keep paper and digital copies sensibly
+
+### Decide what needs the original
+Some documents, such as signed agreements and certificates, are best kept as originals, with a scan as backup.
+
+### Scan the rest
+A clear scan or a phone photo of receipts and invoices saves space and protects against fading. Check that every page is readable.
+
+### Use a consistent folder structure
+Mirror your paper groups with folders by year, then by type. Anyone should be able to find a record in a minute.
+
+### Track important dates
+Note renewal dates for licences, insurance, and contracts in one list with reminders. Our guide on the small business tax calendar in Malaysia explains how to track tax dates.
+
+### Keep an index for key documents
+A one-page list of where the important originals are stored helps if you are away. Our guide on business continuity planning explains why this matters.
+
+## 5. Decide how long to keep records
+
+### Do not guess
+Retention periods depend on the type of record, the law, and your situation. Confirm the current requirements with the relevant authority or your adviser before you throw anything away.
+
+### Group records by how long you need them
+Many businesses keep a simple schedule: records to keep for the long term, records to keep for a set period, and records that can be discarded when no longer needed.
+
+### Keep long-term records longer
+Company documents, property papers, and major contracts often need to be kept for a long time, so check what applies.
+
+### Write the schedule down
+A short retention schedule lets staff know what to keep and when to review it.
+
+### Pause disposal during disputes or reviews
+If there is a dispute, a review, or an investigation, keep the related records until it is finished and you have confirmed you may dispose of them.
+
+## 6. Protect records and personal information
+
+### Control who can see what
+Staff files, payroll, and customer details are confidential. Limit access to people who need them. Our guide on PDPA compliance for Malaysian SMEs explains the main ideas, and you should confirm the current requirements.
+
+### Lock paper records
+Use a lockable cabinet for sensitive papers, and keep the key with a trusted person.
+
+### Protect digital records
+Use strong, unique passwords and extra login protection, and keep software updated. Our guide on cybersecurity for small businesses explains simple protections.
+
+> Good records are not about keeping everything, but about finding the right paper fast and keeping it safe, so file regularly, name consistently, and back up what matters.
+
+### Back up regularly
+Keep a copy of digital records in a second safe place, such as cloud storage or an external drive, and test that you can restore it.
+
+### Dispose of records safely
+When you are allowed to discard records, shred paper and securely delete digital files, especially those with personal data.
+
+## 7. Handle lost, damaged, or missing records
+
+### Act quickly
+Note what is missing and when you noticed. The sooner you look, the more likely you can recover it.
+
+### Ask the source for copies
+Banks, suppliers, customers, and authorities can often provide copies of statements, invoices, and certificates. Our guide on working with professional advisers explains how an accountant can help.
+
+### Rebuild from other evidence
+Bank records, emails, and chat messages can help reconstruct missing transactions.
+
+### Tell your adviser
+If missing records affect your tax or accounts, speak to an adviser before you file anything.
+
+### Check the basics of how you receive documents
+Ask suppliers and customers to send invoices and statements to a shared business email, so a copy always exists beyond one person's phone.
+
+### Learn from it
+Ask why it was lost and fix the habit or the backup that failed.
+
+## 8. Build a yearly tidy-up routine
+
+### Choose a fixed time each year
+Many owners tidy after year-end accounts are done, so the records are fresh.
+
+### Review the retention schedule
+Check which records have reached the end of their keeping period, confirm you may dispose of them, and handle them safely.
+
+### Archive completed years
+Move finished years into a labelled archive, on paper and digital, with an index.
+
+### Update your folder and index
+Add new categories, remove unused ones, and update the list of where originals are kept.
+
+### Check your backups
+Make sure backups are working and that you can open them. Our guide on managing inventory and stock explains the same idea of regular checks.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants, document storage, and shredding services near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with business records
+
+- **Letting papers pile up.** A pile of unsorted receipts becomes a yearly panic, so file a little each week.
+- **Throwing things away without checking.** Records you need for tax, audits, or disputes may be required for longer than you think, so confirm the rules first.
+- **Keeping the only copy in one place.** A lost phone or a flood can wipe out your records, so scan and back up what matters.
+
+## Where to start
+
+- **This week:** Gather loose papers into one tray and create a folder for each main group.
+- **Next:** Scan your most important documents and name them consistently.
+- **Then:** Set up a backup and a weekly ten-minute filing slot.
+- **Every year:** Review what you may discard, archive finished years, and test your backup.
+
+Good records give you calm when you need them most. Start with a simple system, file a little each week, and keep a safe copy.`,
+    faqs: [
+      {
+        question: "Why do I need to keep business records?",
+        answer:
+          "Records prove what happened in a dispute, an audit, or a loan application, save time at tax time, support better decisions, and help you stay compliant. A person who can find the right paper quickly has a calm day when someone asks for it.",
+      },
+      {
+        question: "What records should a small business keep?",
+        answer:
+          "The main groups are sales and purchase records, bank and payment records, payroll and staff records, contracts and agreements, and licences, tax, and company records. Save important emails and chats that confirm quotes and agreements too.",
+      },
+      {
+        question: "How should I organise my files?",
+        answer:
+          "Use one clearly labelled home for each group on paper and on your computer, name files the same way with the date first, file a little each week, keep a to-file tray, and keep personal papers separate from business ones.",
+      },
+      {
+        question: "Should I keep originals or scans?",
+        answer:
+          "Keep originals of documents such as signed agreements and certificates, with a scan as backup, and scan the rest. Check that every page is readable, and keep an index of where key originals are stored.",
+      },
+      {
+        question: "How long should I keep each type of record?",
+        answer:
+          "It depends on the type of record, the law, and your situation, so do not guess. Confirm the current requirements with the relevant authority or an adviser, write a short retention schedule, and pause disposal during disputes or reviews.",
+      },
+      {
+        question: "How do I protect records with personal information?",
+        answer:
+          "Limit access to people who need it, lock paper records, use strong passwords and extra login protection, back up regularly, and shred or securely delete records when you are allowed to dispose of them. Confirm the current data protection rules.",
+      },
+      {
+        question: "What should I do if records are lost?",
+        answer:
+          "Act quickly, ask banks, suppliers, customers, or authorities for copies, rebuild from bank records, emails, and chats, tell your adviser if tax or accounts are affected, and fix the habit or backup that failed.",
+      },
+      {
+        question: "How often should I tidy up my records?",
+        answer:
+          "Once a year, after your year-end accounts are done. Review the retention schedule, confirm what may be disposed of, archive finished years with an index, update your folders, and test that your backups work.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "企业记录的保存：保存什么、保存多久以及如何储存",
+        excerpt:
+          "记录是企业里没人喜欢的部分，直到银行、顾客、官员或税务审查来要求查看它们。本指南帮助马来西亚中小企业了解记录的主要类别，简单地归档纸质和电子副本，决定要保存多久，保护个人信息，从遗失中恢复，并建立每年一次的整理流程。",
+        body: `记录是企业里没人喜欢的部分，直到需要它的那一天。银行在批准贷款前要求提供对账单。顾客对一笔付款有争议。官员要求查看您的牌照或薪资档案。税务审查要回头检查过去几年的情况。在每一种情况下，能迅速拿出正确文件的老板可以平静地度过这一天，拿不出的则压力重重。
+
+做好记录并不需要档案室或昂贵的软件。它需要清楚知道该保存什么、一个简单的存放方式、定期归档的习惯，以及一份安全的备份。本指南将介绍记录的主要类别，如何整理纸质和电子副本，要保存多久，如何保护它们，以及东西不见了该怎么办。
+
+这是一般性信息，不构成法律、税务或合规意见。每一类记录必须保存多久，以及关于资料保护和储存个人信息的规定，可能会改变，并因记录类型和您的行业而异，所以在丢弃任何东西之前，请向相关机构或顾问确认当前的要求。
+
+## 1. 了解良好的记录为什么能保护您
+
+### 记录证明发生过什么
+一张收据、一张发票或一份签署的协议，是您在争议、审计或贷款申请中的证据。我们关于应对税务局审计的指南解释了记录在审查中为什么重要。
+
+### 它们能节省时间
+当所有东西都在一个地方时，报税、申请贷款和回答员工的询问只需几个小时，而不是几天。我们关于簿记和会计基础的指南解释了记录如何成为账目的来源。
+
+### 它们支持更好的决策
+销售、成本和顾客历史让您看到什么有效。我们关于用关键绩效指标追踪企业表现的指南解释了如何使用它们。
+
+### 它们在争议中保护您
+合约、报价单和信息可以解决与顾客、供应商和员工之间的分歧。我们关于小型企业合约和条款的指南解释了该保存什么。
+
+### 它们是保持合规的一部分
+许多规定要求企业保存某些记录。我们关于遵守公司注册局年度申报和公司记录的指南涵盖了公司方面的内容。
+
+## 2. 认识记录的主要类别
+
+### 销售和采购记录
+发票、收据、送货单、报价单和贷项通知单。我们关于开发票基础的指南解释了如何开具和保存。
+
+### 银行和付款记录
+银行对账单、付款确认、现金簿，以及电子钱包或刷卡付款报告。我们关于在马来西亚开设企业银行账户的指南解释了如何保持这些记录整齐。
+
+### 薪资和员工记录
+合约、薪资单、休假记录、法定供款记录和培训记录。我们关于薪资基础和员工排班的指南解释了主要记录。
+
+### 合约和协议
+租约、供应商协议、顾客条款、保险单和贷款文件。我们关于在马来西亚租用商业场地的指南解释了租约需要保存什么。
+
+### 牌照、税务和公司记录
+企业注册、牌照和许可证、税务申报和公司记录。我们关于马来西亚商业执照和许可证的指南解释了许多企业持有什么。
+
+## 3. 建立简单的归档系统
+
+### 为每一类选一个固定的存放处
+为每一类使用一个标示清楚的文件夹或抽屉，并在电脑或云端存储上设一个对应的文件夹。
+
+### 使用简单的命名习惯
+每个文件都用同样的方式命名，先写日期，再写类型，最后写对方名称。像“2026-03-15 发票 供应商名称”这样的名称，容易排序和搜索。
+
+### 少量而经常地归档
+每周留出十分钟，归档新的文件和扫描件。小小的习惯胜过每年一次的慌乱。
+
+### 保留一个“待归档”托盘
+把散落的文件放在同一个托盘里，免得它们散落在桌子和袋子里。
+
+### 保存重要的电邮和聊天记录
+报价、批准和协议常常是通过电邮或聊天达成的。把重要的存进对应的文件夹，这样更换手机或账户被关闭时就不会丢失。
+
+### 把企业与个人分开
+把个人的文件和收据与企业的分开。我们关于管理企业开支和员工报销的指南解释了如何保持开支清晰。
+
+## 4. 明智地保存纸质和电子副本
+
+### 决定哪些需要保留原件
+有些文件，例如签署的协议和证书，最好保留原件，并以扫描件作备份。
+
+### 其余的做扫描
+收据和发票的清晰扫描件或手机照片，既省空间，又能防止褪色。请检查每一页都看得清楚。
+
+### 使用一致的文件夹结构
+让文件夹与纸质类别对应，先按年份，再按类型。任何人都应该能在一分钟内找到一份记录。
+
+### 追踪重要的日期
+把牌照、保险和合约的续期日期记在一份清单里并设定提醒。我们关于马来西亚小型企业税务日历的指南解释了如何追踪税务日期。
+
+### 为关键文件保留一份索引
+一份一页的清单，列明重要原件存放在哪里，能在您不在时帮上忙。我们关于业务持续计划的指南解释了为什么这很重要。
+
+## 5. 决定记录要保存多久
+
+### 不要猜测
+保存期限取决于记录的类型、法律和您的情况。在丢弃任何东西之前，请向相关机构或您的顾问确认当前的要求。
+
+### 按所需保存的时间为记录分组
+许多企业采用简单的时间表：需要长期保存的记录、需要保存一段规定时间的记录，以及不再需要时可以丢弃的记录。
+
+### 长期记录保存得更久
+公司文件、房产文件和重大合约往往需要保存很长时间，所以请查清楚适用的规定。
+
+### 把时间表写下来
+一份简短的保存时间表能让员工知道该保存什么以及何时检视。
+
+### 在争议或审查期间暂停销毁
+如果有争议、审查或调查，请保留相关的记录，直到结束并且您确认可以销毁为止。
+
+## 6. 保护记录和个人信息
+
+### 控制谁能看到什么
+员工档案、薪资和顾客资料是机密的。把查阅权限限制在需要的人。我们关于马来西亚中小企业遵守个人资料保护法令的指南解释了主要概念，您应该确认当前的要求。
+
+### 把纸质记录上锁
+为敏感文件使用可上锁的柜子，并把钥匙交给可信赖的人保管。
+
+### 保护电子记录
+使用强而独特的密码和额外的登录保护，并保持软件更新。我们关于小型企业网络安全的指南解释了简单的保护措施。
+
+> 好的记录不是要保留一切，而是要能迅速找到正确的文件并妥善保管，所以请定期归档、一致命名，并备份重要的东西。
+
+### 定期备份
+把电子记录的副本保存在第二个安全的地方，例如云端存储或外置硬盘，并测试您能否恢复。
+
+### 安全地销毁记录
+当您获准丢弃记录时，请把纸质文件碎掉，并安全地删除电子文件，尤其是含有个人资料的那些。
+
+## 7. 处理遗失、损坏或缺少的记录
+
+### 迅速行动
+记下缺少了什么以及您是何时发现的。越早去找，越有可能找回来。
+
+### 向来源索取副本
+银行、供应商、顾客和有关当局通常可以提供对账单、发票和证书的副本。我们关于与专业顾问合作的指南解释了会计师如何提供帮助。
+
+### 用其他证据重建
+银行记录、电邮和聊天信息可以帮助重建缺少的交易。
+
+### 查明收取文件的基本做法
+请供应商和顾客把发票和对账单发送到一个共用的企业电邮，这样除了某一个人的手机之外，总会有一份副本。
+
+### 告知您的顾问
+如果缺少的记录影响到您的税务或账目，请在提交任何东西之前先咨询顾问。
+
+### 从中学习
+问问它为什么遗失，并修正出了问题的习惯或备份。
+
+## 8. 建立每年一次的整理流程
+
+### 每年选一个固定的时间
+许多老板在年终账目完成后整理，这样记录还很新鲜。
+
+### 检视保存时间表
+检查哪些记录已经到了保存期限的终点，确认您可以销毁，并安全地处理它们。
+
+### 把已完成的年份归档
+把已完成的年份移入标示清楚的档案，纸质和电子的都要，并附上索引。
+
+### 更新您的文件夹和索引
+增加新的类别，删除不用的，并更新原件存放位置的清单。
+
+### 检查您的备份
+确保备份正常运作，并且您能打开它们。我们关于管理库存和存货的指南解释了同样的定期检查的做法。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的会计师、文件存储和碎纸服务，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在企业记录上常犯的错误
+
+- **任由文件堆积。** 一堆没有整理的收据会变成每年一次的慌乱，所以请每周归档一点。
+- **不检查就丢弃。** 您为了税务、审计或争议而需要的记录，可能需要保存的时间比您想象的更长，所以请先确认规定。
+- **只在一个地方保存唯一的副本。** 一部丢失的手机或一场水灾就能抹掉您的记录，所以请扫描并备份重要的东西。
+
+## 从哪里开始
+
+- **本周：** 把散落的文件收集到一个托盘里，并为每个主要类别建立一个文件夹。
+- **接下来：** 扫描您最重要的文件，并一致地命名。
+- **然后：** 设置备份和每周十分钟的归档时间。
+- **每年：** 检视您可以丢弃什么，把已完成的年份归档，并测试您的备份。
+
+好的记录在您最需要的时候给您带来从容。从简单的系统开始，每周归档一点，并保留一份安全的副本。`,
+        faqs: [
+          {
+            question: "我为什么需要保存企业记录？",
+            answer:
+              "记录能在争议、审计或贷款申请中证明发生过什么，节省报税时的时间，支持更好的决策，并帮助您保持合规。能迅速找到正确文件的人，在有人要求查看时就能平静地度过这一天。",
+          },
+          {
+            question: "小型企业应该保存哪些记录？",
+            answer:
+              "主要类别有销售和采购记录、银行和付款记录、薪资和员工记录、合约和协议，以及牌照、税务和公司记录。也要保存确认报价和协议的重要电邮和聊天记录。",
+          },
+          {
+            question: "我应该如何整理文件？",
+            answer:
+              "在纸质和电脑上为每一类使用一个标示清楚的固定存放处，以同样的方式命名文件并把日期放在最前面，每周归档一点，保留一个待归档托盘，并把个人文件与企业文件分开。",
+          },
+          {
+            question: "我应该保留原件还是扫描件？",
+            answer:
+              "对签署的协议和证书等文件保留原件，并以扫描件作备份，其余的做扫描。检查每一页都看得清楚，并保留一份索引，列明关键原件存放在哪里。",
+          },
+          {
+            question: "每一类记录应该保存多久？",
+            answer:
+              "这取决于记录的类型、法律和您的情况，所以不要猜测。请向相关机构或顾问确认当前的要求，写一份简短的保存时间表，并在争议或审查期间暂停销毁。",
+          },
+          {
+            question: "我如何保护含有个人信息的记录？",
+            answer:
+              "把查阅权限限制在需要的人，把纸质记录上锁，使用强密码和额外的登录保护，定期备份，并在获准销毁记录时碎掉纸张或安全地删除。请确认当前的资料保护规定。",
+          },
+          {
+            question: "如果记录遗失了怎么办？",
+            answer:
+              "迅速行动，向银行、供应商、顾客或有关当局索取副本，用银行记录、电邮和聊天记录重建，如果影响到税务或账目就告知顾问，并修正出了问题的习惯或备份。",
+          },
+          {
+            question: "我应该多久整理一次记录？",
+            answer:
+              "每年一次，在年终账目完成之后。检视保存时间表，确认可以销毁什么，把已完成的年份连同索引一起归档，更新您的文件夹，并测试您的备份是否有效。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menyimpan Rekod Perniagaan: Apa yang Perlu Disimpan, Berapa Lama dan Cara Menyimpannya",
+        excerpt:
+          "Rekod ialah bahagian perniagaan yang tiada siapa suka, sehingga bank, pelanggan, pegawai atau semakan cukai memintanya. Panduan ini membantu PKS Malaysia mengenali kumpulan rekod utama, memfailkan salinan kertas dan digital dengan mudah, memutuskan berapa lama untuk menyimpan sesuatu, melindungi maklumat peribadi, pulih daripada kehilangan, dan menjalankan kemas tahunan.",
+        body: `Rekod ialah bahagian perniagaan yang tiada siapa suka, sehingga hari ia diperlukan. Bank meminta penyata sebelum meluluskan pinjaman. Pelanggan mempertikaikan satu bayaran. Seorang pegawai meminta lesen atau fail gaji anda. Semakan cukai melihat kembali tahun-tahun lepas. Dalam setiap kes, pemilik yang dapat mengemukakan kertas yang betul dengan cepat melalui hari yang tenang, dan yang tidak dapat melalui hari yang menekan.
+
+Penyimpanan rekod yang baik tidak memerlukan bilik fail atau perisian yang mahal. Ia memerlukan gambaran yang jelas tentang apa yang perlu disimpan, cara menyimpan yang mudah, tabiat memfailkan secara berkala, dan sandaran yang selamat. Panduan ini menunjukkan kumpulan utama rekod, cara menyusun salinan kertas dan digital, berapa lama untuk menyimpan sesuatu, cara melindunginya, dan apa yang perlu dilakukan apabila sesuatu hilang.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau pematuhan. Berapa lama anda mesti menyimpan setiap jenis rekod, dan peraturan mengenai perlindungan data serta penyimpanan maklumat peribadi, boleh berubah dan berbeza mengikut jenis rekod dan industri anda, jadi sahkan keperluan semasa dengan pihak berkuasa berkaitan atau penasihat sebelum anda membuang apa-apa.
+
+## 1. Fahami mengapa rekod yang baik melindungi anda
+
+### Rekod membuktikan apa yang berlaku
+Resit, invois atau perjanjian bertandatangan ialah bukti anda dalam pertikaian, audit atau permohonan pinjaman. Panduan kami tentang menangani audit cukai oleh LHDN menerangkan mengapa rekod penting dalam semakan.
+
+### Ia menjimatkan masa
+Apabila semuanya berada di satu tempat, urusan cukai, permohonan pinjaman dan pertanyaan kakitangan mengambil masa beberapa jam dan bukannya beberapa hari. Panduan kami tentang asas simpan kira dan perakaunan menerangkan bagaimana rekod menjadi sumber akaun anda.
+
+### Ia menyokong keputusan yang lebih baik
+Jualan, kos dan sejarah pelanggan menunjukkan apa yang berkesan. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara menggunakannya.
+
+### Ia melindungi anda dalam pertikaian
+Kontrak, sebut harga dan mesej boleh menyelesaikan perselisihan dengan pelanggan, pembekal dan kakitangan. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan apa yang perlu disimpan.
+
+### Ia sebahagian daripada kekal patuh
+Banyak peraturan memerlukan perniagaan menyimpan rekod tertentu. Panduan kami tentang kekal patuh dengan penyata tahunan SSM dan rekod syarikat merangkumi sisi syarikat.
+
+## 2. Kenali kumpulan utama rekod
+
+### Rekod jualan dan pembelian
+Invois, resit, nota penghantaran, sebut harga dan nota kredit. Panduan kami tentang asas pengeluaran invois menerangkan cara mengeluarkan dan menyimpannya.
+
+### Rekod bank dan pembayaran
+Penyata bank, pengesahan pembayaran, buku tunai, dan laporan pembayaran dompet elektronik atau kad. Panduan kami tentang membuka akaun bank perniagaan di Malaysia menerangkan cara memastikan ini kemas.
+
+### Rekod gaji dan kakitangan
+Kontrak, slip gaji, rekod cuti, rekod caruman berkanun dan rekod latihan. Panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan rekod utama.
+
+### Kontrak dan perjanjian
+Pajakan, perjanjian pembekal, terma pelanggan, polisi insurans dan dokumen pinjaman. Panduan kami tentang menyewa premis komersial di Malaysia menerangkan apa yang perlu disimpan untuk pajakan.
+
+### Lesen, cukai dan rekod syarikat
+Pendaftaran perniagaan, lesen dan permit, pemfailan cukai dan rekod syarikat. Panduan kami tentang lesen dan permit perniagaan di Malaysia menerangkan apa yang dimiliki oleh banyak perniagaan.
+
+## 3. Sediakan sistem pemfailan yang mudah
+
+### Pilih satu tempat bagi setiap kumpulan
+Gunakan satu fail atau laci yang berlabel jelas bagi setiap kumpulan, dan satu folder yang sepadan dalam komputer atau storan awan anda.
+
+### Gunakan tabiat penamaan yang mudah
+Namakan setiap fail dengan cara yang sama, bermula dengan tarikh, kemudian jenis, kemudian pihak yang satu lagi. Nama seperti "2026-03-15 invois nama-pembekal" mudah disusun dan dicari.
+
+### Failkan sedikit tetapi kerap
+Luangkan sepuluh minit seminggu untuk memfailkan kertas dan imbasan baharu. Tabiat kecil mengatasi panik tahunan.
+
+### Simpan dulang "untuk difailkan"
+Letakkan kertas yang longgar dalam satu dulang, supaya ia tidak bertaburan di meja dan beg.
+
+### Simpan e-mel dan sembang penting
+Sebut harga, kelulusan dan perjanjian sering dibuat melalui e-mel atau sembang. Simpan yang penting dalam folder yang sepadan, supaya ia tidak hilang apabila telefon bertukar atau akaun ditutup.
+
+### Asingkan perniagaan daripada peribadi
+Pastikan kertas dan resit peribadi berasingan daripada yang perniagaan. Panduan kami tentang menguruskan perbelanjaan perniagaan dan tuntutan kakitangan menerangkan cara memastikan perbelanjaan bersih.
+
+## 4. Simpan salinan kertas dan digital dengan bijak
+
+### Putuskan apa yang memerlukan yang asal
+Sesetengah dokumen, seperti perjanjian bertandatangan dan sijil, paling baik disimpan sebagai yang asal, dengan imbasan sebagai sandaran.
+
+### Imbas yang selebihnya
+Imbasan atau gambar telefon yang jelas bagi resit dan invois menjimatkan ruang dan melindungi daripada pudar. Semak bahawa setiap halaman boleh dibaca.
+
+### Gunakan struktur folder yang konsisten
+Cerminkan kumpulan kertas anda dengan folder mengikut tahun, kemudian mengikut jenis. Sesiapa patut dapat mencari rekod dalam satu minit.
+
+### Jejaki tarikh penting
+Catat tarikh pembaharuan lesen, insurans dan kontrak dalam satu senarai dengan peringatan. Panduan kami tentang kalendar cukai perniagaan kecil di Malaysia menerangkan cara menjejaki tarikh cukai.
+
+### Simpan indeks untuk dokumen utama
+Senarai satu muka surat tentang di mana dokumen asal yang penting disimpan membantu jika anda tiada. Panduan kami tentang perancangan kesinambungan perniagaan menerangkan mengapa ini penting.
+
+## 5. Putuskan berapa lama untuk menyimpan rekod
+
+### Jangan meneka
+Tempoh penyimpanan bergantung pada jenis rekod, undang-undang dan keadaan anda. Sahkan keperluan semasa dengan pihak berkuasa berkaitan atau penasihat anda sebelum anda membuang apa-apa.
+
+### Kumpulkan rekod mengikut berapa lama anda memerlukannya
+Banyak perniagaan menyimpan jadual yang mudah: rekod untuk disimpan jangka panjang, rekod untuk disimpan bagi tempoh tertentu, dan rekod yang boleh dibuang apabila tidak lagi diperlukan.
+
+### Simpan rekod jangka panjang lebih lama
+Dokumen syarikat, kertas hartanah dan kontrak utama selalunya perlu disimpan untuk masa yang lama, jadi semak apa yang terpakai.
+
+### Tuliskan jadual itu
+Jadual penyimpanan yang ringkas membolehkan kakitangan tahu apa yang perlu disimpan dan bila hendak menyemaknya.
+
+### Jedakan pelupusan semasa pertikaian atau semakan
+Jika ada pertikaian, semakan atau siasatan, simpan rekod berkaitan sehingga ia selesai dan anda telah mengesahkan anda boleh melupuskannya.
+
+## 6. Lindungi rekod dan maklumat peribadi
+
+### Kawal siapa yang boleh melihat apa
+Fail kakitangan, gaji dan butiran pelanggan ialah sulit. Hadkan akses kepada orang yang memerlukannya. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan idea utama, dan anda patut mengesahkan keperluan semasa.
+
+### Kunci rekod kertas
+Gunakan kabinet yang boleh dikunci untuk kertas yang sensitif, dan serahkan kunci kepada orang yang dipercayai.
+
+### Lindungi rekod digital
+Gunakan kata laluan yang kukuh dan unik serta perlindungan log masuk tambahan, dan pastikan perisian dikemas kini. Panduan kami tentang keselamatan siber untuk perniagaan kecil menerangkan perlindungan yang mudah.
+
+> Rekod yang baik bukan tentang menyimpan segala-galanya, tetapi tentang mencari kertas yang betul dengan cepat dan menyimpannya dengan selamat, jadi failkan secara berkala, namakan secara konsisten, dan sandarkan apa yang penting.
+
+### Sandarkan secara berkala
+Simpan salinan rekod digital di tempat kedua yang selamat, seperti storan awan atau pemacu luaran, dan uji bahawa anda boleh memulihkannya.
+
+### Lupuskan rekod dengan selamat
+Apabila anda dibenarkan membuang rekod, carik kertas dan padam fail digital dengan selamat, terutamanya yang mengandungi data peribadi.
+
+## 7. Tangani rekod yang hilang, rosak atau tiada
+
+### Bertindak dengan cepat
+Catat apa yang tiada dan bila anda menyedarinya. Semakin cepat anda mencari, semakin besar kemungkinan anda dapat memulihkannya.
+
+### Minta salinan daripada sumber
+Bank, pembekal, pelanggan dan pihak berkuasa selalunya boleh memberi salinan penyata, invois dan sijil. Panduan kami tentang bekerja dengan penasihat profesional menerangkan bagaimana akauntan boleh membantu.
+
+### Bina semula daripada bukti lain
+Rekod bank, e-mel dan mesej sembang boleh membantu membina semula urus niaga yang hilang.
+
+### Semak asas cara anda menerima dokumen
+Minta pembekal dan pelanggan menghantar invois dan penyata ke e-mel perniagaan bersama, supaya salinan sentiasa wujud selain telefon seorang sahaja.
+
+### Beritahu penasihat anda
+Jika rekod yang hilang menjejaskan cukai atau akaun anda, bercakap dengan penasihat sebelum anda memfailkan apa-apa.
+
+### Belajar daripadanya
+Tanya mengapa ia hilang dan baiki tabiat atau sandaran yang gagal.
+
+## 8. Bina rutin kemas tahunan
+
+### Pilih masa tetap setiap tahun
+Ramai pemilik mengemas selepas akaun akhir tahun siap, supaya rekod masih segar.
+
+### Semak jadual penyimpanan
+Semak rekod mana yang telah sampai penghujung tempoh penyimpanan, sahkan anda boleh melupuskannya, dan kendalikannya dengan selamat.
+
+### Arkibkan tahun yang telah selesai
+Pindahkan tahun yang telah selesai ke dalam arkib berlabel, kertas dan digital, dengan indeks.
+
+### Kemas kini folder dan indeks anda
+Tambah kategori baharu, buang yang tidak digunakan, dan kemas kini senarai di mana dokumen asal disimpan.
+
+### Semak sandaran anda
+Pastikan sandaran berfungsi dan anda boleh membukanya. Panduan kami tentang menguruskan inventori dan stok menerangkan idea semakan berkala yang sama.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan, storan dokumen dan perkhidmatan pencincang berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan rekod perniagaan
+
+- **Membiarkan kertas bertimbun.** Longgokan resit yang tidak disusun menjadi panik tahunan, jadi failkan sedikit setiap minggu.
+- **Membuang barang tanpa menyemak.** Rekod yang anda perlukan untuk cukai, audit atau pertikaian mungkin diperlukan lebih lama daripada yang anda sangka, jadi sahkan peraturan dahulu.
+- **Menyimpan satu-satunya salinan di satu tempat.** Telefon yang hilang atau banjir boleh menghapuskan rekod anda, jadi imbas dan sandarkan apa yang penting.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Kumpulkan kertas yang longgar ke dalam satu dulang dan cipta satu folder bagi setiap kumpulan utama.
+- **Seterusnya:** Imbas dokumen paling penting anda dan namakannya secara konsisten.
+- **Kemudian:** Sediakan sandaran dan slot pemfailan sepuluh minit setiap minggu.
+- **Setiap tahun:** Semak apa yang boleh anda lupuskan, arkibkan tahun yang telah selesai, dan uji sandaran anda.
+
+Rekod yang baik memberi anda ketenangan apabila anda paling memerlukannya. Mulakan dengan sistem yang mudah, failkan sedikit setiap minggu, dan simpan salinan yang selamat.`,
+        faqs: [
+          {
+            question: "Mengapa saya perlu menyimpan rekod perniagaan?",
+            answer:
+              "Rekod membuktikan apa yang berlaku dalam pertikaian, audit atau permohonan pinjaman, menjimatkan masa semasa urusan cukai, menyokong keputusan yang lebih baik, dan membantu anda kekal patuh. Orang yang dapat mencari kertas yang betul dengan cepat melalui hari yang tenang apabila seseorang memintanya.",
+          },
+          {
+            question: "Apakah rekod yang patut disimpan oleh perniagaan kecil?",
+            answer:
+              "Kumpulan utama ialah rekod jualan dan pembelian, rekod bank dan pembayaran, rekod gaji dan kakitangan, kontrak dan perjanjian, serta lesen, cukai dan rekod syarikat. Simpan juga e-mel dan sembang penting yang mengesahkan sebut harga dan perjanjian.",
+          },
+          {
+            question: "Bagaimana saya patut menyusun fail saya?",
+            answer:
+              "Gunakan satu tempat berlabel jelas bagi setiap kumpulan pada kertas dan dalam komputer anda, namakan fail dengan cara yang sama dengan tarikh dahulu, failkan sedikit setiap minggu, simpan dulang untuk difailkan, dan asingkan kertas peribadi daripada kertas perniagaan.",
+          },
+          {
+            question: "Patutkah saya menyimpan yang asal atau imbasan?",
+            answer:
+              "Simpan dokumen asal seperti perjanjian bertandatangan dan sijil, dengan imbasan sebagai sandaran, dan imbas yang selebihnya. Semak bahawa setiap halaman boleh dibaca, dan simpan indeks tentang di mana dokumen asal utama disimpan.",
+          },
+          {
+            question: "Berapa lama saya patut menyimpan setiap jenis rekod?",
+            answer:
+              "Ia bergantung pada jenis rekod, undang-undang dan keadaan anda, jadi jangan meneka. Sahkan keperluan semasa dengan pihak berkuasa berkaitan atau penasihat, tulis jadual penyimpanan yang ringkas, dan jedakan pelupusan semasa pertikaian atau semakan.",
+          },
+          {
+            question: "Bagaimana saya melindungi rekod yang mengandungi maklumat peribadi?",
+            answer:
+              "Hadkan akses kepada orang yang memerlukannya, kunci rekod kertas, gunakan kata laluan yang kukuh dan perlindungan log masuk tambahan, sandarkan secara berkala, dan carik atau padam rekod dengan selamat apabila anda dibenarkan melupuskannya. Sahkan peraturan perlindungan data semasa.",
+          },
+          {
+            question: "Apakah yang perlu saya lakukan jika rekod hilang?",
+            answer:
+              "Bertindak dengan cepat, minta salinan daripada bank, pembekal, pelanggan atau pihak berkuasa, bina semula daripada rekod bank, e-mel dan sembang, beritahu penasihat anda jika cukai atau akaun terjejas, dan baiki tabiat atau sandaran yang gagal.",
+          },
+          {
+            question: "Berapa kerap saya patut mengemas rekod saya?",
+            answer:
+              "Setahun sekali, selepas akaun akhir tahun anda siap. Semak jadual penyimpanan, sahkan apa yang boleh dilupuskan, arkibkan tahun yang telah selesai dengan indeks, kemas kini folder anda, dan uji bahawa sandaran anda berfungsi.",
+          },
+        ],
+      },
+    },
+  },
 ];

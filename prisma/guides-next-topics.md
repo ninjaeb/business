@@ -15,22 +15,23 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Staff Incentives, Commissions, and Bonuses for Malaysian SMEs**
-   — Why well-designed rewards motivate and badly designed ones backfire,
-   choosing between fixed pay, commission, bonuses and non-cash recognition,
-   setting clear, measurable and fair targets, tying rewards to profit and
-   customer satisfaction rather than sales alone, writing the scheme down
-   and explaining it, paying on time and handling disputes, budgeting so the
-   scheme is affordable, avoiding unintended behaviour (to hedge, confirm
-   current employment, wage and tax treatment of commissions and bonuses
-   with an adviser), and reviewing the scheme each quarter.
+1. **Offering Customer Credit, Layaway, and Instalment Plans for Malaysian SMEs**
+   — Why flexible payment can lift sales and when it creates risk, the
+   difference between credit terms, layaway or deposit plans, instalment
+   plans and third-party buy-now-pay-later options, deciding who to offer
+   it to and how much, setting a clear written agreement, deposits and
+   payment schedules, reminders and collecting overdue amounts politely,
+   protecting cash flow, keeping records, avoiding misleading offers (to
+   hedge, confirm current consumer credit, licensing and advertising rules
+   and fees with the relevant authority or an adviser), and reviewing
+   which customers pay reliably.
 
-2. **Keeping Business Records: What to Keep, for How Long, and How to Store It**
-   — Why good records protect you in audits, disputes and loans, the main
-   record groups (sales and purchases, bank and payment records, payroll
-   and staff files, contracts, licences, tax and company records),
-   simple filing for paper and digital copies, naming and folder habits,
-   scanning and backups, access and confidentiality (to hedge, confirm
-   current retention periods and data protection rules with the relevant
-   authority or an adviser), what to do when records are lost, and a
-   yearly tidy-up routine.
+2. **Staff Wellbeing and Mental Health at Work for Malaysian SMEs**
+   — Why staff wellbeing affects attendance, quality and retention, spotting
+   signs of stress and burnout early, workloads, rosters and breaks that
+   are realistic, creating a respectful and safe place to speak up, simple
+   low-cost support such as flexible shifts and check-ins, handling a
+   staff member who is struggling with care and confidentiality (to hedge,
+   confirm current employment and data protection rules and tell people
+   where to find professional help), supporting managers, and reviewing
+   what works.
