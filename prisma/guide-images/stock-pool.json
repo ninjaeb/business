@@ -973,7 +973,7 @@
         "asian"
       ],
       "description": "Three Asian coworkers smiling and holding mugs on a coffee break",
-      "usedBy": "keeping-your-best-people-cover.webp"
+      "usedBy": "staff-wellbeing-and-mental-health-at-work-for-malaysian-smes-cover.webp"
     },
     {
       "id": 36729740,
@@ -2296,6 +2296,39 @@
       ],
       "description": "Businesswoman organizing documents in an office",
       "usedBy": "keeping-business-records-for-malaysian-smes-documents.webp"
+    },
+    {
+      "id": 6667676,
+      "tags": [
+        "credit",
+        "agreement",
+        "clipboard",
+        "signing"
+      ],
+      "description": "Hands signing a document on a clipboard",
+      "usedBy": "offering-customer-credit-layaway-and-instalment-plans-for-malaysian-smes-signing.webp"
+    },
+    {
+      "id": 6931052,
+      "tags": [
+        "wellbeing",
+        "break",
+        "coffee",
+        "team"
+      ],
+      "description": "Three diverse colleagues on a coffee break by the windows",
+      "usedBy": "staff-wellbeing-and-mental-health-at-work-for-malaysian-smes-break.webp"
+    },
+    {
+      "id": 6613916,
+      "tags": [
+        "credit",
+        "delivery",
+        "customer",
+        "handover"
+      ],
+      "description": "Customer signing for delivery while exchanging paper bags indoors",
+      "usedBy": "offering-customer-credit-layaway-and-instalment-plans-for-malaysian-smes-cover.webp"
     }
   ]
 }

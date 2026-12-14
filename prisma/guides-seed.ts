@@ -71333,4 +71333,1341 @@ Rekod yang baik memberi anda ketenangan apabila anda paling memerlukannya. Mulak
       },
     },
   },
+  {
+    slug: "offering-customer-credit-layaway-and-instalment-plans-for-malaysian-smes",
+    title: "Offering Customer Credit, Layaway, and Instalment Plans for Malaysian SMEs",
+    seoTitle: "Customer Credit, Layaway and Instalment Plans for SMEs",
+    seoDescription:
+      "Offer flexible payment safely: choose deposit, layaway or instalment plans, vet customers, write clear agreements, remind and protect cash flow.",
+    coverImage: {
+      file: "offering-customer-credit-layaway-and-instalment-plans-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A person in a cream knit sweater signing a receipt on a clipboard with a red pen while a person in black gloves and a white top hands over a stack of brown paper shopping bags, against a dark brick wall",
+      altTranslations: {
+        zh: "一位身穿奶油色针织衫的人用红笔在写字板上的收据上签名，而一位戴着黑色手套、穿白色上衣的人递过一叠棕色纸质购物袋，背景是深色砖墙",
+        ms: "Seorang berbaju sweater kait krim menandatangani resit pada papan klip dengan pen merah manakala seorang lagi bersarung tangan hitam dan berbaju putih menyerahkan setimbun beg kertas perang, dengan latar dinding bata gelap",
+      },
+    },
+    contentImages: {
+      signing: {
+        file: "offering-customer-credit-layaway-and-instalment-plans-for-malaysian-smes-signing.webp",
+        mimeType: "image/webp",
+        alt: "A woman in a cream jacket and teal top writing with a silver pen on a form on a clipboard, held by a blurred person in a red top",
+        altTranslations: {
+          zh: "一位身穿奶油色外套和青绿色上衣的女士，用银色钢笔在写字板上的表格上书写，写字板由一位穿红色上衣、画面模糊的人托着",
+          ms: "Seorang wanita berjaket krim dan berbaju hijau kebiruan menulis dengan pen perak pada borang di atas papan klip, yang dipegang oleh seseorang yang kabur berbaju merah",
+        },
+        after: "Put every credit or instalment arrangement in writing before the customer takes the goods.",
+        afterTranslations: {
+          zh: "在客户取走货品之前，把每一项赊账或分期安排写成书面。",
+          ms: "Letakkan setiap susunan kredit atau ansuran secara bertulis sebelum pelanggan mengambil barang itu.",
+        },
+      },
+    },
+    excerpt:
+      "Flexible payment can win sales and build loyalty, but it also means you carry the risk of waiting for your money. This guide helps Malaysian SMEs choose between credit terms, layaway and instalments, decide who to offer them to, write a clear agreement, remind and collect politely, protect cash flow, and keep offers honest.",
+    body: `Not every customer can pay the full price today. A family wants a sofa before Hari Raya, a small company wants to pay for a batch of goods after it is sold, and a student wants tuition paid in parts. Offering flexible payment can win these sales and build loyalty, but it also means you carry the risk of waiting for your money.
+
+Done carefully, credit, layaway, and instalment plans make good customers possible. Done carelessly, they become unpaid balances that strain your cash flow and your relationships. This guide shows the main options, how to decide who to offer them to, how to write a clear agreement, how to remind and collect politely, and how to protect your cash flow and keep your offers honest.
+
+This is general information, not legal or financial advice. Rules on credit, hire purchase, deposits, fees and interest, licensing, advertising of payment plans, and consumer protection can change and depend on what you sell and how you structure the arrangement, so confirm what applies with the relevant authority or an adviser before you offer any plan.
+
+## 1. Understand when flexible payment helps and when it hurts
+
+### It can lift sales
+Customers who cannot pay in full may buy more, or buy at all, when they can spread the cost. Our guide on building customer loyalty and repeat business explains how good experiences bring people back.
+
+### It adds risk
+Every unpaid balance is money you have already spent on stock, wages, and rent. Our guide on managing cash flow for Malaysian SMEs explains why timing matters.
+
+### It adds work
+Tracking schedules, sending reminders, and chasing late payments takes time you may not have.
+
+### It is not right for every product or customer
+Goods that are easy to resell or that lose value quickly, and customers you do not know, carry more risk.
+
+### Think about the customer too
+Payment plans should be affordable for the customer. Selling something people cannot realistically pay for harms them and you, so ask a few simple questions about their situation before you agree.
+
+### Start small and learn
+Offer one simple option to a few trusted customers before you widen it.
+
+## 2. Know the main options
+
+### Credit terms for business customers
+Business customers often expect to pay after thirty days or another agreed period. Our guide on invoicing basics explains how to issue clear invoices.
+
+### Layaway or deposit plans
+The customer pays in stages and receives the goods when the balance is paid. This keeps the goods with you until payment, which lowers your risk.
+
+### Instalment plans
+The customer takes the goods now and pays over time. This carries the most risk, so rules and your own limits matter most.
+
+### Third-party buy-now-pay-later and card plans
+Some payment providers offer instalments while paying you up front, with fees and rules. Our guide on accepting digital payments in Malaysia explains how payment options work, and you should confirm the current terms and fees.
+
+### Choose the simplest option that fits
+For most small businesses, a deposit with a clear balance date is easier and safer than lending money.
+
+## 3. Decide who to offer it to and how much
+
+### Offer it to customers you know
+Repeat customers with a good payment history carry less risk than strangers. Our guide on simple CRM for Malaysian SMEs explains how to keep customer records.
+
+### Set a limit for each customer
+Decide the maximum amount you will allow outstanding, and stick to it. Start low and raise it as trust grows.
+
+### Check basic details
+Confirm the customer's name, contact details, and, for businesses, registration details. Our guide on how to register a business in Malaysia explains what a registered business holds.
+
+### Use deposits
+A meaningful deposit shows commitment and reduces your exposure.
+
+### Know when to say no
+Saying no politely is part of good credit. Offer a smaller purchase, a larger deposit, or a different payment method instead.
+
+### Be consistent and fair
+Apply the same rules to similar customers, so decisions are not arbitrary. Our guide on customer complaints, refunds, and consumer rights explains why fair treatment matters.
+
+## 4. Write a clear agreement
+
+### Put it in writing
+Put every credit or instalment arrangement in writing before the customer takes the goods. Our guide on contracts and terms for small businesses explains how to set clear terms.
+
+### Include the key details
+State the item, the total price, the deposit, each payment amount and date, how to pay, and what happens if a payment is late.
+
+### Be clear about fees
+If you charge any fee for late payment or for the plan, state it clearly in advance and confirm what is allowed. Avoid hidden charges.
+
+### Explain it in plain language
+Make sure the customer understands in the language they use, and ask them to confirm.
+
+### Keep a signed copy
+Both sides should keep a copy, and you should store yours with your records. Our guide on keeping business records explains how.
+
+## 5. Set payment schedules and send reminders
+
+### Choose realistic instalments
+Plans that are too long or too large lead to missed payments. Match the schedule to the customer's pay cycle where you can.
+
+### Offer easy ways to pay
+Bank transfer, e-wallet, or a payment link makes paying simple. Our guide on accepting digital payments in Malaysia explains the options.
+
+### Send a reminder before the due date
+A friendly message a few days earlier prevents most late payments. Our guide on serving customers on WhatsApp explains how to keep messages clear.
+
+### Confirm each payment received
+Send a receipt or confirmation each time, and update the balance.
+
+### Make the next payment date obvious
+Put the next due date and amount on every receipt, so customers always know what comes next and do not have to ask.
+
+### Keep the tone respectful
+Most people who miss a payment have a reason. Start with a polite message.
+
+## 6. Collect overdue amounts politely and fairly
+
+### Contact them early
+Reach out soon after a missed payment. Early, friendly contact keeps small delays from becoming big ones.
+
+### Ask what happened and offer options
+A short extension or a revised schedule may be better than losing the customer, if it is realistic.
+
+### Keep records of every contact
+Note the date, what was said, and what was agreed.
+
+### Follow your agreement
+Apply the steps you wrote in the agreement, and do not threaten or harass. Our guide on collecting late payments in Malaysia explains the process and the limits.
+
+### Get advice before taking serious steps
+For large amounts, repossession, or legal action, speak to an adviser first and confirm the current rules.
+
+## 7. Protect cash flow and keep your offers honest
+
+### Work out the most you can afford to be owed
+Check that your cash flow can survive if several customers pay late at once. Our guide on budgeting and forecasting for small businesses explains how.
+
+### Add the cost into your price carefully
+Waiting for money has a cost. Our guide on pricing products and services in Malaysia explains how to price it fairly, and you must be clear about any extra charges.
+
+### Do not advertise misleading offers
+Phrases such as "no cost" or "zero interest" must be accurate. Confirm the current rules on advertising payment plans. Our guide on running promotions and discounts explains how to present offers honestly.
+
+> Flexible payment should help good customers buy, not tempt people into debt they cannot repay, so offer plans you would be comfortable explaining to anyone, and keep your own cash safe.
+
+### Separate staff approval limits
+Decide who can approve credit, and up to what amount, so staff cannot grant plans you cannot afford.
+
+### Keep your agreements and records safe
+Store signed agreements and payment records securely. Our guide on PDPA compliance for Malaysian SMEs explains how to handle personal information.
+
+## 8. Review which customers pay reliably
+
+### Track the numbers
+Record how much is owed, how much is late, and how often. Our guide on tracking business performance with KPIs explains which figures to watch.
+
+### Look for patterns
+Which products, customers, or months lead to late payments? Patterns show where to tighten or loosen.
+
+### Reward reliable payers
+Raise limits or offer better terms for customers who pay on time.
+
+### Pause plans for repeat late payers
+Do not extend more credit to someone who regularly pays late until the account is settled.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants, payment providers, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with customer credit
+
+- **Offering credit without a written agreement.** Verbal promises lead to disputes, so write down every payment and date.
+- **Giving credit to everyone.** Strangers and unlimited limits strain cash flow, so start with trusted customers and set a limit.
+- **Waiting too long to follow up.** Late payments grow quietly, so remind early and keep records of every contact.
+
+## Where to start
+
+- **This week:** Decide whether a deposit or layaway plan would help your customers.
+- **Next:** Write a one-page agreement with amounts, dates, and what happens if payment is late.
+- **Then:** Offer it to a few trusted customers, with a limit for each.
+- **Every month:** Review what is owed and late, and adjust your limits.
+
+Flexible payment can win good customers when it is simple, written down, and limited. Start small, follow up early, and protect your cash flow.`,
+    faqs: [
+      {
+        question: "What is the difference between credit terms, layaway, and instalments?",
+        answer:
+          "Credit terms let a business customer pay after an agreed period. Layaway or deposit plans let a customer pay in stages and receive the goods when the balance is paid. Instalment plans let a customer take the goods now and pay over time, which carries the most risk.",
+      },
+      {
+        question: "Which option is safest for a small business?",
+        answer:
+          "A deposit with a clear balance date, or a layaway plan where the goods stay with you until payment, is usually easier and safer than lending money. Offer instalments only to customers you know, with a limit for each.",
+      },
+      {
+        question: "Who should I offer payment plans to?",
+        answer:
+          "Customers you know with a good payment history, up to a limit you set. Confirm basic details, ask for a meaningful deposit, apply the same rules to similar customers, and be ready to say no politely.",
+      },
+      {
+        question: "What should the agreement say?",
+        answer:
+          "The item, total price, deposit, each payment amount and date, how to pay, any fees, and what happens if a payment is late. Put it in writing before the customer takes the goods, explain it in plain language, and keep a signed copy.",
+      },
+      {
+        question: "Can I charge fees or interest on a payment plan?",
+        answer:
+          "Rules on fees, interest, licensing, and advertising payment plans can change and depend on how the arrangement is structured, so confirm what applies with the relevant authority or an adviser. State any charge clearly in advance and avoid hidden costs.",
+      },
+      {
+        question: "How do I stop customers paying late?",
+        answer:
+          "Choose realistic instalments, offer easy ways to pay, send a friendly reminder before the due date, confirm each payment with a receipt that shows the next due date and amount, and contact people early if a payment is missed.",
+      },
+      {
+        question: "What should I do when a payment is overdue?",
+        answer:
+          "Contact the customer early and politely, ask what happened, consider a short extension or a revised schedule, keep a record of every contact, and follow the steps in your agreement without threats or harassment. Get advice before serious steps.",
+      },
+      {
+        question: "How do I protect my cash flow?",
+        answer:
+          "Work out the most you can afford to be owed, set approval limits for staff, price the cost of waiting fairly, track what is owed and late, reward reliable payers, and pause plans for repeat late payers.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的顾客赊账、预留货品和分期付款计划",
+        excerpt:
+          "灵活的付款方式可以赢得销售并建立忠诚度，但也意味着您要承担等待收款的风险。本指南帮助马来西亚中小企业在赊账期、预留货品和分期付款之间做出选择，决定向谁提供，写一份清晰的协议，礼貌地提醒和催收，保护现金流，并让优惠保持诚实。",
+        body: `并不是每位顾客今天都能付清全款。有的家庭想在开斋节前买一张沙发，有的小公司想等货卖出去后再付一批货款，有的学生想把学费分期缴付。提供灵活的付款方式可以赢得这些生意并建立忠诚度，但也意味着您要承担等待收款的风险。
+
+小心地做，赊账、预留货品付款和分期计划能让好顾客成为可能。粗心地做，则会变成未付的余额，拖累您的现金流和人际关系。本指南将介绍主要的选项，如何决定向谁提供，如何写一份清晰的协议，如何礼貌地提醒和催收，以及如何保护现金流并让您的优惠保持诚实。
+
+这是一般性信息，不构成法律或财务意见。关于赊账、租购、订金、费用和利息、牌照、付款计划的广告以及消费者保护的规定可能会改变，并取决于您销售什么以及如何设计这项安排，所以在提供任何计划之前，请向相关机构或顾问确认适用的规定。
+
+## 1. 了解灵活付款何时有帮助、何时有害
+
+### 它可以提升销售
+无法一次付清的顾客，在能分摊费用时可能买得更多，甚至才愿意购买。我们关于建立顾客忠诚度和回头生意的指南解释了良好的体验如何让人们再次光顾。
+
+### 它增加风险
+每一笔未付的余额，都是您已经花在存货、薪水和租金上的钱。我们关于马来西亚中小企业管理现金流的指南解释了时间为什么重要。
+
+### 它增加工作量
+追踪付款时间表、发送提醒和催收迟付，需要您可能没有的时间。
+
+### 它并不适合每一种产品或顾客
+容易转售或很快贬值的商品，以及您不认识的顾客，风险更大。
+
+### 为顾客着想
+付款计划对顾客来说应该负担得起。把顾客实际上付不起的东西卖给他们，对他们和您都有害，所以在同意之前，请先问几个有关他们情况的简单问题。
+
+### 从小处开始并学习
+先向几位信得过的顾客提供一个简单的选项，再逐步扩大。
+
+## 2. 认识主要的选项
+
+### 给企业客户的赊账期
+企业客户通常期望在三十天或另行约定的期限后付款。我们关于开发票基础的指南解释了如何开具清晰的发票。
+
+### 预留货品或订金计划
+顾客分阶段付款，并在付清余额后取得货品。这让货品留在您手上直到付款，降低您的风险。
+
+### 分期计划
+顾客现在就取走货品，并在一段时间内付款。这种方式风险最大，所以规定和您自己设定的限额最为重要。
+
+### 第三方先买后付和信用卡分期计划
+一些付款服务提供商提供分期付款，同时先付款给您，但附有费用和规定。我们关于在马来西亚接受数码付款的指南解释了付款选项如何运作，您应该确认当前的条款和费用。
+
+### 选择最适合的最简单选项
+对大多数小型企业来说，附有清晰余额日期的订金，比借钱给人更容易也更安全。
+
+## 3. 决定向谁提供以及提供多少
+
+### 向您认识的顾客提供
+有良好付款记录的回头客，风险比陌生人小。我们关于马来西亚中小企业简易客户关系管理的指南解释了如何保存顾客记录。
+
+### 为每位顾客设定限额
+决定您允许未付的最高金额，并严格遵守。从低额开始，随着信任增长再提高。
+
+### 核对基本资料
+确认顾客的姓名、联系方式，对于企业则确认注册资料。我们关于如何在马来西亚注册企业的指南解释了注册企业持有什么。
+
+### 懂得说不
+礼貌地说不也是良好授信的一部分。可以改为提供较小的购买、较高的订金或另一种付款方式。
+
+### 使用订金
+一笔有意义的订金显示出承诺，并降低您的风险敞口。
+
+### 保持一致和公平
+对类似的顾客适用相同的规则，让决定不致随意。我们关于顾客投诉、退款和消费者权益的指南解释了为什么公平对待很重要。
+
+## 4. 写一份清晰的协议
+
+### 写成书面
+在客户取走货品之前，把每一项赊账或分期安排写成书面。我们关于小型企业合约和条款的指南解释了如何订立清晰的条款。
+
+### 包含关键细节
+列明商品、总价、订金、每期的金额和日期、付款方式，以及迟付时会怎样。
+
+### 把费用说清楚
+如果您就迟付或这项计划收取任何费用，请提前清楚列明，并确认什么是允许的。避免隐藏的收费。
+
+### 用通俗的语言解释
+确保顾客以他们所用的语言理解，并请他们确认。
+
+### 保留签署的副本
+双方都应该保留一份副本，您应该把自己的那份与记录一起存放。我们关于企业记录的保存的指南解释了做法。
+
+## 5. 设定付款时间表并发送提醒
+
+### 选择现实的分期
+过长或过大的计划会导致漏付。在可能的情况下，让时间表配合顾客的发薪周期。
+
+### 提供简便的付款方式
+银行转账、电子钱包或付款链接让付款变得简单。我们关于在马来西亚接受数码付款的指南解释了各种选项。
+
+### 在到期日之前发送提醒
+提前几天发一条友善的信息，就能防止大多数迟付。我们关于通过 WhatsApp 服务顾客的指南解释了如何让信息保持清晰。
+
+### 确认收到的每笔付款
+每次都发送收据或确认，并更新余额。
+
+### 让下一个付款日一目了然
+把下一个到期日和金额写在每张收据上，这样顾客总是知道接下来是什么，不必再问。
+
+### 保持尊重的语气
+大多数漏付的人都有原因。先从一条礼貌的信息开始。
+
+## 6. 礼貌而公平地催收逾期款项
+
+### 及早联系
+漏付后尽快联系。及早而友善的联系，能让小小的延误不致变成大问题。
+
+### 询问发生了什么并提供选项
+如果现实可行，短暂的宽限期或修订后的时间表，可能比失去顾客更好。
+
+### 保留每一次联系的记录
+记下日期、说了什么以及约定了什么。
+
+### 遵循您的协议
+按协议中写明的步骤行事，不要威胁或骚扰。我们关于在马来西亚追讨拖欠款项的指南解释了流程和限制。
+
+### 在采取严重措施之前先征求意见
+对于大额款项、收回货品或法律行动，请先咨询顾问并确认当前的规定。
+
+## 7. 保护现金流并让您的优惠保持诚实
+
+### 算出您最多能承受被欠多少
+检查在几位顾客同时迟付时，您的现金流是否撑得住。我们关于小型企业预算和预测的指南解释了做法。
+
+### 谨慎地把成本加进价格里
+等待收款是有成本的。我们关于马来西亚产品和服务定价的指南解释了如何公平定价，而您必须清楚说明任何额外的收费。
+
+### 不要宣传误导性的优惠
+像“零成本”或“零利息”这样的措辞必须准确。请确认当前关于付款计划广告的规定。我们关于推出促销和折扣的指南解释了如何诚实地展示优惠。
+
+> 灵活付款应该帮助好顾客购买，而不是诱使人们背上还不起的债，所以请提供您愿意向任何人解释的计划，并保护好自己的现金。
+
+### 区分员工的批准权限
+决定谁可以批准赊账、最多批准多少，这样员工就无法授予您负担不起的计划。
+
+### 妥善保管您的协议和记录
+安全地存放签署的协议和付款记录。我们关于马来西亚中小企业遵守个人资料保护法令的指南解释了如何处理个人信息。
+
+## 8. 检视哪些顾客付款可靠
+
+### 追踪数字
+记录欠了多少、迟付多少以及多频繁。我们关于用关键绩效指标追踪企业表现的指南解释了该关注哪些数字。
+
+### 寻找规律
+哪些产品、顾客或月份会导致迟付？规律会显示该收紧还是放宽。
+
+### 奖励可靠的付款者
+对准时付款的顾客提高限额或提供更好的条件。
+
+### 对反复迟付的人暂停计划
+在账户结清之前，不要再向经常迟付的人提供更多赊账。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的会计师、付款服务提供商和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在顾客赊账上常犯的错误
+
+- **没有书面协议就提供赊账。** 口头承诺会引起争议，所以请写下每一笔付款和日期。
+- **向每个人提供赊账。** 陌生人和无限的额度会拖累现金流，所以请从信得过的顾客开始并设定限额。
+- **太晚才跟进。** 迟付会悄悄增长，所以请及早提醒并保留每一次联系的记录。
+
+## 从哪里开始
+
+- **本周：** 决定订金或预留货品计划是否对您的顾客有帮助。
+- **接下来：** 写一份一页的协议，列明金额、日期以及迟付时会怎样。
+- **然后：** 向几位信得过的顾客提供，并为每位设定限额。
+- **每个月：** 检视被欠和逾期的款项，并调整您的限额。
+
+当灵活付款简单、写成书面并设有限额时，就能赢得好顾客。从小处开始，及早跟进，并保护好您的现金流。`,
+        faqs: [
+          {
+            question: "赊账期、预留货品和分期付款有什么区别？",
+            answer:
+              "赊账期让企业客户在约定的期限后付款。预留货品或订金计划让顾客分阶段付款，并在付清余额后取得货品。分期付款计划让顾客现在就取走货品并在一段时间内付款，风险最大。",
+          },
+          {
+            question: "哪种选项对小型企业最安全？",
+            answer:
+              "附有清晰余额日期的订金，或货品在付款前一直留在您手上的预留货品计划，通常比借钱给人更容易也更安全。只向您认识的顾客提供分期付款，并为每位顾客设定限额。",
+          },
+          {
+            question: "我应该向谁提供付款计划？",
+            answer:
+              "向您认识的、有良好付款记录的顾客，并在您设定的限额之内。核对基本资料，要求一笔有意义的订金，对类似的顾客适用相同的规则，并准备好礼貌地说不。",
+          },
+          {
+            question: "协议应该写什么？",
+            answer:
+              "商品、总价、订金、每期的金额和日期、付款方式、任何费用，以及迟付时会怎样。在顾客取走货品之前写成书面，用通俗的语言解释，并保留签署的副本。",
+          },
+          {
+            question: "我可以对付款计划收取费用或利息吗？",
+            answer:
+              "关于费用、利息、牌照和付款计划广告的规定可能会改变，并取决于这项安排如何设计，所以请向相关机构或顾问确认适用的规定。提前清楚列明任何收费，并避免隐藏的费用。",
+          },
+          {
+            question: "我如何避免顾客迟付？",
+            answer:
+              "选择现实的分期，提供简便的付款方式，在到期日之前发送友善的提醒，用显示下一个到期日和金额的收据确认每笔付款，并在漏付时及早联系对方。",
+          },
+          {
+            question: "付款逾期时我应该怎么做？",
+            answer:
+              "及早而礼貌地联系顾客，询问发生了什么，考虑短暂的宽限期或修订后的时间表，保留每一次联系的记录，并按协议中的步骤行事，不要威胁或骚扰。在采取严重措施之前先征求意见。",
+          },
+          {
+            question: "我如何保护现金流？",
+            answer:
+              "算出您最多能承受被欠多少，为员工设定批准限额，公平地为等待收款的成本定价，追踪被欠和逾期的款项，奖励可靠的付款者，并对反复迟付的人暂停计划。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menawarkan Kredit Pelanggan, Layaway dan Pelan Ansuran untuk PKS Malaysia",
+        excerpt:
+          "Pembayaran fleksibel boleh memenangi jualan dan membina kesetiaan, tetapi ia juga bermakna anda menanggung risiko menunggu wang anda. Panduan ini membantu PKS Malaysia memilih antara terma kredit, layaway dan ansuran, memutuskan kepada siapa hendak menawarkannya, menulis perjanjian yang jelas, mengingatkan dan menuntut dengan sopan, melindungi aliran tunai, dan memastikan tawaran jujur.",
+        body: `Tidak setiap pelanggan dapat membayar harga penuh hari ini. Sebuah keluarga mahukan sofa sebelum Hari Raya, sebuah syarikat kecil mahu membayar untuk satu kelompok barangan selepas ia dijual, dan seorang pelajar mahu yuran dibayar secara berperingkat. Menawarkan pembayaran yang fleksibel boleh memenangi jualan ini dan membina kesetiaan, tetapi ia juga bermakna anda menanggung risiko menunggu wang anda.
+
+Jika dilakukan dengan teliti, kredit, layaway dan pelan ansuran menjadikan pelanggan yang baik berkemungkinan. Jika dilakukan dengan cuai, ia menjadi baki yang tidak dibayar yang menjejaskan aliran tunai dan hubungan anda. Panduan ini menunjukkan pilihan utama, cara memutuskan kepada siapa hendak menawarkannya, cara menulis perjanjian yang jelas, cara mengingatkan dan menuntut dengan sopan, dan cara melindungi aliran tunai serta memastikan tawaran anda jujur.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau kewangan. Peraturan mengenai kredit, sewa beli, deposit, yuran dan faedah, pelesenan, pengiklanan pelan pembayaran, dan perlindungan pengguna boleh berubah dan bergantung pada apa yang anda jual dan bagaimana anda menyusun perjanjian itu, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda menawarkan sebarang pelan.
+
+## 1. Fahami bila pembayaran fleksibel membantu dan bila ia merugikan
+
+### Ia boleh meningkatkan jualan
+Pelanggan yang tidak dapat membayar sepenuhnya mungkin membeli lebih banyak, atau membeli langsung, apabila mereka boleh menyebarkan kos. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan bagaimana pengalaman yang baik membawa orang kembali.
+
+### Ia menambah risiko
+Setiap baki yang tidak dibayar ialah wang yang telah anda belanjakan untuk stok, gaji dan sewa. Panduan kami tentang menguruskan aliran tunai untuk PKS Malaysia menerangkan mengapa masa penting.
+
+### Ia menambah kerja
+Menjejaki jadual, menghantar peringatan dan mengejar bayaran lewat memerlukan masa yang mungkin tidak anda ada.
+
+### Ia tidak sesuai untuk setiap produk atau pelanggan
+Barangan yang mudah dijual semula atau cepat susut nilai, dan pelanggan yang tidak anda kenali, membawa lebih banyak risiko.
+
+### Fikirkan tentang pelanggan juga
+Pelan pembayaran patut mampu ditanggung oleh pelanggan. Menjual sesuatu yang tidak mampu dibayar oleh orang secara realistik memudaratkan mereka dan anda, jadi tanya beberapa soalan mudah tentang keadaan mereka sebelum anda bersetuju.
+
+### Mulakan kecil dan belajar
+Tawarkan satu pilihan yang mudah kepada beberapa pelanggan yang dipercayai sebelum anda meluaskannya.
+
+## 2. Kenali pilihan utama
+
+### Terma kredit untuk pelanggan perniagaan
+Pelanggan perniagaan sering menjangka membayar selepas tiga puluh hari atau tempoh lain yang dipersetujui. Panduan kami tentang asas pengeluaran invois menerangkan cara mengeluarkan invois yang jelas.
+
+### Pelan layaway atau deposit
+Pelanggan membayar secara berperingkat dan menerima barang apabila baki dijelaskan. Ini mengekalkan barang bersama anda sehingga bayaran, yang mengurangkan risiko anda.
+
+### Pelan ansuran
+Pelanggan mengambil barang sekarang dan membayar dari semasa ke semasa. Ini membawa risiko paling besar, jadi peraturan dan had anda sendiri paling penting.
+
+### Beli-sekarang-bayar-kemudian pihak ketiga dan pelan kad
+Sesetengah penyedia pembayaran menawarkan ansuran sambil membayar anda terlebih dahulu, dengan yuran dan peraturan. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan cara pilihan pembayaran berfungsi, dan anda patut mengesahkan terma dan yuran semasa.
+
+### Pilih yang paling mudah yang sesuai
+Bagi kebanyakan perniagaan kecil, deposit dengan tarikh baki yang jelas lebih mudah dan lebih selamat daripada meminjamkan wang.
+
+## 3. Putuskan kepada siapa hendak menawarkan dan berapa banyak
+
+### Tawarkan kepada pelanggan yang anda kenali
+Pelanggan berulang dengan sejarah pembayaran yang baik membawa risiko yang lebih kecil daripada orang yang tidak dikenali. Panduan kami tentang CRM mudah untuk PKS Malaysia menerangkan cara menyimpan rekod pelanggan.
+
+### Tetapkan had bagi setiap pelanggan
+Putuskan jumlah maksimum yang akan anda benarkan tertunggak, dan patuhinya. Mulakan rendah dan naikkan apabila kepercayaan bertambah.
+
+### Semak butiran asas
+Sahkan nama pelanggan, butiran hubungan, dan bagi perniagaan, butiran pendaftaran. Panduan kami tentang cara mendaftar perniagaan di Malaysia menerangkan apa yang dimiliki oleh perniagaan berdaftar.
+
+### Ketahui bila untuk berkata tidak
+Berkata tidak dengan sopan ialah sebahagian daripada kredit yang baik. Tawarkan pembelian yang lebih kecil, deposit yang lebih besar atau kaedah pembayaran yang berbeza sebagai ganti.
+
+### Gunakan deposit
+Deposit yang bermakna menunjukkan komitmen dan mengurangkan pendedahan anda.
+
+### Bersikap konsisten dan adil
+Gunakan peraturan yang sama untuk pelanggan yang serupa, supaya keputusan tidak sewenang-wenangnya. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan mengapa layanan adil penting.
+
+## 4. Tulis perjanjian yang jelas
+
+### Letakkan secara bertulis
+Letakkan setiap susunan kredit atau ansuran secara bertulis sebelum pelanggan mengambil barang itu. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan cara menetapkan terma yang jelas.
+
+### Sertakan butiran utama
+Nyatakan barang, jumlah harga, deposit, setiap jumlah dan tarikh bayaran, cara membayar, dan apa yang berlaku jika bayaran lewat.
+
+### Jelaskan tentang yuran
+Jika anda mengenakan sebarang yuran untuk bayaran lewat atau untuk pelan itu, nyatakan dengan jelas terlebih dahulu dan sahkan apa yang dibenarkan. Elakkan caj tersembunyi.
+
+### Terangkan dalam bahasa yang mudah
+Pastikan pelanggan faham dalam bahasa yang mereka gunakan, dan minta mereka mengesahkannya.
+
+### Simpan salinan yang ditandatangani
+Kedua-dua pihak patut menyimpan satu salinan, dan anda patut menyimpan salinan anda bersama rekod anda. Panduan kami tentang menyimpan rekod perniagaan menerangkan caranya.
+
+## 5. Tetapkan jadual pembayaran dan hantar peringatan
+
+### Pilih ansuran yang realistik
+Pelan yang terlalu panjang atau terlalu besar membawa kepada bayaran yang terlepas. Padankan jadual dengan kitaran gaji pelanggan jika boleh.
+
+### Tawarkan cara bayaran yang mudah
+Pindahan bank, dompet elektronik atau pautan pembayaran menjadikan pembayaran mudah. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan pilihannya.
+
+### Hantar peringatan sebelum tarikh akhir
+Mesej mesra beberapa hari lebih awal mencegah kebanyakan bayaran lewat. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara memastikan mesej jelas.
+
+### Sahkan setiap bayaran yang diterima
+Hantar resit atau pengesahan setiap kali, dan kemas kini baki.
+
+### Jadikan tarikh bayaran seterusnya jelas
+Letakkan tarikh dan jumlah bayaran seterusnya pada setiap resit, supaya pelanggan sentiasa tahu apa yang menyusul dan tidak perlu bertanya.
+
+### Pastikan nada hormat
+Kebanyakan orang yang terlepas bayaran mempunyai sebab. Mulakan dengan mesej yang sopan.
+
+## 6. Tuntut jumlah tertunggak dengan sopan dan adil
+
+### Hubungi lebih awal
+Hubungi sejurus selepas bayaran terlepas. Hubungan awal yang mesra mengelakkan kelewatan kecil menjadi besar.
+
+### Tanya apa yang berlaku dan tawarkan pilihan
+Lanjutan masa yang singkat atau jadual yang disemak semula mungkin lebih baik daripada kehilangan pelanggan, jika ia realistik.
+
+### Simpan rekod setiap hubungan
+Catat tarikh, apa yang dikatakan dan apa yang dipersetujui.
+
+### Ikut perjanjian anda
+Gunakan langkah yang anda tulis dalam perjanjian, dan jangan mengugut atau mengganggu. Panduan kami tentang menuntut bayaran lewat di Malaysia menerangkan proses dan hadnya.
+
+### Dapatkan nasihat sebelum mengambil langkah serius
+Untuk jumlah besar, pengambilan semula barang atau tindakan undang-undang, bercakap dengan penasihat dahulu dan sahkan peraturan semasa.
+
+## 7. Lindungi aliran tunai dan pastikan tawaran anda jujur
+
+### Kira jumlah paling banyak yang mampu anda tanggung untuk dihutang
+Semak bahawa aliran tunai anda dapat bertahan jika beberapa pelanggan membayar lewat serentak. Panduan kami tentang belanjawan dan ramalan untuk perniagaan kecil menerangkan caranya.
+
+### Masukkan kos ke dalam harga dengan berhati-hati
+Menunggu wang ada kosnya. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menetapkan harga dengan adil, dan anda mesti jelas tentang sebarang caj tambahan.
+
+### Jangan mengiklankan tawaran yang mengelirukan
+Frasa seperti "tanpa kos" atau "faedah sifar" mesti tepat. Sahkan peraturan semasa mengenai pengiklanan pelan pembayaran. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara membentangkan tawaran dengan jujur.
+
+> Pembayaran fleksibel patut membantu pelanggan yang baik membeli, bukan menggoda orang kepada hutang yang tidak mampu mereka bayar, jadi tawarkan pelan yang anda selesa terangkan kepada sesiapa, dan pastikan wang tunai anda selamat.
+
+### Asingkan had kelulusan kakitangan
+Putuskan siapa yang boleh meluluskan kredit, dan sehingga jumlah berapa, supaya kakitangan tidak dapat memberi pelan yang tidak mampu anda tanggung.
+
+### Simpan perjanjian dan rekod anda dengan selamat
+Simpan perjanjian bertandatangan dan rekod pembayaran dengan selamat. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan cara mengendalikan maklumat peribadi.
+
+## 8. Semak pelanggan mana yang membayar dengan boleh dipercayai
+
+### Jejaki angka
+Rekod berapa banyak yang terhutang, berapa yang lewat dan berapa kerap. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan angka mana yang perlu diperhatikan.
+
+### Cari corak
+Produk, pelanggan atau bulan mana yang membawa kepada bayaran lewat? Corak menunjukkan di mana hendak mengetatkan atau melonggarkan.
+
+### Beri ganjaran kepada pembayar yang boleh dipercayai
+Naikkan had atau tawarkan terma yang lebih baik kepada pelanggan yang membayar tepat pada masanya.
+
+### Jedakan pelan untuk pembayar lewat yang berulang
+Jangan lanjutkan lebih banyak kredit kepada seseorang yang kerap membayar lewat sehingga akaun diselesaikan.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan, penyedia pembayaran dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan kredit pelanggan
+
+- **Menawarkan kredit tanpa perjanjian bertulis.** Janji lisan membawa kepada pertikaian, jadi tuliskan setiap bayaran dan tarikh.
+- **Memberi kredit kepada semua orang.** Orang yang tidak dikenali dan had tanpa batas menjejaskan aliran tunai, jadi mulakan dengan pelanggan yang dipercayai dan tetapkan had.
+- **Menunggu terlalu lama untuk membuat susulan.** Bayaran lewat membesar secara senyap, jadi ingatkan awal dan simpan rekod setiap hubungan.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Putuskan sama ada deposit atau pelan layaway akan membantu pelanggan anda.
+- **Seterusnya:** Tulis perjanjian satu muka surat dengan jumlah, tarikh dan apa yang berlaku jika bayaran lewat.
+- **Kemudian:** Tawarkan kepada beberapa pelanggan yang dipercayai, dengan had bagi setiap satu.
+- **Setiap bulan:** Semak apa yang terhutang dan lewat, dan laraskan had anda.
+
+Pembayaran fleksibel boleh memenangi pelanggan yang baik apabila ia mudah, ditulis dan terhad. Mulakan kecil, buat susulan awal, dan lindungi aliran tunai anda.`,
+        faqs: [
+          {
+            question: "Apakah perbezaan antara terma kredit, layaway dan ansuran?",
+            answer:
+              "Terma kredit membolehkan pelanggan perniagaan membayar selepas tempoh yang dipersetujui. Pelan layaway atau deposit membolehkan pelanggan membayar secara berperingkat dan menerima barang apabila baki dijelaskan. Pelan ansuran membolehkan pelanggan mengambil barang sekarang dan membayar dari semasa ke semasa, yang membawa risiko paling besar.",
+          },
+          {
+            question: "Pilihan mana yang paling selamat untuk perniagaan kecil?",
+            answer:
+              "Deposit dengan tarikh baki yang jelas, atau pelan layaway di mana barang kekal bersama anda sehingga bayaran, biasanya lebih mudah dan lebih selamat daripada meminjamkan wang. Tawarkan ansuran hanya kepada pelanggan yang anda kenali, dengan had bagi setiap satu.",
+          },
+          {
+            question: "Kepada siapa saya patut menawarkan pelan pembayaran?",
+            answer:
+              "Pelanggan yang anda kenali dengan sejarah pembayaran yang baik, sehingga had yang anda tetapkan. Semak butiran asas, minta deposit yang bermakna, gunakan peraturan yang sama untuk pelanggan yang serupa, dan bersedia untuk berkata tidak dengan sopan.",
+          },
+          {
+            question: "Apakah yang patut dinyatakan dalam perjanjian?",
+            answer:
+              "Barang, jumlah harga, deposit, setiap jumlah dan tarikh bayaran, cara membayar, sebarang yuran, dan apa yang berlaku jika bayaran lewat. Letakkan secara bertulis sebelum pelanggan mengambil barang, terangkan dalam bahasa yang mudah, dan simpan salinan yang ditandatangani.",
+          },
+          {
+            question: "Bolehkah saya mengenakan yuran atau faedah pada pelan pembayaran?",
+            answer:
+              "Peraturan mengenai yuran, faedah, pelesenan dan pengiklanan pelan pembayaran boleh berubah dan bergantung pada bagaimana perjanjian itu disusun, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat. Nyatakan sebarang caj dengan jelas terlebih dahulu dan elakkan kos tersembunyi.",
+          },
+          {
+            question: "Bagaimana saya menghalang pelanggan daripada membayar lewat?",
+            answer:
+              "Pilih ansuran yang realistik, tawarkan cara bayaran yang mudah, hantar peringatan mesra sebelum tarikh akhir, sahkan setiap bayaran dengan resit yang menunjukkan tarikh dan jumlah bayaran seterusnya, dan hubungi orang itu lebih awal jika bayaran terlepas.",
+          },
+          {
+            question: "Apakah yang perlu saya lakukan apabila bayaran tertunggak?",
+            answer:
+              "Hubungi pelanggan lebih awal dan dengan sopan, tanya apa yang berlaku, pertimbangkan lanjutan masa yang singkat atau jadual yang disemak semula, simpan rekod setiap hubungan, dan ikut langkah dalam perjanjian anda tanpa ugutan atau gangguan. Dapatkan nasihat sebelum mengambil langkah serius.",
+          },
+          {
+            question: "Bagaimana saya melindungi aliran tunai saya?",
+            answer:
+              "Kira jumlah paling banyak yang mampu anda tanggung untuk dihutang, tetapkan had kelulusan untuk kakitangan, harga kos menunggu dengan adil, jejaki apa yang terhutang dan lewat, beri ganjaran kepada pembayar yang boleh dipercayai, dan jedakan pelan untuk pembayar lewat yang berulang.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "staff-wellbeing-and-mental-health-at-work-for-malaysian-smes",
+    title: "Staff Wellbeing and Mental Health at Work for Malaysian SMEs",
+    seoTitle: "Staff Wellbeing and Mental Health at Work for SMEs",
+    seoDescription:
+      "Look after your team: spot stress early, set fair workloads and breaks, create a safe place to speak up, offer low-cost support and handle cases with care.",
+    coverImage: {
+      file: "staff-wellbeing-and-mental-health-at-work-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Three smiling coworkers in dark work clothes holding coffee mugs in an office kitchen, a long-haired woman, a man in a black shirt and a woman with glasses and a ponytail",
+      altTranslations: {
+        zh: "三位身穿深色工作服的微笑同事在办公室茶水间里手拿咖啡杯，分别是一位长发女士、一位穿黑衬衫的男士和一位戴眼镜、扎马尾的女士",
+        ms: "Tiga rakan sekerja tersenyum berpakaian kerja gelap memegang mug kopi di dapur pejabat, seorang wanita berambut panjang, seorang lelaki berkemeja hitam dan seorang wanita berkaca mata berambut ekor kuda",
+      },
+    },
+    contentImages: {
+      break: {
+        file: "staff-wellbeing-and-mental-health-at-work-for-malaysian-smes-break.webp",
+        mimeType: "image/webp",
+        alt: "Three colleagues standing by large office windows holding coffee cups, a man in a grey blazer and glasses, a bald man in a white shirt with a navy sweater over his shoulders, and a blonde woman drinking from a paper cup",
+        altTranslations: {
+          zh: "三位同事站在办公室的大窗户旁手拿咖啡杯，一位穿灰色西装外套、戴眼镜的男士，一位穿白衬衫、肩上搭着藏青色毛衣的光头男士，以及一位正喝着纸杯饮品的金发女士",
+          ms: "Tiga rakan sekerja berdiri di tepi tingkap pejabat yang besar sambil memegang cawan kopi, seorang lelaki berblazer kelabu dan berkaca mata, seorang lelaki botak berkemeja putih dengan sweater biru laut di atas bahunya, dan seorang wanita berambut perang yang minum daripada cawan kertas",
+        },
+        after: "Check in with each team member privately and regularly, and ask how they are really coping.",
+        afterTranslations: {
+          zh: "私下定期与每位团队成员沟通，并询问他们真正的应对情况。",
+          ms: "Bertanya khabar setiap ahli pasukan secara peribadi dan kerap, dan tanya bagaimana mereka sebenarnya menghadapi keadaan.",
+        },
+      },
+    },
+    excerpt:
+      "Behind every smooth shift is a person, and stressed or exhausted staff show it in mistakes, absences and resignations. This guide helps Malaysian SMEs spot stress early, plan fair workloads and breaks, create a safe place to speak up, offer simple low-cost support, handle a struggling team member with care, and look after managers and themselves.",
+    body: `Behind every smooth shift, careful order, and friendly counter is a person. When your staff are exhausted, anxious, or struggling at home, it shows up in mistakes, sick days, short tempers, and resignations. Small businesses feel this more than large ones, because every person matters and there is no big HR team to catch problems.
+
+Looking after staff wellbeing does not mean becoming a counsellor or spending a fortune. It means setting realistic workloads, noticing when something is wrong, creating a workplace where people can speak up, and knowing where to point someone for professional help. This guide shows how to spot stress early, plan fair rosters and breaks, offer simple low-cost support, handle a struggling team member with care, and look after yourself and your managers.
+
+This is general information, not medical, legal, or employment advice. Employment rules on working hours, leave, and rest, and rules on handling personal and health information, can change and depend on your situation, so confirm what applies with the relevant authority or an adviser. If someone may be in danger, encourage them to contact emergency services or a qualified professional straight away.
+
+## 1. Understand why wellbeing matters to a small business
+
+### It affects attendance and quality
+Tired and stressed staff make more mistakes, take more leave, and serve customers less warmly. Our guide on customer service standards and training explains how service depends on people.
+
+### It affects who stays
+People leave workplaces where they feel overworked or unheard. Our guide on keeping your best people explains what keeps staff.
+
+### It affects you too
+When staff struggle, owners end up covering gaps, which feeds burnout. Our guide on delegating and avoiding owner burnout explains why sharing the load matters.
+
+### It is not only about big problems
+Everyday strain, such as constant pressure, unclear instructions, and long hours, adds up over time.
+
+### Small steps count
+You do not need a big programme. Consistent, respectful habits make the largest difference.
+
+## 2. Spot the signs of stress and burnout early
+
+### Watch for changes in behaviour
+Look for a person who becomes quiet, irritable, late, or forgetful, or whose work quality suddenly drops.
+
+### Listen to what people say
+Comments such as "I cannot cope" or "I am so tired" are worth following up kindly.
+
+### Notice patterns in absence
+Frequent short absences, especially around busy periods, can be a sign of strain.
+
+### Remember that people hide problems
+Many people do not show how they feel at work, so do not assume everything is fine because nobody complains.
+
+### Avoid diagnosing
+You are not a doctor. Describe what you see and ask how the person is, and leave diagnosis to professionals.
+
+## 3. Set realistic workloads, rosters, and breaks
+
+### Check how much work each role really carries
+Compare tasks with hours, and look for people who are always rushing. Our guide on payroll basics and staff scheduling explains how to plan shifts.
+
+### Plan rosters fairly and early
+Share rosters well ahead, and be fair about weekends, late shifts, and festive periods. Our guide on planning for festive peaks and slow seasons explains how to prepare for busy times.
+
+### Protect breaks and rest days
+Make sure people can take their meal breaks and days off. Confirm the current rules on working hours and rest. Our guide on employee leave and public holidays in Malaysia explains the basics.
+
+### Avoid constant after-hours contact
+Do not expect replies late at night or on rest days unless it is an agreed emergency. Our guide on weekly planning and time management for business owners explains how to set limits.
+
+### Plan for busy peaks
+Arrange extra help or overtime arrangements in advance, so the team is not stretched without warning.
+
+## 4. Create a respectful place where people can speak up
+
+### Hold regular check-ins
+Check in with each team member privately and regularly, and ask how they are really coping. A short chat once a month can show problems early.
+
+### Ask open questions
+Questions such as "What is making work harder right now?" invite honest answers more than "Is everything okay?"
+
+### Listen without rushing to fix
+Sometimes people simply want to be heard. Thank them for telling you, and ask what would help.
+
+### Set the tone yourself
+When owners and managers speak calmly, admit mistakes, and take breaks, staff feel safe to do the same. Our guide on workplace conflict and staff complaints explains how to keep disagreements respectful.
+
+### Make it safe to raise concerns
+Staff should be able to raise issues about workload, behaviour, or bullying without fear. Our guide on employee handbook and HR policies explains how to set this out.
+
+## 5. Offer simple, low-cost support
+
+### Offer flexible arrangements where possible
+A swapped shift, a shorter day, or a later start can help someone through a hard patch. Our guide on remote work and hybrid arrangements explains how to agree flexibility fairly.
+
+### Provide a decent place to rest
+A clean space to sit, drink water, and eat helps. Our guide on workplace safety for Malaysian SMEs explains the basics of a safe workplace.
+
+### Recognise good work
+A sincere thank-you, a small treat, or public recognition builds morale. Our guide on giving employee feedback and performance reviews explains how.
+
+### Share information on professional help
+Keep a short list of local clinics, counselling services, and support lines, and confirm the contact details are current. Mention that using them is confidential and encouraged.
+
+### Support learning and growth
+Opportunities to learn can lift motivation. Our guide on training your team with HRD Corp in Malaysia explains training options.
+
+## 6. Handle a struggling team member with care and confidentiality
+
+### Choose a private, calm moment
+Speak in private, without an audience, and not in the middle of a busy shift.
+
+### Describe what you have seen
+Use specific, kind observations, such as "I noticed you have seemed tired this month", rather than labels.
+
+### Ask what support would help
+Offer realistic options, such as a lighter load for a short time, a flexible shift, or time to see a professional, and agree a plan to review.
+
+### Keep it confidential
+Share health and personal information only with people who need to know, and only with permission where possible. Our guide on PDPA compliance for Malaysian SMEs explains the main ideas, and you should confirm the current data protection rules.
+
+> Looking after your team is not about solving everyone's problems, it is about noticing early, listening kindly, setting fair limits, and pointing people to proper help when they need it.
+
+### Know the limits of your role
+You are an employer, not a therapist. If someone seems in serious distress, encourage them to seek professional help, and if there is immediate danger, contact emergency services.
+
+### Get advice for complex cases
+Where there are performance, leave, or health questions that overlap, speak to an adviser before you act, and confirm the current rules.
+
+## 7. Support managers and look after yourself
+
+### Train supervisors to notice and respond
+Supervisors see problems first. Brief them on what to look for and how to listen. Our guide on giving employee feedback and performance reviews explains how to build these skills.
+
+### Do not overload your managers
+Managers who are stretched cannot support others. Check their workloads and breaks too.
+
+### Model healthy habits
+Take your own leave and rest, and avoid sending messages at midnight. Staff copy what owners do.
+
+### Find your own support
+Talk to a trusted friend, mentor, or professional. Our guide on building business networks and partnerships for Malaysian SMEs explains how peers can help.
+
+### Plan for absences
+Cross-train staff so that someone can cover when a person needs time off. Our guide on business continuity planning explains how to prepare.
+
+## 8. Review what works and keep improving
+
+### Ask staff what helps
+A short, anonymous question now and then, such as what is one thing that would make work easier, can be revealing.
+
+### Track a few signs
+Look at turnover, absences, and overtime. Our guide on tracking business performance with KPIs explains how to follow simple measures.
+
+### Try one change at a time
+Change one roster rule or one break habit, and watch the effect.
+
+### Share what you learn
+Tell the team what you changed and why, so people see that speaking up leads to action.
+
+### Keep the door open
+Make it clear that people can come back to you at any time, without penalty.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find trainers, counsellors, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with staff wellbeing
+
+- **Ignoring early signs.** Quiet changes in behaviour are easy to miss, so check in regularly and listen without judgment.
+- **Overloading willing staff.** The most reliable people burn out fastest, so check workloads, rosters, and rest days.
+- **Mishandling private information.** Sharing someone's health or personal details harms trust, so keep it confidential and get advice.
+
+## Where to start
+
+- **This week:** Review your roster and workloads for anyone who is always stretched.
+- **Next:** Start monthly private check-ins with each team member.
+- **Then:** Prepare a short list of local professional support and share it.
+- **Every quarter:** Ask staff what helps, review turnover and absences, and adjust.
+
+A workplace that looks after its people keeps them longer and serves customers better. Notice early, listen kindly, set fair limits, and point people to proper help.`,
+    faqs: [
+      {
+        question: "Why does staff wellbeing matter for a small business?",
+        answer:
+          "Stressed and exhausted staff make more mistakes, take more leave, serve customers less warmly, and are more likely to leave. In a small team every person matters, and there is no large HR team to catch problems.",
+      },
+      {
+        question: "What are the early signs of stress or burnout?",
+        answer:
+          "Changes in behaviour such as becoming quiet, irritable, late, or forgetful, a sudden drop in work quality, comments like \"I cannot cope\", and frequent short absences. Describe what you see and ask how the person is, rather than trying to diagnose.",
+      },
+      {
+        question: "How can I set fair workloads and rosters?",
+        answer:
+          "Compare tasks with hours, share rosters well ahead, be fair about weekends, late shifts, and festive periods, protect breaks and rest days, and avoid expecting replies after hours. Confirm the current rules on working hours and rest.",
+      },
+      {
+        question: "How do I create a place where people can speak up?",
+        answer:
+          "Hold regular private check-ins, ask open questions, listen without rushing to fix, set a calm and respectful tone yourself, and make it safe to raise concerns about workload, behaviour, or bullying.",
+      },
+      {
+        question: "What low-cost support can I offer?",
+        answer:
+          "Flexible arrangements such as a swapped shift or later start, a decent place to rest, sincere recognition, information on local professional help, and learning opportunities. Using professional support should be confidential and encouraged.",
+      },
+      {
+        question: "How should I handle a team member who is struggling?",
+        answer:
+          "Speak privately at a calm moment, describe what you have seen kindly, ask what support would help, offer realistic options, and agree a plan to review. Keep their information confidential, and confirm the current data protection and employment rules.",
+      },
+      {
+        question: "What are the limits of my role as an employer?",
+        answer:
+          "You are not a therapist or a doctor. If someone seems in serious distress, encourage them to seek professional help, and if there is immediate danger, contact emergency services. Get advice where performance, leave, and health questions overlap.",
+      },
+      {
+        question: "How do I know whether my efforts are working?",
+        answer:
+          "Ask staff what helps, track turnover, absences, and overtime, try one change at a time, share what you changed and why, and keep the door open so people can come back to you without penalty.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的员工身心健康与职场心理健康",
+        excerpt:
+          "每一次顺畅的班次背后都是一个人，而压力大或疲惫的员工会在错误、缺勤和辞职中表现出来。本指南帮助马来西亚中小企业及早发现压力，规划公平的工作量和休息，营造让人敢于开口的环境，提供简单而低成本的支持，用心处理陷入困难的团队成员，并照顾好经理和自己。",
+        body: `每一次顺畅的班次、每一张仔细处理的订单、每一个亲切的柜台背后，都是一个活生生的人。当员工疲惫、焦虑，或在家里遇到困难时，这会体现在错误、病假、坏脾气和辞职上。小型企业对此感受更深，因为每一个人都很重要，而且没有庞大的人力资源团队来发现问题。
+
+关心员工的身心健康，并不意味着要成为辅导员或花一大笔钱。它意味着设定现实的工作量，在出现问题时察觉到，营造一个让人敢于开口的工作环境，并知道该把人引向哪里寻求专业协助。本指南将介绍如何及早发现压力，如何规划公平的排班和休息，如何提供简单而低成本的支持，如何用心处理陷入困难的团队成员，以及如何照顾自己和您的经理。
+
+这是一般性信息，不构成医疗、法律或雇佣意见。关于工作时间、休假和休息的雇佣规定，以及处理个人和健康信息的规定，可能会改变，并取决于您的情况，所以请向相关机构或顾问确认适用的规定。如果有人可能处于危险之中，请鼓励他们立即联系紧急服务或合资格的专业人士。
+
+## 1. 了解身心健康为什么对小型企业很重要
+
+### 它影响出勤和质量
+疲惫和压力大的员工会犯更多错误、请更多假，并且对顾客不那么热情。我们关于客户服务标准和培训的指南解释了服务如何依赖于人。
+
+### 它影响谁会留下
+人们会离开让他们感到过度劳累或没人倾听的工作场所。我们关于留住最佳员工的指南解释了什么能留住员工。
+
+### 它也影响您
+当员工陷入困难时，老板最终要补位，这会助长倦怠。我们关于授权和避免老板倦怠的指南解释了为什么分担工作很重要。
+
+### 它不只是关于大问题
+日常的压力，例如持续的压力、不清楚的指示和过长的工时，会随着时间累积起来。
+
+### 小步骤也算数
+您不需要大型的计划。持续而尊重的习惯能带来最大的改变。
+
+## 2. 及早发现压力和倦怠的迹象
+
+### 留意行为的变化
+留意变得沉默、易怒、迟到或健忘，或者工作质量突然下降的人。
+
+### 倾听人们说的话
+像“我应付不来”或“我好累”这样的话，值得亲切地跟进。
+
+### 留意缺勤的规律
+频繁的短期缺勤，尤其是在繁忙时期前后，可能是压力的迹象。
+
+### 记住人们会隐藏问题
+许多人不会在工作中表露自己的感受，所以不要因为没人抱怨就认为一切都好。
+
+### 避免下诊断
+您不是医生。描述您所看到的并询问对方的状况，把诊断留给专业人士。
+
+## 3. 设定现实的工作量、排班和休息
+
+### 检查每个岗位实际承担多少工作
+把任务与工时比较，找出总是匆匆忙忙的人。我们关于薪资基础和员工排班的指南解释了如何规划班次。
+
+### 公平而及早地安排排班
+提前很久公布排班表，并对周末、晚班和节庆期间保持公平。我们关于规划节庆高峰和淡季的指南解释了如何为繁忙时期做准备。
+
+### 保护休息时间和休息日
+确保人们能够享用用餐休息和休假。请确认当前关于工作时间和休息的规定。我们关于马来西亚员工休假和公共假期的指南解释了基本知识。
+
+### 避免持续的下班后联系
+除非是约定好的紧急情况，否则不要期望人们在深夜或休息日回复。我们关于企业主的每周规划与时间管理的指南解释了如何设定界限。
+
+### 为繁忙高峰做好计划
+提前安排额外的人手或加班安排，让团队不会在没有预警的情况下被拉得太紧。
+
+## 4. 营造一个让人敢于开口的互相尊重的环境
+
+### 定期进行一对一沟通
+私下定期与每位团队成员沟通，并询问他们真正的应对情况。每月一次简短的交谈，就能及早显露问题。
+
+### 提开放式的问题
+像“现在是什么让工作变得更难？”这样的问题，比“一切都还好吗？”更能引出诚实的回答。
+
+### 倾听，而不急于解决
+有时人们只是想被听见。感谢他们告诉您，并询问什么会有帮助。
+
+### 自己先树立基调
+当老板和经理冷静地说话、承认错误并休息时，员工会觉得这样做是安全的。我们关于职场冲突和员工投诉的指南解释了如何让分歧保持互相尊重。
+
+### 让人们安心提出疑虑
+员工应该能够无所畏惧地就工作量、行为或霸凌提出问题。我们关于员工手册和人事政策的指南解释了如何订立。
+
+## 5. 提供简单而低成本的支持
+
+### 尽可能提供弹性安排
+换班、缩短一天的工时或晚一点开始，可以帮助某人度过难关。我们关于远程工作和混合办公的指南解释了如何公平地约定弹性。
+
+### 提供一个像样的休息地方
+一个干净的、可以坐下、喝水和吃东西的空间很有帮助。我们关于马来西亚中小企业工作场所安全的指南解释了安全工作场所的基础。
+
+### 表彰出色的工作
+一句真诚的感谢、一点小点心或公开表彰，能提升士气。我们关于给予员工反馈和绩效评估的指南解释了做法。
+
+### 分享专业协助的信息
+保留一份简短的本地诊所、辅导服务和支援热线清单，并确认联系方式是最新的。说明使用这些服务是保密的，并且受到鼓励。
+
+### 支持学习和成长
+学习的机会可以提升动力。我们关于在马来西亚通过人力资源发展局培训团队的指南解释了培训选项。
+
+## 6. 用心而保密地处理陷入困难的团队成员
+
+### 选择私密而平静的时刻
+在私下交谈，不要有旁人，也不要在繁忙班次的中途。
+
+### 描述您所看到的
+使用具体而友善的观察，例如“我注意到您这个月好像很累”，而不是贴标签。
+
+### 询问什么支持会有帮助
+提供现实的选项，例如短期内减轻工作量、弹性班次或抽时间去看专业人士，并约定一个检视的计划。
+
+### 保密
+只与需要知道的人分享健康和个人信息，并尽可能征得许可。我们关于马来西亚中小企业遵守个人资料保护法令的指南解释了主要概念，您应该确认当前的资料保护规定。
+
+> 关心您的团队不是要解决每个人的问题，而是要及早察觉、亲切倾听、设定公平的界限，并在人们需要时指引他们找到适当的协助。
+
+### 了解您角色的界限
+您是雇主，而不是治疗师。如果某人似乎处于严重的困扰之中，请鼓励他们寻求专业协助，如果有迫在眉睫的危险，请联系紧急服务。
+
+### 对复杂的情况寻求意见
+如果表现、休假或健康方面的问题相互交织，请在采取行动之前先咨询顾问，并确认当前的规定。
+
+## 7. 支持经理并照顾好自己
+
+### 训练主管察觉并回应
+主管最先看到问题。向他们说明要留意什么以及如何倾听。我们关于给予员工反馈和绩效评估的指南解释了如何培养这些技能。
+
+### 不要让经理负担过重
+被拉得太紧的经理无法支持别人。也请检查他们的工作量和休息。
+
+### 以身作则，示范健康的习惯
+请自己的假、好好休息，并避免在午夜发信息。员工会模仿老板的做法。
+
+### 找到您自己的支持
+与信得过的朋友、导师或专业人士交谈。我们关于马来西亚中小企业建立商业人脉和伙伴关系的指南解释了同行如何帮上忙。
+
+### 为缺勤做好计划
+让员工互相学习彼此的工作，这样在有人需要休息时，就有人可以代班。我们关于业务持续计划的指南解释了如何准备。
+
+## 8. 检视什么有效并持续改进
+
+### 询问员工什么有帮助
+时不时问一个简短的匿名问题，例如有什么事情能让工作变得更轻松，可能会有所发现。
+
+### 追踪几个迹象
+查看人员流动、缺勤和加班。我们关于用关键绩效指标追踪企业表现的指南解释了如何追踪简单的指标。
+
+### 一次只尝试一个改变
+改变一条排班规则或一个休息习惯，并观察效果。
+
+### 分享您所学到的
+告诉团队您改变了什么以及原因，让人们看到开口说话会带来行动。
+
+### 保持大门敞开
+明确告诉大家，他们可以随时回来找您，不会受到惩罚。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的培训师、辅导员和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在员工身心健康上常犯的错误
+
+- **忽视早期迹象。** 行为上悄悄的变化很容易被错过，所以请定期沟通并不带评判地倾听。
+- **让愿意付出的员工负担过重。** 最可靠的人最容易倦怠，所以请检查工作量、排班和休息日。
+- **不当处理私人信息。** 分享某人的健康或个人资料会损害信任，所以请保密并征求意见。
+
+## 从哪里开始
+
+- **本周：** 检视您的排班和工作量，找出总是被拉得太紧的人。
+- **接下来：** 开始每月与每位团队成员进行私下沟通。
+- **然后：** 准备一份简短的本地专业支援清单并与大家分享。
+- **每个季度：** 询问员工什么有帮助，检视人员流动和缺勤，并做出调整。
+
+关心员工的工作场所能把人留得更久，也能更好地服务顾客。及早察觉，亲切倾听，设定公平的界限，并把人们引向适当的协助。`,
+        faqs: [
+          {
+            question: "为什么员工身心健康对小型企业很重要？",
+            answer:
+              "压力大和疲惫的员工会犯更多错误、请更多假、对顾客不那么热情，也更可能离职。在小团队里，每个人都很重要，而且没有庞大的人力资源团队来发现问题。",
+          },
+          {
+            question: "压力或倦怠的早期迹象有哪些？",
+            answer:
+              "行为上的变化，例如变得沉默、易怒、迟到或健忘，工作质量突然下降，像“我应付不来”这样的话，以及频繁的短期缺勤。描述您所看到的并询问对方的状况，而不是试图诊断。",
+          },
+          {
+            question: "我如何设定公平的工作量和排班？",
+            answer:
+              "把任务与工时比较，提前很久公布排班表，对周末、晚班和节庆期间保持公平，保护休息时间和休息日，并避免期望下班后回复。请确认当前关于工作时间和休息的规定。",
+          },
+          {
+            question: "我如何营造让人敢于开口的环境？",
+            answer:
+              "定期进行私下沟通，提开放式的问题，倾听而不急于解决，自己先树立冷静而尊重的基调，并让人们能够安心提出关于工作量、行为或霸凌的疑虑。",
+          },
+          {
+            question: "我可以提供哪些低成本的支持？",
+            answer:
+              "弹性安排，例如换班或晚一点开始，一个像样的休息地方，真诚的表彰，本地专业协助的信息，以及学习的机会。使用专业支持应该是保密的，并受到鼓励。",
+          },
+          {
+            question: "我应该如何处理陷入困难的团队成员？",
+            answer:
+              "在平静的时刻私下交谈，亲切地描述您所看到的，询问什么支持会有帮助，提供现实的选项，并约定一个检视的计划。对他们的信息保密，并确认当前的资料保护和雇佣规定。",
+          },
+          {
+            question: "作为雇主，我的角色有哪些界限？",
+            answer:
+              "您不是治疗师或医生。如果某人似乎处于严重的困扰之中，请鼓励他们寻求专业协助，如果有迫在眉睫的危险，请联系紧急服务。当表现、休假和健康方面的问题相互交织时，请征求意见。",
+          },
+          {
+            question: "我怎么知道我的努力有没有效果？",
+            answer:
+              "询问员工什么有帮助，追踪人员流动、缺勤和加班，一次只尝试一个改变，分享您改变了什么以及原因，并保持大门敞开，让人们可以随时回来找您而不受惩罚。",
+          },
+        ],
+      },
+      ms: {
+        title: "Kesejahteraan Kakitangan dan Kesihatan Mental di Tempat Kerja untuk PKS Malaysia",
+        excerpt:
+          "Di sebalik setiap syif yang lancar ialah seorang manusia, dan kakitangan yang tertekan atau keletihan menunjukkannya dalam kesilapan, ketidakhadiran dan peletakan jawatan. Panduan ini membantu PKS Malaysia mengesan tekanan lebih awal, merancang beban kerja dan rehat yang adil, mewujudkan tempat yang selamat untuk bersuara, menawarkan sokongan yang mudah dan berkos rendah, menangani ahli pasukan yang bergelut dengan penuh perhatian, serta menjaga pengurus dan diri sendiri.",
+        body: `Di sebalik setiap syif yang lancar, pesanan yang teliti dan kaunter yang mesra ialah seorang manusia. Apabila kakitangan anda keletihan, cemas atau bergelut di rumah, ia kelihatan dalam kesilapan, cuti sakit, perangai cepat marah dan peletakan jawatan. Perniagaan kecil merasakannya lebih daripada yang besar, kerana setiap orang penting dan tiada pasukan HR yang besar untuk mengesan masalah.
+
+Menjaga kesejahteraan kakitangan tidak bermakna menjadi kaunselor atau membelanjakan sejumlah besar wang. Ia bermakna menetapkan beban kerja yang realistik, menyedari apabila ada sesuatu yang tidak kena, mewujudkan tempat kerja di mana orang boleh bersuara, dan mengetahui ke mana hendak mengarahkan seseorang untuk bantuan profesional. Panduan ini menunjukkan cara mengesan tekanan lebih awal, merancang roster dan rehat yang adil, menawarkan sokongan yang mudah dan berkos rendah, menangani ahli pasukan yang bergelut dengan penuh perhatian, dan menjaga diri anda serta pengurus anda.
+
+Ini ialah maklumat umum, bukan nasihat perubatan, undang-undang atau pekerjaan. Peraturan pekerjaan mengenai waktu bekerja, cuti dan rehat, serta peraturan mengenai pengendalian maklumat peribadi dan kesihatan, boleh berubah dan bergantung pada keadaan anda, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat. Jika seseorang mungkin berada dalam bahaya, galakkan mereka menghubungi perkhidmatan kecemasan atau profesional yang bertauliah dengan segera.
+
+## 1. Fahami mengapa kesejahteraan penting kepada perniagaan kecil
+
+### Ia menjejaskan kehadiran dan kualiti
+Kakitangan yang letih dan tertekan membuat lebih banyak kesilapan, mengambil lebih banyak cuti, dan melayan pelanggan dengan kurang mesra. Panduan kami tentang standard dan latihan perkhidmatan pelanggan menerangkan bagaimana perkhidmatan bergantung pada orang.
+
+### Ia menjejaskan siapa yang kekal
+Orang meninggalkan tempat kerja di mana mereka berasa terlalu terbeban atau tidak didengari. Panduan kami tentang mengekalkan orang terbaik anda menerangkan apa yang mengekalkan kakitangan.
+
+### Ia menjejaskan anda juga
+Apabila kakitangan bergelut, pemilik akhirnya menampung jurang, yang menyuburkan keletihan. Panduan kami tentang mendelegasikan dan mengelakkan keletihan pemilik menerangkan mengapa berkongsi beban penting.
+
+### Ia bukan hanya tentang masalah besar
+Ketegangan harian, seperti tekanan yang berterusan, arahan yang tidak jelas dan waktu kerja yang panjang, terkumpul dari semasa ke semasa.
+
+### Langkah kecil pun berbaloi
+Anda tidak memerlukan program yang besar. Tabiat yang konsisten dan penuh hormat membuat perbezaan terbesar.
+
+## 2. Kesan tanda-tanda tekanan dan keletihan lebih awal
+
+### Perhatikan perubahan tingkah laku
+Cari orang yang menjadi pendiam, mudah marah, lewat atau pelupa, atau yang kualiti kerjanya tiba-tiba menurun.
+
+### Dengar apa yang dikatakan orang
+Komen seperti "Saya tidak tahan lagi" atau "Saya sangat letih" patut disusuli dengan baik.
+
+### Perhatikan corak ketidakhadiran
+Ketidakhadiran singkat yang kerap, terutamanya sekitar tempoh sibuk, boleh menjadi tanda tekanan.
+
+### Ingat bahawa orang menyembunyikan masalah
+Ramai orang tidak menunjukkan perasaan mereka di tempat kerja, jadi jangan anggap semuanya baik kerana tiada siapa mengadu.
+
+### Elakkan mendiagnosis
+Anda bukan doktor. Huraikan apa yang anda lihat dan tanya khabar orang itu, dan serahkan diagnosis kepada profesional.
+
+## 3. Tetapkan beban kerja, roster dan rehat yang realistik
+
+### Semak berapa banyak kerja yang sebenarnya ditanggung setiap peranan
+Bandingkan tugas dengan jam, dan cari orang yang sentiasa tergesa-gesa. Panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan cara merancang syif.
+
+### Rancang roster dengan adil dan awal
+Kongsi roster jauh lebih awal, dan berlaku adil tentang hujung minggu, syif lewat dan tempoh perayaan. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan cara bersedia untuk waktu sibuk.
+
+### Lindungi waktu rehat dan hari rehat
+Pastikan orang boleh mengambil waktu makan dan hari cuti mereka. Sahkan peraturan semasa mengenai waktu bekerja dan rehat. Panduan kami tentang cuti pekerja dan cuti umum di Malaysia menerangkan asasnya.
+
+### Elakkan hubungan selepas waktu kerja yang berterusan
+Jangan mengharapkan balasan lewat malam atau pada hari rehat melainkan ia kecemasan yang dipersetujui. Panduan kami tentang perancangan mingguan dan pengurusan masa untuk pemilik perniagaan menerangkan cara menetapkan had.
+
+### Rancang untuk kemuncak yang sibuk
+Aturkan bantuan tambahan atau susunan kerja lebih masa lebih awal, supaya pasukan tidak diregang tanpa amaran.
+
+## 4. Wujudkan tempat yang penuh hormat di mana orang boleh bersuara
+
+### Adakan perbualan semak yang kerap
+Bertanya khabar setiap ahli pasukan secara peribadi dan kerap, dan tanya bagaimana mereka sebenarnya menghadapi keadaan. Perbualan ringkas sebulan sekali boleh menunjukkan masalah lebih awal.
+
+### Tanya soalan terbuka
+Soalan seperti "Apa yang menjadikan kerja lebih sukar sekarang?" menjemput jawapan yang jujur lebih daripada "Semuanya okey?"
+
+### Dengar tanpa tergesa-gesa membaiki
+Kadangkala orang hanya mahu didengari. Berterima kasih kepada mereka kerana memberitahu anda, dan tanya apa yang akan membantu.
+
+### Tetapkan nada sendiri
+Apabila pemilik dan pengurus bercakap dengan tenang, mengakui kesilapan dan berehat, kakitangan berasa selamat untuk berbuat demikian. Panduan kami tentang konflik tempat kerja dan aduan kakitangan menerangkan cara memastikan perselisihan kekal penuh hormat.
+
+### Jadikan selamat untuk membangkitkan kebimbangan
+Kakitangan patut dapat membangkitkan isu tentang beban kerja, tingkah laku atau buli tanpa rasa takut. Panduan kami tentang buku panduan pekerja dan dasar HR menerangkan cara menetapkannya.
+
+## 5. Tawarkan sokongan yang mudah dan berkos rendah
+
+### Tawarkan susunan fleksibel jika boleh
+Syif yang ditukar, hari yang lebih pendek atau permulaan yang lebih lewat boleh membantu seseorang melalui masa yang sukar. Panduan kami tentang kerja jauh dan susunan hibrid menerangkan cara bersetuju tentang fleksibiliti dengan adil.
+
+### Sediakan tempat rehat yang sempurna
+Ruang yang bersih untuk duduk, minum air dan makan membantu. Panduan kami tentang keselamatan tempat kerja untuk PKS Malaysia menerangkan asas tempat kerja yang selamat.
+
+### Iktiraf kerja yang baik
+Ucapan terima kasih yang ikhlas, hadiah kecil atau pengiktirafan umum membina semangat. Panduan kami tentang memberi maklum balas kakitangan dan penilaian prestasi menerangkan caranya.
+
+### Kongsi maklumat tentang bantuan profesional
+Simpan senarai ringkas klinik tempatan, perkhidmatan kaunseling dan talian sokongan, dan pastikan butiran hubungan terkini. Nyatakan bahawa menggunakannya adalah sulit dan digalakkan.
+
+### Sokong pembelajaran dan pertumbuhan
+Peluang untuk belajar boleh meningkatkan motivasi. Panduan kami tentang melatih pasukan anda dengan HRD Corp di Malaysia menerangkan pilihan latihan.
+
+## 6. Tangani ahli pasukan yang bergelut dengan penuh perhatian dan kerahsiaan
+
+### Pilih masa yang peribadi dan tenang
+Bercakap secara peribadi, tanpa penonton, dan bukan di tengah-tengah syif yang sibuk.
+
+### Huraikan apa yang anda lihat
+Gunakan pemerhatian yang khusus dan baik, seperti "Saya perasan awak nampak letih bulan ini", dan bukannya melabel.
+
+### Tanya sokongan apa yang akan membantu
+Tawarkan pilihan yang realistik, seperti beban lebih ringan untuk tempoh singkat, syif fleksibel atau masa untuk berjumpa profesional, dan setujui pelan untuk disemak.
+
+### Rahsiakan
+Kongsi maklumat kesihatan dan peribadi hanya dengan orang yang perlu tahu, dan hanya dengan kebenaran jika boleh. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan idea utama, dan anda patut mengesahkan peraturan perlindungan data semasa.
+
+> Menjaga pasukan anda bukan tentang menyelesaikan masalah semua orang, ia tentang menyedari lebih awal, mendengar dengan baik, menetapkan had yang adil, dan mengarahkan orang kepada bantuan yang sewajarnya apabila mereka memerlukannya.
+
+### Ketahui had peranan anda
+Anda ialah majikan, bukan ahli terapi. Jika seseorang kelihatan sangat tertekan, galakkan mereka mendapatkan bantuan profesional, dan jika ada bahaya serta-merta, hubungi perkhidmatan kecemasan.
+
+### Dapatkan nasihat untuk kes yang kompleks
+Jika terdapat soalan prestasi, cuti atau kesihatan yang bertindih, bercakap dengan penasihat sebelum anda bertindak, dan sahkan peraturan semasa.
+
+## 7. Sokong pengurus dan jaga diri anda
+
+### Latih penyelia untuk menyedari dan bertindak balas
+Penyelia melihat masalah dahulu. Taklimat mereka tentang apa yang perlu diperhatikan dan cara mendengar. Panduan kami tentang memberi maklum balas kakitangan dan penilaian prestasi menerangkan cara membina kemahiran ini.
+
+### Jangan terlalu membebankan pengurus anda
+Pengurus yang diregang terlalu jauh tidak dapat menyokong orang lain. Semak juga beban kerja dan rehat mereka.
+
+### Jadi contoh tabiat yang sihat
+Ambil cuti dan rehat anda sendiri, dan elakkan menghantar mesej pada tengah malam. Kakitangan meniru apa yang dilakukan pemilik.
+
+### Cari sokongan anda sendiri
+Bercakap dengan rakan yang dipercayai, mentor atau profesional. Panduan kami tentang membina rangkaian dan perkongsian perniagaan untuk PKS Malaysia menerangkan bagaimana rakan sebaya boleh membantu.
+
+### Rancang untuk ketidakhadiran
+Latih silang kakitangan supaya seseorang dapat menggantikan apabila seseorang memerlukan masa cuti. Panduan kami tentang perancangan kesinambungan perniagaan menerangkan cara bersedia.
+
+## 8. Semak apa yang berkesan dan terus baiki
+
+### Tanya kakitangan apa yang membantu
+Soalan ringkas tanpa nama sekali-sekala, seperti apakah satu perkara yang akan memudahkan kerja, boleh mendedahkan banyak perkara.
+
+### Jejaki beberapa tanda
+Lihat pusing ganti, ketidakhadiran dan kerja lebih masa. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti ukuran yang mudah.
+
+### Cuba satu perubahan pada satu masa
+Ubah satu peraturan roster atau satu tabiat rehat, dan perhatikan kesannya.
+
+### Kongsi apa yang anda pelajari
+Beritahu pasukan apa yang anda ubah dan sebabnya, supaya orang nampak bahawa bersuara membawa kepada tindakan.
+
+### Biarkan pintu terbuka
+Jelaskan bahawa orang boleh kembali kepada anda pada bila-bila masa, tanpa penalti.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari jurulatih, kaunselor dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan kesejahteraan kakitangan
+
+- **Mengabaikan tanda awal.** Perubahan tingkah laku yang senyap mudah terlepas pandang, jadi bertanya khabar secara berkala dan dengar tanpa menghakimi.
+- **Membebankan kakitangan yang rela.** Orang yang paling boleh diharap paling cepat keletihan, jadi semak beban kerja, roster dan hari rehat.
+- **Tersalah mengendalikan maklumat peribadi.** Berkongsi butiran kesihatan atau peribadi seseorang merosakkan kepercayaan, jadi rahsiakan dan dapatkan nasihat.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Semak roster dan beban kerja anda untuk sesiapa yang sentiasa diregang.
+- **Seterusnya:** Mulakan perbualan semak peribadi bulanan dengan setiap ahli pasukan.
+- **Kemudian:** Sediakan senarai ringkas sokongan profesional tempatan dan kongsikannya.
+- **Setiap suku tahun:** Tanya kakitangan apa yang membantu, semak pusing ganti dan ketidakhadiran, dan laraskan.
+
+Tempat kerja yang menjaga orangnya mengekalkan mereka lebih lama dan melayan pelanggan dengan lebih baik. Sedari lebih awal, dengar dengan baik, tetapkan had yang adil, dan arahkan orang kepada bantuan yang sewajarnya.`,
+        faqs: [
+          {
+            question: "Mengapa kesejahteraan kakitangan penting untuk perniagaan kecil?",
+            answer:
+              "Kakitangan yang tertekan dan keletihan membuat lebih banyak kesilapan, mengambil lebih banyak cuti, melayan pelanggan dengan kurang mesra, dan lebih cenderung untuk berhenti. Dalam pasukan kecil setiap orang penting, dan tiada pasukan HR yang besar untuk mengesan masalah.",
+          },
+          {
+            question: "Apakah tanda awal tekanan atau keletihan?",
+            answer:
+              "Perubahan tingkah laku seperti menjadi pendiam, mudah marah, lewat atau pelupa, penurunan kualiti kerja secara tiba-tiba, komen seperti \"Saya tidak tahan lagi\", dan ketidakhadiran singkat yang kerap. Huraikan apa yang anda lihat dan tanya khabar orang itu, dan bukannya cuba mendiagnosis.",
+          },
+          {
+            question: "Bagaimana saya boleh menetapkan beban kerja dan roster yang adil?",
+            answer:
+              "Bandingkan tugas dengan jam, kongsi roster jauh lebih awal, berlaku adil tentang hujung minggu, syif lewat dan tempoh perayaan, lindungi waktu rehat dan hari rehat, dan elakkan mengharapkan balasan selepas waktu kerja. Sahkan peraturan semasa mengenai waktu bekerja dan rehat.",
+          },
+          {
+            question: "Bagaimana saya mewujudkan tempat di mana orang boleh bersuara?",
+            answer:
+              "Adakan perbualan semak peribadi yang kerap, tanya soalan terbuka, dengar tanpa tergesa-gesa membaiki, tetapkan nada yang tenang dan penuh hormat sendiri, dan jadikan selamat untuk membangkitkan kebimbangan tentang beban kerja, tingkah laku atau buli.",
+          },
+          {
+            question: "Apakah sokongan berkos rendah yang boleh saya tawarkan?",
+            answer:
+              "Susunan fleksibel seperti syif yang ditukar atau permulaan yang lebih lewat, tempat rehat yang sempurna, pengiktirafan yang ikhlas, maklumat tentang bantuan profesional tempatan, dan peluang pembelajaran. Menggunakan sokongan profesional patut dirahsiakan dan digalakkan.",
+          },
+          {
+            question: "Bagaimana saya patut menangani ahli pasukan yang bergelut?",
+            answer:
+              "Bercakap secara peribadi pada saat yang tenang, huraikan apa yang anda lihat dengan baik, tanya sokongan apa yang akan membantu, tawarkan pilihan yang realistik, dan setujui pelan untuk disemak. Rahsiakan maklumat mereka, dan sahkan peraturan perlindungan data serta pekerjaan semasa.",
+          },
+          {
+            question: "Apakah had peranan saya sebagai majikan?",
+            answer:
+              "Anda bukan ahli terapi atau doktor. Jika seseorang kelihatan sangat tertekan, galakkan mereka mendapatkan bantuan profesional, dan jika ada bahaya serta-merta, hubungi perkhidmatan kecemasan. Dapatkan nasihat apabila soalan prestasi, cuti dan kesihatan bertindih.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada usaha saya berkesan?",
+            answer:
+              "Tanya kakitangan apa yang membantu, jejaki pusing ganti, ketidakhadiran dan kerja lebih masa, cuba satu perubahan pada satu masa, kongsi apa yang anda ubah dan sebabnya, dan biarkan pintu terbuka supaya orang boleh kembali kepada anda tanpa penalti.",
+          },
+        ],
+      },
+    },
+  },
 ];
