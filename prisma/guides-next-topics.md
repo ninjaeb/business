@@ -15,23 +15,23 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Offering Customer Credit, Layaway, and Instalment Plans for Malaysian SMEs**
-   — Why flexible payment can lift sales and when it creates risk, the
-   difference between credit terms, layaway or deposit plans, instalment
-   plans and third-party buy-now-pay-later options, deciding who to offer
-   it to and how much, setting a clear written agreement, deposits and
-   payment schedules, reminders and collecting overdue amounts politely,
-   protecting cash flow, keeping records, avoiding misleading offers (to
-   hedge, confirm current consumer credit, licensing and advertising rules
-   and fees with the relevant authority or an adviser), and reviewing
-   which customers pay reliably.
+1. **Running a Business with Family or Your Spouse: Roles, Money, and Boundaries for Malaysian SMEs**
+   — Why family businesses are strong and fragile at the same time, agreeing
+   clear roles and decision rights, separating family money from business
+   money, paying family members fairly and keeping records (to hedge,
+   confirm current employment, tax and statutory treatment of paying
+   relatives with an adviser), handling disagreements and keeping work out
+   of family time, treating family staff the same as other staff, planning
+   for illness, retirement and who takes over, writing key agreements down,
+   and when to bring in an outside adviser or mentor.
 
-2. **Staff Wellbeing and Mental Health at Work for Malaysian SMEs**
-   — Why staff wellbeing affects attendance, quality and retention, spotting
-   signs of stress and burnout early, workloads, rosters and breaks that
-   are realistic, creating a respectful and safe place to speak up, simple
-   low-cost support such as flexible shifts and check-ins, handling a
-   staff member who is struggling with care and confidentiality (to hedge,
-   confirm current employment and data protection rules and tell people
-   where to find professional help), supporting managers, and reviewing
-   what works.
+2. **Community Involvement, Sponsorships, and Charitable Giving for Malaysian SMEs**
+   — Why giving back builds trust and goodwill beyond marketing, choosing
+   causes that fit your values and customers, small affordable ways to help
+   (donations in kind, volunteering, local events and school or sports
+   sponsorships), setting a yearly giving budget, working with trusted
+   organisations and checking they are genuine, keeping gifts separate
+   from any business decision, recording what you give (to hedge, confirm
+   current tax treatment, donation receipt and fundraising rules with the
+   relevant authority or an adviser), telling your story honestly without
+   exploiting a cause, and measuring what mattered.
