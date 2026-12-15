@@ -72670,4 +72670,1314 @@ Tempat kerja yang menjaga orangnya mengekalkan mereka lebih lama dan melayan pel
       },
     },
   },
+  {
+    slug: "running-a-business-with-family-or-your-spouse-for-malaysian-smes",
+    title: "Running a Business with Family or Your Spouse: Roles, Money, and Boundaries for Malaysian SMEs",
+    seoTitle: "Running a Family Business with a Spouse: Malaysian SME Guide",
+    seoDescription:
+      "Work with family without the friction: agree roles and decisions, separate family and business money, pay relatives fairly and plan for succession.",
+    coverImage: {
+      file: "running-a-business-with-family-or-your-spouse-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A man with glasses in a light blue shirt and a woman with long blonde hair in an olive shirt packing clothes into a large cardboard box on a wooden table with a laptop, bubble wrap and a roll of paper",
+      altTranslations: {
+        zh: "一位戴眼镜、穿浅蓝色衬衫的男士和一位留着金色长发、穿橄榄绿衬衫的女士，在放着笔记本电脑、气泡膜和一卷纸的木桌上，把衣服装进一个大纸箱里",
+        ms: "Seorang lelaki berkaca mata berkemeja biru muda dan seorang wanita berambut panjang perang berkemeja hijau zaitun mengemas pakaian ke dalam kotak kadbod besar di atas meja kayu dengan komputer riba, bungkus gelembung dan segulung kertas",
+      },
+    },
+    contentImages: {
+      planning: {
+        file: "running-a-business-with-family-or-your-spouse-for-malaysian-smes-planning.webp",
+        mimeType: "image/webp",
+        alt: "A man with a topknot in a dark top leaning in beside a woman in a denim shirt sitting on a desk by a window with blinds, as she points at a tablet, with a monitor and a small bonsai plant beside them",
+        altTranslations: {
+          zh: "一位把头发扎成发髻、身穿深色上衣的男士靠在一位坐在百叶窗窗边桌子上、穿牛仔衬衫的女士身旁，她正指着平板电脑，旁边有显示器和一盆小盆栽",
+          ms: "Seorang lelaki berambut sanggul berbaju gelap bersandar di sebelah seorang wanita berkemeja denim yang duduk di atas meja di tepi tingkap berbidai sambil menunjuk pada tablet, dengan monitor dan pokok bonsai kecil di sebelah mereka",
+        },
+        after: "Agree who decides what, and write it down, before disagreements force the question.",
+        afterTranslations: {
+          zh: "在分歧迫使您面对问题之前，先约定谁决定什么，并把它写下来。",
+          ms: "Setujui siapa yang memutuskan apa, dan tuliskannya, sebelum pertikaian memaksa persoalan itu.",
+        },
+      },
+    },
+    excerpt:
+      "Family can be the best team an owner has, but a disagreement about the shop does not stay in the shop. This guide helps Malaysian SMEs agree roles and decision rights, separate family and business money, pay relatives fairly, handle disagreements, plan for illness and succession, and know when to bring in an outside adviser.",
+    body: `Many Malaysian businesses start at the kitchen table, with a spouse, a parent, a sibling, or a grown-up child pitching in. Family can be the best team an owner has: trusted, flexible, and ready to work late when it counts. It can also be the hardest, because a disagreement about the shop does not stay in the shop, and a disagreement at home follows you to work.
+
+You do not need to give up working with family. You need to give the business its own structure: clear roles, separate money, fair pay, written agreements, and boundaries that protect both the business and the relationships. This guide shows how to agree roles and decision rights, keep family money and business money apart, pay relatives fairly, handle disagreements, plan for illness and succession, and know when to bring in an outside voice.
+
+This is general information, not legal, tax, or employment advice. Rules on employing relatives, wages, statutory contributions, tax treatment of family payments, ownership, and inheritance can change and depend on your situation, so confirm what applies with the relevant authority or an adviser before you decide how to pay family members or share ownership.
+
+## 1. Understand why family businesses are strong and fragile at once
+
+### Strengths are real
+Family members often share trust, long hours, and a common goal, and they may be willing to accept less pay while the business grows.
+
+### Roles blur easily
+When everyone does everything, nobody is clearly responsible, and small problems become family arguments.
+
+### Money and emotion mix
+Decisions about pay, profit, and who gets what can feel personal. Keeping them in writing keeps them fair.
+
+### The business affects the family
+Stress at work comes home, and tension at home comes to work. Our guide on staff wellbeing and mental health at work explains why looking after people matters.
+
+### Structure protects relationships
+A clear structure is not a sign of distrust. It protects the people you love from misunderstandings.
+
+## 2. Agree clear roles and decision rights
+
+### Agree who decides what
+Agree who decides what, and write it down, before disagreements force the question. For example, one person may decide on buying stock, another on hiring, and big decisions may need both.
+
+### Give each person a role title and a list of duties
+Even in a two-person business, a short job description removes guesswork. Our guide on standard operating procedures and checklists explains how to write simple duties.
+
+### Decide how big decisions are made
+Choose a method for large spending, new products, loans, and hiring, such as discussing and agreeing together, or one person having the final say.
+
+### Keep a regular business meeting
+A weekly sit-down at a fixed time, away from home, keeps business talk out of dinner. Our guide on weekly planning and time management for business owners explains how to run it.
+
+### Review roles as the business grows
+What worked at the start may not fit later, so revisit roles every year.
+
+## 3. Keep family money and business money apart
+
+### Use a separate business bank account
+Mixing money makes it impossible to see how the business is doing. Our guide on opening a business bank account in Malaysia explains how.
+
+### Pay yourself and family in a planned way
+Take a set amount at regular times, rather than dipping into the till. Our guide on managing cash flow explains why this protects the business.
+
+### Record every transaction
+Note when the business pays for something personal, or when family lends money to the business, and treat loans clearly. Our guide on bookkeeping and accounting basics explains how.
+
+### Agree what the business will and will not pay for
+Decide in advance whether the business covers phone bills, vehicles, or meals, and confirm the tax treatment with an accountant.
+
+### Plan for tight months
+Agree how the household will cope if the business has a slow month, so a bad month does not become a crisis. Our guide on planning for festive peaks and slow seasons explains how to prepare.
+
+## 4. Pay family members fairly and keep records
+
+### Pay for the work, not the relationship
+Decide pay based on the role, the hours, and the market, not on who is related to whom.
+
+### Put it in writing
+Even for relatives, a short written agreement on role, hours, and pay avoids confusion. Our guide on hiring your first employee explains the main steps.
+
+### Keep proper payroll records
+If a relative works in the business, confirm how wages, contributions, and records should be handled. Our guide on payroll basics and staff scheduling explains the main ideas, and you should confirm the current rules.
+
+### Check the tax and statutory treatment
+How family wages and benefits are treated for tax and contributions can vary, so speak to an accountant. Our guide on tax deductions and incentives for Malaysian SMEs explains the wider picture.
+
+### Avoid unpaid work that causes resentment
+Unpaid help may be fine for a short time, but long-term unpaid work often leads to hurt feelings, so agree a plan.
+
+## 5. Handle disagreements and keep work out of family time
+
+### Disagree about the idea, not the person
+Focus on the problem, such as stock levels or prices, rather than blame.
+
+### Set a rule for where business is discussed
+Agree that business talk happens at work or in the weekly meeting, not at every meal or on holidays. Our guide on workplace conflict and staff complaints explains how to keep conflict respectful.
+
+### Take a break when emotions run high
+Step away, and return to the discussion when you are calmer.
+
+### Use facts and numbers
+Sales figures, costs, and written agreements help settle debates fairly.
+
+### Protect time off
+Schedule real days off together and apart, and keep to them. Our guide on closing for holidays and taking breaks explains how to plan a proper break.
+
+## 6. Treat family staff the same as other staff
+
+### Apply the same rules to everyone
+If other staff must clock in, follow the roster, and meet targets, family should too. Our guide on employee handbook and HR policies explains how to set shared rules.
+
+### Give feedback in the same way
+Family members need honest feedback, delivered with care. Our guide on giving employee feedback and performance reviews explains how.
+
+### Avoid favouritism
+Other staff notice who gets easier hours or lighter work. Fair treatment keeps your team together. Our guide on keeping your best people explains why.
+
+### Respect each person's growth
+Family members may want their own careers. Talk openly about whether they see a long-term future in the business.
+
+### Keep customers' experience consistent
+Customers should receive the same service whoever serves them. Our guide on customer service standards and training explains how.
+
+## 7. Plan for illness, retirement, and who takes over
+
+### Plan for the unexpected
+Decide who can run the business, sign documents, and access accounts if you are unwell. Our guide on business continuity planning explains how to prepare.
+
+### Talk about succession early
+If you hope a child or relative will take over, discuss it openly, including what they want. Our guide on selling a business or succession planning in Malaysia explains the main options.
+
+### Be fair about ownership
+If several family members expect a share, confirm how ownership and inheritance rules apply and what is fair. Our guide on business partners and shareholder agreements explains how to write clear agreements.
+
+> A family business thrives when love and structure work together, so agree who does what, keep money clear, write key decisions down, and protect time away from the shop.
+
+### Keep key documents safe
+Store registration papers, agreements, and records where the right people can find them. Our guide on keeping business records explains how.
+
+### Review insurance and protection
+Check that the business and key people are covered. Our guide on business insurance for Malaysian SMEs explains what to review.
+
+## 8. Know when to bring in an outside voice
+
+### Use a neutral adviser
+An accountant, lawyer, or mentor can help with money, ownership, and conflict, because they have no stake in family dynamics. Our guide on working with professional advisers explains how to choose one.
+
+### Ask a trusted mentor
+Another family business owner can share what worked for them.
+
+### Hold a yearly review
+Once a year, review roles, pay, goals, and how everyone feels. Our guide on tracking business performance with KPIs explains how to review results.
+
+### Write agreements before they are needed
+Agree on what happens if someone wants to leave, retire, or sell their share, while relations are good.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants, advisers, and mentors near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make in family businesses
+
+- **Leaving roles and decisions unspoken.** When everyone does everything, arguments grow, so agree who decides what and write it down.
+- **Mixing family and business money.** It hides the true results and creates tension, so use a separate account and record every transaction.
+- **Avoiding hard conversations about pay and succession.** Silence builds resentment, so talk early and put agreements in writing.
+
+## Where to start
+
+- **This week:** Write down each person's role and who decides what.
+- **Next:** Open or tidy a separate business account and agree a regular pay for owners.
+- **Then:** Put pay and duties for family members in a short written agreement.
+- **Every year:** Hold a review of roles, pay, goals, and succession plans, with an adviser if helpful.
+
+A family business can be a lasting source of pride and security. Give it a clear structure, keep money and roles clear, and protect the relationships that matter most.`,
+    faqs: [
+      {
+        question: "Why do family businesses cause so much tension?",
+        answer:
+          "Roles blur when everyone does everything, money and emotion mix, and stress flows between home and work. A clear structure, with defined roles, separate money, and written agreements, protects both the business and the relationships.",
+      },
+      {
+        question: "How should we divide roles and decisions?",
+        answer:
+          "Agree who decides what and write it down, give each person a role title and a list of duties, choose a method for big decisions such as spending, hiring, and loans, hold a regular meeting away from home, and review roles each year.",
+      },
+      {
+        question: "Should family money and business money be kept separate?",
+        answer:
+          "Yes. Use a separate business bank account, pay owners a set amount at regular times, record every transaction including loans from family, and agree what the business will and will not pay for. Confirm the tax treatment with an accountant.",
+      },
+      {
+        question: "How should I pay family members?",
+        answer:
+          "Base pay on the role, hours, and market, put it in a short written agreement, and keep proper payroll records. Rules on wages, contributions, and tax treatment of family payments can change, so confirm them with the relevant authority or an accountant.",
+      },
+      {
+        question: "Is it fine to have family help without pay?",
+        answer:
+          "For a short time it may be, but long-term unpaid work often leads to resentment. Agree a plan, and check how the arrangement is treated under the current rules.",
+      },
+      {
+        question: "How do we keep work from taking over family life?",
+        answer:
+          "Agree where business is discussed, such as at work or in a weekly meeting, step away when emotions run high, use facts and numbers to settle debates, and protect real days off together and apart.",
+      },
+      {
+        question: "Should family staff follow the same rules as other staff?",
+        answer:
+          "Yes. Apply the same rules on attendance, rosters, and targets, give honest feedback with care, avoid favouritism, and keep the customer experience consistent. Other staff notice unfair treatment.",
+      },
+      {
+        question: "How do we plan for illness, retirement, and succession?",
+        answer:
+          "Decide who can run the business, sign documents, and access accounts if you are unwell, discuss succession early and openly, be fair about ownership, and keep key documents safe. A neutral adviser can help with ownership, inheritance, and conflict.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "与家人或配偶共同经营企业：马来西亚中小企业的角色、资金与界限",
+        excerpt:
+          "家人可能是老板能拥有的最好的团队，但关于店里的分歧不会只留在店里。本指南帮助马来西亚中小企业约定角色和决策权，把家庭资金与企业资金分开，公平地给亲属付酬，处理分歧，为疾病和接班做计划，并知道何时引入外部顾问。",
+        body: `许多马来西亚企业从厨房的餐桌开始，由配偶、父母、兄弟姐妹或已成年的孩子来帮忙。家人可能是老板能拥有的最好的团队：值得信赖、灵活，关键时刻愿意加班。但他们也可能是最难相处的团队，因为关于店里的分歧不会只留在店里，而家里的分歧也会跟着您去上班。
+
+您不需要放弃与家人共事。您需要给企业自己的架构：清晰的角色、分开的资金、公平的薪酬、书面的协议，以及同时保护企业和人际关系的界限。本指南将介绍如何约定角色和决策权，如何把家庭资金与企业资金分开，如何公平地给亲属付酬，如何处理分歧，如何为疾病和接班做计划，以及何时引入外部的声音。
+
+这是一般性信息，不构成法律、税务或雇佣意见。关于雇用亲属、工资、法定供款、家庭支出的税务处理、所有权和继承的规定可能会改变，并取决于您的情况，所以在决定如何给家人付酬或分配所有权之前，请向相关机构或顾问确认适用的规定。
+
+## 1. 了解家族企业为什么既强大又脆弱
+
+### 优势是真实的
+家人之间往往有信任、长时间的付出和共同的目标，而且在企业成长期间可能愿意接受较低的薪酬。
+
+### 角色很容易变得模糊
+当每个人什么都做，就没有人明确负责，小问题就变成家庭争吵。
+
+### 金钱与情感交织
+关于薪酬、利润以及谁得到什么的决定可能让人觉得很私人。把它们写下来才能保持公平。
+
+### 企业会影响家庭
+工作上的压力会带回家，家里的紧张也会带到工作中。我们关于员工身心健康与职场心理健康的指南解释了为什么关心人很重要。
+
+### 架构保护关系
+清晰的架构并不是不信任的表现。它保护您所爱的人免受误会。
+
+## 2. 约定清晰的角色和决策权
+
+### 约定谁决定什么
+在分歧迫使您面对问题之前，先约定谁决定什么，并把它写下来。例如，一个人可以决定采购存货，另一个人决定聘用，而重大决定则需要两人共同同意。
+
+### 为每个人定下职称和职责清单
+即使是两个人的企业，一份简短的职责说明也能消除猜测。我们关于标准作业程序和检查清单的指南解释了如何撰写简单的职责。
+
+### 决定重大决策如何做出
+为大笔开支、新产品、贷款和聘用选定一种方法，例如一起讨论并达成一致，或由一个人拥有最终决定权。
+
+### 保持定期的业务会议
+每周在固定时间、离开家的地方坐下来谈，让业务话题远离饭桌。我们关于企业主的每周规划与时间管理的指南解释了如何进行。
+
+### 随着企业成长检视角色
+一开始行得通的，以后未必适合，所以每年重新检视角色。
+
+## 3. 把家庭资金与企业资金分开
+
+### 使用独立的企业银行账户
+把钱混在一起，会让人无法看清企业的经营状况。我们关于在马来西亚开设企业银行账户的指南解释了做法。
+
+### 有计划地给自己和家人发薪
+在固定时间领取固定金额，而不是随手从收银机里拿钱。我们关于管理现金流的指南解释了为什么这样能保护企业。
+
+### 记录每一笔交易
+记下企业何时为私人事务付款，或家人何时借钱给企业，并清楚地处理这些借款。我们关于簿记和会计基础的指南解释了做法。
+
+### 约定企业会付和不会付什么
+提前决定企业是否承担电话费、车辆或餐费，并向会计师确认税务处理。
+
+### 为紧缩的月份做好计划
+约定当企业遇到淡月时，家庭将如何应付，这样一个坏月份就不会演变成危机。我们关于规划节庆高峰和淡季的指南解释了如何准备。
+
+## 4. 公平地给家人付酬并保留记录
+
+### 为工作付酬，而不是为关系付酬
+根据角色、工时和市场水平来决定薪酬，而不是看谁和谁有亲戚关系。
+
+### 写成书面
+即使是亲属，一份关于角色、工时和薪酬的简短书面协议也能避免混乱。我们关于聘请第一名员工的指南解释了主要步骤。
+
+### 保存妥善的薪资记录
+如果亲属在企业里工作，请确认工资、供款和记录应如何处理。我们关于薪资基础和员工排班的指南解释了主要概念，您应该确认当前的规定。
+
+### 查证税务和法定处理
+家人的工资和福利在税务和供款方面如何处理可能有所不同，所以请咨询会计师。我们关于马来西亚中小企业税务扣除和优惠的指南解释了更大的图景。
+
+### 避免会造成怨恨的无薪工作
+无薪的帮忙在短期内也许没问题，但长期的无薪工作往往会伤感情，所以请约定一个计划。
+
+## 5. 处理分歧并让工作远离家庭时间
+
+### 针对想法而不是针对人争论
+把重点放在问题上，例如库存水平或价格，而不是责怪。
+
+### 订下谈论业务的地点规则
+约定业务话题在工作场所或每周会议上谈，而不是每顿饭或假期都谈。我们关于职场冲突和员工投诉的指南解释了如何让冲突保持互相尊重。
+
+### 情绪激动时先停一停
+先离开一下，等冷静些再回来讨论。
+
+### 用事实和数字说话
+销售数字、成本和书面协议有助于公平地解决争论。
+
+### 保护休息时间
+安排真正的休息日，一起的和各自的都要，并严格遵守。我们关于休业与休息的指南解释了如何规划一次真正的休息。
+
+## 6. 像对待其他员工一样对待家人
+
+### 对每个人适用相同的规则
+如果其他员工必须打卡、遵守排班并达成目标，家人也应该如此。我们关于员工手册和人事政策的指南解释了如何订立共同的规则。
+
+### 以同样的方式给予反馈
+家人需要诚实的反馈，并且要用心地表达。我们关于给予员工反馈和绩效评估的指南解释了做法。
+
+### 避免偏袒
+其他员工会注意到谁的工时更轻松或工作更轻。公平的对待能让团队团结在一起。我们关于留住最佳员工的指南解释了原因。
+
+### 尊重每个人的成长
+家人可能想要有自己的事业。坦诚地谈谈他们是否看到自己在企业里有长远的未来。
+
+### 保持顾客体验一致
+无论由谁服务，顾客都应该得到相同的服务。我们关于客户服务标准和培训的指南解释了做法。
+
+## 7. 为疾病、退休和接班做计划
+
+### 为意外做好计划
+决定如果您身体不适，谁可以经营企业、签署文件和动用账户。我们关于业务持续计划的指南解释了如何准备。
+
+### 及早谈接班
+如果您希望孩子或亲属接手，请公开讨论，包括他们想要什么。我们关于在马来西亚出售企业或接班规划的指南解释了主要选项。
+
+### 对所有权保持公平
+如果有几位家人期望分得股份，请确认所有权和继承规定如何适用，以及什么才是公平的。我们关于商业合伙人和股东协议的指南解释了如何撰写清晰的协议。
+
+> 当爱与架构并行时，家族企业才会兴旺，所以请约定谁做什么，保持资金清晰，把关键决定写下来，并保护离开店铺的时间。
+
+### 安全保管关键文件
+把注册文件、协议和记录存放在合适的人能找到的地方。我们关于企业记录的保存的指南解释了做法。
+
+### 检视保险和保障
+检查企业和关键人员是否已有保障。我们关于马来西亚中小企业商业保险的指南解释了该检视什么。
+
+## 8. 知道何时引入外部的声音
+
+### 使用中立的顾问
+会计师、律师或导师可以在资金、所有权和冲突方面提供帮助，因为他们与家庭关系没有利害关系。我们关于与专业顾问合作的指南解释了如何选择。
+
+### 请教信得过的导师
+另一位家族企业的老板可以分享什么对他们有效。
+
+### 每年进行一次检视
+每年一次，检视角色、薪酬、目标以及每个人的感受。我们关于用关键绩效指标追踪企业表现的指南解释了如何检视成果。
+
+### 在需要之前先写好协议
+趁关系良好时，约定如果有人想离开、退休或出售自己的股份，会怎么处理。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的会计师、顾问和导师，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在家族企业中常犯的错误
+
+- **对角色和决策只字不提。** 当每个人什么都做，争吵就会增加，所以请约定谁决定什么并写下来。
+- **把家庭和企业的资金混在一起。** 这会掩盖真实的成果并制造紧张，所以请使用独立账户并记录每一笔交易。
+- **回避关于薪酬和接班的艰难对话。** 沉默会积累怨恨，所以请及早谈并把协议写成书面。
+
+## 从哪里开始
+
+- **本周：** 写下每个人的角色以及谁决定什么。
+- **接下来：** 开设或整理一个独立的企业账户，并约定老板们的定期薪酬。
+- **然后：** 把家人的薪酬和职责写成一份简短的书面协议。
+- **每年：** 检视角色、薪酬、目标和接班计划，必要时请顾问参与。
+
+家族企业可以成为持久的骄傲和安全感的来源。给它一个清晰的架构，保持资金和角色清晰，并保护最重要的人际关系。`,
+        faqs: [
+          {
+            question: "为什么家族企业会引起这么多紧张？",
+            answer:
+              "当每个人什么都做时，角色就会模糊，金钱和情感交织，压力在家庭和工作之间流动。清晰的架构，包括明确的角色、分开的资金和书面协议，能同时保护企业和人际关系。",
+          },
+          {
+            question: "我们应该如何分配角色和决策？",
+            answer:
+              "约定谁决定什么并写下来，为每个人定下职称和职责清单，为开支、聘用和贷款等重大决定选定一种方法，在家以外定期开会，并每年检视角色。",
+          },
+          {
+            question: "家庭资金和企业资金应该分开吗？",
+            answer:
+              "应该。使用独立的企业银行账户，在固定时间给老板发固定金额，记录每一笔交易，包括来自家人的借款，并约定企业会付和不会付什么。请向会计师确认税务处理。",
+          },
+          {
+            question: "我应该如何给家人付酬？",
+            answer:
+              "根据角色、工时和市场水平来决定薪酬，把它写成一份简短的书面协议，并保存妥善的薪资记录。关于工资、供款以及家庭支出的税务处理的规定可能会改变，所以请向相关机构或会计师确认。",
+          },
+          {
+            question: "让家人无薪帮忙可以吗？",
+            answer:
+              "短期内也许可以，但长期的无薪工作往往会造成怨恨。请约定一个计划，并查明这种安排在当前规定下如何处理。",
+          },
+          {
+            question: "我们如何避免工作占据家庭生活？",
+            answer:
+              "约定在哪里谈业务，例如在工作场所或每周会议上，情绪激动时先停一停，用事实和数字来解决争论，并保护好一起的和各自的真正休息日。",
+          },
+          {
+            question: "家人员工应该和其他员工遵守同样的规则吗？",
+            answer:
+              "应该。在出勤、排班和目标上适用相同的规则，用心地给予诚实的反馈，避免偏袒，并保持顾客体验一致。其他员工会注意到不公平的对待。",
+          },
+          {
+            question: "我们如何为疾病、退休和接班做计划？",
+            answer:
+              "决定如果您身体不适，谁可以经营企业、签署文件和动用账户，及早而公开地讨论接班，对所有权保持公平，并安全保管关键文件。中立的顾问可以在所有权、继承和冲突方面提供帮助。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menjalankan Perniagaan bersama Keluarga atau Pasangan: Peranan, Wang dan Sempadan untuk PKS Malaysia",
+        excerpt:
+          "Keluarga boleh menjadi pasukan terbaik yang dimiliki seorang pemilik, tetapi perselisihan tentang kedai tidak kekal di kedai. Panduan ini membantu PKS Malaysia bersetuju tentang peranan dan hak membuat keputusan, mengasingkan wang keluarga daripada wang perniagaan, membayar saudara-mara dengan adil, menangani perselisihan, merancang untuk sakit dan penggantian, dan mengetahui bila hendak membawa masuk penasihat luar.",
+        body: `Banyak perniagaan Malaysia bermula di meja dapur, dengan pasangan, ibu bapa, adik-beradik atau anak dewasa yang membantu. Keluarga boleh menjadi pasukan terbaik yang dimiliki seorang pemilik: dipercayai, fleksibel, dan sedia bekerja lewat apabila diperlukan. Ia juga boleh menjadi yang paling sukar, kerana perselisihan tentang kedai tidak kekal di kedai, dan perselisihan di rumah mengikut anda ke tempat kerja.
+
+Anda tidak perlu berhenti bekerja dengan keluarga. Anda perlu memberi perniagaan struktur sendiri: peranan yang jelas, wang yang berasingan, gaji yang adil, perjanjian bertulis, dan sempadan yang melindungi perniagaan dan hubungan. Panduan ini menunjukkan cara bersetuju tentang peranan dan hak membuat keputusan, mengasingkan wang keluarga daripada wang perniagaan, membayar saudara-mara dengan adil, menangani perselisihan, merancang untuk sakit dan penggantian, dan mengetahui bila hendak membawa masuk suara luar.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau pekerjaan. Peraturan mengenai pengambilan saudara-mara bekerja, gaji, caruman berkanun, layanan cukai bagi bayaran keluarga, pemilikan dan pusaka boleh berubah dan bergantung pada keadaan anda, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda memutuskan cara membayar ahli keluarga atau berkongsi pemilikan.
+
+## 1. Fahami mengapa perniagaan keluarga kuat dan rapuh pada masa yang sama
+
+### Kekuatannya nyata
+Ahli keluarga sering berkongsi kepercayaan, waktu kerja yang panjang dan matlamat bersama, dan mereka mungkin sanggup menerima gaji yang lebih rendah semasa perniagaan berkembang.
+
+### Peranan mudah menjadi kabur
+Apabila semua orang melakukan segala-galanya, tiada siapa yang bertanggungjawab dengan jelas, dan masalah kecil menjadi pertengkaran keluarga.
+
+### Wang dan perasaan bercampur
+Keputusan tentang gaji, keuntungan dan siapa mendapat apa boleh terasa peribadi. Menulisnya memastikan ia adil.
+
+### Perniagaan menjejaskan keluarga
+Tekanan di tempat kerja dibawa pulang, dan ketegangan di rumah dibawa ke tempat kerja. Panduan kami tentang kesejahteraan kakitangan dan kesihatan mental di tempat kerja menerangkan mengapa menjaga orang itu penting.
+
+### Struktur melindungi hubungan
+Struktur yang jelas bukan tanda tidak percaya. Ia melindungi orang yang anda sayangi daripada salah faham.
+
+## 2. Setujui peranan dan hak membuat keputusan yang jelas
+
+### Setujui siapa yang memutuskan apa
+Setujui siapa yang memutuskan apa, dan tuliskannya, sebelum pertikaian memaksa persoalan itu. Contohnya, seorang boleh memutuskan tentang pembelian stok, seorang lagi tentang pengambilan pekerja, dan keputusan besar mungkin memerlukan kedua-duanya.
+
+### Beri setiap orang jawatan peranan dan senarai tugas
+Malah dalam perniagaan dua orang, penerangan tugas yang ringkas menghapuskan tekaan. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara menulis tugas yang mudah.
+
+### Putuskan bagaimana keputusan besar dibuat
+Pilih kaedah untuk perbelanjaan besar, produk baharu, pinjaman dan pengambilan pekerja, seperti berbincang dan bersetuju bersama, atau seorang mempunyai kata putus.
+
+### Adakan mesyuarat perniagaan berkala
+Perjumpaan mingguan pada waktu tetap, jauh dari rumah, mengelakkan perbualan perniagaan di meja makan. Panduan kami tentang perancangan mingguan dan pengurusan masa untuk pemilik perniagaan menerangkan cara menjalankannya.
+
+### Semak peranan apabila perniagaan berkembang
+Apa yang berjaya pada permulaan mungkin tidak sesuai kemudian, jadi semak semula peranan setiap tahun.
+
+## 3. Asingkan wang keluarga daripada wang perniagaan
+
+### Gunakan akaun bank perniagaan yang berasingan
+Mencampurkan wang menjadikan mustahil untuk melihat bagaimana perniagaan berjalan. Panduan kami tentang membuka akaun bank perniagaan di Malaysia menerangkan caranya.
+
+### Bayar diri anda dan keluarga dengan terancang
+Ambil jumlah tetap pada waktu tetap, dan bukannya mencedok daripada mesin tunai. Panduan kami tentang menguruskan aliran tunai menerangkan mengapa ini melindungi perniagaan.
+
+### Rekodkan setiap urus niaga
+Catat apabila perniagaan membayar untuk sesuatu yang peribadi, atau apabila keluarga meminjamkan wang kepada perniagaan, dan layan pinjaman dengan jelas. Panduan kami tentang asas simpan kira dan perakaunan menerangkan caranya.
+
+### Setujui apa yang akan dan tidak akan dibayar oleh perniagaan
+Putuskan terlebih dahulu sama ada perniagaan menanggung bil telefon, kenderaan atau makanan, dan sahkan layanan cukai dengan akauntan.
+
+### Rancang untuk bulan yang sukar
+Setujui bagaimana isi rumah akan menghadapinya jika perniagaan mengalami bulan yang perlahan, supaya bulan yang buruk tidak menjadi krisis. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan cara bersedia.
+
+## 4. Bayar ahli keluarga dengan adil dan simpan rekod
+
+### Bayar untuk kerja, bukan untuk hubungan
+Tentukan gaji berdasarkan peranan, jam dan pasaran, bukan berdasarkan siapa berkaitan dengan siapa.
+
+### Letakkan secara bertulis
+Malah untuk saudara-mara, perjanjian bertulis yang ringkas tentang peranan, jam dan gaji mengelakkan kekeliruan. Panduan kami tentang mengambil pekerja pertama anda menerangkan langkah utama.
+
+### Simpan rekod gaji yang betul
+Jika saudara-mara bekerja dalam perniagaan, sahkan bagaimana gaji, caruman dan rekod patut dikendalikan. Panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan idea utama, dan anda patut mengesahkan peraturan semasa.
+
+### Semak layanan cukai dan berkanun
+Bagaimana gaji dan faedah keluarga dilayan untuk cukai dan caruman boleh berbeza, jadi bercakap dengan akauntan. Panduan kami tentang potongan dan insentif cukai untuk PKS Malaysia menerangkan gambaran yang lebih luas.
+
+### Elakkan kerja tanpa gaji yang menimbulkan rasa dendam
+Bantuan tanpa gaji mungkin tidak mengapa untuk seketika, tetapi kerja tanpa gaji jangka panjang sering membawa kepada perasaan terguris, jadi setujui satu pelan.
+
+## 5. Tangani perselisihan dan jauhkan kerja daripada masa keluarga
+
+### Berselisih tentang idea, bukan orangnya
+Tumpukan pada masalah, seperti paras stok atau harga, dan bukannya menyalahkan.
+
+### Tetapkan peraturan tentang di mana perniagaan dibincangkan
+Setujui bahawa perbualan perniagaan berlaku di tempat kerja atau dalam mesyuarat mingguan, bukan pada setiap hidangan atau semasa cuti. Panduan kami tentang konflik tempat kerja dan aduan kakitangan menerangkan cara memastikan konflik kekal penuh hormat.
+
+### Berehat apabila emosi memuncak
+Beredar seketika, dan kembali kepada perbincangan apabila anda lebih tenang.
+
+### Gunakan fakta dan angka
+Angka jualan, kos dan perjanjian bertulis membantu menyelesaikan perdebatan dengan adil.
+
+### Lindungi masa rehat
+Jadualkan hari cuti sebenar bersama dan berasingan, dan patuhinya. Panduan kami tentang menutup untuk cuti dan berehat menerangkan cara merancang rehat yang sebenar.
+
+## 6. Layan kakitangan keluarga sama seperti kakitangan lain
+
+### Gunakan peraturan yang sama untuk semua orang
+Jika kakitangan lain mesti merekod kehadiran, mengikut roster dan mencapai sasaran, keluarga juga patut berbuat demikian. Panduan kami tentang buku panduan pekerja dan dasar HR menerangkan cara menetapkan peraturan bersama.
+
+### Beri maklum balas dengan cara yang sama
+Ahli keluarga memerlukan maklum balas yang jujur, disampaikan dengan penuh perhatian. Panduan kami tentang memberi maklum balas kakitangan dan penilaian prestasi menerangkan caranya.
+
+### Elakkan pilih kasih
+Kakitangan lain perasan siapa yang mendapat waktu yang lebih mudah atau kerja yang lebih ringan. Layanan yang adil mengekalkan pasukan anda bersama. Panduan kami tentang mengekalkan orang terbaik anda menerangkan sebabnya.
+
+### Hormati pertumbuhan setiap orang
+Ahli keluarga mungkin mahukan kerjaya sendiri. Bincang secara terbuka sama ada mereka melihat masa depan jangka panjang dalam perniagaan.
+
+### Pastikan pengalaman pelanggan konsisten
+Pelanggan patut menerima perkhidmatan yang sama siapa pun yang melayan mereka. Panduan kami tentang standard dan latihan perkhidmatan pelanggan menerangkan caranya.
+
+## 7. Rancang untuk sakit, persaraan dan siapa yang mengambil alih
+
+### Rancang untuk perkara yang tidak dijangka
+Putuskan siapa yang boleh menjalankan perniagaan, menandatangani dokumen dan mengakses akaun jika anda tidak sihat. Panduan kami tentang perancangan kesinambungan perniagaan menerangkan cara bersedia.
+
+### Bincang tentang penggantian lebih awal
+Jika anda berharap anak atau saudara akan mengambil alih, bincangkannya secara terbuka, termasuk apa yang mereka mahukan. Panduan kami tentang menjual perniagaan atau perancangan penggantian di Malaysia menerangkan pilihan utama.
+
+### Berlaku adil tentang pemilikan
+Jika beberapa ahli keluarga menjangka bahagian, sahkan bagaimana peraturan pemilikan dan pusaka terpakai dan apa yang adil. Panduan kami tentang rakan kongsi perniagaan dan perjanjian pemegang saham menerangkan cara menulis perjanjian yang jelas.
+
+> Perniagaan keluarga berkembang apabila kasih sayang dan struktur berfungsi bersama, jadi setujui siapa melakukan apa, pastikan wang jelas, tuliskan keputusan utama, dan lindungi masa jauh dari kedai.
+
+### Simpan dokumen utama dengan selamat
+Simpan kertas pendaftaran, perjanjian dan rekod di tempat yang boleh ditemui oleh orang yang betul. Panduan kami tentang menyimpan rekod perniagaan menerangkan caranya.
+
+### Semak insurans dan perlindungan
+Semak bahawa perniagaan dan orang utama dilindungi. Panduan kami tentang insurans perniagaan untuk PKS Malaysia menerangkan apa yang perlu disemak.
+
+## 8. Ketahui bila hendak membawa masuk suara luar
+
+### Gunakan penasihat yang neutral
+Akauntan, peguam atau mentor boleh membantu dengan wang, pemilikan dan konflik, kerana mereka tiada kepentingan dalam dinamik keluarga. Panduan kami tentang bekerja dengan penasihat profesional menerangkan cara memilih seorang.
+
+### Tanya mentor yang dipercayai
+Pemilik perniagaan keluarga yang lain boleh berkongsi apa yang berkesan untuk mereka.
+
+### Adakan semakan tahunan
+Setahun sekali, semak peranan, gaji, matlamat dan perasaan semua orang. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara menyemak hasil.
+
+### Tulis perjanjian sebelum ia diperlukan
+Setujui apa yang berlaku jika seseorang mahu berhenti, bersara atau menjual bahagiannya, semasa hubungan baik.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan, penasihat dan mentor berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dalam perniagaan keluarga
+
+- **Membiarkan peranan dan keputusan tidak disebut.** Apabila semua orang melakukan segala-galanya, pertengkaran bertambah, jadi setujui siapa yang memutuskan apa dan tuliskannya.
+- **Mencampurkan wang keluarga dan perniagaan.** Ia menyembunyikan hasil sebenar dan mewujudkan ketegangan, jadi gunakan akaun berasingan dan rekodkan setiap urus niaga.
+- **Mengelak perbualan sukar tentang gaji dan penggantian.** Kebisuan membina rasa dendam, jadi bercakap awal dan letakkan perjanjian secara bertulis.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Tuliskan peranan setiap orang dan siapa yang memutuskan apa.
+- **Seterusnya:** Buka atau kemaskan akaun perniagaan yang berasingan dan setujui gaji tetap untuk pemilik.
+- **Kemudian:** Letakkan gaji dan tugas ahli keluarga dalam perjanjian bertulis yang ringkas.
+- **Setiap tahun:** Adakan semakan peranan, gaji, matlamat dan pelan penggantian, dengan penasihat jika membantu.
+
+Perniagaan keluarga boleh menjadi sumber kebanggaan dan keselamatan yang berkekalan. Berikan ia struktur yang jelas, pastikan wang dan peranan jelas, dan lindungi hubungan yang paling penting.`,
+        faqs: [
+          {
+            question: "Mengapa perniagaan keluarga menyebabkan begitu banyak ketegangan?",
+            answer:
+              "Peranan menjadi kabur apabila semua orang melakukan segala-galanya, wang dan perasaan bercampur, dan tekanan mengalir antara rumah dan tempat kerja. Struktur yang jelas, dengan peranan yang ditentukan, wang yang berasingan dan perjanjian bertulis, melindungi perniagaan dan hubungan.",
+          },
+          {
+            question: "Bagaimana kami patut membahagikan peranan dan keputusan?",
+            answer:
+              "Setujui siapa yang memutuskan apa dan tuliskannya, beri setiap orang jawatan peranan dan senarai tugas, pilih kaedah untuk keputusan besar seperti perbelanjaan, pengambilan pekerja dan pinjaman, adakan mesyuarat berkala jauh dari rumah, dan semak peranan setiap tahun.",
+          },
+          {
+            question: "Patutkah wang keluarga dan wang perniagaan diasingkan?",
+            answer:
+              "Ya. Gunakan akaun bank perniagaan yang berasingan, bayar pemilik jumlah tetap pada waktu tetap, rekodkan setiap urus niaga termasuk pinjaman daripada keluarga, dan setujui apa yang akan dan tidak akan dibayar oleh perniagaan. Sahkan layanan cukai dengan akauntan.",
+          },
+          {
+            question: "Bagaimana saya patut membayar ahli keluarga?",
+            answer:
+              "Dasarkan gaji pada peranan, jam dan pasaran, letakkan dalam perjanjian bertulis yang ringkas, dan simpan rekod gaji yang betul. Peraturan mengenai gaji, caruman dan layanan cukai bagi bayaran keluarga boleh berubah, jadi sahkan dengan pihak berkuasa berkaitan atau akauntan.",
+          },
+          {
+            question: "Adakah tidak mengapa jika keluarga membantu tanpa gaji?",
+            answer:
+              "Untuk seketika mungkin boleh, tetapi kerja tanpa gaji jangka panjang sering membawa kepada rasa dendam. Setujui satu pelan, dan semak bagaimana susunan itu dilayan di bawah peraturan semasa.",
+          },
+          {
+            question: "Bagaimana kami menghalang kerja daripada menguasai kehidupan keluarga?",
+            answer:
+              "Setujui di mana perniagaan dibincangkan, seperti di tempat kerja atau dalam mesyuarat mingguan, beredar apabila emosi memuncak, gunakan fakta dan angka untuk menyelesaikan perdebatan, dan lindungi hari cuti sebenar bersama dan berasingan.",
+          },
+          {
+            question: "Patutkah kakitangan keluarga mengikut peraturan yang sama seperti kakitangan lain?",
+            answer:
+              "Ya. Gunakan peraturan yang sama tentang kehadiran, roster dan sasaran, beri maklum balas yang jujur dengan penuh perhatian, elakkan pilih kasih, dan pastikan pengalaman pelanggan konsisten. Kakitangan lain perasan layanan yang tidak adil.",
+          },
+          {
+            question: "Bagaimana kami merancang untuk sakit, persaraan dan penggantian?",
+            answer:
+              "Putuskan siapa yang boleh menjalankan perniagaan, menandatangani dokumen dan mengakses akaun jika anda tidak sihat, bincang tentang penggantian lebih awal dan secara terbuka, berlaku adil tentang pemilikan, dan simpan dokumen utama dengan selamat. Penasihat neutral boleh membantu dengan pemilikan, pusaka dan konflik.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "community-involvement-sponsorships-and-charitable-giving-for-malaysian-smes",
+    title: "Community Involvement, Sponsorships, and Charitable Giving for Malaysian SMEs",
+    seoTitle: "Community Involvement and Charitable Giving for SMEs",
+    seoDescription:
+      "Give back the right way: choose fitting causes, set a yearly budget, check organisations, keep gifts apart from business favours and record them.",
+    coverImage: {
+      file: "community-involvement-sponsorships-and-charitable-giving-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Three volunteers in white t-shirts and lanyards sorting food and clothes into cardboard boxes labelled DONATIONS, wearing blue gloves, with a clothing rail behind them",
+      altTranslations: {
+        zh: "三位身穿白色T恤、挂着挂绳的志愿者戴着蓝色手套，把食物和衣物分装进贴有“DONATIONS”标签的纸箱里，身后是一个衣架",
+        ms: "Tiga sukarelawan berbaju-T putih dan bertali leher memakai sarung tangan biru menyusun makanan dan pakaian ke dalam kotak kadbod berlabel DONATIONS, dengan rak pakaian di belakang mereka",
+      },
+    },
+    contentImages: {
+      packing: {
+        file: "community-involvement-sponsorships-and-charitable-giving-for-malaysian-smes-packing.webp",
+        mimeType: "image/webp",
+        alt: "Four volunteers in light blue sweatshirts marked VOLUNTEER packing fruit, vegetables and milk into cardboard boxes at a white table, one of them noting on a clipboard",
+        altTranslations: {
+          zh: "四位身穿印有“VOLUNTEER”字样浅蓝色卫衣的志愿者，在白色桌子旁把水果、蔬菜和牛奶装进纸箱，其中一人在写字板上做记录",
+          ms: "Empat sukarelawan berbaju sweater biru muda bertulis VOLUNTEER mengemas buah-buahan, sayur-sayuran dan susu ke dalam kotak kadbod di meja putih, seorang daripadanya mencatat pada papan klip",
+        },
+        after: "Set a yearly giving budget and treat it like any other business expense.",
+        afterTranslations: {
+          zh: "设定每年的捐赠预算，并把它当作其他任何企业开支一样对待。",
+          ms: "Tetapkan bajet pemberian tahunan dan anggapnya seperti perbelanjaan perniagaan yang lain.",
+        },
+      },
+    },
+    excerpt:
+      "Giving back builds trust and goodwill that advertising cannot buy, while doing real good. This guide helps Malaysian SMEs choose causes that fit their values and customers, find small affordable ways to help, set a giving budget, check the organisations they support, keep gifts separate from business favours, record what they give, and tell their story honestly.",
+    body: `Malaysian communities have a long tradition of helping each other, from sharing food at festivals to supporting a local school team or a neighbour in need. Small businesses are part of that tradition. The shop that sponsors a children's sports day or donates food to a charity kitchen becomes part of the neighbourhood's story, and customers notice.
+
+Giving back does not require a large budget or a public campaign. A few well-chosen, honest acts of support can build trust and goodwill that advertising cannot buy, while doing real good. This guide shows how to choose causes that fit your values and customers, find small affordable ways to help, set a giving budget, work with trusted organisations, keep gifts separate from business decisions, record what you give, and tell your story without exploiting a cause.
+
+This is general information, not legal or tax advice. Rules on donations, tax treatment and receipts, fundraising, permits for collections and events, and charitable status can change and differ by situation, so confirm what applies with the relevant authority or an adviser before you donate, sponsor, or collect money from customers.
+
+## 1. Understand why giving back matters
+
+### It builds trust beyond marketing
+Customers remember businesses that care about their community, especially when the care is consistent and genuine. Our guide on building a brand on a small budget explains how values shape a brand.
+
+### It strengthens local relationships
+Supporting local schools, clubs, and neighbours builds goodwill with the people around your business. Our guide on working with local councils and neighbours explains why good relations matter.
+
+### It motivates your team
+Staff are often proud to work for a business that helps others, and may want to take part. Our guide on keeping your best people explains what keeps staff engaged.
+
+### It does real good
+Whatever the business benefit, the first purpose should be to help.
+
+### It does not need to be big
+Small, steady support is better than a large, one-off gesture that is never repeated.
+
+## 2. Choose causes that fit your values and customers
+
+### Start with what you care about
+Choose a cause you genuinely believe in, such as education, food support, the elderly, animals, or the environment.
+
+### Think about your customers and community
+Support causes relevant to the people you serve. Malaysia is a multicultural society, so consider groups across communities. Our guide on serving a multicultural market and tourists explains how to be inclusive.
+
+### Look for a natural link
+A bakery might donate bread, a printer might print posters for a charity, and a tuition centre might offer free lessons. Your skills and products are often your best contribution.
+
+### Be consistent
+Supporting one or two causes well is better than many causes thinly.
+
+### Ask your team
+Staff may know causes in their own communities that deserve support.
+
+## 3. Find small, affordable ways to help
+
+### Donate goods or services
+Surplus stock, a free service, or your premises for an event can help without cash. Our guide on reducing waste and spoilage explains how to handle surplus safely.
+
+### Offer your time
+Volunteer as a team for a day, and give staff time off to take part, if you can.
+
+### Sponsor a local event
+A modest sponsorship of a school event, a sports day, or a community festival can reach many people. Our guide on hosting events, workshops, and open days explains how events work.
+
+### Round up or match donations
+Customers can add a small amount at checkout, and you can match it. Be clear about how the money is used, and confirm any rules on collecting money.
+
+### Invite customers to join in
+A collection box for pre-loved items or a community day can let customers take part, if you handle it safely. Check any rules on collections and events first.
+
+### Share skills
+Offer free advice or training to small groups or young people. Our guide on training your team with HRD Corp explains the wider value of learning.
+
+## 4. Set a giving budget
+
+### Set a giving budget
+Set a yearly giving budget and treat it like any other business expense. Decide what share of profit or revenue you can comfortably give, and keep within it.
+
+### Plan the year
+Choose a few moments, such as festive periods, school terms, or special causes, and plan your giving around them. Our guide on planning for festive peaks and slow seasons explains how to plan ahead.
+
+### Do not give what you cannot afford
+Generosity that damages your cash flow helps no one. Our guide on budgeting and forecasting for small businesses explains how to set limits.
+
+### Keep a small reserve for requests
+Many requests arrive unexpectedly. A small reserve lets you say yes to some without breaking the plan.
+
+### Review at year end
+Check what you gave, what it achieved, and what to change.
+
+## 5. Work with trusted organisations
+
+### Check the organisation is genuine
+Ask for its registration details, how it uses donations, and who runs it. Be cautious of high-pressure appeals or unclear accounts.
+
+### Ask how your support will be used
+A good organisation can explain clearly what your gift will do.
+
+### Prefer direct, local relationships
+Visiting a local charity or school gives you a better sense of its needs and honesty.
+
+### Put larger arrangements in writing
+For sponsorships, agree what you give, what you receive, and any use of your name. Our guide on contracts and terms for small businesses explains how to write clear terms.
+
+### Be careful with unsolicited requests
+Requests for money by phone, chat, or at the door should be checked before you pay. Our guide on cybersecurity for small businesses explains how to spot scams.
+
+## 6. Keep gifts separate from business decisions
+
+### Never give to influence a decision
+Do not donate or sponsor to win a licence, a contract, a favour, or an inspection outcome. Our guide on anti-bribery and business ethics explains where the line is.
+
+### Be especially careful with public officials
+Donations linked to officials or their causes can look improper, so seek advice and confirm the current rules.
+
+### Do not pressure suppliers or staff
+Giving should be voluntary for everyone, and nobody should feel forced to join or match.
+
+### Be transparent
+If you sponsor something, say so openly, and keep a clear record of why and how much.
+
+> The best giving is generous, steady, and honest, so choose causes you believe in, give within your means, keep it separate from business favours, and let your actions speak louder than your announcements.
+
+### Avoid conflicts of interest
+If a cause is run by someone connected to your business, record that connection and get a second opinion.
+
+## 7. Record what you give and understand the tax position
+
+### Keep a simple giving record
+Note the date, the recipient, what you gave, its value, and the reason. Our guide on keeping business records explains how to file them.
+
+### Keep receipts and acknowledgements
+Ask for a receipt or a written acknowledgement wherever possible.
+
+### Confirm the tax treatment
+Whether and how donations and sponsorships may be treated for tax can differ by recipient and type, so confirm the current position with an accountant. Our guide on tax deductions and incentives for Malaysian SMEs explains the wider picture.
+
+### Separate gifts in kind
+Record the value of goods or services you donate, and handle stock records correctly. Our guide on managing inventory and stock explains how.
+
+### Include giving in your accounts
+Track it as its own line so you can see the total. Our guide on bookkeeping and accounting basics explains how.
+
+## 8. Tell your story honestly and measure what mattered
+
+### Share without showing off
+A simple, factual post that thanks the organisation and the people involved is enough. Avoid boasting.
+
+### Respect the people you help
+Do not use photos or stories of vulnerable people without clear permission. Our guide on PDPA compliance for Malaysian SMEs explains how to handle personal information.
+
+### Do not exploit a cause
+Do not use a cause purely to sell, and be honest about how much of a sale actually goes to it. Our guide on running promotions and discounts explains how to present offers honestly.
+
+### Thank partners and staff
+Public thanks for the organisation, volunteers, and your team keeps goodwill high.
+
+### Measure what mattered
+Note the outcomes, such as people helped, staff involved, or feedback received. Our guide on tracking business performance with KPIs explains how to track results.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find community groups, accountants, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with community giving
+
+- **Giving without a plan or a limit.** Random giving drains cash and loses impact, so set a yearly budget.
+- **Skipping checks on who you are supporting.** Unclear organisations and pressure appeals cause regret, so confirm that they are genuine.
+- **Mixing giving with business favours.** Gifts tied to decisions can cause serious trouble, so keep them completely separate.
+
+## Where to start
+
+- **This week:** Decide the one or two causes you care most about.
+- **Next:** Set a modest yearly giving budget.
+- **Then:** Pick one small action, such as donating goods or sponsoring a local event, and check the organisation.
+- **Every year:** Review what you gave, record it, and decide what to continue.
+
+Giving back works best when it is genuine, steady, and within your means. Start small, check who you support, keep clear records, and let the good work speak for itself.`,
+    faqs: [
+      {
+        question: "Why should a small business give back to the community?",
+        answer:
+          "It builds trust and goodwill beyond marketing, strengthens local relationships, motivates staff, and does real good. Small, steady support is better than a large one-off gesture that is never repeated.",
+      },
+      {
+        question: "How do I choose a cause to support?",
+        answer:
+          "Start with what you genuinely care about, think about your customers and community, look for a natural link with your products or skills, support one or two causes well rather than many thinly, and ask your team for ideas.",
+      },
+      {
+        question: "What are some low-cost ways to help?",
+        answer:
+          "Donate surplus goods or a free service, volunteer as a team, sponsor a local school or community event modestly, let customers add a small amount at checkout and match it, and share skills. Check any rules on collections and events first.",
+      },
+      {
+        question: "How much should I give?",
+        answer:
+          "Set a yearly giving budget and treat it like any other business expense. Decide what share of profit or revenue you can comfortably give, plan around key moments, keep a small reserve for requests, and never give what you cannot afford.",
+      },
+      {
+        question: "How do I check that an organisation is genuine?",
+        answer:
+          "Ask for its registration details, how it uses donations, and who runs it, prefer direct local relationships, be cautious of high-pressure appeals, and put larger sponsorship arrangements in writing.",
+      },
+      {
+        question: "Can giving or sponsoring cause problems for my business?",
+        answer:
+          "Yes, if it is linked to a decision. Never give to influence a licence, a contract, a favour, or an inspection outcome, be especially careful with public officials, and confirm the current rules on gifts and ethics with an adviser.",
+      },
+      {
+        question: "Are donations and sponsorships tax-deductible?",
+        answer:
+          "It depends on the recipient and the type of support, and the rules can change. Keep receipts and acknowledgements, record what you give, and confirm the current tax treatment with an accountant.",
+      },
+      {
+        question: "How do I talk about my giving without exploiting a cause?",
+        answer:
+          "Share simply and factually, thank the organisation and people involved, get clear permission before using photos or stories of vulnerable people, and be honest about how much of any sale actually goes to the cause.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的社区参与、赞助与慈善捐赠",
+        excerpt:
+          "回馈社会能建立广告买不到的信任和好感，同时做真正的善事。本指南帮助马来西亚中小企业选择契合其价值观和顾客的善举，找到小而负担得起的帮助方式，设定捐赠预算，查证所支持的机构，把捐赠与商业人情分开，记录付出，并诚实地讲述自己的故事。",
+        body: `马来西亚社群有着互相帮助的悠久传统，从在节庆中分享食物，到支持本地学校的球队或有需要的邻居。小型企业是这个传统的一部分。赞助儿童运动会或向慈善厨房捐赠食物的商店，会成为街坊故事的一部分，而顾客是看在眼里的。
+
+回馈社会并不需要庞大的预算或公开的宣传活动。几件精心挑选、真诚的支持行动，可以建立广告买不到的信任和好感，同时做真正的善事。本指南将介绍如何选择契合您价值观和顾客的善举，找到小而负担得起的帮助方式，设定捐赠预算，与值得信赖的机构合作，把捐赠与商业决定分开，记录您的付出，以及如何诚实地讲述您的故事而不利用善举。
+
+这是一般性信息，不构成法律或税务意见。关于捐赠、税务处理和收据、筹款、募捐和活动的许可，以及慈善地位的规定可能会改变，并因情况而异，所以在捐赠、赞助或向顾客募款之前，请向相关机构或顾问确认适用的规定。
+
+## 1. 了解回馈社会为什么重要
+
+### 它建立超越营销的信任
+顾客会记住关心社群的企业，尤其是当这份关心持续而真诚时。我们关于以小预算建立品牌的指南解释了价值观如何塑造品牌。
+
+### 它加强本地的关系
+支持本地学校、社团和邻居，可以与您企业周围的人建立好感。我们关于与地方议会和邻居合作的指南解释了为什么良好的关系很重要。
+
+### 它能激励您的团队
+员工往往为在一家帮助他人的企业工作而感到自豪，也可能想要参与。我们关于留住最佳员工的指南解释了什么能让员工保持投入。
+
+### 它带来真正的善
+无论对企业有什么好处，首要的目的应该是帮助别人。
+
+### 它不需要很大
+小而持续的支持，胜过一次性却再也不重复的大手笔。
+
+## 2. 选择契合您价值观和顾客的善举
+
+### 从您关心的事情开始
+选择一个您真心相信的善举，例如教育、食物援助、长者、动物或环境。
+
+### 想想您的顾客和社群
+支持与您所服务的人相关的善举。马来西亚是个多元文化的社会，所以请考虑各个社群的团体。我们关于服务多元文化市场和游客的指南解释了如何做到包容。
+
+### 寻找自然的联系
+面包店可以捐赠面包，印刷店可以为慈善机构印制海报，补习中心可以提供免费课程。您的技能和产品往往是您最好的贡献。
+
+### 保持一致
+把一两个善举做好，胜过把许多善举做得稀薄。
+
+### 问问您的团队
+员工可能知道自己社群里值得支持的善举。
+
+## 3. 找到小而负担得起的帮助方式
+
+### 捐赠物品或服务
+多余的存货、免费的服务，或把您的场地借给活动使用，都可以在不花现金的情况下提供帮助。我们关于减少浪费和变质的指南解释了如何安全地处理剩余物。
+
+### 贡献您的时间
+以团队的身份做一天志愿者，并在可能的情况下给员工放假去参与。
+
+### 赞助本地活动
+对学校活动、运动会或社区节庆的适度赞助，可以接触到很多人。我们关于举办活动、工作坊和开放日的指南解释了活动如何运作。
+
+### 凑整或配捐
+顾客可以在结账时加捐一小笔，您也可以配捐。请清楚说明款项的用途，并确认任何关于募款的规定。
+
+### 邀请顾客参与
+如果能安全地处理，设置一个二手物品的募集箱或举办社区日，可以让顾客参与进来。请先确认任何关于募捐和活动的规定。
+
+### 分享技能
+向小团体或年轻人提供免费的建议或培训。我们关于在马来西亚通过人力资源发展局培训团队的指南解释了学习的更广泛价值。
+
+## 4. 设定捐赠预算
+
+### 设定捐赠预算
+设定每年的捐赠预算，并把它当作其他任何企业开支一样对待。决定您可以从利润或营业额中舒适地拿出多大比例，并在此范围内行事。
+
+### 规划一整年
+选几个时刻，例如节庆期间、学期或特别的善举，并围绕它们规划捐赠。我们关于规划节庆高峰和淡季的指南解释了如何提前规划。
+
+### 不要捐出您负担不起的
+损害现金流的慷慨对任何人都没有帮助。我们关于小型企业预算和预测的指南解释了如何设定限额。
+
+### 为各种请求保留一小笔储备
+许多请求是突然而来的。一小笔储备让您可以在不打乱计划的情况下答应其中一些。
+
+### 在年底检视
+检查您捐了什么、达成了什么，以及要改变什么。
+
+## 5. 与值得信赖的机构合作
+
+### 查证该机构是否真实可靠
+询问它的注册资料、如何使用捐款以及由谁管理。对高压的呼吁或不清楚的账目要保持警惕。
+
+### 询问您的支持将如何使用
+好的机构能够清楚地说明您的捐赠将起到什么作用。
+
+### 倾向于直接的本地关系
+亲自拜访本地的慈善机构或学校，能让您更了解它的需要和诚信。
+
+### 把较大的安排写成书面
+对于赞助，约定您付出什么、得到什么，以及如何使用您的名称。我们关于小型企业合约和条款的指南解释了如何撰写清晰的条款。
+
+### 对主动上门的请求要小心
+通过电话、聊天或上门提出的要钱请求，在付款之前应该先查证。我们关于小型企业网络安全的指南解释了如何识别骗局。
+
+## 6. 把捐赠与商业决定分开
+
+### 绝不为了影响决定而捐赠
+不要为了赢得牌照、合约、人情或检查结果而捐赠或赞助。我们关于反贿赂和商业道德的指南解释了界线在哪里。
+
+### 对公职人员要特别小心
+与官员或其所关心的善举有关的捐赠可能看起来不妥，所以请征求意见并确认当前的规定。
+
+### 不要向供应商或员工施压
+捐赠对每个人都应该是自愿的，没有人应该觉得被迫参加或跟着捐。
+
+### 保持透明
+如果您赞助了某样东西，请公开说明，并清楚记录原因和金额。
+
+> 最好的捐赠是慷慨、持续而诚实的，所以请选择您相信的善举，量力而为，让它与商业人情完全分开，并让行动胜过宣传。
+
+### 避免利益冲突
+如果某个善举由与您企业有关联的人管理，请记录这层关系并征求第二意见。
+
+## 7. 记录您的付出并了解税务情况
+
+### 保留简单的捐赠记录
+记下日期、受助方、您捐了什么、价值以及原因。我们关于企业记录的保存的指南解释了如何归档。
+
+### 保留收据和确认函
+尽可能索取收据或书面确认。
+
+### 查证税务处理
+捐赠和赞助是否以及如何在税务上处理，可能因受助方和类型而异，所以请向会计师确认当前的情况。我们关于马来西亚中小企业税务扣除和优惠的指南解释了更大的图景。
+
+### 把实物捐赠分开记录
+记录您所捐赠的物品或服务的价值，并正确处理库存记录。我们关于管理库存和存货的指南解释了做法。
+
+### 把捐赠纳入您的账目
+把它作为单独一项追踪，这样才能看到总额。我们关于簿记和会计基础的指南解释了做法。
+
+## 8. 诚实地讲述您的故事并衡量什么重要
+
+### 分享但不炫耀
+一则简单、基于事实的帖子，感谢该机构和参与的人就足够了。避免自我吹嘘。
+
+### 尊重您所帮助的人
+没有明确的许可，不要使用弱势人士的照片或故事。我们关于马来西亚中小企业遵守个人资料保护法令的指南解释了如何处理个人信息。
+
+### 不要利用善举
+不要纯粹拿善举来推销，并诚实说明销售额中实际有多少给了它。我们关于推出促销和折扣的指南解释了如何诚实地展示优惠。
+
+### 感谢合作伙伴和员工
+公开感谢该机构、志愿者和您的团队，能让好感保持高昂。
+
+### 衡量什么重要
+记下成果，例如受助的人数、参与的员工，或收到的反馈。我们关于用关键绩效指标追踪企业表现的指南解释了如何追踪成果。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的社区团体、会计师和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在社区捐赠上常犯的错误
+
+- **没有计划或上限就捐赠。** 随意的捐赠会耗尽现金并失去影响力，所以请设定年度预算。
+- **不核查您所支持的对象。** 不清楚的机构和施压的呼吁会让人后悔，所以请确认它们是真实可靠的。
+- **把捐赠与商业人情混在一起。** 与决定挂钩的礼物可能带来严重的麻烦，所以请让它们完全分开。
+
+## 从哪里开始
+
+- **本周：** 决定您最关心的一两个善举。
+- **接下来：** 设定一个适度的年度捐赠预算。
+- **然后：** 选一个小行动，例如捐赠物品或赞助本地活动，并查证该机构。
+- **每年：** 检视您捐了什么，记录下来，并决定要继续什么。
+
+当回馈社会真诚、持续并量力而为时效果最好。从小处开始，查证您支持的对象，保留清晰的记录，让善举自己说话。`,
+        faqs: [
+          {
+            question: "小型企业为什么应该回馈社区？",
+            answer:
+              "它建立超越营销的信任和好感，加强本地的关系，激励员工，并带来真正的善。小而持续的支持，胜过一次性却再也不重复的大手笔。",
+          },
+          {
+            question: "我如何选择要支持的善举？",
+            answer:
+              "从您真心关心的事情开始，想想您的顾客和社群，寻找与您的产品或技能的自然联系，把一两个善举做好而不是把许多做得稀薄，并向团队征求想法。",
+          },
+          {
+            question: "有哪些低成本的帮助方式？",
+            answer:
+              "捐赠多余的物品或提供免费服务，以团队身份做志愿者，适度赞助本地学校或社区活动，让顾客在结账时加捐一小笔并由您配捐，以及分享技能。请先确认任何关于募捐和活动的规定。",
+          },
+          {
+            question: "我应该捐多少？",
+            answer:
+              "设定每年的捐赠预算，并把它当作其他任何企业开支一样对待。决定您可以从利润或营业额中舒适地拿出多大比例，围绕重要时刻规划，为各种请求保留一小笔储备，并绝不捐出您负担不起的。",
+          },
+          {
+            question: "我如何确认一个机构是真实可靠的？",
+            answer:
+              "询问它的注册资料、如何使用捐款以及由谁管理，倾向于直接的本地关系，对高压的呼吁保持警惕，并把较大的赞助安排写成书面。",
+          },
+          {
+            question: "捐赠或赞助会给我的企业带来问题吗？",
+            answer:
+              "如果与某个决定挂钩，会的。绝不要为了影响牌照、合约、人情或检查结果而捐赠，对公职人员要特别小心，并向顾问确认当前关于礼品和道德的规定。",
+          },
+          {
+            question: "捐赠和赞助可以扣税吗？",
+            answer:
+              "这取决于受助方和支持的类型，而且规定可能会改变。请保留收据和确认函，记录您的付出，并向会计师确认当前的税务处理。",
+          },
+          {
+            question: "我如何谈论自己的捐赠而不利用善举？",
+            answer:
+              "简单而基于事实地分享，感谢该机构和参与的人，在使用弱势人士的照片或故事之前取得明确的许可，并诚实说明任何销售额中实际有多少给了该善举。",
+          },
+        ],
+      },
+      ms: {
+        title: "Penglibatan Komuniti, Penajaan dan Pemberian Amal untuk PKS Malaysia",
+        excerpt:
+          "Memberi kembali membina kepercayaan dan muhibah yang tidak dapat dibeli oleh pengiklanan, sambil melakukan kebaikan yang sebenar. Panduan ini membantu PKS Malaysia memilih tujuan yang sesuai dengan nilai dan pelanggan mereka, mencari cara membantu yang kecil dan mampu ditanggung, menetapkan bajet pemberian, menyemak organisasi yang mereka sokong, mengasingkan hadiah daripada budi perniagaan, merekod apa yang mereka beri, dan menceritakan kisah mereka dengan jujur.",
+        body: `Masyarakat Malaysia mempunyai tradisi yang panjang untuk saling membantu, daripada berkongsi makanan semasa perayaan hingga menyokong pasukan sukan sekolah tempatan atau jiran yang memerlukan. Perniagaan kecil sebahagian daripada tradisi itu. Kedai yang menaja hari sukan kanak-kanak atau menderma makanan kepada dapur amal menjadi sebahagian daripada kisah kejiranan, dan pelanggan perasan.
+
+Memberi kembali tidak memerlukan bajet yang besar atau kempen awam. Beberapa tindakan sokongan yang dipilih dengan baik dan jujur boleh membina kepercayaan dan muhibah yang tidak dapat dibeli oleh pengiklanan, sambil melakukan kebaikan yang sebenar. Panduan ini menunjukkan cara memilih tujuan yang sesuai dengan nilai dan pelanggan anda, mencari cara membantu yang kecil dan mampu ditanggung, menetapkan bajet pemberian, bekerja dengan organisasi yang dipercayai, mengasingkan hadiah daripada keputusan perniagaan, merekod apa yang anda beri, dan menceritakan kisah anda tanpa mengeksploitasi sesuatu tujuan.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau cukai. Peraturan mengenai derma, layanan cukai dan resit, pengumpulan dana, permit untuk kutipan dan acara, serta status amal boleh berubah dan berbeza mengikut keadaan, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda menderma, menaja atau mengutip wang daripada pelanggan.
+
+## 1. Fahami mengapa memberi kembali penting
+
+### Ia membina kepercayaan melangkaui pemasaran
+Pelanggan mengingati perniagaan yang mengambil berat tentang komuniti mereka, terutamanya apabila keprihatinan itu konsisten dan tulen. Panduan kami tentang membina jenama dengan bajet kecil menerangkan bagaimana nilai membentuk jenama.
+
+### Ia mengukuhkan hubungan tempatan
+Menyokong sekolah, kelab dan jiran tempatan membina muhibah dengan orang di sekeliling perniagaan anda. Panduan kami tentang bekerja dengan pihak berkuasa tempatan dan jiran menerangkan mengapa hubungan baik penting.
+
+### Ia memotivasikan pasukan anda
+Kakitangan sering berbangga bekerja untuk perniagaan yang membantu orang lain, dan mungkin mahu mengambil bahagian. Panduan kami tentang mengekalkan orang terbaik anda menerangkan apa yang memastikan kakitangan terlibat.
+
+### Ia melakukan kebaikan yang sebenar
+Apa pun faedah perniagaan, tujuan pertama patut untuk membantu.
+
+### Ia tidak perlu besar
+Sokongan kecil yang berterusan lebih baik daripada gerak isyarat besar sekali sahaja yang tidak diulang.
+
+## 2. Pilih tujuan yang sesuai dengan nilai dan pelanggan anda
+
+### Mulakan dengan apa yang anda ambil berat
+Pilih tujuan yang anda benar-benar percayai, seperti pendidikan, bantuan makanan, warga emas, haiwan atau alam sekitar.
+
+### Fikirkan pelanggan dan komuniti anda
+Sokong tujuan yang relevan kepada orang yang anda layani. Malaysia ialah masyarakat berbilang budaya, jadi pertimbangkan kumpulan merentasi komuniti. Panduan kami tentang melayan pasaran berbilang budaya dan pelancong menerangkan cara menjadi inklusif.
+
+### Cari kaitan yang semula jadi
+Kedai roti mungkin menderma roti, pencetak mungkin mencetak poster untuk badan amal, dan pusat tuisyen mungkin menawarkan pelajaran percuma. Kemahiran dan produk anda sering menjadi sumbangan terbaik anda.
+
+### Bersikap konsisten
+Menyokong satu atau dua tujuan dengan baik lebih baik daripada banyak tujuan dengan nipis.
+
+### Tanya pasukan anda
+Kakitangan mungkin mengetahui tujuan dalam komuniti mereka sendiri yang layak disokong.
+
+## 3. Cari cara membantu yang kecil dan mampu ditanggung
+
+### Dermakan barang atau perkhidmatan
+Stok lebihan, perkhidmatan percuma atau premis anda untuk sesuatu acara boleh membantu tanpa wang tunai. Panduan kami tentang mengurangkan pembaziran dan kerosakan menerangkan cara mengendalikan lebihan dengan selamat.
+
+### Tawarkan masa anda
+Jadi sukarelawan sebagai pasukan selama sehari, dan beri kakitangan masa cuti untuk mengambil bahagian, jika boleh.
+
+### Taja acara tempatan
+Penajaan sederhana untuk acara sekolah, hari sukan atau perayaan komuniti boleh menjangkau ramai orang. Panduan kami tentang menganjurkan acara, bengkel dan hari terbuka menerangkan cara acara berfungsi.
+
+### Bulatkan atau padankan derma
+Pelanggan boleh menambah jumlah kecil semasa pembayaran, dan anda boleh memadankannya. Jelaskan bagaimana wang itu digunakan, dan sahkan sebarang peraturan mengenai pengutipan wang.
+
+### Jemput pelanggan menyertai
+Peti kutipan untuk barang terpakai atau hari komuniti boleh membolehkan pelanggan mengambil bahagian, jika anda mengendalikannya dengan selamat. Semak dahulu sebarang peraturan mengenai kutipan dan acara.
+
+### Kongsi kemahiran
+Tawarkan nasihat atau latihan percuma kepada kumpulan kecil atau orang muda. Panduan kami tentang melatih pasukan anda dengan HRD Corp di Malaysia menerangkan nilai pembelajaran yang lebih luas.
+
+## 4. Tetapkan bajet pemberian
+
+### Tetapkan bajet pemberian
+Tetapkan bajet pemberian tahunan dan anggapnya seperti perbelanjaan perniagaan yang lain. Putuskan berapa bahagian keuntungan atau hasil yang boleh anda beri dengan selesa, dan kekal dalam had itu.
+
+### Rancang untuk setahun
+Pilih beberapa saat, seperti tempoh perayaan, penggal sekolah atau tujuan khas, dan rancang pemberian anda di sekitarnya. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan cara merancang lebih awal.
+
+### Jangan beri apa yang tidak mampu anda tanggung
+Kemurahan hati yang merosakkan aliran tunai anda tidak membantu sesiapa. Panduan kami tentang belanjawan dan ramalan untuk perniagaan kecil menerangkan cara menetapkan had.
+
+### Simpan rizab kecil untuk permintaan
+Banyak permintaan tiba secara tidak dijangka. Rizab kecil membolehkan anda berkata ya kepada sebahagian tanpa memecahkan pelan.
+
+### Semak pada akhir tahun
+Semak apa yang anda beri, apa yang dicapai dan apa yang perlu diubah.
+
+## 5. Bekerja dengan organisasi yang dipercayai
+
+### Semak organisasi itu tulen
+Minta butiran pendaftarannya, bagaimana ia menggunakan derma dan siapa yang menjalankannya. Berwaspada dengan rayuan bertekanan tinggi atau akaun yang tidak jelas.
+
+### Tanya bagaimana sokongan anda akan digunakan
+Organisasi yang baik boleh menerangkan dengan jelas apa yang akan dilakukan oleh hadiah anda.
+
+### Utamakan hubungan langsung dan tempatan
+Melawat badan amal atau sekolah tempatan memberi anda gambaran yang lebih baik tentang keperluan dan kejujurannya.
+
+### Letakkan susunan yang lebih besar secara bertulis
+Untuk penajaan, setujui apa yang anda beri, apa yang anda terima dan sebarang penggunaan nama anda. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan cara menulis terma yang jelas.
+
+### Berhati-hati dengan permintaan yang tidak diminta
+Permintaan wang melalui telefon, sembang atau di pintu patut disemak sebelum anda membayar. Panduan kami tentang keselamatan siber untuk perniagaan kecil menerangkan cara mengesan penipuan.
+
+## 6. Asingkan hadiah daripada keputusan perniagaan
+
+### Jangan sekali-kali memberi untuk mempengaruhi keputusan
+Jangan menderma atau menaja untuk memenangi lesen, kontrak, budi atau hasil pemeriksaan. Panduan kami tentang antirasuah dan etika perniagaan menerangkan di mana garisnya.
+
+### Berhati-hati terutamanya dengan pegawai awam
+Derma yang dikaitkan dengan pegawai atau tujuan mereka boleh kelihatan tidak wajar, jadi dapatkan nasihat dan sahkan peraturan semasa.
+
+### Jangan menekan pembekal atau kakitangan
+Pemberian patut sukarela untuk semua orang, dan tiada siapa patut berasa terpaksa menyertai atau memadankan.
+
+### Bersikap telus
+Jika anda menaja sesuatu, katakan secara terbuka, dan simpan rekod yang jelas tentang sebab dan jumlahnya.
+
+> Pemberian terbaik adalah murah hati, berterusan dan jujur, jadi pilih tujuan yang anda percayai, beri mengikut kemampuan, pastikan ia berasingan daripada budi perniagaan, dan biarkan tindakan anda bercakap lebih kuat daripada pengumuman anda.
+
+### Elakkan konflik kepentingan
+Jika sesuatu tujuan dijalankan oleh seseorang yang berkaitan dengan perniagaan anda, rekodkan kaitan itu dan dapatkan pendapat kedua.
+
+## 7. Rekod apa yang anda beri dan fahami kedudukan cukai
+
+### Simpan rekod pemberian yang mudah
+Catat tarikh, penerima, apa yang anda beri, nilainya dan sebabnya. Panduan kami tentang menyimpan rekod perniagaan menerangkan cara memfailkannya.
+
+### Simpan resit dan pengakuan
+Minta resit atau pengakuan bertulis jika boleh.
+
+### Sahkan layanan cukai
+Sama ada dan bagaimana derma dan penajaan boleh dilayan untuk cukai boleh berbeza mengikut penerima dan jenis, jadi sahkan kedudukan semasa dengan akauntan. Panduan kami tentang potongan dan insentif cukai untuk PKS Malaysia menerangkan gambaran yang lebih luas.
+
+### Asingkan hadiah dalam bentuk barang
+Rekodkan nilai barang atau perkhidmatan yang anda derma, dan kendalikan rekod stok dengan betul. Panduan kami tentang menguruskan inventori dan stok menerangkan caranya.
+
+### Sertakan pemberian dalam akaun anda
+Jejaki sebagai baris tersendiri supaya anda dapat melihat jumlahnya. Panduan kami tentang asas simpan kira dan perakaunan menerangkan caranya.
+
+## 8. Ceritakan kisah anda dengan jujur dan ukur apa yang penting
+
+### Kongsi tanpa menunjuk-nunjuk
+Siaran yang mudah dan berdasarkan fakta yang berterima kasih kepada organisasi dan orang yang terlibat sudah memadai. Elakkan bermegah.
+
+### Hormati orang yang anda bantu
+Jangan gunakan gambar atau kisah orang yang terdedah tanpa kebenaran yang jelas. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan cara mengendalikan maklumat peribadi.
+
+### Jangan eksploitasi sesuatu tujuan
+Jangan gunakan sesuatu tujuan semata-mata untuk menjual, dan jujur tentang berapa banyak jualan yang sebenarnya pergi kepadanya. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara membentangkan tawaran dengan jujur.
+
+### Berterima kasih kepada rakan kongsi dan kakitangan
+Ucapan terima kasih secara terbuka untuk organisasi, sukarelawan dan pasukan anda mengekalkan muhibah yang tinggi.
+
+### Ukur apa yang penting
+Catat hasilnya, seperti orang yang dibantu, kakitangan yang terlibat atau maklum balas yang diterima. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara menjejaki hasil.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari kumpulan komuniti, akauntan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan pemberian kepada komuniti
+
+- **Memberi tanpa pelan atau had.** Pemberian rawak menghabiskan wang tunai dan hilang kesan, jadi tetapkan bajet tahunan.
+- **Melangkau semakan tentang siapa yang anda sokong.** Organisasi yang tidak jelas dan rayuan bertekanan menyebabkan kesal, jadi sahkan bahawa ia tulen.
+- **Mencampurkan pemberian dengan budi perniagaan.** Hadiah yang dikaitkan dengan keputusan boleh menyebabkan masalah serius, jadi pastikan ia berasingan sepenuhnya.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Putuskan satu atau dua tujuan yang paling anda ambil berat.
+- **Seterusnya:** Tetapkan bajet pemberian tahunan yang sederhana.
+- **Kemudian:** Pilih satu tindakan kecil, seperti mendermakan barang atau menaja acara tempatan, dan semak organisasi itu.
+- **Setiap tahun:** Semak apa yang anda beri, rekodkannya, dan putuskan apa yang diteruskan.
+
+Memberi kembali paling berkesan apabila ia tulen, berterusan dan mengikut kemampuan anda. Mulakan kecil, semak siapa yang anda sokong, simpan rekod yang jelas, dan biarkan kerja baik itu bercakap sendiri.`,
+        faqs: [
+          {
+            question: "Mengapa perniagaan kecil patut memberi kembali kepada komuniti?",
+            answer:
+              "Ia membina kepercayaan dan muhibah melangkaui pemasaran, mengukuhkan hubungan tempatan, memotivasikan kakitangan, dan melakukan kebaikan yang sebenar. Sokongan kecil yang berterusan lebih baik daripada gerak isyarat besar sekali sahaja yang tidak diulang.",
+          },
+          {
+            question: "Bagaimana saya memilih tujuan untuk disokong?",
+            answer:
+              "Mulakan dengan apa yang anda benar-benar ambil berat, fikirkan pelanggan dan komuniti anda, cari kaitan yang semula jadi dengan produk atau kemahiran anda, sokong satu atau dua tujuan dengan baik dan bukannya banyak dengan nipis, dan minta idea daripada pasukan anda.",
+          },
+          {
+            question: "Apakah cara membantu yang berkos rendah?",
+            answer:
+              "Dermakan barang lebihan atau perkhidmatan percuma, jadi sukarelawan sebagai pasukan, taja acara sekolah atau komuniti tempatan secara sederhana, biarkan pelanggan menambah jumlah kecil semasa pembayaran dan padankannya, dan kongsi kemahiran. Semak dahulu sebarang peraturan mengenai kutipan dan acara.",
+          },
+          {
+            question: "Berapa banyak yang patut saya beri?",
+            answer:
+              "Tetapkan bajet pemberian tahunan dan anggapnya seperti perbelanjaan perniagaan yang lain. Putuskan berapa bahagian keuntungan atau hasil yang boleh anda beri dengan selesa, rancang berdasarkan saat penting, simpan rizab kecil untuk permintaan, dan jangan sekali-kali beri apa yang tidak mampu anda tanggung.",
+          },
+          {
+            question: "Bagaimana saya menyemak bahawa sesebuah organisasi itu tulen?",
+            answer:
+              "Minta butiran pendaftarannya, bagaimana ia menggunakan derma dan siapa yang menjalankannya, utamakan hubungan langsung dan tempatan, berwaspada dengan rayuan bertekanan tinggi, dan letakkan susunan penajaan yang lebih besar secara bertulis.",
+          },
+          {
+            question: "Bolehkah pemberian atau penajaan menyebabkan masalah kepada perniagaan saya?",
+            answer:
+              "Ya, jika ia dikaitkan dengan sesuatu keputusan. Jangan sekali-kali memberi untuk mempengaruhi lesen, kontrak, budi atau hasil pemeriksaan, berhati-hati terutamanya dengan pegawai awam, dan sahkan peraturan semasa mengenai hadiah dan etika dengan penasihat.",
+          },
+          {
+            question: "Adakah derma dan penajaan boleh ditolak cukai?",
+            answer:
+              "Ia bergantung pada penerima dan jenis sokongan, dan peraturan boleh berubah. Simpan resit dan pengakuan, rekodkan apa yang anda beri, dan sahkan layanan cukai semasa dengan akauntan.",
+          },
+          {
+            question: "Bagaimana saya bercakap tentang pemberian saya tanpa mengeksploitasi sesuatu tujuan?",
+            answer:
+              "Kongsi dengan mudah dan berdasarkan fakta, berterima kasih kepada organisasi dan orang yang terlibat, dapatkan kebenaran yang jelas sebelum menggunakan gambar atau kisah orang yang terdedah, dan jujur tentang berapa banyak jualan yang sebenarnya pergi kepada tujuan itu.",
+          },
+        ],
+      },
+    },
+  },
 ];
