@@ -2329,6 +2329,50 @@
       ],
       "description": "Customer signing for delivery while exchanging paper bags indoors",
       "usedBy": "offering-customer-credit-layaway-and-instalment-plans-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 7289732,
+      "tags": [
+        "family",
+        "couple",
+        "business",
+        "packing"
+      ],
+      "description": "Couple packing e-commerce orders with laptop and boxes",
+      "usedBy": "running-a-business-with-family-or-your-spouse-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 4008732,
+      "tags": [
+        "family",
+        "couple",
+        "planning",
+        "home"
+      ],
+      "description": "Couple collaborating on a digital device at home",
+      "usedBy": "running-a-business-with-family-or-your-spouse-for-malaysian-smes-planning.webp"
+    },
+    {
+      "id": 7156163,
+      "tags": [
+        "community",
+        "volunteers",
+        "donation",
+        "boxes"
+      ],
+      "description": "Three volunteers organizing donation boxes in a community center",
+      "usedBy": "community-involvement-sponsorships-and-charitable-giving-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 6591165,
+      "tags": [
+        "community",
+        "volunteers",
+        "food",
+        "donation"
+      ],
+      "description": "Volunteers packing food donations indoors",
+      "usedBy": "community-involvement-sponsorships-and-charitable-giving-for-malaysian-smes-packing.webp"
     }
   ]
 }
