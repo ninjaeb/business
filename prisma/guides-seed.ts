@@ -73980,4 +73980,1314 @@ Memberi kembali paling berkesan apabila ia tulen, berterusan dan mengikut kemamp
       },
     },
   },
+  {
+    slug: "preparing-your-business-for-floods-and-storms-in-malaysia",
+    title: "Preparing Your Business for Floods, Storms, and Other Weather Disruptions in Malaysia",
+    seoTitle: "Preparing Your Business for Floods and Storms in Malaysia",
+    seoDescription:
+      "Get ready for floods and storms: know your risk, raise stock, back up records, plan who does what, close safely, update customers and check your insurance.",
+    coverImage: {
+      file: "preparing-your-business-for-floods-and-storms-in-malaysia-cover.webp",
+      mimeType: "image/webp",
+      alt: "A flooded tropical street with brown water running between green trees and palms on the left and a bright blue building with air-conditioning units on the right under a cloudy sky",
+      altTranslations: {
+        zh: "一条被洪水淹没的热带街道，棕色的水流在左侧的绿树和棕榈树与右侧一栋装有空调外机的亮蓝色建筑之间，天空多云",
+        ms: "Sebatang jalan tropika yang dinaiki banjir dengan air keperangan mengalir di antara pokok hijau dan palma di sebelah kiri dan bangunan biru terang berpenyaman udara di sebelah kanan di bawah langit mendung",
+      },
+    },
+    contentImages: {
+      packing: {
+        file: "preparing-your-business-for-floods-and-storms-in-malaysia-packing.webp",
+        mimeType: "image/webp",
+        alt: "A person kneeling beside a stack of cardboard boxes, packing brown paper-wrapped items into an open box with a cut-out handle, on a concrete floor",
+        altTranslations: {
+          zh: "一个人跪在一叠纸箱旁边，把用牛皮纸包好的物品装进一个带有手提孔的敞口纸箱，地面是水泥地",
+          ms: "Seorang berlutut di sebelah longgokan kotak kadbod, mengemas barang berbalut kertas perang ke dalam kotak terbuka yang mempunyai pemegang berlubang, di atas lantai konkrit",
+        },
+        after: "Pack stock and documents into sturdy boxes or containers and store them well above the floor.",
+        afterTranslations: {
+          zh: "把存货和文件装进坚固的箱子或容器，并存放在远高于地面的地方。",
+          ms: "Bungkus stok dan dokumen ke dalam kotak atau bekas yang kukuh dan simpan jauh di atas lantai.",
+        },
+      },
+    },
+    excerpt:
+      "Heavy rain, monsoon floods and storms can arrive with little warning and ruin stock, equipment and records in a few hours. This guide helps Malaysian SMEs assess their risk, protect what matters most, make a simple emergency plan, close and reopen safely, keep customers informed, understand insurance, and recover after a flood.",
+    body: `In Malaysia, heavy rain is a fact of business life. Monsoon seasons, flash floods, strong winds, and blocked drains can arrive with little warning, and a few hours of water can ruin stock, damage equipment, and shut a shop for days. For a small business with no spare cash, one bad flood can be the difference between reopening and closing for good.
+
+You cannot stop the rain, but you can be ready for it. Simple preparation, such as knowing your risk, protecting what matters most, planning who does what, and keeping customers informed, can limit the damage and shorten the recovery. This guide shows how to assess your risk, protect stock, equipment, and records, make a simple emergency plan, close and reopen safely, communicate with customers, understand insurance, and recover after a flood.
+
+This is general information, not safety, legal, or insurance advice. Weather conditions, official warnings, evacuation instructions, insurance terms, and relief or assistance schemes change, so always follow the latest guidance from the relevant authorities, and confirm coverage and claims with your insurer or an adviser. In any emergency, personal safety comes before stock and property.
+
+## 1. Understand why floods and storms hit small businesses hard
+
+### Water damage is fast and costly
+Even shallow water can ruin stock, electrical equipment, furniture, and documents within hours, and cleaning up takes time. Our guide on business continuity planning explains how to think about disruption.
+
+### Cash flow takes a double hit
+You lose sales while closed, but rent, wages, and loan payments continue. Our guide on managing cash flow for Malaysian SMEs explains why a cash buffer matters.
+
+### Risk is often local
+Some streets, shopping areas, and low-lying premises flood repeatedly, while others rarely do. Knowing your own location is a big advantage.
+
+### Preparation is cheaper than recovery
+Raising stock, backing up files, and having a plan costs far less than replacing everything.
+
+### Safety first
+No amount of stock is worth putting a person at risk. Plan so staff can leave safely.
+
+## 2. Assess your premises' risk and stay informed
+
+### Learn your premises' flood history
+Ask neighbours, your landlord, or longtime traders how often water has reached the area, and how high. Our guide on renting commercial premises in Malaysia explains what to check about a location and a lease.
+
+### Know where water enters
+Check doors, drains, low spots, and basements. Note where water has come in before.
+
+### Follow official warnings
+Check forecasts and warnings from the relevant official sources during rainy seasons, and know how you will receive alerts.
+
+### Know your evacuation options
+Plan a safe route out and a place to go, and confirm the current guidance from local authorities.
+
+### Talk to your landlord
+Ask who is responsible for drains, gutters, roofs, and repairs, and agree it in writing. Our guide on contracts and terms for small businesses explains how to set clear terms.
+
+## 3. Protect stock, equipment, and documents
+
+### Raise and protect stock
+Pack stock and documents into sturdy boxes or containers and store them well above the floor. Use shelves, pallets, or higher floors, and keep the most valuable and waterproof-sensitive items highest. Our guide on managing inventory and stock explains how to organise storage.
+
+### Protect electrical equipment
+Raise computers, tills, and appliances, and switch off and unplug equipment if water is rising, only if it is safe to do so. Our guide on buying and maintaining business equipment explains how to look after it.
+
+### Back up records and move key documents
+Keep digital backups in cloud storage, and store original documents in waterproof bags or boxes at height. Our guide on keeping business records explains how.
+
+### Use simple barriers where appropriate
+Sandbags, flood boards, and sealing gaps can reduce water entry in some places, but confirm what is suitable for your premises.
+
+### Photograph your stock and premises
+Dated photos and a stock list help with insurance claims and with working out what was lost.
+
+## 4. Make a simple emergency plan
+
+### Write down who does what
+Name who watches the forecast, who decides to close, who moves stock, and who contacts customers. Our guide on standard operating procedures and checklists explains how to write clear steps.
+
+### Keep a contact list
+List staff, your landlord, suppliers, your insurer, key customers, and emergency numbers, and store it on paper and on your phone.
+
+### Make a short checklist
+A one-page list of what to move, switch off, and lock before heavy rain keeps the team calm and quick.
+
+### Brief your staff
+Make sure everyone knows the plan, where to go, and who is in charge. Our guide on workplace safety for Malaysian SMEs explains the basics of safety planning.
+
+### Practise once a year
+A short walkthrough before the rainy season finds gaps in the plan.
+
+## 5. Close and reopen safely
+
+### Decide early when to close
+Do not wait until water is at the door. Set clear triggers, such as a warning level or rising water, so staff can leave and travel home safely.
+
+### Look after your staff first
+Let staff go home in time, and keep in touch to check that they are safe. Our guide on staff wellbeing and mental health at work explains how to look after your team after a stressful event.
+
+### Secure the premises
+Switch off what is safe to switch off, lock up, and take key documents with you, if it is safe.
+
+### Do not return until it is safe
+Wait for official clearance, and be careful of electrical hazards, contaminated water, and damaged structures.
+
+### Reopen in stages
+Check the building, power, gas, and equipment before you reopen, and start with essentials.
+
+## 6. Keep customers informed
+
+### Tell customers early
+Post a short notice on social media, chat, and your online listings if you will be closed or delayed. Our guide on closing for holidays and taking breaks explains how to give clear notices.
+
+### Update orders and deliveries
+Tell customers about delays honestly, and pause or adjust online orders. Our guide on running deliveries explains how to manage expectations.
+
+### Use one clear message
+State whether you are open, closed, or limited, and when you expect to reopen.
+
+> You cannot control the weather, but you can control how ready you are, so protect people first, move what matters above the water, and tell customers clearly what is happening.
+
+### Be careful with unsafe conditions
+Do not encourage customers to travel in dangerous weather.
+
+### Thank customers afterwards
+A short thank-you for their patience helps rebuild goodwill.
+
+## 7. Understand insurance and what it may cover
+
+### Check your policy before you need it
+Read what is covered and what is excluded, such as flood, storm, stock, equipment, and loss of income, and confirm the details with your insurer. Our guide on business insurance for Malaysian SMEs explains what to look for.
+
+### Know the claim process and deadlines
+Ask how and when to report a loss, what evidence is needed, and how long it takes.
+
+### Keep records and photos
+Keep your stock list, receipts, photos, and accounts. Our guide on bookkeeping and accounting basics explains how.
+
+### Ask about relief and assistance
+Relief or support may be offered after major disasters, and rules change, so check official sources and ask your adviser. Our guide on SME grants and funding in Malaysia explains how to look for support.
+
+### Do not assume you are covered
+Many policies have exclusions or conditions, so confirm before you rely on one.
+
+## 8. Recover after a flood and learn from it
+
+### Document the damage
+Take dated photos and videos before you clean, and list damaged stock and equipment.
+
+### Clean and check for safety
+Follow safety guidance, wear protective gear, and have electrical systems checked before using them. Do not use damaged food or goods unsafe for sale, and confirm the rules for disposal.
+
+### Restart cash flow
+Contact landlords, suppliers, and lenders early to explain the situation and discuss options. Our guide on managing business debt and loan repayments explains how to talk to lenders.
+
+### Review what worked
+After the event, note what you moved, what was missed, and how long reopening took. Our guide on tracking business performance with KPIs explains how to track recovery.
+
+### Update the plan
+Fix gaps, raise storage, and improve notices before the next rainy season.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find cleaners, electricians, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make about floods and storms
+
+- **Having no plan until the water arrives.** Panic wastes the few hours you have, so write a simple checklist and name who does what.
+- **Leaving stock and records on the floor.** Even shallow water destroys both, so raise stock and back up records before the season starts.
+- **Assuming insurance covers everything.** Flood and loss of income are often excluded or limited, so read your policy and confirm.
+
+## Where to start
+
+- **This week:** Find out your premises' flood history and note where water enters.
+- **Next:** Raise your most valuable stock and equipment, and back up your records.
+- **Then:** Write a one-page plan and contact list, and brief your team.
+- **Every year:** Review your insurance, update the plan, and walk through it before the rainy season.
+
+A little preparation can mean the difference between a short pause and a long closure. Protect people first, protect what matters most, and tell customers clearly.`,
+    faqs: [
+      {
+        question: "Why are floods so damaging for small businesses?",
+        answer:
+          "Even shallow water can ruin stock, electrical equipment, furniture, and documents within hours, and cleaning up takes time. Rent, wages, and loan payments continue while you are closed, so cash flow takes a double hit.",
+      },
+      {
+        question: "How do I find out whether my premises are at risk?",
+        answer:
+          "Ask neighbours, your landlord, and longtime traders how often and how high water has reached the area, check where water enters at doors, drains, and low spots, and follow official forecasts and warnings during rainy seasons.",
+      },
+      {
+        question: "How can I protect stock and equipment?",
+        answer:
+          "Pack stock and documents into sturdy boxes or containers and store them well above the floor, raise computers, tills, and appliances, switch off and unplug equipment only if it is safe, and use simple barriers where suitable.",
+      },
+      {
+        question: "How do I protect my records?",
+        answer:
+          "Keep digital backups in cloud storage, store original documents in waterproof bags or boxes at height, and take dated photos of your stock and premises to support insurance claims.",
+      },
+      {
+        question: "What should be in a simple emergency plan?",
+        answer:
+          "Who watches the forecast, who decides to close, who moves stock, and who contacts customers, plus a contact list, a one-page checklist, and a safe route out. Brief your staff and walk through the plan once a year before the rainy season.",
+      },
+      {
+        question: "When should I close, and when is it safe to reopen?",
+        answer:
+          "Close early, before water reaches the door, so staff can travel home safely, and do not return until officials say it is safe. Check the building, power, gas, and equipment before reopening in stages.",
+      },
+      {
+        question: "Does business insurance cover floods?",
+        answer:
+          "Not always. Many policies exclude or limit flood, storm, stock, and loss of income. Read your policy before you need it, ask your insurer about the claim process and deadlines, and keep records and photos.",
+      },
+      {
+        question: "What should I do after a flood?",
+        answer:
+          "Document the damage with dated photos before cleaning, follow safety guidance and have electrical systems checked, contact landlords, suppliers, and lenders early, review what worked, and update your plan. Check official sources for any relief or assistance.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "为企业做好马来西亚水灾、风暴及其他天气灾害的准备",
+        excerpt:
+          "大雨、季风水灾和风暴可能在几乎没有预警的情况下降临，并在几个小时内毁掉存货、设备和记录。本指南帮助马来西亚中小企业评估风险，保护最重要的东西，制定简单的应急计划，安全地关门和重新开业，让顾客知情，了解保险，并在水灾后恢复。",
+        body: `在马来西亚，大雨是做生意的常态。季风季节、暴雨成灾、强风和排水沟堵塞，都可能在几乎没有预警的情况下降临，几个小时的积水就能毁掉存货、损坏设备，并让商店关闭好几天。对没有多余现金的小型企业来说，一次严重的水灾可能决定是重新开业还是永远关门。
+
+您无法阻止下雨，但您可以做好准备。简单的准备，例如了解风险、保护最重要的东西、规划谁做什么，以及让顾客知情，可以限制损失并缩短恢复的时间。本指南将介绍如何评估风险，保护存货、设备和记录，制定简单的应急计划，安全地关门和重新开业，与顾客沟通，了解保险，以及在水灾后恢复。
+
+这是一般性信息，不构成安全、法律或保险意见。天气状况、官方警报、疏散指示、保险条款以及救济或援助计划都会变化，所以请务必遵循有关当局的最新指引，并向您的保险公司或顾问确认保障范围和理赔。在任何紧急情况下，人身安全都排在存货和财产之前。
+
+## 1. 了解水灾和风暴为什么对小型企业打击沉重
+
+### 水损来得快、代价高
+即使是浅浅的积水，也能在几个小时内毁掉存货、电器设备、家具和文件，而清理需要时间。我们关于业务持续计划的指南解释了如何思考业务中断。
+
+### 现金流遭受双重打击
+停业期间您会失去销售，但租金、薪水和贷款还款仍在继续。我们关于马来西亚中小企业管理现金流的指南解释了为什么现金缓冲很重要。
+
+### 风险往往是局部的
+有些街道、商业区和低洼的场所会反复淹水，而另一些则很少。了解自己的位置是一大优势。
+
+### 准备比恢复便宜得多
+把存货垫高、备份文件并有一个计划，所花的费用远低于把一切重新购置。
+
+### 安全第一
+再多的存货也不值得让人冒险。请安排好，让员工能够安全离开。
+
+## 2. 评估您场所的风险并保持消息灵通
+
+### 了解您场所的水灾历史
+向邻居、房东或老店家询问这一带的水多久会来一次，涨得多高。我们关于在马来西亚租用商业场地的指南解释了关于地点和租约要查看什么。
+
+### 知道水从哪里进来
+检查门口、排水沟、低洼处和地下室。记下过去水曾从哪里进来。
+
+### 关注官方警报
+在雨季期间查看相关官方来源的天气预报和警报，并知道您将如何收到通知。
+
+### 了解您的疏散选项
+规划一条安全的撤离路线和一个可以去的地方，并向地方当局确认当前的指引。
+
+### 与房东沟通
+询问谁负责排水沟、檐槽、屋顶和维修，并以书面约定。我们关于小型企业合约和条款的指南解释了如何订立清晰的条款。
+
+## 3. 保护存货、设备和文件
+
+### 垫高并保护存货
+把存货和文件装进坚固的箱子或容器，并存放在远高于地面的地方。使用货架、栈板或较高的楼层，并把最贵重和最怕水的物品放在最高处。我们关于管理库存和存货的指南解释了如何整理储存。
+
+### 保护电器设备
+把电脑、收银机和电器垫高，如果水位在上涨，仅在安全的情况下关闭并拔掉设备的电源。我们关于购买和维护企业设备的指南解释了如何保养。
+
+### 备份记录并转移关键文件
+把电子备份保存在云端存储，并把原始文件放在防水袋或防水盒里，存放在高处。我们关于企业记录的保存的指南解释了做法。
+
+### 在合适之处使用简单的挡水设施
+沙包、挡水板和封堵缝隙可以在某些地方减少进水，但请确认哪些适合您的场所。
+
+### 为您的存货和场所拍照
+带日期的照片和存货清单有助于保险理赔，也有助于算出损失了什么。
+
+## 4. 制定简单的应急计划
+
+### 写下谁做什么
+指明谁关注天气预报、谁决定关门、谁搬运存货以及谁联系顾客。我们关于标准作业程序和检查清单的指南解释了如何撰写清晰的步骤。
+
+### 保存一份联系人清单
+列出员工、房东、供应商、保险公司、主要顾客和紧急电话，并同时存放在纸上和手机里。
+
+### 制作一份简短的清单
+一页纸的清单，列明大雨来临前要搬什么、关什么、锁什么，能让团队保持冷静和迅速。
+
+### 向员工简报
+确保每个人都知道计划、该去哪里以及谁负责。我们关于马来西亚中小企业工作场所安全的指南解释了安全规划的基础。
+
+### 每年演练一次
+在雨季之前做一次简短的演练，能发现计划中的漏洞。
+
+## 5. 安全地关门和重新开业
+
+### 及早决定何时关门
+不要等水到了门口才行动。设定明确的触发条件，例如警报级别或水位上涨，让员工可以离开并安全回家。
+
+### 先照顾您的员工
+让员工及时回家，并保持联系确认他们是否安全。我们关于员工身心健康与职场心理健康的指南解释了在压力事件之后如何照顾团队。
+
+### 保障场所安全
+在安全的情况下关闭可以关闭的电源，上锁，并在安全的情况下随身带走关键文件。
+
+### 在安全之前不要返回
+等待官方的许可，并小心触电危险、受污染的水和受损的建筑结构。
+
+### 分阶段重新开业
+在重新开业之前检查建筑物、电力、燃气和设备，并从必需品开始。
+
+## 6. 让顾客知情
+
+### 及早告知顾客
+如果您将停业或延误，请在社交媒体、聊天和线上商家资料上发布简短的通知。我们关于休业与休息的指南解释了如何发出清晰的通知。
+
+### 更新订单和配送
+诚实地告知顾客延误，并暂停或调整网上订单。我们关于经营配送的指南解释了如何管理期望。
+
+### 使用一条清晰的信息
+说明您是营业、停业还是有限度营业，以及预计何时重新开业。
+
+> 您无法控制天气，但可以控制自己准备得如何，所以请先保护人，把重要的东西搬到水位之上，并清楚告诉顾客发生了什么。
+
+### 对不安全的状况要谨慎
+不要鼓励顾客在危险的天气下出行。
+
+### 事后感谢顾客
+一句简短的感谢他们的耐心，有助于重建好感。
+
+## 7. 了解保险以及它可能涵盖什么
+
+### 在需要之前先检查您的保单
+阅读哪些在保障范围内、哪些被排除在外，例如水灾、风暴、存货、设备和收入损失，并向保险公司确认详情。我们关于马来西亚中小企业商业保险的指南解释了该留意什么。
+
+### 了解理赔流程和期限
+询问如何以及何时报告损失、需要什么证据以及需要多长时间。
+
+### 保留记录和照片
+保留您的存货清单、收据、照片和账目。我们关于簿记和会计基础的指南解释了做法。
+
+### 询问救济和援助
+重大灾难之后可能会提供救济或支持，而规定会变化，所以请查看官方来源并询问您的顾问。我们关于马来西亚中小企业补助和融资的指南解释了如何寻找支持。
+
+### 不要假设您有保障
+许多保单有除外责任或条件，所以在依赖之前请先确认。
+
+## 8. 水灾后恢复并从中学习
+
+### 记录损失
+在清理之前拍下带日期的照片和视频，并列出受损的存货和设备。
+
+### 清理并检查安全
+遵循安全指引，穿戴防护装备，并在使用电力系统之前请人检查。不要销售受损的食品或不安全的商品，并确认处理的规定。
+
+### 重新启动现金流
+及早联系房东、供应商和贷款机构，说明情况并讨论选项。我们关于管理企业债务和贷款还款的指南解释了如何与贷款机构沟通。
+
+### 检讨什么有效
+事件之后，记下您搬动了什么、漏掉了什么以及重新开业花了多久。我们关于用关键绩效指标追踪企业表现的指南解释了如何追踪恢复情况。
+
+### 更新计划
+在下一个雨季之前，修补漏洞，垫高储存，并改进通知。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的清洁公司、电工和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在水灾和风暴方面常犯的错误
+
+- **等水来了才有计划。** 慌乱会浪费您仅有的几个小时，所以请写一份简单的清单并指明谁做什么。
+- **把存货和记录放在地上。** 即使是浅水也会毁掉两者，所以请在雨季开始前垫高存货并备份记录。
+- **以为保险涵盖一切。** 水灾和收入损失常被排除或设有限额，所以请阅读您的保单并确认。
+
+## 从哪里开始
+
+- **本周：** 查明您场所的水灾历史，并记下水从哪里进来。
+- **接下来：** 垫高您最贵重的存货和设备，并备份您的记录。
+- **然后：** 写一份一页纸的计划和联系人清单，并向团队简报。
+- **每年：** 检视您的保险，更新计划，并在雨季之前演练一遍。
+
+一点点准备，可能就是短暂的停顿与长期关门之间的差别。先保护人，再保护最重要的东西，并清楚地告诉顾客。`,
+        faqs: [
+          {
+            question: "为什么水灾对小型企业破坏这么大？",
+            answer:
+              "即使是浅浅的积水，也能在几个小时内毁掉存货、电器设备、家具和文件，而清理需要时间。停业期间租金、薪水和贷款还款仍在继续，所以现金流遭受双重打击。",
+          },
+          {
+            question: "我如何查明自己的场所是否有风险？",
+            answer:
+              "向邻居、房东和老店家询问这一带的水多久来一次、涨得多高，检查门口、排水沟和低洼处哪里会进水，并在雨季期间关注官方的预报和警报。",
+          },
+          {
+            question: "我如何保护存货和设备？",
+            answer:
+              "把存货和文件装进坚固的箱子或容器并存放在远高于地面的地方，垫高电脑、收银机和电器，仅在安全的情况下关闭并拔掉设备电源，并在合适之处使用简单的挡水设施。",
+          },
+          {
+            question: "我如何保护我的记录？",
+            answer:
+              "把电子备份保存在云端存储，把原始文件放在防水袋或防水盒里存放在高处，并为您的存货和场所拍下带日期的照片，以支持保险理赔。",
+          },
+          {
+            question: "简单的应急计划应该包含什么？",
+            answer:
+              "谁关注天气预报、谁决定关门、谁搬运存货以及谁联系顾客，另外还有联系人清单、一页纸的清单和一条安全的撤离路线。向员工简报，并在雨季之前每年演练一次。",
+          },
+          {
+            question: "我应该何时关门，何时可以安全地重新开业？",
+            answer:
+              "及早关门，在水到门口之前，让员工可以安全回家，并在官方表示安全之前不要返回。在分阶段重新开业之前，先检查建筑物、电力、燃气和设备。",
+          },
+          {
+            question: "商业保险涵盖水灾吗？",
+            answer:
+              "不一定。许多保单排除或限制水灾、风暴、存货和收入损失。在需要之前先阅读您的保单，向保险公司询问理赔流程和期限，并保留记录和照片。",
+          },
+          {
+            question: "水灾后我应该做什么？",
+            answer:
+              "清理之前先拍下带日期的照片记录损失，遵循安全指引并请人检查电力系统，及早联系房东、供应商和贷款机构，检讨什么有效，并更新您的计划。请查看官方来源，了解是否有任何救济或援助。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menyediakan Perniagaan Anda untuk Banjir, Ribut dan Gangguan Cuaca Lain di Malaysia",
+        excerpt:
+          "Hujan lebat, banjir tengkujuh dan ribut boleh tiba dengan sedikit amaran dan merosakkan stok, peralatan dan rekod dalam beberapa jam. Panduan ini membantu PKS Malaysia menilai risiko mereka, melindungi apa yang paling penting, membuat pelan kecemasan yang mudah, menutup dan membuka semula dengan selamat, memastikan pelanggan dimaklumkan, memahami insurans, dan pulih selepas banjir.",
+        body: `Di Malaysia, hujan lebat ialah fakta kehidupan perniagaan. Musim tengkujuh, banjir kilat, angin kencang dan longkang tersumbat boleh tiba dengan sedikit amaran, dan beberapa jam air boleh merosakkan stok, memusnahkan peralatan dan menutup kedai selama beberapa hari. Bagi perniagaan kecil tanpa wang tunai lebihan, satu banjir yang teruk boleh menjadi perbezaan antara dibuka semula dan ditutup selama-lamanya.
+
+Anda tidak boleh menghentikan hujan, tetapi anda boleh bersedia. Persediaan yang mudah, seperti mengetahui risiko anda, melindungi apa yang paling penting, merancang siapa melakukan apa, dan memastikan pelanggan dimaklumkan, boleh mengehadkan kerosakan dan memendekkan pemulihan. Panduan ini menunjukkan cara menilai risiko anda, melindungi stok, peralatan dan rekod, membuat pelan kecemasan yang mudah, menutup dan membuka semula dengan selamat, berkomunikasi dengan pelanggan, memahami insurans, dan pulih selepas banjir.
+
+Ini ialah maklumat umum, bukan nasihat keselamatan, undang-undang atau insurans. Keadaan cuaca, amaran rasmi, arahan pemindahan, terma insurans dan skim bantuan boleh berubah, jadi sentiasa ikut panduan terkini daripada pihak berkuasa berkaitan, dan sahkan perlindungan serta tuntutan dengan penanggung insurans atau penasihat anda. Dalam apa jua kecemasan, keselamatan diri didahulukan sebelum stok dan harta.
+
+## 1. Fahami mengapa banjir dan ribut menjejaskan perniagaan kecil dengan teruk
+
+### Kerosakan air berlaku dengan pantas dan mahal
+Malah air yang cetek boleh merosakkan stok, peralatan elektrik, perabot dan dokumen dalam masa beberapa jam, dan pembersihan mengambil masa. Panduan kami tentang perancangan kesinambungan perniagaan menerangkan cara memikirkan gangguan.
+
+### Aliran tunai terjejas dua kali
+Anda kehilangan jualan semasa tutup, tetapi sewa, gaji dan bayaran pinjaman terus berjalan. Panduan kami tentang menguruskan aliran tunai untuk PKS Malaysia menerangkan mengapa penampan tunai penting.
+
+### Risiko selalunya setempat
+Sesetengah jalan, kawasan membeli-belah dan premis tanah rendah banjir berulang kali, manakala yang lain jarang. Mengetahui lokasi anda sendiri ialah kelebihan besar.
+
+### Persediaan lebih murah daripada pemulihan
+Menaikkan stok, menyandarkan fail dan mempunyai pelan menelan kos yang jauh lebih rendah daripada menggantikan segala-galanya.
+
+### Keselamatan dahulu
+Tiada stok yang berbaloi untuk meletakkan seseorang dalam risiko. Rancang supaya kakitangan boleh keluar dengan selamat.
+
+## 2. Nilai risiko premis anda dan kekal dimaklumkan
+
+### Ketahui sejarah banjir premis anda
+Tanya jiran, tuan tanah atau peniaga lama berapa kerap air sampai ke kawasan itu, dan setinggi mana. Panduan kami tentang menyewa premis komersial di Malaysia menerangkan apa yang perlu disemak tentang lokasi dan pajakan.
+
+### Ketahui di mana air masuk
+Semak pintu, longkang, tempat rendah dan ruang bawah tanah. Catat di mana air pernah masuk sebelum ini.
+
+### Ikuti amaran rasmi
+Semak ramalan dan amaran daripada sumber rasmi yang berkaitan semasa musim hujan, dan ketahui bagaimana anda akan menerima amaran.
+
+### Ketahui pilihan pemindahan anda
+Rancang laluan keluar yang selamat dan tempat untuk dituju, dan sahkan panduan semasa daripada pihak berkuasa tempatan.
+
+### Bercakap dengan tuan tanah anda
+Tanya siapa yang bertanggungjawab untuk longkang, pelimbahan, bumbung dan pembaikan, dan setujui secara bertulis. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan cara menetapkan terma yang jelas.
+
+## 3. Lindungi stok, peralatan dan dokumen
+
+### Naikkan dan lindungi stok
+Bungkus stok dan dokumen ke dalam kotak atau bekas yang kukuh dan simpan jauh di atas lantai. Gunakan rak, palet atau tingkat yang lebih tinggi, dan letakkan barang yang paling bernilai dan sensitif terhadap air di tempat paling tinggi. Panduan kami tentang menguruskan inventori dan stok menerangkan cara menyusun penyimpanan.
+
+### Lindungi peralatan elektrik
+Naikkan komputer, mesin tunai dan peralatan, dan matikan serta cabut palam peralatan jika air sedang naik, hanya jika selamat untuk berbuat demikian. Panduan kami tentang membeli dan menyelenggara peralatan perniagaan menerangkan cara menjaganya.
+
+### Sandarkan rekod dan alihkan dokumen utama
+Simpan sandaran digital dalam storan awan, dan simpan dokumen asal dalam beg atau kotak kalis air di tempat tinggi. Panduan kami tentang menyimpan rekod perniagaan menerangkan caranya.
+
+### Gunakan penghalang yang mudah jika sesuai
+Beg pasir, papan banjir dan menutup celah boleh mengurangkan air masuk di sesetengah tempat, tetapi sahkan apa yang sesuai untuk premis anda.
+
+### Ambil gambar stok dan premis anda
+Gambar bertarikh dan senarai stok membantu tuntutan insurans dan mengira apa yang hilang.
+
+## 4. Buat pelan kecemasan yang mudah
+
+### Tuliskan siapa melakukan apa
+Namakan siapa yang memerhati ramalan, siapa yang memutuskan untuk menutup, siapa yang mengalihkan stok, dan siapa yang menghubungi pelanggan. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara menulis langkah yang jelas.
+
+### Simpan senarai hubungan
+Senaraikan kakitangan, tuan tanah, pembekal, penanggung insurans, pelanggan utama dan nombor kecemasan, dan simpan pada kertas dan dalam telefon anda.
+
+### Buat senarai semak ringkas
+Senarai satu muka surat tentang apa yang perlu dialihkan, dimatikan dan dikunci sebelum hujan lebat memastikan pasukan tenang dan pantas.
+
+### Taklimat kakitangan anda
+Pastikan semua orang tahu pelan itu, ke mana hendak pergi dan siapa yang bertanggungjawab. Panduan kami tentang keselamatan tempat kerja untuk PKS Malaysia menerangkan asas perancangan keselamatan.
+
+### Berlatih setahun sekali
+Latihan ringkas sebelum musim hujan mengesan jurang dalam pelan.
+
+## 5. Tutup dan buka semula dengan selamat
+
+### Putuskan lebih awal bila hendak menutup
+Jangan tunggu sehingga air berada di pintu. Tetapkan pencetus yang jelas, seperti tahap amaran atau air yang naik, supaya kakitangan boleh pergi dan pulang dengan selamat.
+
+### Jaga kakitangan anda dahulu
+Biarkan kakitangan pulang tepat pada masanya, dan kekal berhubung untuk memastikan mereka selamat. Panduan kami tentang kesejahteraan kakitangan dan kesihatan mental di tempat kerja menerangkan cara menjaga pasukan anda selepas peristiwa yang menekan.
+
+### Selamatkan premis
+Matikan apa yang selamat untuk dimatikan, kunci, dan bawa dokumen utama bersama anda, jika selamat.
+
+### Jangan kembali sehingga selamat
+Tunggu pelepasan rasmi, dan berhati-hati terhadap bahaya elektrik, air tercemar dan struktur yang rosak.
+
+### Buka semula secara berperingkat
+Semak bangunan, kuasa, gas dan peralatan sebelum anda membuka semula, dan mulakan dengan perkara penting.
+
+## 6. Pastikan pelanggan dimaklumkan
+
+### Beritahu pelanggan lebih awal
+Siarkan notis ringkas di media sosial, sembang dan penyenaraian dalam talian anda jika anda akan tutup atau lewat. Panduan kami tentang menutup untuk cuti dan berehat menerangkan cara memberi notis yang jelas.
+
+### Kemas kini pesanan dan penghantaran
+Beritahu pelanggan tentang kelewatan dengan jujur, dan jeda atau laraskan pesanan dalam talian. Panduan kami tentang menjalankan penghantaran menerangkan cara menguruskan jangkaan.
+
+### Gunakan satu mesej yang jelas
+Nyatakan sama ada anda buka, tutup atau terhad, dan bila anda menjangka dibuka semula.
+
+> Anda tidak boleh mengawal cuaca, tetapi anda boleh mengawal betapa bersedianya anda, jadi lindungi orang dahulu, alihkan apa yang penting di atas paras air, dan beritahu pelanggan dengan jelas apa yang berlaku.
+
+### Berhati-hati dengan keadaan yang tidak selamat
+Jangan menggalakkan pelanggan untuk bergerak dalam cuaca yang berbahaya.
+
+### Berterima kasih kepada pelanggan selepas itu
+Ucapan terima kasih ringkas atas kesabaran mereka membantu membina semula muhibah.
+
+## 7. Fahami insurans dan apa yang mungkin dilindunginya
+
+### Semak polisi anda sebelum anda memerlukannya
+Baca apa yang dilindungi dan apa yang dikecualikan, seperti banjir, ribut, stok, peralatan dan kehilangan pendapatan, dan sahkan butirannya dengan penanggung insurans anda. Panduan kami tentang insurans perniagaan untuk PKS Malaysia menerangkan apa yang perlu dicari.
+
+### Ketahui proses tuntutan dan tarikh akhir
+Tanya bagaimana dan bila hendak melaporkan kerugian, bukti apa yang diperlukan dan berapa lama ia mengambil masa.
+
+### Simpan rekod dan gambar
+Simpan senarai stok, resit, gambar dan akaun anda. Panduan kami tentang asas simpan kira dan perakaunan menerangkan caranya.
+
+### Tanya tentang bantuan dan sokongan
+Bantuan atau sokongan mungkin ditawarkan selepas bencana besar, dan peraturan berubah, jadi semak sumber rasmi dan tanya penasihat anda. Panduan kami tentang geran dan pembiayaan PKS di Malaysia menerangkan cara mencari sokongan.
+
+### Jangan anggap anda dilindungi
+Banyak polisi mempunyai pengecualian atau syarat, jadi sahkan sebelum anda bergantung kepada satu.
+
+## 8. Pulih selepas banjir dan belajar daripadanya
+
+### Dokumenkan kerosakan
+Ambil gambar dan video bertarikh sebelum anda membersihkan, dan senaraikan stok dan peralatan yang rosak.
+
+### Bersihkan dan semak keselamatan
+Ikut panduan keselamatan, pakai peralatan pelindung, dan minta sistem elektrik diperiksa sebelum menggunakannya. Jangan gunakan makanan yang rosak atau barangan yang tidak selamat untuk dijual, dan sahkan peraturan pelupusan.
+
+### Mulakan semula aliran tunai
+Hubungi tuan tanah, pembekal dan pemberi pinjaman lebih awal untuk menerangkan keadaan dan membincangkan pilihan. Panduan kami tentang menguruskan hutang perniagaan dan bayaran balik pinjaman menerangkan cara bercakap dengan pemberi pinjaman.
+
+### Semak apa yang berkesan
+Selepas peristiwa itu, catat apa yang anda alihkan, apa yang terlepas dan berapa lama pembukaan semula mengambil masa. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara menjejaki pemulihan.
+
+### Kemas kini pelan
+Baiki jurang, naikkan penyimpanan dan perbaiki notis sebelum musim hujan seterusnya.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembersih, juruelektrik dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia tentang banjir dan ribut
+
+- **Tidak mempunyai pelan sehingga air tiba.** Panik membazirkan beberapa jam yang anda ada, jadi tulis senarai semak yang mudah dan namakan siapa melakukan apa.
+- **Membiarkan stok dan rekod di lantai.** Malah air cetek memusnahkan kedua-duanya, jadi naikkan stok dan sandarkan rekod sebelum musim bermula.
+- **Menganggap insurans melindungi segala-galanya.** Banjir dan kehilangan pendapatan sering dikecualikan atau dihadkan, jadi baca polisi anda dan sahkan.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Ketahui sejarah banjir premis anda dan catat di mana air masuk.
+- **Seterusnya:** Naikkan stok dan peralatan paling bernilai anda, dan sandarkan rekod anda.
+- **Kemudian:** Tulis pelan satu muka surat dan senarai hubungan, dan taklimat pasukan anda.
+- **Setiap tahun:** Semak insurans anda, kemas kini pelan, dan berlatih sebelum musim hujan.
+
+Sedikit persediaan boleh bermakna perbezaan antara jeda yang singkat dan penutupan yang panjang. Lindungi orang dahulu, lindungi apa yang paling penting, dan beritahu pelanggan dengan jelas.`,
+        faqs: [
+          {
+            question: "Mengapa banjir begitu merosakkan perniagaan kecil?",
+            answer:
+              "Malah air yang cetek boleh merosakkan stok, peralatan elektrik, perabot dan dokumen dalam masa beberapa jam, dan pembersihan mengambil masa. Sewa, gaji dan bayaran pinjaman terus berjalan semasa anda tutup, jadi aliran tunai terjejas dua kali.",
+          },
+          {
+            question: "Bagaimana saya mengetahui sama ada premis saya berisiko?",
+            answer:
+              "Tanya jiran, tuan tanah dan peniaga lama berapa kerap dan setinggi mana air sampai ke kawasan itu, semak di mana air masuk pada pintu, longkang dan tempat rendah, dan ikuti ramalan serta amaran rasmi semasa musim hujan.",
+          },
+          {
+            question: "Bagaimana saya boleh melindungi stok dan peralatan?",
+            answer:
+              "Bungkus stok dan dokumen ke dalam kotak atau bekas yang kukuh dan simpan jauh di atas lantai, naikkan komputer, mesin tunai dan peralatan, matikan serta cabut palam peralatan hanya jika selamat, dan gunakan penghalang yang mudah jika sesuai.",
+          },
+          {
+            question: "Bagaimana saya melindungi rekod saya?",
+            answer:
+              "Simpan sandaran digital dalam storan awan, simpan dokumen asal dalam beg atau kotak kalis air di tempat tinggi, dan ambil gambar bertarikh stok dan premis anda untuk menyokong tuntutan insurans.",
+          },
+          {
+            question: "Apakah yang patut ada dalam pelan kecemasan yang mudah?",
+            answer:
+              "Siapa yang memerhati ramalan, siapa yang memutuskan untuk menutup, siapa yang mengalihkan stok, dan siapa yang menghubungi pelanggan, serta senarai hubungan, senarai semak satu muka surat dan laluan keluar yang selamat. Taklimat kakitangan anda dan berlatih setahun sekali sebelum musim hujan.",
+          },
+          {
+            question: "Bilakah saya patut menutup, dan bilakah selamat untuk membuka semula?",
+            answer:
+              "Tutup awal, sebelum air sampai ke pintu, supaya kakitangan boleh pulang dengan selamat, dan jangan kembali sehingga pihak berkuasa berkata ia selamat. Semak bangunan, kuasa, gas dan peralatan sebelum membuka semula secara berperingkat.",
+          },
+          {
+            question: "Adakah insurans perniagaan melindungi banjir?",
+            answer:
+              "Tidak selalu. Banyak polisi mengecualikan atau mengehadkan banjir, ribut, stok dan kehilangan pendapatan. Baca polisi anda sebelum anda memerlukannya, tanya penanggung insurans tentang proses tuntutan dan tarikh akhir, dan simpan rekod serta gambar.",
+          },
+          {
+            question: "Apakah yang perlu saya lakukan selepas banjir?",
+            answer:
+              "Dokumenkan kerosakan dengan gambar bertarikh sebelum membersihkan, ikut panduan keselamatan dan minta sistem elektrik diperiksa, hubungi tuan tanah, pembekal dan pemberi pinjaman lebih awal, semak apa yang berkesan, dan kemas kini pelan anda. Semak sumber rasmi untuk sebarang bantuan atau sokongan.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "selling-gift-vouchers-and-prepaid-credit-for-malaysian-smes",
+    title: "Selling Gift Vouchers and Prepaid Credit: A Practical Guide for Malaysian SMEs",
+    seoTitle: "Selling Gift Vouchers and Prepaid Credit for SMEs",
+    seoDescription:
+      "Sell gift vouchers safely: choose a format, set values and plain terms, track every voucher, prevent fraud, record money owed and measure redemption.",
+    coverImage: {
+      file: "selling-gift-vouchers-and-prepaid-credit-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling older woman in a pink hijab and embroidered outfit with gold bangles holding a blue Eid gift bag decorated with red roses, in a room with a Happy Eid garland",
+      altTranslations: {
+        zh: "一位微笑的年长女士戴着粉红色头巾、身穿绣花服装、戴着金手镯，手里捧着一个饰有红玫瑰的蓝色开斋节礼品袋，房间里挂着开斋节祝福花环",
+        ms: "Seorang wanita tua yang tersenyum bertudung merah jambu dan berpakaian bersulam dengan gelang emas memegang beg hadiah Hari Raya biru yang dihias dengan ros merah, di dalam bilik yang bergantung rantai Selamat Hari Raya",
+      },
+    },
+    contentImages: {
+      counter: {
+        file: "selling-gift-vouchers-and-prepaid-credit-for-malaysian-smes-counter.webp",
+        mimeType: "image/webp",
+        alt: "A smiling woman in a white t-shirt and black apron at a shop counter handing a yellow-green plastic card to a customer with her back to the camera, with flowers in the foreground",
+        altTranslations: {
+          zh: "一位身穿白色T恤和黑色围裙的微笑女士在店铺柜台前，把一张黄绿色塑料卡递给背对镜头的顾客，前景有鲜花",
+          ms: "Seorang wanita tersenyum berbaju-T putih dan apron hitam di kaunter kedai menyerahkan kad plastik hijau kekuningan kepada pelanggan yang membelakangi kamera, dengan bunga di latar depan",
+        },
+        after: "Write the voucher terms in plain language on the voucher itself and on your page or chat.",
+        afterTranslations: {
+          zh: "用通俗易懂的语言把代金券条款写在代金券本身以及您的页面或聊天上。",
+          ms: "Tulis terma baucar dalam bahasa yang mudah pada baucar itu sendiri dan pada halaman atau sembang anda.",
+        },
+      },
+    },
+    excerpt:
+      "A gift voucher can bring in cash early, new customers and free advertising, but unclear terms, copies and unrecorded balances cause problems. This guide helps Malaysian SMEs choose a format, set values and plain terms, handle expiry and refunds, track every voucher, prevent fraud, account for money received before delivery, and measure results.",
+    body: `A gift voucher is a small promise that does a lot of work. The customer pays you today for something they will enjoy later, and often brings a friend or family member into your shop. In a festive season, when everyone is looking for a safe gift, a voucher can bring in cash early, new customers, and a bit of free advertising.
+
+Vouchers are easy to sell and easy to get wrong. Unclear terms cause arguments, lost or copied vouchers cause losses, and money received before you deliver can look like profit when it is really a promise you still owe. This guide shows how to choose a format, set values and offers, write clear terms, track what you issue, prevent misuse, handle the accounting, and measure how well vouchers work for your business.
+
+This is general information, not legal, tax, or accounting advice. Rules on expiry dates, refunds, consumer protection, tax treatment of vouchers, and advertising can change and depend on how your vouchers work, so confirm what applies with the relevant authority or an adviser before you launch a voucher scheme.
+
+## 1. Understand why vouchers can help your business
+
+### They bring in cash early
+The customer pays now, and you deliver later. That can help your cash flow, as long as you remember that you still owe the goods or service. Our guide on managing cash flow for Malaysian SMEs explains why timing matters.
+
+### They bring in new customers
+A voucher is often a gift, so the person who uses it may be new to your business. Our guide on customer referrals and word of mouth explains how new customers find you.
+
+### They suit festive periods
+Vouchers sell well when people want easy gifts. Our guide on planning for festive peaks and slow seasons explains how to prepare.
+
+### They can raise spending
+Customers often spend more than the voucher's value when they redeem it. Our guide on upselling, cross-selling, and bundles explains how to help them add to a purchase honestly.
+
+### They carry responsibilities
+A voucher is a commitment to the customer, so honour it and treat it as one.
+
+## 2. Choose the right format
+
+### Paper vouchers
+Printed vouchers feel like a real gift and need no technology, but they can be lost, copied, or altered.
+
+### Digital vouchers
+A code or image sent by chat or email is quick and easy to track, and lets you sell at any time. Our guide on accepting digital payments in Malaysia explains how to take payment.
+
+### WhatsApp or chat vouchers
+Sending a voucher in a chat suits small businesses that already sell by conversation. Our guide on serving customers on WhatsApp explains how to manage this.
+
+### Prepaid credit or top-up
+Customers can load money onto an account and use it over time. This needs more careful records.
+
+### Start with the simplest format
+Choose one format you can run reliably, and add others later.
+
+## 3. Set values, offers, and terms
+
+### Choose simple values
+A few fixed amounts, such as small, medium, and large, are easier to sell and gift than custom values.
+
+### Consider a bonus offer
+A small bonus, such as extra value on a larger voucher, can encourage sales, if the maths still works. Our guide on pricing products and services in Malaysia explains how to protect your margin.
+
+### Be honest about the offer
+Describe the voucher and any bonus clearly. Our guide on running promotions and discounts explains how to present offers without misleading customers.
+
+### Write simple terms
+Write the voucher terms in plain language on the voucher itself and on your page or chat. Say what it can be used for, where, and by whom, and whether it can be combined with other offers.
+
+### Include the key rules
+State any expiry date, whether change is given, whether it is refundable, and how to redeem. Confirm what is allowed before you set expiry and refund terms.
+
+## 4. Handle expiry, refunds, and customer rights
+
+### Check the rules before setting expiry
+Rules on whether and how vouchers may expire can change and depend on the type of voucher, so confirm them with the relevant authority or an adviser.
+
+### Give customers enough time
+A longer validity period is fairer and builds goodwill. Do not set a short expiry just to profit from unused vouchers.
+
+### Be clear on refunds
+Say whether vouchers are refundable, and what happens if you cannot supply the goods or services. Our guide on customer complaints, refunds, and consumer rights explains your responsibilities.
+
+### Honour vouchers fairly
+If a customer has a valid voucher, do not add hidden conditions. Staff should know the terms.
+
+### Plan for closure
+If you stop trading or close for a long time, decide how outstanding vouchers will be honoured. Our guide on closing a business in Malaysia explains what to consider.
+
+## 5. Track issued and redeemed vouchers
+
+### Give each voucher a unique number
+A serial number or code lets you check that a voucher is genuine and has not been used.
+
+### Keep a simple register
+Record the number, value, date sold, buyer, and when redeemed. A spreadsheet is enough for a small business. Our guide on simple CRM for Malaysian SMEs explains how to keep records tidy.
+
+### Mark vouchers as used
+Cancel the voucher when redeemed, and record the remaining balance for part-used vouchers.
+
+### Reconcile regularly
+Compare vouchers sold with vouchers redeemed each month, and check the outstanding balance.
+
+### Keep the records safe
+Store the register and sales records securely. Our guide on keeping business records explains how.
+
+## 6. Prevent misuse and fraud
+
+### Make vouchers hard to copy
+Use unique codes, and avoid simple numbers that can be guessed. For paper vouchers, consider a stamp or a signature from you.
+
+### Check before accepting
+Look up the code in your register before you honour a voucher.
+
+### Be careful with online sales and payments
+Confirm that payment has actually arrived before sending a digital voucher. Our guide on preventing theft, fraud, and shrinkage explains how to spot fake payments.
+
+### Protect your sales channel
+Use strong passwords and extra login protection on accounts used to issue vouchers. Our guide on cybersecurity for small businesses explains how.
+
+### Train staff
+Make sure everyone knows how to check, redeem, and record a voucher the same way.
+
+## 7. Account for money received before delivery
+
+### Treat it as a promise, not profit
+Money received for a voucher is usually owed as goods or services until it is redeemed, so do not spend it as if it were income. Our guide on bookkeeping and accounting basics explains how to record it.
+
+### Keep a separate record of the balance
+Track how much outstanding voucher value you owe at any time.
+
+> A voucher is a promise to a customer, so keep it clear, honour it fairly, track every one, and remember that the cash is not yet profit.
+
+### Confirm the tax treatment
+How vouchers are treated for tax and when income is recognised can vary, so confirm the position with an accountant. Our guide on SST registration in Malaysia explains one area to check, and our guide on tax deductions and incentives for Malaysian SMEs explains the wider picture.
+
+### Plan for cash flow
+Make sure you can deliver the goods or service for all outstanding vouchers, especially during busy seasons.
+
+### Include vouchers in your records
+Show voucher sales and redemptions clearly in your books, and review them with your accountant.
+
+## 8. Promote vouchers and measure how they work
+
+### Promote at the right moments
+Mention vouchers before festive periods, birthdays, and special days, and make them easy to find on your page and chat. Our guide on social media marketing for Malaysian SMEs explains how to promote.
+
+### Make buying easy
+Offer a clear way to buy, with simple payment and instant delivery for digital vouchers.
+
+### Use the voucher as a welcome
+Give redeeming customers a warm welcome and a good first experience, so they return. Our guide on building customer loyalty and repeat business explains how.
+
+### Measure redemption and spend
+Track how many vouchers were sold, how many were redeemed, how much extra customers spent, and how many returned. Our guide on tracking business performance with KPIs explains how.
+
+### Review and refine
+Keep the values and offers that work, and change the ones that do not.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants, printers, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with gift vouchers
+
+- **Leaving the terms unclear.** Vague expiry, refund, and usage rules cause disputes, so write plain terms on every voucher.
+- **Not tracking what you issue.** Without numbers and a register, you cannot spot copies or know what you owe, so record every voucher.
+- **Treating voucher money as profit.** It is a promise you still owe, so keep it separate in your records and plan to deliver.
+
+## Where to start
+
+- **This week:** Choose one simple voucher format and two or three fixed values.
+- **Next:** Write plain terms covering use, expiry, and refunds, after checking the rules.
+- **Then:** Set up a simple register with a unique code for each voucher.
+- **Every month:** Reconcile sold and redeemed vouchers, and review what you owe.
+
+Gift vouchers can bring in cash and new customers when they are clear, tracked, and honoured. Keep the terms plain, record everything, and treat every voucher as a promise.`,
+    faqs: [
+      {
+        question: "Why sell gift vouchers?",
+        answer:
+          "They bring in cash early, attract new customers because they are often given as gifts, sell well in festive periods, and often lead to extra spending when redeemed. They are also a commitment you must honour.",
+      },
+      {
+        question: "Which voucher format should I choose?",
+        answer:
+          "Paper vouchers feel like real gifts but can be lost or copied, digital and chat vouchers are quick and easy to track, and prepaid credit needs more careful records. Start with one simple format you can run reliably.",
+      },
+      {
+        question: "What should the terms say?",
+        answer:
+          "What the voucher can be used for, where, and by whom, whether it can be combined with other offers, any expiry date, whether change is given, whether it is refundable, and how to redeem. Write it in plain language on the voucher and on your page or chat.",
+      },
+      {
+        question: "Can I put an expiry date on vouchers?",
+        answer:
+          "Rules on whether and how vouchers may expire can change and depend on the type of voucher, so confirm them with the relevant authority or an adviser first. A longer validity period is fairer and builds goodwill.",
+      },
+      {
+        question: "How do I track vouchers?",
+        answer:
+          "Give each voucher a unique number, keep a simple register of number, value, date sold, buyer, and redemption, mark vouchers as used, record balances on part-used vouchers, and reconcile sold against redeemed each month.",
+      },
+      {
+        question: "How do I prevent voucher fraud?",
+        answer:
+          "Use unique codes that cannot be guessed, check the code in your register before honouring a voucher, confirm that payment has actually arrived before sending a digital voucher, protect your accounts, and train staff to follow the same steps.",
+      },
+      {
+        question: "How should I record money received for vouchers?",
+        answer:
+          "Treat it as a promise you still owe until the voucher is redeemed, not as profit. Keep a separate record of outstanding value, and confirm the tax treatment and when income is recognised with an accountant.",
+      },
+      {
+        question: "How do I know if vouchers are working?",
+        answer:
+          "Track how many were sold and redeemed, how much extra customers spent, and how many returned. Promote at the right moments, give redeemers a warm welcome, and keep the values and offers that work.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "销售礼券与预付额度：马来西亚中小企业实用指南",
+        excerpt:
+          "礼券可以提前带来现金、新顾客和免费宣传，但含糊的条款、复制品和未记录的余额会带来问题。本指南帮助马来西亚中小企业选择形式，设定面值和通俗的条款，处理有效期和退款，追踪每一张礼券，防止欺诈，为交付之前收到的款项做账，并衡量成果。",
+        body: `礼券是一份小小的承诺，却能发挥很大的作用。顾客今天向您付款，换来日后享用的东西，而且常常会带朋友或家人来到您的店里。在节庆季节，当大家都在寻找稳妥的礼物时，礼券可以提前带来现金、新顾客，以及一点免费的宣传。
+
+礼券很容易销售，也很容易出错。条款不清会引起争执，遗失或被复制的礼券会造成损失，而在您交付之前收到的款项看起来像利润，实际上却是您仍欠下的承诺。本指南将介绍如何选择形式，设定面值和优惠，写下清晰的条款，追踪您发出的礼券，防止滥用，处理会计事宜，并衡量礼券对您的企业效果如何。
+
+这是一般性信息，不构成法律、税务或会计意见。关于有效期、退款、消费者保护、礼券的税务处理和广告的规定可能会改变，并取决于您的礼券如何运作，所以在推出礼券计划之前，请向相关机构或顾问确认适用的规定。
+
+## 1. 了解礼券为什么能帮助您的企业
+
+### 它们提前带来现金
+顾客现在付款，您稍后交付。这可以帮助您的现金流，只要您记得自己仍然欠下货品或服务。我们关于马来西亚中小企业管理现金流的指南解释了时间为什么重要。
+
+### 它们带来新顾客
+礼券常常是礼物，所以使用它的人可能是您企业的新客人。我们关于顾客转介绍和口碑的指南解释了新顾客如何找到您。
+
+### 它们适合节庆期间
+当人们想要轻松的礼物时，礼券卖得很好。我们关于规划节庆高峰和淡季的指南解释了如何准备。
+
+### 它们可以提高消费
+顾客兑换时往往会花超过礼券面值的金额。我们关于向上销售、交叉销售和组合销售的指南解释了如何诚实地帮助他们增加购买。
+
+### 它们带有责任
+礼券是对顾客的承诺，所以请兑现它，并把它当作承诺来对待。
+
+## 2. 选择合适的形式
+
+### 纸质礼券
+印刷的礼券感觉像真正的礼物，也不需要技术，但可能会遗失、被复制或被篡改。
+
+### 电子礼券
+通过聊天或电邮发送的代码或图片快捷、容易追踪，让您随时可以销售。我们关于在马来西亚接受数码付款的指南解释了如何收款。
+
+### WhatsApp 或聊天礼券
+在聊天中发送礼券，适合本来就通过对话销售的小型企业。我们关于通过 WhatsApp 服务顾客的指南解释了如何管理。
+
+### 预付额度或充值
+顾客可以把钱存入账户，并在一段时间内使用。这需要更仔细的记录。
+
+### 从最简单的形式开始
+选择一种您能可靠运作的形式，以后再增加其他形式。
+
+## 3. 设定面值、优惠和条款
+
+### 选择简单的面值
+几种固定的金额，例如小额、中额和大额，比自定义面值更容易销售和赠送。
+
+### 考虑加送优惠
+一点小小的加送，例如购买较大面额的礼券时多送一些价值，可以鼓励销售，前提是算起来仍然划算。我们关于马来西亚产品和服务定价的指南解释了如何保护利润率。
+
+### 对优惠保持诚实
+清楚描述礼券和任何加送。我们关于推出促销和折扣的指南解释了如何在不误导顾客的情况下展示优惠。
+
+### 写下简单的条款
+用通俗易懂的语言把代金券条款写在代金券本身以及您的页面或聊天上。说明它可以用于什么、在哪里使用、由谁使用，以及是否可以与其他优惠合并使用。
+
+### 包含关键规则
+列明任何有效期、是否找零、是否可退款以及如何兑换。在设定有效期和退款条款之前，请确认什么是允许的。
+
+## 4. 处理有效期、退款和顾客权益
+
+### 在设定有效期之前先查证规定
+关于礼券是否以及如何可以过期的规定可能会改变，并取决于礼券的类型，所以请向相关机构或顾问确认。
+
+### 给顾客足够的时间
+较长的有效期更公平，也能建立好感。不要仅仅为了从未使用的礼券中获利而设定很短的有效期。
+
+### 把退款说清楚
+说明礼券是否可以退款，以及如果您无法提供货品或服务会怎样。我们关于顾客投诉、退款和消费者权益的指南解释了您的责任。
+
+### 公平地兑现礼券
+如果顾客持有有效的礼券，不要增加隐藏的条件。员工应该知道条款。
+
+### 为停业做好计划
+如果您停止营业或长期休业，请决定如何兑现尚未使用的礼券。我们关于在马来西亚结束企业的指南解释了需要考虑什么。
+
+## 5. 追踪已发出和已兑换的礼券
+
+### 给每张礼券一个独一无二的编号
+序列号或代码能让您确认礼券是真的，并且没有被使用过。
+
+### 保留一份简单的登记册
+记录编号、面值、售出日期、买家以及兑换的时间。对小型企业来说，一份电子表格就够了。我们关于马来西亚中小企业简易客户关系管理的指南解释了如何保持记录整齐。
+
+### 把已使用的礼券标记出来
+兑换时注销礼券，并为部分使用的礼券记录剩余的余额。
+
+### 定期对账
+每个月比较售出的礼券和已兑换的礼券，并检查尚未兑换的余额。
+
+### 安全保管记录
+安全地存放登记册和销售记录。我们关于企业记录的保存的指南解释了做法。
+
+## 6. 防止滥用和欺诈
+
+### 让礼券难以复制
+使用独一无二的代码，避免使用容易被猜到的简单号码。对于纸质礼券，可以考虑盖章或由您签名。
+
+### 接受之前先核对
+在兑现礼券之前，先在您的登记册里查找该代码。
+
+### 对网上销售和付款要谨慎
+在发送电子礼券之前，先确认款项确实已经到账。我们关于预防小型企业盗窃、欺诈和存货损耗的指南解释了如何识别假付款。
+
+### 保护您的销售渠道
+对用来发行礼券的账户使用强密码和额外的登录保护。我们关于小型企业网络安全的指南解释了做法。
+
+### 训练员工
+确保每个人都知道如何以同样的方式核对、兑换和记录礼券。
+
+## 7. 为交付之前收到的款项做账
+
+### 把它当作承诺，而不是利润
+为礼券收到的款项，在兑换之前通常是以货品或服务的形式欠下的，所以不要把它当作收入来花。我们关于簿记和会计基础的指南解释了如何记录。
+
+### 单独记录余额
+追踪您在任何时候欠下的尚未兑换的礼券价值总额。
+
+> 礼券是对顾客的承诺，所以请保持清晰，公平地兑现，追踪每一张，并记住那些现金还不是利润。
+
+### 查证税务处理
+礼券在税务上如何处理以及何时确认收入可能有所不同，所以请向会计师确认情况。我们关于马来西亚销售及服务税注册的指南解释了要检查的一个方面，而我们关于马来西亚中小企业税务扣除和优惠的指南解释了更大的图景。
+
+### 为现金流做好计划
+确保您能够为所有尚未兑换的礼券交付货品或服务，尤其是在繁忙的季节。
+
+### 把礼券纳入您的记录
+在账簿中清楚显示礼券的销售和兑换，并与您的会计师一起检视。
+
+## 8. 推广礼券并衡量效果
+
+### 在合适的时机推广
+在节庆期间、生日和特别的日子之前提及礼券，并让它们在您的页面和聊天中容易找到。我们关于马来西亚中小企业社交媒体营销的指南解释了如何推广。
+
+### 让购买变得容易
+提供清晰的购买方式，附上简单的付款和电子礼券的即时送达。
+
+### 把礼券当作欢迎
+给兑换的顾客一个热情的欢迎和良好的第一次体验，让他们再次光顾。我们关于建立顾客忠诚度和回头生意的指南解释了做法。
+
+### 衡量兑换和消费
+追踪售出了多少礼券、有多少被兑换、顾客额外花了多少钱以及有多少人回头。我们关于用关键绩效指标追踪企业表现的指南解释了做法。
+
+### 检视并改进
+保留有效的面值和优惠，更改无效的。
+
+### 需要时寻求帮助
+您可以[浏览名录](/zh)寻找附近的会计师、印刷商和顾问，并[创建免费商家列表](/zh/signup)，让顾客可以找到您的企业和联系方式。
+
+## 马来西亚中小企业在礼券上常犯的错误
+
+- **让条款含糊不清。** 含糊的有效期、退款和使用规则会引起争议，所以请在每张礼券上写下通俗易懂的条款。
+- **不追踪您发出的礼券。** 没有编号和登记册，您就无法发现复制品，也不知道自己欠下多少，所以请记录每一张礼券。
+- **把礼券的钱当作利润。** 它是您仍然欠下的承诺，所以请在记录中把它分开，并计划好交付。
+
+## 从哪里开始
+
+- **本周：** 选择一种简单的礼券形式和两三种固定面值。
+- **接下来：** 在查证规定之后，写下涵盖使用、有效期和退款的通俗条款。
+- **然后：** 建立一份简单的登记册，为每张礼券编上独一无二的代码。
+- **每个月：** 对账售出和已兑换的礼券，并检视您欠下的金额。
+
+当礼券清晰、被追踪并被兑现时，它能带来现金和新顾客。让条款简单易懂，记录一切，并把每一张礼券都当作承诺。`,
+        faqs: [
+          {
+            question: "为什么要销售礼券？",
+            answer:
+              "它们提前带来现金，因为常被当作礼物赠送而吸引新顾客，在节庆期间销售良好，兑换时往往还会带来额外的消费。它们也是您必须兑现的承诺。",
+          },
+          {
+            question: "我应该选择哪种礼券形式？",
+            answer:
+              "纸质礼券感觉像真正的礼物但可能遗失或被复制，电子和聊天礼券快捷且容易追踪，预付额度则需要更仔细的记录。从您能可靠运作的一种简单形式开始。",
+          },
+          {
+            question: "条款应该写什么？",
+            answer:
+              "礼券可以用于什么、在哪里使用、由谁使用，是否可以与其他优惠合并使用，任何有效期，是否找零，是否可退款，以及如何兑换。用通俗易懂的语言写在礼券上以及您的页面或聊天上。",
+          },
+          {
+            question: "我可以在礼券上设定有效期吗？",
+            answer:
+              "关于礼券是否以及如何可以过期的规定可能会改变，并取决于礼券的类型，所以请先向相关机构或顾问确认。较长的有效期更公平，也能建立好感。",
+          },
+          {
+            question: "我如何追踪礼券？",
+            answer:
+              "给每张礼券一个独一无二的编号，保留一份简单的登记册，记录编号、面值、售出日期、买家和兑换情况，把已使用的礼券标记出来，为部分使用的礼券记录余额，并每个月对账售出和已兑换的礼券。",
+          },
+          {
+            question: "我如何防止礼券欺诈？",
+            answer:
+              "使用无法被猜到的独一无二的代码，在兑现礼券之前先在登记册里核对代码，在发送电子礼券之前确认款项确实已经到账，保护您的账户，并训练员工遵循同样的步骤。",
+          },
+          {
+            question: "我应该如何记录为礼券收到的款项？",
+            answer:
+              "把它当作在礼券兑换之前您仍然欠下的承诺，而不是利润。单独记录尚未兑换的价值，并向会计师确认税务处理以及何时确认收入。",
+          },
+          {
+            question: "我怎么知道礼券有没有效果？",
+            answer:
+              "追踪售出和兑换了多少、顾客额外花了多少钱以及有多少人回头。在合适的时机推广，给兑换的顾客热情的欢迎，并保留有效的面值和优惠。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menjual Baucar Hadiah dan Kredit Prabayar: Panduan Praktikal untuk PKS Malaysia",
+        excerpt:
+          "Baucar hadiah boleh membawa masuk wang tunai lebih awal, pelanggan baharu dan pengiklanan percuma, tetapi terma yang tidak jelas, salinan dan baki yang tidak direkodkan menyebabkan masalah. Panduan ini membantu PKS Malaysia memilih format, menetapkan nilai dan terma yang mudah, mengendalikan tarikh luput dan bayaran balik, menjejaki setiap baucar, mencegah penipuan, merekodkan wang yang diterima sebelum penyerahan, dan mengukur hasil.",
+        body: `Baucar hadiah ialah janji kecil yang melakukan banyak kerja. Pelanggan membayar anda hari ini untuk sesuatu yang akan mereka nikmati kemudian, dan sering membawa rakan atau ahli keluarga ke kedai anda. Dalam musim perayaan, apabila semua orang mencari hadiah yang selamat, baucar boleh membawa masuk wang tunai lebih awal, pelanggan baharu dan sedikit pengiklanan percuma.
+
+Baucar mudah dijual dan mudah tersilap. Terma yang tidak jelas menyebabkan pertengkaran, baucar yang hilang atau disalin menyebabkan kerugian, dan wang yang diterima sebelum anda menyerahkan kelihatan seperti keuntungan walhal ia sebenarnya janji yang masih anda hutang. Panduan ini menunjukkan cara memilih format, menetapkan nilai dan tawaran, menulis terma yang jelas, menjejaki apa yang anda keluarkan, mencegah penyalahgunaan, mengendalikan perakaunan, dan mengukur sejauh mana baucar berkesan untuk perniagaan anda.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau perakaunan. Peraturan mengenai tarikh luput, bayaran balik, perlindungan pengguna, layanan cukai bagi baucar dan pengiklanan boleh berubah dan bergantung pada bagaimana baucar anda berfungsi, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda melancarkan skim baucar.
+
+## 1. Fahami mengapa baucar boleh membantu perniagaan anda
+
+### Ia membawa masuk wang tunai lebih awal
+Pelanggan membayar sekarang, dan anda menyerahkan kemudian. Itu boleh membantu aliran tunai anda, selagi anda ingat bahawa anda masih berhutang barang atau perkhidmatan. Panduan kami tentang menguruskan aliran tunai untuk PKS Malaysia menerangkan mengapa masa penting.
+
+### Ia membawa masuk pelanggan baharu
+Baucar selalunya hadiah, jadi orang yang menggunakannya mungkin baharu kepada perniagaan anda. Panduan kami tentang rujukan pelanggan dan dari mulut ke mulut menerangkan bagaimana pelanggan baharu menemui anda.
+
+### Ia sesuai untuk tempoh perayaan
+Baucar laku dengan baik apabila orang mahukan hadiah yang mudah. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan cara bersedia.
+
+### Ia boleh meningkatkan perbelanjaan
+Pelanggan sering berbelanja lebih daripada nilai baucar apabila mereka menebusnya. Panduan kami tentang upselling, cross-selling dan pakej menerangkan cara membantu mereka menambah pembelian dengan jujur.
+
+### Ia membawa tanggungjawab
+Baucar ialah komitmen kepada pelanggan, jadi tunaikannya dan layan ia sebagai satu komitmen.
+
+## 2. Pilih format yang sesuai
+
+### Baucar kertas
+Baucar bercetak terasa seperti hadiah sebenar dan tidak memerlukan teknologi, tetapi ia boleh hilang, disalin atau diubah.
+
+### Baucar digital
+Kod atau imej yang dihantar melalui sembang atau e-mel adalah pantas dan mudah dijejaki, dan membolehkan anda menjual pada bila-bila masa. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan cara menerima bayaran.
+
+### Baucar WhatsApp atau sembang
+Menghantar baucar dalam sembang sesuai untuk perniagaan kecil yang sudah menjual melalui perbualan. Panduan kami tentang melayan pelanggan di WhatsApp menerangkan cara menguruskannya.
+
+### Kredit prabayar atau tambah nilai
+Pelanggan boleh memuatkan wang ke dalam akaun dan menggunakannya dari semasa ke semasa. Ini memerlukan rekod yang lebih teliti.
+
+### Mulakan dengan format yang paling mudah
+Pilih satu format yang boleh anda jalankan dengan boleh dipercayai, dan tambah yang lain kemudian.
+
+## 3. Tetapkan nilai, tawaran dan terma
+
+### Pilih nilai yang mudah
+Beberapa jumlah tetap, seperti kecil, sederhana dan besar, lebih mudah dijual dan dihadiahkan daripada nilai tersuai.
+
+### Pertimbangkan tawaran bonus
+Bonus kecil, seperti nilai tambahan pada baucar yang lebih besar, boleh menggalakkan jualan, jika kiraannya masih berbaloi. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara melindungi margin anda.
+
+### Jujur tentang tawaran
+Huraikan baucar dan sebarang bonus dengan jelas. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara membentangkan tawaran tanpa mengelirukan pelanggan.
+
+### Tulis terma yang mudah
+Tulis terma baucar dalam bahasa yang mudah pada baucar itu sendiri dan pada halaman atau sembang anda. Nyatakan untuk apa ia boleh digunakan, di mana dan oleh siapa, dan sama ada ia boleh digabungkan dengan tawaran lain.
+
+### Sertakan peraturan utama
+Nyatakan sebarang tarikh luput, sama ada baki dikembalikan, sama ada ia boleh dibayar balik, dan cara menebus. Sahkan apa yang dibenarkan sebelum anda menetapkan terma luput dan bayaran balik.
+
+## 4. Kendalikan tarikh luput, bayaran balik dan hak pelanggan
+
+### Semak peraturan sebelum menetapkan tarikh luput
+Peraturan sama ada dan bagaimana baucar boleh luput boleh berubah dan bergantung pada jenis baucar, jadi sahkan dengan pihak berkuasa berkaitan atau penasihat.
+
+### Beri pelanggan masa yang mencukupi
+Tempoh sah yang lebih panjang lebih adil dan membina muhibah. Jangan tetapkan tarikh luput yang singkat semata-mata untuk mengaut keuntungan daripada baucar yang tidak digunakan.
+
+### Jelaskan tentang bayaran balik
+Nyatakan sama ada baucar boleh dibayar balik, dan apa yang berlaku jika anda tidak dapat membekalkan barang atau perkhidmatan. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan tanggungjawab anda.
+
+### Tunaikan baucar dengan adil
+Jika pelanggan mempunyai baucar yang sah, jangan tambah syarat tersembunyi. Kakitangan patut tahu terma itu.
+
+### Rancang untuk penutupan
+Jika anda berhenti berniaga atau tutup untuk masa yang lama, putuskan bagaimana baucar yang tertunggak akan ditunaikan. Panduan kami tentang menutup perniagaan di Malaysia menerangkan apa yang perlu dipertimbangkan.
+
+## 5. Jejaki baucar yang dikeluarkan dan ditebus
+
+### Beri setiap baucar nombor yang unik
+Nombor siri atau kod membolehkan anda menyemak bahawa baucar itu tulen dan belum digunakan.
+
+### Simpan daftar yang mudah
+Rekodkan nombor, nilai, tarikh dijual, pembeli dan bila ditebus. Hamparan sudah memadai untuk perniagaan kecil. Panduan kami tentang CRM mudah untuk PKS Malaysia menerangkan cara memastikan rekod kemas.
+
+### Tandakan baucar sebagai telah digunakan
+Batalkan baucar apabila ditebus, dan rekodkan baki yang tinggal untuk baucar yang digunakan sebahagian.
+
+### Dapatkan penyesuaian secara berkala
+Bandingkan baucar yang dijual dengan baucar yang ditebus setiap bulan, dan semak baki yang tertunggak.
+
+### Pastikan rekod selamat
+Simpan daftar dan rekod jualan dengan selamat. Panduan kami tentang menyimpan rekod perniagaan menerangkan caranya.
+
+## 6. Cegah penyalahgunaan dan penipuan
+
+### Jadikan baucar sukar disalin
+Gunakan kod yang unik, dan elakkan nombor mudah yang boleh diteka. Untuk baucar kertas, pertimbangkan cop atau tandatangan anda.
+
+### Semak sebelum menerima
+Cari kod dalam daftar anda sebelum anda menunaikan baucar.
+
+### Berhati-hati dengan jualan dan pembayaran dalam talian
+Sahkan bahawa bayaran benar-benar telah tiba sebelum menghantar baucar digital. Panduan kami tentang mencegah kecurian, penipuan dan susutan menerangkan cara mengesan pembayaran palsu.
+
+### Lindungi saluran jualan anda
+Gunakan kata laluan yang kukuh dan perlindungan log masuk tambahan pada akaun yang digunakan untuk mengeluarkan baucar. Panduan kami tentang keselamatan siber untuk perniagaan kecil menerangkan caranya.
+
+### Latih kakitangan
+Pastikan semua orang tahu cara menyemak, menebus dan merekod baucar dengan cara yang sama.
+
+## 7. Rekodkan wang yang diterima sebelum penyerahan
+
+### Anggap ia sebagai janji, bukan keuntungan
+Wang yang diterima untuk baucar biasanya terhutang sebagai barang atau perkhidmatan sehingga ia ditebus, jadi jangan membelanjakannya seolah-olah ia pendapatan. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara merekodkannya.
+
+### Simpan rekod baki yang berasingan
+Jejaki berapa nilai baucar tertunggak yang anda hutang pada bila-bila masa.
+
+> Baucar ialah janji kepada pelanggan, jadi pastikan ia jelas, tunaikan dengan adil, jejaki setiap satu, dan ingat bahawa wang tunai itu belum lagi keuntungan.
+
+### Sahkan layanan cukai
+Bagaimana baucar dilayan untuk cukai dan bila pendapatan diiktiraf boleh berbeza, jadi sahkan kedudukan dengan akauntan. Panduan kami tentang pendaftaran SST di Malaysia menerangkan satu bidang yang perlu disemak, dan panduan kami tentang potongan dan insentif cukai untuk PKS Malaysia menerangkan gambaran yang lebih luas.
+
+### Rancang untuk aliran tunai
+Pastikan anda boleh menyerahkan barang atau perkhidmatan untuk semua baucar yang tertunggak, terutamanya semasa musim sibuk.
+
+### Sertakan baucar dalam rekod anda
+Tunjukkan jualan dan penebusan baucar dengan jelas dalam buku anda, dan semaknya bersama akauntan anda.
+
+## 8. Promosikan baucar dan ukur bagaimana ia berfungsi
+
+### Promosikan pada saat yang betul
+Sebut baucar sebelum tempoh perayaan, hari jadi dan hari istimewa, dan permudahkan ia ditemui pada halaman dan sembang anda. Panduan kami tentang pemasaran media sosial untuk PKS Malaysia menerangkan cara mempromosi.
+
+### Permudahkan pembelian
+Tawarkan cara membeli yang jelas, dengan pembayaran yang mudah dan penghantaran segera untuk baucar digital.
+
+### Gunakan baucar sebagai sambutan
+Beri pelanggan yang menebus sambutan mesra dan pengalaman pertama yang baik, supaya mereka kembali. Panduan kami tentang membina kesetiaan pelanggan dan perniagaan berulang menerangkan caranya.
+
+### Ukur penebusan dan perbelanjaan
+Jejaki berapa banyak baucar dijual, berapa banyak ditebus, berapa banyak lebihan yang dibelanjakan pelanggan dan berapa ramai yang kembali. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan caranya.
+
+### Semak dan baiki
+Kekalkan nilai dan tawaran yang berkesan, dan ubah yang tidak.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan, pencetak dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dapat mencari perniagaan dan butiran hubungan anda.
+
+## Kesilapan biasa PKS Malaysia dengan baucar hadiah
+
+- **Membiarkan terma tidak jelas.** Peraturan luput, bayaran balik dan penggunaan yang kabur menyebabkan pertikaian, jadi tulis terma yang mudah pada setiap baucar.
+- **Tidak menjejaki apa yang anda keluarkan.** Tanpa nombor dan daftar, anda tidak dapat mengesan salinan atau tahu apa yang anda hutang, jadi rekodkan setiap baucar.
+- **Menganggap wang baucar sebagai keuntungan.** Ia ialah janji yang masih anda hutang, jadi asingkannya dalam rekod anda dan rancang untuk menyerahkan.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Pilih satu format baucar yang mudah dan dua atau tiga nilai tetap.
+- **Seterusnya:** Tulis terma yang mudah yang merangkumi penggunaan, tarikh luput dan bayaran balik, selepas menyemak peraturan.
+- **Kemudian:** Sediakan daftar yang mudah dengan kod unik bagi setiap baucar.
+- **Setiap bulan:** Dapatkan penyesuaian baucar yang dijual dan ditebus, dan semak apa yang anda hutang.
+
+Baucar hadiah boleh membawa masuk wang tunai dan pelanggan baharu apabila ia jelas, dijejaki dan ditunaikan. Pastikan terma mudah, rekodkan segala-galanya, dan layan setiap baucar sebagai satu janji.`,
+        faqs: [
+          {
+            question: "Mengapa menjual baucar hadiah?",
+            answer:
+              "Ia membawa masuk wang tunai lebih awal, menarik pelanggan baharu kerana ia sering dihadiahkan, laku dengan baik dalam tempoh perayaan, dan sering membawa kepada perbelanjaan tambahan apabila ditebus. Ia juga komitmen yang mesti anda tunaikan.",
+          },
+          {
+            question: "Format baucar mana yang patut saya pilih?",
+            answer:
+              "Baucar kertas terasa seperti hadiah sebenar tetapi boleh hilang atau disalin, baucar digital dan sembang adalah pantas serta mudah dijejaki, dan kredit prabayar memerlukan rekod yang lebih teliti. Mulakan dengan satu format mudah yang boleh anda jalankan dengan boleh dipercayai.",
+          },
+          {
+            question: "Apakah yang patut dinyatakan dalam terma?",
+            answer:
+              "Untuk apa baucar boleh digunakan, di mana dan oleh siapa, sama ada ia boleh digabungkan dengan tawaran lain, sebarang tarikh luput, sama ada baki dikembalikan, sama ada ia boleh dibayar balik, dan cara menebus. Tulis dalam bahasa yang mudah pada baucar dan pada halaman atau sembang anda.",
+          },
+          {
+            question: "Bolehkah saya meletakkan tarikh luput pada baucar?",
+            answer:
+              "Peraturan sama ada dan bagaimana baucar boleh luput boleh berubah dan bergantung pada jenis baucar, jadi sahkan dengan pihak berkuasa berkaitan atau penasihat dahulu. Tempoh sah yang lebih panjang lebih adil dan membina muhibah.",
+          },
+          {
+            question: "Bagaimana saya menjejaki baucar?",
+            answer:
+              "Beri setiap baucar nombor yang unik, simpan daftar yang mudah tentang nombor, nilai, tarikh dijual, pembeli dan penebusan, tandakan baucar sebagai telah digunakan, rekodkan baki pada baucar yang digunakan sebahagian, dan dapatkan penyesuaian antara yang dijual dengan yang ditebus setiap bulan.",
+          },
+          {
+            question: "Bagaimana saya mencegah penipuan baucar?",
+            answer:
+              "Gunakan kod unik yang tidak dapat diteka, semak kod dalam daftar anda sebelum menunaikan baucar, sahkan bahawa bayaran benar-benar telah tiba sebelum menghantar baucar digital, lindungi akaun anda, dan latih kakitangan mengikut langkah yang sama.",
+          },
+          {
+            question: "Bagaimana saya patut merekod wang yang diterima untuk baucar?",
+            answer:
+              "Anggap ia sebagai janji yang masih anda hutang sehingga baucar ditebus, bukan sebagai keuntungan. Simpan rekod yang berasingan tentang nilai yang tertunggak, dan sahkan layanan cukai serta bila pendapatan diiktiraf dengan akauntan.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada baucar berkesan?",
+            answer:
+              "Jejaki berapa banyak dijual dan ditebus, berapa banyak lebihan yang dibelanjakan pelanggan dan berapa ramai yang kembali. Promosikan pada saat yang betul, beri penebus sambutan mesra, dan kekalkan nilai serta tawaran yang berkesan.",
+          },
+        ],
+      },
+    },
+  },
 ];
