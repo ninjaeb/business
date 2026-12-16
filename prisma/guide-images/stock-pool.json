@@ -570,7 +570,7 @@
         "payment"
       ],
       "description": "Florist smiles while accepting payment in a flower shop",
-      "usedBy": "customer-complaints-refunds-and-consumer-rights-in-malaysia-cover.webp"
+      "usedBy": "selling-gift-vouchers-and-prepaid-credit-for-malaysian-smes-counter.webp"
     },
     {
       "id": 38195854,
@@ -2373,6 +2373,39 @@
       ],
       "description": "Volunteers packing food donations indoors",
       "usedBy": "community-involvement-sponsorships-and-charitable-giving-for-malaysian-smes-packing.webp"
+    },
+    {
+      "id": 7249318,
+      "tags": [
+        "voucher",
+        "gift",
+        "hijab",
+        "festive"
+      ],
+      "description": "Smiling elderly woman in hijab holding an Eid gift indoors",
+      "usedBy": "selling-gift-vouchers-and-prepaid-credit-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 19715451,
+      "tags": [
+        "flood",
+        "tropical",
+        "street",
+        "water"
+      ],
+      "description": "Tropical street submerged by flooding",
+      "usedBy": "preparing-your-business-for-floods-and-storms-in-malaysia-cover.webp"
+    },
+    {
+      "id": 7203849,
+      "tags": [
+        "flood",
+        "stock",
+        "packing",
+        "carton"
+      ],
+      "description": "Woman packing wrapped items into a carton box",
+      "usedBy": "preparing-your-business-for-floods-and-storms-in-malaysia-packing.webp"
     }
   ]
 }

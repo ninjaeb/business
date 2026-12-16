@@ -15,22 +15,21 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Preparing Your Business for Floods, Storms, and Other Weather Disruptions in Malaysia**
-   — Why monsoon floods and storms hit small businesses hard, knowing your
-   premises' risk and checking forecasts and official warnings, protecting
-   stock, equipment and documents (raising, covering and backing up),
-   simple emergency plans and contact lists for staff and customers, safe
-   closing and reopening, keeping customers informed, insurance and what
-   it may or may not cover (to hedge, confirm policy terms and any relief
-   or assistance schemes with the insurer and relevant authority),
-   cleaning and checking safety after a flood, and recording losses.
+1. **Designing a Profitable Menu for Your Malaysian Cafe or Restaurant**
+   — Why the menu is a business tool, costing each dish and knowing your
+   margins, spotting best sellers and slow movers, keeping the menu short
+   and easy to run in the kitchen, naming and describing dishes, pricing
+   and layout without relying on discounts, set meals and add-ons, halal
+   and allergen information (to hedge, confirm current labelling and
+   certification rules with the relevant authority), seasonal and limited
+   items, testing changes, and reviewing the menu regularly.
 
-2. **Selling Gift Vouchers and Prepaid Credit: A Practical Guide for Malaysian SMEs**
-   — Why vouchers bring in cash early and new customers, choosing paper,
-   digital or WhatsApp vouchers, setting values, bonus offers and terms in
-   plain language, expiry and refund rules (to hedge, confirm current
-   consumer protection and tax rules with the relevant authority or an
-   adviser), tracking issued and redeemed vouchers, preventing misuse and
-   fraud, accounting for money received before delivery, handling lost
-   vouchers and disputes, promoting vouchers at festive periods, and
-   measuring redemption.
+2. **Getting Found Locally: Setting Up and Managing Your Google Business Profile in Malaysia**
+   — Why local search and maps bring walk-in customers, claiming and
+   verifying a profile, accurate name, address, hours and categories,
+   photos and descriptions, posts and updates, handling reviews and
+   questions in a professional way, consistent details across other
+   listings, trilingual details for local customers, tracking calls and
+   directions, and common mistakes such as duplicate or outdated listings
+   (to hedge, platform features and rules change, so check Google's
+   current help pages).
