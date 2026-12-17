@@ -15,21 +15,20 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Designing a Profitable Menu for Your Malaysian Cafe or Restaurant**
-   — Why the menu is a business tool, costing each dish and knowing your
-   margins, spotting best sellers and slow movers, keeping the menu short
-   and easy to run in the kitchen, naming and describing dishes, pricing
-   and layout without relying on discounts, set meals and add-ons, halal
-   and allergen information (to hedge, confirm current labelling and
-   certification rules with the relevant authority), seasonal and limited
-   items, testing changes, and reviewing the menu regularly.
+1. **Selling on Consignment and Working with Resellers for Malaysian SMEs**
+   — Why consignment and resale can widen your reach, choosing partners
+   and products, agreeing commission, stock ownership, pricing and
+   payment timing in writing, tracking stock sent, sold and returned,
+   handling damage, unsold items and disputes, protecting your brand and
+   pricing, paying and invoicing correctly (to hedge, confirm tax and
+   contract points with an adviser), and reviewing which partners are
+   worth keeping.
 
-2. **Getting Found Locally: Setting Up and Managing Your Google Business Profile in Malaysia**
-   — Why local search and maps bring walk-in customers, claiming and
-   verifying a profile, accurate name, address, hours and categories,
-   photos and descriptions, posts and updates, handling reviews and
-   questions in a professional way, consistent details across other
-   listings, trilingual details for local customers, tracking calls and
-   directions, and common mistakes such as duplicate or outdated listings
-   (to hedge, platform features and rules change, so check Google's
-   current help pages).
+2. **Delivery and Last-Mile Fulfilment for Malaysian Small Businesses**
+   — Why delivery shapes customer experience and cost, choosing between
+   self-delivery, couriers, and platform riders, setting delivery areas,
+   fees and cut-off times, packing so goods arrive safely, tracking
+   orders and keeping customers informed, handling late, damaged and
+   lost parcels, cash-on-delivery risks, costing delivery honestly into
+   your prices, and reviewing courier performance (to hedge, courier and
+   platform terms and fees change, so check current terms).

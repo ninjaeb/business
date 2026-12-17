@@ -75290,4 +75290,1224 @@ Baucar hadiah boleh membawa masuk wang tunai dan pelanggan baharu apabila ia jel
       },
     },
   },
+  {
+    slug: "designing-a-profitable-menu-for-your-malaysian-cafe-or-restaurant",
+    title: "Designing a Profitable Menu for Your Malaysian Cafe or Restaurant",
+    seoTitle: "Designing a Profitable Menu for Your Cafe or Restaurant",
+    seoDescription:
+      "Design a menu that earns: cost every dish, find best sellers, keep it short, price without discounts, handle halal and allergen details, and review often.",
+    coverImage: {
+      file: "designing-a-profitable-menu-for-your-malaysian-cafe-or-restaurant-cover.webp",
+      mimeType: "image/webp",
+      alt: "A chef in a grey apron leaning over a stainless steel saucepan, adding sauce to a plated dish of sliced meat and vegetables on a wooden board in a professional kitchen",
+      altTranslations: {
+        zh: "一位身穿灰色围裙的厨师俯身向着不锈钢小锅，在专业厨房里为木板上一盘配有肉片和蔬菜的菜式淋上酱汁",
+        ms: "Seorang tukang masak berapron kelabu membongkok di atas periuk kecil keluli tahan karat, menambah sos pada hidangan daging dihiris dan sayur di atas papan kayu di dapur profesional",
+      },
+    },
+    contentImages: {
+      plating: {
+        file: "designing-a-profitable-menu-for-your-malaysian-cafe-or-restaurant-plating.webp",
+        mimeType: "image/webp",
+        alt: "A gloved hand using tongs to place a piece of pan-seared salmon on a white square plate beside couscous, sliced courgette and tomato, with colourful sauce drizzled on the plate",
+        altTranslations: {
+          zh: "一只戴着手套的手用夹子把一块煎好的三文鱼放在白色方盘上，旁边有蒸粗麦粉、西葫芦片和番茄，盘上点缀着彩色酱汁",
+          ms: "Tangan bersarung menggunakan penyepit untuk meletakkan sepotong salmon goreng di atas pinggan segi empat putih bersebelahan kuskus, kepingan zukini dan tomato, dengan sos berwarna dititik pada pinggan",
+        },
+        after: "Mention taste, texture, or how it is cooked.",
+        afterTranslations: {
+          zh: "提及口味、口感或烹调方式。",
+          ms: "Sebut rasa, tekstur atau cara ia dimasak.",
+        },
+      },
+    },
+    excerpt:
+      "Your menu decides what customers order, how much they spend, and how much profit your kitchen keeps. This guide helps Malaysian cafes and restaurants cost every dish, find best sellers and slow movers, keep the menu short, describe and price dishes well, handle halal and allergen information carefully, and review the menu regularly.",
+    body: `Your menu is the most important sales tool in a cafe or restaurant. It decides what customers order, how much they spend, how hard your kitchen has to work, and how much money is left at the end of the month. Many owners treat the menu as a list of whatever they can cook, then wonder why a busy shop still struggles to make a profit.
+
+This guide shows how to cost your dishes, find the items that earn their place, keep the menu short and easy to run, describe and price dishes well, handle halal and allergen information responsibly, and review your menu regularly so it keeps improving.
+
+This is general information, not legal or professional advice. Rules on halal claims, food labelling, allergen information, price display, and food safety can change and depend on your premises and what you serve, so confirm what applies with the relevant authority before you print a new menu.
+
+## 1. Treat the menu as a business tool
+
+### The menu steers behaviour
+Customers read the menu quickly and usually choose from the first few items they notice. What you list, how you describe it, and what you price it at all guide the order.
+
+### The menu shapes your kitchen
+Every extra dish adds ingredients to buy, prep to do, and chances for mistakes. A menu that is too long slows service and raises waste. Our guide on managing inventory and stock explains how to keep ingredients under control.
+
+### The menu sets your margin
+Two dishes that sell equally well can earn very different profits. Knowing which is which is the foundation of everything else in this guide.
+
+### Start from your customers
+Think about who actually comes in, such as office workers at lunch, families at weekends, or students in the evening, and what they expect to spend. A menu built for the wrong customers will disappoint everyone, so write down who you serve before you change anything.
+
+## 2. Cost every dish
+
+### List every ingredient
+Write down each ingredient in a dish, the quantity used, and what you paid for it. Include sauces, oil, garnish, and packaging for takeaway.
+
+### Add the small costs
+Include cooking gas, disposable items, and wastage from trimming and spoilage. Leaving these out makes dishes look more profitable than they are.
+
+### Work out the cost per portion
+Divide the total ingredient cost by the number of portions. Update it when supplier prices change. Our guide on managing supplier relationships and negotiating better terms explains how to keep your costs steady.
+
+### Compare with the selling price
+Subtract the cost from the price to see what each dish leaves for rent, wages, and profit. Our guide on pricing products and services in Malaysia explains how to set prices that cover all your costs.
+
+### Keep recipes standard
+Write down each recipe with exact quantities so portions and costs stay the same, whoever is cooking. Weigh or measure key ingredients for a week, because portions tend to drift upwards when nobody checks.
+
+## 3. Find your best sellers and slow movers
+
+### Count what sells
+Use your sales records or a simple tally for a few weeks to see how many of each dish you sell. Our guide on tracking business performance with KPIs explains how to use simple numbers.
+
+### Sort dishes into four groups
+Popular and profitable dishes are your stars, so protect them. Popular but low-profit dishes may need a small price rise or a cheaper recipe. Profitable but unpopular dishes may need better placement or description. Unpopular and unprofitable dishes are candidates to remove.
+
+> Every dish on your menu should earn its place by selling well, earning a fair margin, or bringing customers back, so review each one honestly and be ready to remove the rest.
+
+### Watch for hidden costs
+A popular dish that needs an ingredient used nowhere else, or a lot of prep time, may cost more than it appears.
+
+### Ask your team
+Cooks and servers know which dishes slow the kitchen or come back unfinished. Listen to them, and ask which dishes customers praise or question most often.
+
+## 4. Keep the menu short and easy to run
+
+### Fewer dishes, done well
+A tighter menu lets the kitchen cook faster, reduces waste, and makes it easier to keep quality steady.
+
+### Share ingredients across dishes
+Design dishes that use the same core ingredients in different ways, so you buy in larger quantities and waste less.
+
+### Match the menu to your equipment and staff
+Do not list dishes that need skills or equipment you only have on some days. Our guide on starting a food business in Malaysia explains what a food kitchen needs.
+
+### Plan for peak hours
+Include dishes that can be prepared ahead and served quickly during the lunch rush, and keep slow, complex dishes for quieter times. If a dish regularly holds up the whole kitchen, simplify it or take it off the menu at busy hours.
+
+## 5. Name, describe, and arrange dishes
+
+### Use clear, honest names
+Customers should understand what they are ordering. Simple, appealing names with a short description of the main ingredients work better than long, vague ones.
+
+### Describe the dish briefly
+Mention taste, texture, or how it is cooked. Keep claims honest, and make sure what arrives matches what you wrote. Our guide on branding for small businesses explains how to build a consistent voice.
+
+### Arrange the menu sensibly
+Group dishes into clear sections, and place the items you most want to sell where customers look first. Avoid cluttered layouts.
+
+### Make the menu easy to read
+Use a readable font size and good contrast, and keep the design simple.
+
+### Offer menus in the languages your customers use
+Consider English, Chinese, and Malay where your customers read them.
+
+## 6. Price without relying on discounts
+
+### Price with your margin in mind
+Set prices that cover your full cost and leave a profit, and check them against nearby competitors without simply copying them.
+
+### Use set meals and add-ons
+Combos and optional extras, such as a drink or side dish, raise the value of each order and are easier to manage than constant discounts. Our guide on upselling, cross-selling, and bundles explains how to offer them honestly.
+
+### Be careful with price changes
+Small, occasional rises are easier for customers to accept than large jumps. Make sure prices on the menu match what you charge, and confirm the rules on price display and any applicable taxes.
+
+### Do not discount your best sellers
+Discounting your most popular dishes can reduce profit without adding customers. Our guide on running promotions and discounts explains how to use offers wisely.
+
+## 7. Handle halal and allergen information responsibly
+
+### Be accurate about halal
+Only make halal claims you can support. Confirm the current rules on halal certification and the use of halal logos with the relevant authority, and do not copy a logo you are not entitled to use.
+
+### Know your ingredients
+Keep a list of what goes into each dish, including sauces and oils. Check labels when ingredients change.
+
+### Be ready to answer allergen questions
+Train staff to answer honestly, and to say when they are not sure. Consider noting common allergens on the menu, and confirm current labelling expectations with the relevant authority.
+
+### Avoid cross-contamination
+Use clean equipment and keep ingredients separate where it matters.
+
+## 8. Test, review, and refine
+
+### Change one thing at a time
+Move a dish, change a description, or adjust a price, then watch sales for a few weeks before judging the result.
+
+### Add seasonal and limited items
+Specials can keep regulars interested and let you test new ideas without committing the whole menu. Our guide on planning for festive peaks and slow seasons explains how to prepare.
+
+### Collect customer feedback
+Ask regulars what they like and what they would change. Our guide on collecting and using customer feedback explains how.
+
+### Review the menu regularly
+Revisit your costs and sales every few months, remove what does not work, and reprint only when needed.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find suppliers, printers, and accountants near you, and [create a free business listing](/en/signup) so that customers can find your cafe or restaurant and see its details.
+
+## Common mistakes Malaysian cafes and restaurants make with their menus
+
+- **Not knowing the cost of each dish.** Without costing, you cannot tell which items make money, so cost every dish and update it when prices change.
+- **Listing too many dishes.** A long menu raises waste and slows service, so keep the dishes you can cook well and quickly.
+- **Making unsupported halal or allergen claims.** Wrong or unverified claims can mislead customers and cause serious problems, so check the rules and only state what you can support.
+
+## Where to start
+
+- **This week:** Cost your ten best-selling dishes and write down the margin on each.
+- **Next:** Count sales for a few weeks and sort dishes into stars, low-profit favourites, hidden gems, and weak items.
+- **Then:** Trim the weakest dishes, tidy the layout, and check your halal and allergen wording against the current rules.
+- **Every few months:** Review costs and sales, and test one change at a time.
+
+A good menu is short, clear, honest, and profitable. Know what each dish costs, keep what sells, and review it regularly so your menu works as hard as your kitchen.`,
+    faqs: [
+      {
+        question: "Why does the menu matter so much for profit?",
+        answer:
+          "It decides what customers order, how much they spend, how hard the kitchen works, and how much margin each sale leaves. Two dishes that sell equally well can earn very different profits.",
+      },
+      {
+        question: "How do I work out the cost of a dish?",
+        answer:
+          "List every ingredient with its quantity and price, add small costs such as gas, oil, packaging, and wastage, divide by the number of portions, and update it when supplier prices change.",
+      },
+      {
+        question: "How do I find my best sellers and slow movers?",
+        answer:
+          "Count sales of each dish for a few weeks, then sort them into popular and profitable, popular but low-profit, profitable but unpopular, and weak items. Protect the stars and fix or remove the rest.",
+      },
+      {
+        question: "How many dishes should be on the menu?",
+        answer:
+          "Fewer than you think. A shorter menu speeds up the kitchen, cuts waste, and keeps quality steady. Share ingredients across dishes and only list dishes your equipment and staff can handle every day.",
+      },
+      {
+        question: "How should I describe and arrange my dishes?",
+        answer:
+          "Use clear, honest names with a short note on taste, texture, or cooking method, group dishes into simple sections, put the items you most want to sell where customers look first, and keep the type readable.",
+      },
+      {
+        question: "How can I price without constant discounts?",
+        answer:
+          "Price to cover your full cost with a margin, use set meals and optional add-ons to raise order value, make small occasional price changes, and avoid discounting your most popular dishes.",
+      },
+      {
+        question: "What should I know about halal and allergen information?",
+        answer:
+          "Only make claims you can support, confirm current rules on halal certification, logos, and allergen labelling with the relevant authority, keep an ingredient list for each dish, and train staff to answer honestly or say when they are unsure.",
+      },
+      {
+        question: "How often should I review the menu?",
+        answer:
+          "Look at costs and sales every few months, change one thing at a time so you can see the effect, try seasonal specials, ask regulars for feedback, and reprint only when it is worthwhile.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "为您的马来西亚咖啡馆或餐厅设计盈利的菜单",
+        excerpt:
+          "菜单决定顾客点什么、花多少钱，以及您的厨房能保住多少利润。本指南帮助马来西亚的咖啡馆和餐厅为每道菜算成本，找出畅销品和滞销品，保持菜单简短，把菜式描述好并定好价，谨慎处理清真和过敏原信息，并定期检讨菜单。",
+        body: `菜单是咖啡馆或餐厅最重要的销售工具。它决定顾客点什么、花多少钱、厨房要多辛苦，以及月底还剩下多少钱。许多业主把菜单当作"自己会做什么就列什么"的清单，然后疑惑为什么生意忙碌却依然难以赚钱。
+
+本指南将说明如何为菜式算成本，找出值得保留的菜品，让菜单保持简短易运作，把菜式描述好并定好价，负责任地处理清真和过敏原信息，并定期检讨菜单，使其不断改进。
+
+这只是一般性信息，不构成法律或专业建议。关于清真声明、食品标签、过敏原信息、价格标示和食品安全的规定可能会改变，并取决于您的场所和所供应的食物，所以在印制新菜单之前，请先向相关机构确认适用的规定。
+
+## 1. 把菜单当作经营工具
+
+### 菜单引导顾客的行为
+顾客阅读菜单很快，通常会从最先注意到的几项中选择。您列出什么、怎么描述、定什么价，都会引导顾客的点单。
+
+### 菜单塑造您的厨房
+每多一道菜，就多一种要采购的食材、多一项要准备的工序，也多一分出错的机会。菜单过长会拖慢出餐并增加浪费。我们关于管理库存和存货的指南说明了如何控制食材。
+
+### 菜单决定您的利润率
+两道卖得一样好的菜，赚的钱可能相差很大。知道哪一道赚得多，是本指南其他一切的基础。
+
+### 从您的顾客出发
+想一想实际上门的是谁，例如午餐时间的上班族、周末的家庭或晚上的学生，以及他们预期花多少钱。为错误的顾客设计的菜单会让所有人失望，所以在做任何改动之前，先写下您服务的对象。
+
+## 2. 为每道菜算成本
+
+### 列出每一种食材
+写下一道菜里的每一种食材、使用的分量以及您买入的价格。包括酱汁、食油、装饰配料以及外带的包装。
+
+### 加上细小的成本
+包括煮食用的燃气、一次性用品以及修剪和变质造成的损耗。漏掉这些会让菜式看起来比实际更赚钱。
+
+### 算出每份的成本
+把食材总成本除以份数。供应商价格变动时要更新。我们关于管理供应商关系并争取更好条款的指南说明了如何保持成本稳定。
+
+### 与售价比较
+用售价减去成本，看看每道菜留给租金、薪水和利润的是多少。我们关于马来西亚产品与服务定价的指南说明了如何定出能涵盖所有成本的价格。
+
+### 保持食谱标准化
+把每个食谱连同准确的分量写下来，这样无论由谁来煮，份量和成本都保持一致。把关键食材称重或量度一个星期，因为没人检查时，份量往往会越来越多。
+
+## 3. 找出畅销品和滞销品
+
+### 数一数卖了什么
+用您的销售记录或简单的计数表，花几个星期看看每道菜卖出多少。我们关于用关键绩效指标追踪业务表现的指南说明了如何运用简单的数字。
+
+### 把菜式分成四类
+受欢迎又赚钱的菜是您的明星，要好好保护。受欢迎但利润低的菜可能需要小幅涨价或改用较便宜的配方。赚钱但不受欢迎的菜可能需要更好的位置或描述。不受欢迎又不赚钱的菜则是可以撤掉的候选。
+
+> 菜单上的每一道菜都应该凭卖得好、赚取合理利润或让顾客回头来赢得位置，所以要诚实地检视每一道，并准备好撤掉其余的。
+
+### 留意隐藏的成本
+一道很受欢迎的菜，如果需要别处用不到的食材或大量的备料时间，成本可能比表面上更高。
+
+### 问问您的团队
+厨师和服务员知道哪些菜会拖慢厨房或被客人剩下。要听听他们的意见，并问问顾客最常称赞或质疑哪些菜。
+
+## 4. 让菜单简短易运作
+
+### 菜式少而精
+更精简的菜单让厨房出餐更快，减少浪费，也更容易保持品质稳定。
+
+### 在不同菜式之间共用食材
+设计以不同方式使用相同核心食材的菜式，这样您可以更大量地采购，浪费也更少。
+
+### 让菜单与设备和人手相配
+不要列出需要您只有某几天才具备的技能或设备的菜。我们关于在马来西亚创办食品业务的指南说明了食品厨房需要什么。
+
+### 为高峰时段做计划
+列入可以提前备好并在午餐高峰快速上桌的菜式，把缓慢复杂的菜留给较清闲的时段。如果某道菜经常拖住整个厨房，就把它简化，或在繁忙时段把它从菜单上拿掉。
+
+## 5. 为菜式命名、描述和编排
+
+### 使用清楚、诚实的名称
+顾客应该明白自己点的是什么。简单、吸引人的名称加上主要食材的简短描述，比冗长含糊的名称更有效。
+
+### 简要描述菜式
+提及口味、口感或烹调方式。声明要诚实，并确保上桌的菜与您所写的相符。我们关于小型企业品牌建设的指南说明了如何建立一致的风格。
+
+### 合理编排菜单
+把菜式归入清楚的类别，并把您最想卖的菜放在顾客最先看到的地方。避免杂乱的版面。
+
+### 让菜单易于阅读
+使用易读的字号和良好的对比度，并保持设计简单。
+
+### 提供顾客使用的语言版本
+如果顾客阅读，可以考虑提供英文、中文和马来文。
+
+## 6. 定价而不依赖折扣
+
+### 定价时着眼于利润率
+定出能涵盖您全部成本并留有利润的价格，并与附近的竞争者对照，而不是一味照抄。
+
+### 使用套餐和加购项目
+套餐和可选的附加项目，例如一杯饮料或配菜，能提高每张订单的价值，也比不断打折更容易管理。我们关于追加销售、交叉销售和组合优惠的指南说明了如何诚实地提供。
+
+### 调价要谨慎
+小幅、偶尔的涨价比大幅跳升更容易让顾客接受。要确保菜单上的价格与您实际收取的一致，并确认关于价格标示和任何适用税项的规定。
+
+### 不要给畅销品打折
+给最受欢迎的菜打折可能降低利润却没有增加顾客。我们关于举办促销和折扣的指南说明了如何明智地使用优惠。
+
+## 7. 负责任地处理清真和过敏原信息
+
+### 清真声明要准确
+只做您能证明的清真声明。请向相关机构确认关于清真认证和使用清真标志的最新规定，并且不要照搬您无权使用的标志。
+
+### 了解您的食材
+保留一份每道菜所含食材的清单，包括酱汁和食油。食材更换时要检查标签。
+
+### 准备好回答过敏原的问题
+训练员工诚实作答，不确定时要说明。可以考虑在菜单上注明常见的过敏原，并向相关机构确认当前对标签的要求。
+
+### 避免交叉污染
+使用干净的器具，并在需要之处把食材分开存放。
+
+## 8. 测试、检讨和改进
+
+### 一次只改一件事
+挪动一道菜、修改一段描述或调整一个价格，然后观察几个星期的销售再判断效果。
+
+### 加入季节性和限量的菜式
+特色菜可以让常客保持兴趣，并让您在不动整份菜单的情况下试验新点子。我们关于为节庆高峰和淡季做计划的指南说明了如何准备。
+
+### 收集顾客的反馈
+问问常客喜欢什么、想改什么。我们关于收集和运用顾客反馈的指南说明了方法。
+
+### 定期检讨菜单
+每隔几个月重新检视您的成本和销售，撤掉没有效果的，只在需要时才重新印制。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的供应商、印刷商和会计师，并[创建免费的商家列表](/zh/signup)，让顾客能够找到您的咖啡馆或餐厅并查看其详情。
+
+## 马来西亚咖啡馆和餐厅在菜单上常犯的错误
+
+- **不知道每道菜的成本。** 不算成本，就无法判断哪些菜赚钱，所以要为每道菜算成本，并在价格变动时更新。
+- **列出太多菜式。** 过长的菜单会增加浪费并拖慢出餐，所以保留您能煮得又好又快的菜。
+- **做出缺乏依据的清真或过敏原声明。** 错误或未经核实的声明可能误导顾客并引发严重问题，所以要查明规定，只陈述您能证明的内容。
+
+## 从哪里开始
+
+- **本周：** 为您最畅销的十道菜算成本，并写下每道的利润率。
+- **接下来：** 统计几个星期的销售，把菜式分成明星、低利润的热门、隐藏的好菜和表现差的菜。
+- **然后：** 精简最弱的菜，整理版面，并对照最新规定检查您的清真和过敏原措辞。
+- **每隔几个月：** 检讨成本和销售，并一次只测试一项改动。
+
+好的菜单简短、清楚、诚实而且赚钱。了解每道菜的成本，保留卖得好的，并定期检讨，让您的菜单和您的厨房一样努力工作。`,
+        faqs: [
+          {
+            question: "为什么菜单对利润这么重要？",
+            answer:
+              "它决定顾客点什么、花多少钱、厨房有多辛苦，以及每笔销售留下多少利润率。两道卖得一样好的菜，赚的钱可能相差很大。",
+          },
+          {
+            question: "我如何算出一道菜的成本？",
+            answer:
+              "列出每种食材的分量和价格，加上燃气、食油、包装和损耗等细小成本，除以份数，并在供应商价格变动时更新。",
+          },
+          {
+            question: "我如何找出畅销品和滞销品？",
+            answer:
+              "统计每道菜几个星期的销量，然后把它们分成受欢迎又赚钱、受欢迎但利润低、赚钱但不受欢迎以及表现差的菜。保护明星菜，改善或撤掉其余的。",
+          },
+          {
+            question: "菜单上应该有多少道菜？",
+            answer:
+              "比您想象的要少。更短的菜单让厨房出餐更快，减少浪费，并保持品质稳定。在不同菜式之间共用食材，并且只列出您的设备和人手每天都能应付的菜。",
+          },
+          {
+            question: "我应该如何描述和编排菜式？",
+            answer:
+              "使用清楚诚实的名称，并简短说明口味、口感或烹调方式，把菜式归入简单的类别，把您最想卖的菜放在顾客最先看到的地方，并保持字体易读。",
+          },
+          {
+            question: "我如何在不经常打折的情况下定价？",
+            answer:
+              "定出能涵盖全部成本并留有利润率的价格，用套餐和可选的加购项目提高订单价值，只做小幅偶尔的调价，并避免给最受欢迎的菜打折。",
+          },
+          {
+            question: "关于清真和过敏原信息我应该知道什么？",
+            answer:
+              "只做您能证明的声明，向相关机构确认关于清真认证、标志和过敏原标签的最新规定，为每道菜保留食材清单，并训练员工诚实作答或在不确定时说明。",
+          },
+          {
+            question: "我应该多久检讨一次菜单？",
+            answer:
+              "每隔几个月查看成本和销售，一次只改一件事以便看到效果，尝试季节性特色菜，向常客征求反馈，并且只在值得时才重新印制。",
+          },
+        ],
+      },
+      ms: {
+        title: "Mereka Menu yang Menguntungkan untuk Kafe atau Restoran Malaysia Anda",
+        excerpt:
+          "Menu anda menentukan apa yang pelanggan pesan, berapa banyak mereka berbelanja dan berapa banyak keuntungan yang dikekalkan dapur anda. Panduan ini membantu kafe dan restoran Malaysia mengira kos setiap hidangan, mencari penjual terbaik dan yang perlahan, memastikan menu ringkas, menerangkan dan meletakkan harga hidangan dengan baik, mengendalikan maklumat halal dan alergen dengan berhati-hati, dan menyemak menu dengan kerap.",
+        body: `Menu anda ialah alat jualan yang paling penting dalam sebuah kafe atau restoran. Ia menentukan apa yang pelanggan pesan, berapa banyak mereka berbelanja, betapa kerasnya dapur anda perlu bekerja, dan berapa banyak wang yang tinggal pada hujung bulan. Ramai pemilik menganggap menu sebagai senarai apa sahaja yang mereka boleh masak, kemudian hairan mengapa kedai yang sibuk masih sukar untuk untung.
+
+Panduan ini menunjukkan cara mengira kos hidangan anda, mencari item yang layak berada di menu, memastikan menu ringkas dan mudah dijalankan, menerangkan dan meletakkan harga hidangan dengan baik, mengendalikan maklumat halal dan alergen dengan bertanggungjawab, dan menyemak menu anda dengan kerap supaya ia terus bertambah baik.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau profesional. Peraturan mengenai dakwaan halal, pelabelan makanan, maklumat alergen, paparan harga dan keselamatan makanan boleh berubah dan bergantung pada premis anda serta apa yang anda hidangkan, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan sebelum anda mencetak menu baharu.
+
+## 1. Anggap menu sebagai alat perniagaan
+
+### Menu mengarahkan tingkah laku
+Pelanggan membaca menu dengan pantas dan biasanya memilih daripada beberapa item pertama yang mereka perasan. Apa yang anda senaraikan, bagaimana anda menerangkannya dan berapa harga yang anda letakkan semuanya mengarahkan pesanan.
+
+### Menu membentuk dapur anda
+Setiap hidangan tambahan menambah bahan untuk dibeli, penyediaan untuk dibuat dan peluang untuk kesilapan. Menu yang terlalu panjang melambatkan perkhidmatan dan meningkatkan pembaziran. Panduan kami tentang menguruskan inventori dan stok menerangkan cara mengawal bahan.
+
+### Menu menetapkan margin anda
+Dua hidangan yang laku sama baik boleh memberi keuntungan yang sangat berbeza. Mengetahui yang mana satu ialah asas kepada segala-galanya dalam panduan ini.
+
+### Mulakan daripada pelanggan anda
+Fikirkan siapa yang sebenarnya datang, seperti pekerja pejabat pada waktu makan tengah hari, keluarga pada hujung minggu atau pelajar pada waktu petang, dan berapa banyak yang mereka jangka untuk dibelanjakan. Menu yang dibina untuk pelanggan yang salah akan mengecewakan semua orang, jadi tuliskan siapa yang anda layani sebelum anda mengubah apa-apa.
+
+## 2. Kira kos setiap hidangan
+
+### Senaraikan setiap bahan
+Tulis setiap bahan dalam sesuatu hidangan, kuantiti yang digunakan dan berapa yang anda bayar. Sertakan sos, minyak, hiasan dan bungkusan untuk bawa pulang.
+
+### Tambah kos yang kecil
+Sertakan gas memasak, barang pakai buang dan pembaziran daripada pemotongan dan kerosakan. Mengabaikannya menjadikan hidangan kelihatan lebih menguntungkan daripada sebenarnya.
+
+### Kira kos setiap hidangan
+Bahagikan jumlah kos bahan dengan bilangan hidangan. Kemas kini apabila harga pembekal berubah. Panduan kami tentang menguruskan hubungan pembekal dan merunding terma yang lebih baik menerangkan cara mengekalkan kos anda stabil.
+
+### Bandingkan dengan harga jualan
+Tolak kos daripada harga untuk melihat apa yang tinggal bagi setiap hidangan untuk sewa, gaji dan keuntungan. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menetapkan harga yang menampung semua kos anda.
+
+### Kekalkan resipi yang standard
+Tulis setiap resipi dengan kuantiti yang tepat supaya hidangan dan kos kekal sama, siapa pun yang memasak. Timbang atau sukat bahan utama selama seminggu, kerana saiz hidangan cenderung meningkat apabila tiada sesiapa yang menyemak.
+
+## 3. Cari penjual terbaik dan yang perlahan
+
+### Kira apa yang laku
+Gunakan rekod jualan atau kiraan ringkas selama beberapa minggu untuk melihat berapa banyak setiap hidangan dijual. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara menggunakan nombor yang mudah.
+
+### Susun hidangan kepada empat kumpulan
+Hidangan yang popular dan menguntungkan ialah bintang anda, jadi lindungilah. Hidangan yang popular tetapi untungnya rendah mungkin memerlukan kenaikan harga yang kecil atau resipi yang lebih murah. Hidangan yang menguntungkan tetapi kurang popular mungkin memerlukan kedudukan atau penerangan yang lebih baik. Hidangan yang kurang popular dan tidak menguntungkan ialah calon untuk dibuang.
+
+> Setiap hidangan di menu anda harus layak berada di situ dengan laku, memberi margin yang adil atau membawa pelanggan kembali, jadi semak setiap satu dengan jujur dan bersedialah membuang yang lain.
+
+### Perhatikan kos tersembunyi
+Hidangan popular yang memerlukan bahan yang tidak digunakan di tempat lain, atau banyak masa penyediaan, mungkin lebih mahal daripada yang kelihatan.
+
+### Tanya pasukan anda
+Tukang masak dan pelayan tahu hidangan mana yang melambatkan dapur atau dipulangkan tidak habis. Dengar mereka, dan tanya hidangan mana yang paling kerap dipuji atau dipersoalkan oleh pelanggan.
+
+## 4. Pastikan menu ringkas dan mudah dijalankan
+
+### Hidangan yang sedikit, dibuat dengan baik
+Menu yang lebih ringkas membolehkan dapur memasak lebih pantas, mengurangkan pembaziran dan memudahkan kualiti dikekalkan.
+
+### Kongsi bahan merentas hidangan
+Reka hidangan yang menggunakan bahan teras yang sama dengan cara berbeza, supaya anda membeli dalam kuantiti lebih besar dan membazir kurang.
+
+### Padankan menu dengan peralatan dan kakitangan anda
+Jangan senaraikan hidangan yang memerlukan kemahiran atau peralatan yang anda hanya ada pada hari tertentu. Panduan kami tentang memulakan perniagaan makanan di Malaysia menerangkan apa yang diperlukan oleh dapur makanan.
+
+### Rancang untuk waktu puncak
+Sertakan hidangan yang boleh disediakan lebih awal dan dihidangkan dengan cepat semasa kesibukan makan tengah hari, dan simpan hidangan yang perlahan dan rumit untuk waktu yang lebih tenang. Jika sesuatu hidangan kerap menahan seluruh dapur, permudahkannya atau keluarkan ia daripada menu pada waktu sibuk.
+
+## 5. Namakan, terangkan dan susun hidangan
+
+### Gunakan nama yang jelas dan jujur
+Pelanggan harus faham apa yang mereka pesan. Nama yang mudah dan menarik dengan penerangan ringkas tentang bahan utama berfungsi lebih baik daripada nama yang panjang dan kabur.
+
+### Terangkan hidangan dengan ringkas
+Sebut rasa, tekstur atau cara ia dimasak. Pastikan dakwaan jujur, dan pastikan apa yang sampai sepadan dengan apa yang anda tulis. Panduan kami tentang penjenamaan untuk perniagaan kecil menerangkan cara membina gaya yang konsisten.
+
+### Susun menu dengan munasabah
+Kumpulkan hidangan dalam bahagian yang jelas, dan letakkan item yang paling anda mahu jual di tempat pelanggan melihat dahulu. Elakkan reka letak yang berselerak.
+
+### Jadikan menu mudah dibaca
+Gunakan saiz fon yang boleh dibaca dan kontras yang baik, dan pastikan reka bentuk mudah.
+
+### Tawarkan menu dalam bahasa yang digunakan pelanggan anda
+Pertimbangkan bahasa Inggeris, Cina dan Melayu jika pelanggan anda membacanya.
+
+## 6. Tetapkan harga tanpa bergantung pada diskaun
+
+### Tetapkan harga dengan margin anda dalam fikiran
+Tetapkan harga yang menampung kos penuh anda dan meninggalkan keuntungan, dan semak dengan pesaing berdekatan tanpa sekadar meniru mereka.
+
+### Gunakan set hidangan dan tambahan
+Set kombo dan tambahan pilihan, seperti minuman atau hidangan sampingan, meningkatkan nilai setiap pesanan dan lebih mudah diurus daripada diskaun yang berterusan. Panduan kami tentang upselling, cross-selling dan pakej menerangkan cara menawarkannya dengan jujur.
+
+### Berhati-hati dengan perubahan harga
+Kenaikan yang kecil dan sekali-sekala lebih mudah diterima pelanggan daripada lonjakan besar. Pastikan harga di menu sepadan dengan apa yang anda caj, dan sahkan peraturan tentang paparan harga serta sebarang cukai yang terpakai.
+
+### Jangan beri diskaun pada penjual terbaik anda
+Memberi diskaun pada hidangan paling popular boleh mengurangkan keuntungan tanpa menambah pelanggan. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara menggunakan tawaran dengan bijak.
+
+## 7. Kendalikan maklumat halal dan alergen dengan bertanggungjawab
+
+### Tepat tentang halal
+Buat dakwaan halal yang anda boleh sokong sahaja. Sahkan peraturan semasa tentang pensijilan halal dan penggunaan logo halal dengan pihak berkuasa berkaitan, dan jangan menyalin logo yang anda tidak berhak menggunakannya.
+
+### Kenali bahan anda
+Simpan senarai apa yang terkandung dalam setiap hidangan, termasuk sos dan minyak. Semak label apabila bahan berubah.
+
+### Bersedia menjawab soalan alergen
+Latih kakitangan menjawab dengan jujur, dan mengatakan apabila mereka tidak pasti. Pertimbangkan untuk mencatat alergen biasa pada menu, dan sahkan jangkaan pelabelan semasa dengan pihak berkuasa berkaitan.
+
+### Elakkan pencemaran silang
+Gunakan peralatan yang bersih dan asingkan bahan di mana ia penting.
+
+## 8. Uji, semak dan perhalusi
+
+### Ubah satu perkara pada satu masa
+Alihkan satu hidangan, ubah penerangan atau laraskan harga, kemudian perhatikan jualan selama beberapa minggu sebelum menilai hasilnya.
+
+### Tambah item bermusim dan terhad
+Hidangan istimewa boleh mengekalkan minat pelanggan tetap dan membolehkan anda menguji idea baharu tanpa melibatkan seluruh menu. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan cara bersedia.
+
+### Kumpulkan maklum balas pelanggan
+Tanya pelanggan tetap apa yang mereka suka dan apa yang mereka mahu ubah. Panduan kami tentang mengumpul dan menggunakan maklum balas pelanggan menerangkan caranya.
+
+### Semak menu dengan kerap
+Lihat semula kos dan jualan anda setiap beberapa bulan, buang apa yang tidak berkesan, dan cetak semula hanya apabila perlu.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembekal, pencetak dan akauntan berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan boleh menemui kafe atau restoran anda dan melihat butirannya.
+
+## Kesilapan biasa kafe dan restoran Malaysia dengan menu mereka
+
+- **Tidak tahu kos setiap hidangan.** Tanpa pengiraan kos, anda tidak dapat tahu item mana yang menguntungkan, jadi kira kos setiap hidangan dan kemas kini apabila harga berubah.
+- **Menyenaraikan terlalu banyak hidangan.** Menu yang panjang meningkatkan pembaziran dan melambatkan perkhidmatan, jadi kekalkan hidangan yang boleh anda masak dengan baik dan pantas.
+- **Membuat dakwaan halal atau alergen yang tidak disokong.** Dakwaan yang salah atau tidak disahkan boleh mengelirukan pelanggan dan menyebabkan masalah serius, jadi semak peraturan dan nyatakan apa yang anda boleh sokong sahaja.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Kira kos sepuluh hidangan terlaris anda dan tulis margin bagi setiap satu.
+- **Seterusnya:** Kira jualan selama beberapa minggu dan susun hidangan kepada bintang, kegemaran untung rendah, permata tersembunyi dan item lemah.
+- **Kemudian:** Pangkas hidangan yang paling lemah, kemaskan reka letak dan semak perkataan halal dan alergen anda dengan peraturan semasa.
+- **Setiap beberapa bulan:** Semak kos dan jualan, dan uji satu perubahan pada satu masa.
+
+Menu yang baik adalah ringkas, jelas, jujur dan menguntungkan. Ketahui kos setiap hidangan, kekalkan apa yang laku, dan semaknya dengan kerap supaya menu anda bekerja sekeras dapur anda.`,
+        faqs: [
+          {
+            question: "Mengapa menu begitu penting untuk keuntungan?",
+            answer:
+              "Ia menentukan apa yang pelanggan pesan, berapa banyak mereka berbelanja, betapa kerasnya dapur bekerja dan berapa banyak margin yang ditinggalkan setiap jualan. Dua hidangan yang laku sama baik boleh memberi keuntungan yang sangat berbeza.",
+          },
+          {
+            question: "Bagaimana saya mengira kos sesuatu hidangan?",
+            answer:
+              "Senaraikan setiap bahan dengan kuantiti dan harganya, tambah kos kecil seperti gas, minyak, bungkusan dan pembaziran, bahagikan dengan bilangan hidangan, dan kemas kini apabila harga pembekal berubah.",
+          },
+          {
+            question: "Bagaimana saya mencari penjual terbaik dan yang perlahan?",
+            answer:
+              "Kira jualan setiap hidangan selama beberapa minggu, kemudian susunkan kepada popular dan menguntungkan, popular tetapi untung rendah, menguntungkan tetapi kurang popular, dan item lemah. Lindungi bintang dan baiki atau buang yang lain.",
+          },
+          {
+            question: "Berapa banyak hidangan yang patut ada di menu?",
+            answer:
+              "Lebih sedikit daripada yang anda sangka. Menu yang lebih ringkas mempercepat dapur, mengurangkan pembaziran dan mengekalkan kualiti. Kongsi bahan merentas hidangan dan senaraikan hanya hidangan yang peralatan dan kakitangan anda mampu uruskan setiap hari.",
+          },
+          {
+            question: "Bagaimana saya patut menerangkan dan menyusun hidangan?",
+            answer:
+              "Gunakan nama yang jelas dan jujur dengan nota ringkas tentang rasa, tekstur atau cara memasak, kumpulkan hidangan dalam bahagian yang mudah, letakkan item yang paling anda mahu jual di tempat pelanggan melihat dahulu, dan pastikan tulisan boleh dibaca.",
+          },
+          {
+            question: "Bagaimana saya boleh menetapkan harga tanpa diskaun yang berterusan?",
+            answer:
+              "Tetapkan harga untuk menampung kos penuh dengan margin, gunakan set hidangan dan tambahan pilihan untuk meningkatkan nilai pesanan, buat perubahan harga yang kecil dan sekali-sekala, dan elakkan memberi diskaun pada hidangan paling popular.",
+          },
+          {
+            question: "Apakah yang patut saya ketahui tentang maklumat halal dan alergen?",
+            answer:
+              "Buat dakwaan yang anda boleh sokong sahaja, sahkan peraturan semasa tentang pensijilan halal, logo dan pelabelan alergen dengan pihak berkuasa berkaitan, simpan senarai bahan bagi setiap hidangan, dan latih kakitangan menjawab dengan jujur atau mengatakan apabila tidak pasti.",
+          },
+          {
+            question: "Berapa kerap saya patut menyemak menu?",
+            answer:
+              "Lihat kos dan jualan setiap beberapa bulan, ubah satu perkara pada satu masa supaya anda dapat melihat kesannya, cuba hidangan istimewa bermusim, minta maklum balas pelanggan tetap, dan cetak semula hanya apabila berbaloi.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "getting-found-locally-with-google-business-profile-for-malaysian-smes",
+    title: "Getting Found Locally: Setting Up and Managing Your Google Business Profile in Malaysia",
+    seoTitle: "Getting Found Locally with Google Business Profile",
+    seoDescription:
+      "Get found by nearby customers: claim and verify your Google Business Profile, keep details accurate, add photos, handle reviews and track what works.",
+    coverImage: {
+      file: "getting-found-locally-with-google-business-profile-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling young woman in a white t-shirt and black apron talking on a smartphone while holding a tablet at a florist's counter, with red and yellow ribbons and white tulips in front of her",
+      altTranslations: {
+        zh: "一位身穿白色T恤和黑色围裙的年轻女士在花店柜台前一边用智能手机通话一边拿着平板电脑，面前有红色和黄色的丝带以及白色郁金香",
+        ms: "Seorang wanita muda tersenyum berbaju-T putih dan apron hitam bercakap di telefon pintar sambil memegang tablet di kaunter kedai bunga, dengan reben merah dan kuning serta tulip putih di hadapannya",
+      },
+    },
+    contentImages: {
+      maps: {
+        file: "getting-found-locally-with-google-business-profile-for-malaysian-smes-maps.webp",
+        mimeType: "image/webp",
+        alt: "Close-up of a person's hands holding a smartphone showing a map with a red location pin, over a paved street, wearing wooden bead bracelets and a checked jacket",
+        altTranslations: {
+          zh: "特写一个人双手拿着智能手机，屏幕上显示带有红色定位标记的地图，背景是铺砌的街道，手腕戴着木珠手链，身穿格纹外套",
+          ms: "Gambar dekat tangan seseorang memegang telefon pintar yang menunjukkan peta dengan pin lokasi merah, di atas jalan berturap, memakai gelang manik kayu dan jaket berkotak",
+        },
+        after: "Search for your business name on your phone, as a customer would.",
+        afterTranslations: {
+          zh: "像顾客那样，在手机上搜索您的商家名称。",
+          ms: "Cari nama perniagaan anda pada telefon anda, seperti yang dilakukan pelanggan.",
+        },
+      },
+    },
+    excerpt:
+      "When customers search nearby, the businesses on the map get the visit. This guide helps Malaysian SMEs claim and verify a free Google Business Profile, keep details accurate, choose strong photos and descriptions, post updates, handle reviews and questions, stay consistent across listings, and track whether it is working.",
+    body: `When someone nearby types "coffee shop near me" or "phone repair" into their phone, the businesses that appear on the map are the ones that get the visit. For a shop, cafe, clinic, or workshop, a free Google Business Profile can be one of the most useful marketing tools you have, yet many owners never claim theirs, or leave it with the wrong opening hours.
+
+This guide shows how to claim and verify your profile, keep your details accurate, choose good photos and descriptions, post updates, handle reviews and questions, keep your details consistent across other listings, and track whether the profile is working.
+
+This is general information, not professional advice. Google changes its features, verification steps, and rules from time to time, so always check Google's current help pages for the exact steps and policies, and make sure what you publish about your business is true and complies with the platform's rules.
+
+## 1. Understand why local search matters
+
+### Customers search when they are ready to act
+Someone searching for a business nearby is often ready to visit or call soon. Being easy to find at that moment is worth a great deal.
+
+### The profile is often the first impression
+Before customers see your shop, they see your name, photos, hours, and reviews on their phone. Our guide on branding for small businesses explains how to keep a consistent image.
+
+### It works alongside your other channels
+A profile does not replace your social media or website, but it helps people confirm that you exist and where to find you. Our guide on creating a simple business website explains how to build a home base online.
+
+### It costs time, not money
+Claiming a profile is free, but it needs regular care, so plan for a few minutes each week. Put a reminder in your phone so that checking the profile becomes a habit instead of something you remember only when a customer complains.
+
+## 2. Claim and verify your profile
+
+### Check whether one already exists
+Search for your business name and address on Google Maps. Many businesses already have a listing, created by Google or a customer, that you can claim.
+
+### Sign in with the right account
+Use an account that belongs to the business, not a staff member's personal account, so that you do not lose access when someone leaves. Our guide on cybersecurity for small businesses explains how to protect accounts.
+
+### Follow Google's verification steps
+Google asks you to prove that you run the business. The method can vary and can change, so follow the steps shown on screen and check Google's help pages if you get stuck.
+
+### Allow time for verification
+Verification can take some time, so start early and do not create duplicate profiles while waiting.
+
+### Share access safely
+If a partner or manager needs to help, add them through the profile's own settings instead of sharing your password.
+
+## 3. Fill in accurate details
+
+### Use your real business name
+Use the name customers see on your signboard. Adding extra keywords to the name can break the platform's rules and risk your listing.
+
+### Check your address and map pin
+Make sure the address is correct, and that the pin sits at your actual entrance. If your shop is hard to find, add a short note on how to get there.
+
+### Choose the right categories
+Pick the main category that best describes your business, and add a few extra ones where they truly apply.
+
+### Add phone and website details
+Use a number that you will answer, and a link to your website or chat page if you have one. Our guide on serving customers on WhatsApp explains how to handle chat enquiries.
+
+### Keep your hours exact
+Set your regular opening hours, and update special hours for public holidays and festive periods. Wrong hours are one of the most common complaints customers raise, and they are easy to prevent.
+
+## 4. Choose strong photos and descriptions
+
+### Show what customers will find
+Upload clear, bright photos of your front, inside, products, and team. Use photos you took yourself or have the right to use.
+
+### Avoid cluttered or misleading images
+Photos should look like your real business. Do not use pictures that mislead customers about what you offer.
+
+### Write a short description
+Explain what you sell, who you serve, and what makes you different, in simple words. Avoid unsupported claims, and put the most important point first, since only the opening lines may be visible at a glance.
+
+### List services or products
+Where the profile allows, add your main services or products and, if you wish, indicative prices. Keep them current.
+
+### Use more than one language
+Consider writing your description in the languages your customers use, such as English, Chinese, and Malay.
+
+## 5. See what customers see
+
+### Search for yourself
+Search for your business name on your phone, as a customer would. Check that the name, photos, hours, and address all look right.
+
+### Ask someone else to try
+Ask a friend who does not know your area to find you using only the map, and note where they get lost.
+
+### Check from different places
+Search for the kind of business you run without using your name, and see whether you appear in the results nearby.
+
+### Fix what looks wrong
+If anything is wrong, correct it in the profile, or use Google's tools to suggest an edit. Some changes can take a little time to appear, so check again after a few days.
+
+## 6. Post updates and respond to reviews
+
+### Post regularly
+Use updates to share offers, new products, and holiday hours, when the feature is available. Keep posts short, true, and useful.
+
+### Reply to reviews politely
+Thank customers who write good reviews, and reply calmly and professionally to criticism. Our guide on handling customer complaints, refunds, and consumer rights explains how.
+
+> Treat every review and question as a public conversation with future customers, so answer promptly, politely, and honestly.
+
+### Never fake or buy reviews
+Posting fake reviews or paying for them can break platform rules and mislead customers. Invite genuine customers to leave honest feedback instead, and check the rules on how to ask. Our guide on collecting and using customer feedback explains how.
+
+### Answer questions
+Respond to customer questions quickly, and keep helpful answers accurate.
+
+### Report real problems
+If you find a review or listing that breaks the platform's policies, use the proper reporting tools rather than arguing in public.
+
+## 7. Keep details consistent across the web
+
+### Use one version of your details
+Your name, address, and phone number should match across your profile, website, social media pages, and directories. Small differences confuse customers and search systems.
+
+### Update everywhere when you change
+If you move, change hours, or get a new number, update every place at once. Our guide on expanding to a second outlet explains what to update.
+
+### Join the directory
+You can [browse the directory](/en) to see how other Malaysian businesses present themselves, and [create a free business listing](/en/signup) so that customers can also find your name, contact details, and description there.
+
+### Watch for duplicates and old listings
+Look for a closed branch, an old address, or a second profile for the same place, and ask the platform to merge or remove it. Duplicates split your reviews and confuse customers about which one is real, so it is worth the effort to clean them up.
+
+## 8. Track results and keep improving
+
+### Look at the insights
+The profile shows how customers found you and what they did, such as calling, asking for directions, or visiting your website. Check these every month.
+
+### Ask customers how they found you
+A simple question at the counter tells you whether the profile is working. Our guide on tracking business performance with KPIs explains how to use simple numbers.
+
+### Test small changes
+Update a photo, rewrite the description, or change your categories, then see whether calls and visits change.
+
+### Keep a short routine
+Each week, check for new reviews and questions. Each month, check hours, photos, and insights. Write the routine down and share it with whoever helps you, so the work does not depend on one person.
+
+### Plan for holidays
+Update hours before festive periods so customers do not arrive at a closed door. Our guide on closing for holidays and taking breaks explains how to prepare.
+
+## Common mistakes Malaysian SMEs make with Google Business Profile
+
+- **Never claiming or checking the listing.** An unclaimed profile can show wrong hours or an old address, so claim it and check it often.
+- **Leaving hours and details out of date.** Customers who arrive at a closed shop rarely return, so update hours for holidays and changes.
+- **Ignoring reviews or trying to fake them.** Silence looks careless and fake reviews break the rules, so reply honestly and invite genuine feedback.
+
+## Where to start
+
+- **This week:** Search for your business, claim your profile, and complete the verification.
+- **Next:** Fix your name, address, hours, categories, phone number, and map pin.
+- **Then:** Upload clear photos and write a short description.
+- **Every week:** Check reviews and questions, and keep hours current for holidays.
+
+A Google Business Profile helps nearby customers find you, trust you, and reach you. Keep it accurate, answer people kindly, and treat it as part of your shopfront.`,
+    faqs: [
+      {
+        question: "Why should my business have a Google Business Profile?",
+        answer:
+          "People searching nearby are often ready to visit or call. A claimed, accurate profile helps them find you, see your hours and photos, and trust you before they arrive. Claiming it is free.",
+      },
+      {
+        question: "How do I claim my profile?",
+        answer:
+          "Search for your business on Google Maps, sign in with an account that belongs to the business, and follow Google's verification steps. The method can vary and change, so check Google's current help pages.",
+      },
+      {
+        question: "What details must I get right?",
+        answer:
+          "Your real business name, address and map pin, main category, a phone number you will answer, a website or chat link, and exact opening hours, including special hours for holidays and festive periods.",
+      },
+      {
+        question: "What makes good photos and descriptions?",
+        answer:
+          "Clear, bright photos of your front, inside, products, and team that you own or have the right to use, plus a short, honest description that says what you sell and who you serve, with the key point first.",
+      },
+      {
+        question: "How should I handle reviews?",
+        answer:
+          "Thank good reviewers, reply calmly and professionally to criticism, answer questions quickly, and report reviews that break the platform's policies. Never fake or buy reviews. Invite genuine customers to give honest feedback.",
+      },
+      {
+        question: "Can I use more than one language?",
+        answer:
+          "Yes, consider writing your description in the languages your customers use, such as English, Chinese, and Malay, and keep the translations accurate and consistent.",
+      },
+      {
+        question: "Why does consistency across listings matter?",
+        answer:
+          "Your name, address, and phone number should match across your profile, website, social pages, and directories. Differences confuse customers and search systems, so update every place at once when something changes.",
+      },
+      {
+        question: "How do I know if the profile is working?",
+        answer:
+          "Check the profile's insights each month for calls, direction requests, and website visits, ask customers how they found you, and test one small change at a time. Platform features can change, so check Google's help pages.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "让本地顾客找到您：在马来西亚设置并管理您的 Google 商家资料",
+        excerpt:
+          "当顾客搜索附近的商家时，出现在地图上的商家才会得到上门的顾客。本指南帮助马来西亚中小企业认领并验证免费的 Google 商家资料，保持详细信息准确，选择出色的照片和描述，发布动态，处理评价和提问，在各个列表中保持一致，并追踪是否有效。",
+        body: `当附近的人在手机上输入"附近的咖啡店"或"手机维修"时，出现在地图上的商家才会得到上门的顾客。对店铺、咖啡馆、诊所或工作坊来说，免费的 Google 商家资料可以是您最有用的营销工具之一，然而许多业主从未认领自己的资料，或让它一直显示错误的营业时间。
+
+本指南将说明如何认领并验证您的资料，保持详细信息准确，选择合适的照片和描述，发布动态，处理评价和提问，在其他列表中保持信息一致，以及追踪资料是否有效。
+
+这只是一般性信息，不构成专业建议。Google 会不时更改其功能、验证步骤和规则，所以请务必查看 Google 最新的帮助页面以了解确切的步骤和政策，并确保您发布的关于您业务的内容属实，且符合该平台的规则。
+
+## 1. 了解本地搜索为何重要
+
+### 顾客在准备行动时搜索
+搜索附近商家的人往往很快就准备上门或致电。在那一刻容易被找到，价值很大。
+
+### 资料往往是第一印象
+在顾客看到您的店铺之前，他们会先在手机上看到您的名称、照片、营业时间和评价。我们关于小型企业品牌建设的指南说明了如何保持一致的形象。
+
+### 它与您的其他渠道配合
+资料不能取代您的社交媒体或网站，但它能帮助人们确认您的存在以及在哪里找到您。我们关于创建简单商业网站的指南说明了如何建立线上的根据地。
+
+### 它花的是时间而不是金钱
+认领资料是免费的，但需要定期照料，所以每周要预留几分钟。在手机里设一个提醒，让检查资料成为习惯，而不是只在顾客投诉时才想起。
+
+## 2. 认领并验证您的资料
+
+### 检查是否已经存在
+在 Google 地图上搜索您的商家名称和地址。许多商家已经有由 Google 或顾客创建的列表，您可以认领。
+
+### 用正确的账户登录
+使用属于企业的账户，而不是员工的个人账户，这样有人离职时您不会失去访问权限。我们关于马来西亚小型企业网络安全的指南说明了如何保护账户。
+
+### 按照 Google 的验证步骤操作
+Google 会要求您证明自己经营这家企业。验证方式可能不同，也可能改变，所以请按屏幕上显示的步骤操作，卡住时查看 Google 的帮助页面。
+
+### 给验证留出时间
+验证可能需要一些时间，所以要及早开始，等待期间不要创建重复的资料。
+
+### 安全地分享访问权限
+如果合伙人或经理需要协助，请通过资料本身的设置添加他们，而不是分享您的密码。
+
+## 3. 填写准确的详细信息
+
+### 使用您真实的商家名称
+使用顾客在您招牌上看到的名称。在名称中加入额外的关键词可能违反平台规则，并使您的列表面临风险。
+
+### 检查地址和地图标记
+确保地址正确，并且标记位于您实际的入口处。如果您的店铺难找，请加上一句简短的说明，告诉人们怎么走。
+
+### 选择正确的类别
+选择最能描述您业务的主要类别，并在确实适用时再添加几个。
+
+### 添加电话和网站信息
+使用您会接听的号码，以及您的网站或聊天页面的链接（如果有的话）。我们关于在 WhatsApp 上服务顾客的指南说明了如何处理聊天咨询。
+
+### 保持营业时间准确
+设定您的常规营业时间，并为公共假期和节庆期间更新特别营业时间。错误的营业时间是顾客最常提出的投诉之一，而且很容易避免。
+
+## 4. 选择出色的照片和描述
+
+### 展示顾客将会看到的
+上传清晰、明亮的店面、内部、产品和团队的照片。使用您自己拍摄或有权使用的照片。
+
+### 避免杂乱或误导的图片
+照片应该看起来像您真实的业务。不要使用会让顾客误会您所提供内容的图片。
+
+### 写一段简短的描述
+用简单的话说明您卖什么、服务谁以及您与众不同之处。避免没有依据的说法，并把最重要的一点放在最前面，因为一眼看去可能只能看到开头几行。
+
+### 列出服务或产品
+在资料允许的情况下，加入您的主要服务或产品，如果愿意，也可以加入参考价格。保持更新。
+
+### 使用不止一种语言
+可以考虑用顾客使用的语言撰写描述，例如英文、中文和马来文。
+
+## 5. 看看顾客看到什么
+
+### 搜索您自己
+像顾客那样，在手机上搜索您的商家名称。检查名称、照片、营业时间和地址是否都正确。
+
+### 请别人试一试
+请一位不熟悉您这一带的朋友只靠地图找到您，并记下他们在哪里迷路。
+
+### 从不同的地方检查
+不用您的名称，搜索您所经营的这类业务，看看您是否出现在附近的结果中。
+
+### 修正看起来不对的地方
+如果有任何错误，在资料中更正，或使用 Google 的工具提出修改建议。有些更改可能需要一点时间才会显示，所以几天后再检查一次。
+
+## 6. 发布动态并回复评价
+
+### 定期发布
+在功能可用时，用动态分享优惠、新产品和假期营业时间。保持动态简短、真实而有用。
+
+### 礼貌地回复评价
+感谢写下好评的顾客，并冷静、专业地回复批评。我们关于处理马来西亚顾客投诉、退款和消费者权益的指南说明了方法。
+
+> 把每一则评价和提问都当作与未来顾客的公开对话，所以要及时、礼貌而诚实地回答。
+
+### 绝不伪造或购买评价
+发布虚假评价或付费购买评价可能违反平台规则并误导顾客。请改为邀请真实的顾客留下诚实的反馈，并查看关于如何邀请的规定。我们关于收集和运用顾客反馈的指南说明了方法。
+
+### 回答提问
+迅速回复顾客的提问，并确保有用的回答保持准确。
+
+### 举报真正的问题
+如果您发现违反平台政策的评价或列表，请使用正规的举报工具，而不是在公开场合争论。
+
+## 7. 在网络上保持信息一致
+
+### 使用同一版本的信息
+您的名称、地址和电话号码在您的资料、网站、社交媒体页面和目录中应该一致。细小的差异会让顾客和搜索系统感到困惑。
+
+### 更改时到处更新
+如果您搬迁、更改营业时间或换了新号码，请一次性更新每一个地方。我们关于开设第二家分店的指南说明了需要更新什么。
+
+### 加入目录
+您可以[浏览目录](/zh)看看其他马来西亚商家如何展示自己，并[创建免费的商家列表](/zh/signup)，让顾客也能在那里找到您的名称、联系方式和描述。
+
+### 留意重复和过时的列表
+查找已关闭的分店、旧地址或同一地点的第二份资料，并请平台合并或删除。重复的资料会分散您的评价，并让顾客搞不清哪一个才是真的，所以值得花功夫清理。
+
+## 8. 追踪成果并持续改进
+
+### 查看数据洞察
+资料会显示顾客如何找到您以及他们做了什么，例如致电、询问路线或访问您的网站。每个月查看一次。
+
+### 问问顾客是怎么找到您的
+在柜台问一句简单的话，就能知道资料是否有效。我们关于用关键绩效指标追踪业务表现的指南说明了如何运用简单的数字。
+
+### 测试小改动
+更新一张照片、重写描述或更改类别，然后看看来电和到访是否有变化。
+
+### 保持简短的例行工作
+每周检查新的评价和提问。每月检查营业时间、照片和数据洞察。把例行工作写下来并与协助您的人分享，这样工作就不会依赖某一个人。
+
+### 为假期做计划
+在节庆期间之前更新营业时间，这样顾客不会面对紧闭的大门。我们关于假期停业和休息的指南说明了如何准备。
+
+## 马来西亚中小企业在 Google 商家资料上常犯的错误
+
+- **从未认领或检查列表。** 未认领的资料可能显示错误的营业时间或旧地址，所以要认领并经常检查。
+- **让营业时间和详细信息过时。** 来到关门店铺的顾客很少会再回来，所以要在假期和有变动时更新营业时间。
+- **忽视评价或试图伪造评价。** 沉默显得不上心，而虚假评价违反规则，所以要诚实地回复并邀请真实的反馈。
+
+## 从哪里开始
+
+- **本周：** 搜索您的商家，认领您的资料并完成验证。
+- **接下来：** 修正您的名称、地址、营业时间、类别、电话号码和地图标记。
+- **然后：** 上传清晰的照片并写一段简短的描述。
+- **每周：** 检查评价和提问，并在假期保持营业时间最新。
+
+Google 商家资料帮助附近的顾客找到您、信任您并联系您。保持它准确，友善地回答人们，并把它当作您店面的一部分。`,
+        faqs: [
+          {
+            question: "为什么我的企业应该拥有 Google 商家资料？",
+            answer:
+              "搜索附近商家的人往往准备上门或致电。一份已认领且准确的资料能帮助他们找到您，在抵达之前看到您的营业时间和照片，并信任您。认领是免费的。",
+          },
+          {
+            question: "我如何认领我的资料？",
+            answer:
+              "在 Google 地图上搜索您的商家，用属于企业的账户登录，并按照 Google 的验证步骤操作。方式可能不同也可能改变，所以请查看 Google 最新的帮助页面。",
+          },
+          {
+            question: "哪些详细信息必须填写正确？",
+            answer:
+              "您真实的商家名称、地址和地图标记、主要类别、您会接听的电话号码、网站或聊天链接，以及准确的营业时间，包括公共假期和节庆期间的特别营业时间。",
+          },
+          {
+            question: "怎样的照片和描述才算好？",
+            answer:
+              "清晰、明亮、您自己拥有或有权使用的店面、内部、产品和团队照片，加上一段简短诚实的描述，说明您卖什么、服务谁，并把关键点放在最前面。",
+          },
+          {
+            question: "我应该如何处理评价？",
+            answer:
+              "感谢写下好评的顾客，冷静专业地回复批评，迅速回答提问，并举报违反平台政策的评价。绝不伪造或购买评价。请邀请真实的顾客给出诚实的反馈。",
+          },
+          {
+            question: "我可以使用不止一种语言吗？",
+            answer:
+              "可以，请考虑用顾客使用的语言撰写描述，例如英文、中文和马来文，并保持翻译准确一致。",
+          },
+          {
+            question: "为什么各个列表之间保持一致很重要？",
+            answer:
+              "您的名称、地址和电话号码在您的资料、网站、社交页面和目录中应该一致。差异会让顾客和搜索系统感到困惑，所以有变动时要一次性更新每一个地方。",
+          },
+          {
+            question: "我怎么知道资料有没有效果？",
+            answer:
+              "每个月查看资料的数据洞察，了解来电、路线请求和网站访问，问问顾客是怎么找到您的，并一次测试一项小改动。平台功能可能会改变，所以请查看 Google 的帮助页面。",
+          },
+        ],
+      },
+      ms: {
+        title: "Mudah Ditemui Secara Tempatan: Menyediakan dan Menguruskan Profil Perniagaan Google Anda di Malaysia",
+        excerpt:
+          "Apabila pelanggan mencari berdekatan, perniagaan di peta yang mendapat kunjungan. Panduan ini membantu PKS Malaysia menuntut dan mengesahkan Profil Perniagaan Google yang percuma, memastikan butiran tepat, memilih foto dan penerangan yang kuat, menyiarkan kemas kini, mengendalikan ulasan dan soalan, kekal konsisten merentas penyenaraian, dan menjejaki sama ada ia berkesan.",
+        body: `Apabila seseorang yang berdekatan menaip "kedai kopi berdekatan" atau "baiki telefon" pada telefon mereka, perniagaan yang muncul di peta ialah yang mendapat kunjungan. Bagi kedai, kafe, klinik atau bengkel, Profil Perniagaan Google yang percuma boleh menjadi salah satu alat pemasaran yang paling berguna yang anda ada, namun ramai pemilik tidak pernah menuntut profil mereka, atau membiarkannya dengan waktu operasi yang salah.
+
+Panduan ini menunjukkan cara menuntut dan mengesahkan profil anda, memastikan butiran anda tepat, memilih foto dan penerangan yang baik, menyiarkan kemas kini, mengendalikan ulasan dan soalan, memastikan butiran anda konsisten di senarai lain, dan menjejaki sama ada profil itu berkesan.
+
+Ini ialah maklumat umum, bukan nasihat profesional. Google mengubah ciri, langkah pengesahan dan peraturannya dari semasa ke semasa, jadi sentiasa semak halaman bantuan semasa Google untuk langkah dan dasar yang tepat, dan pastikan apa yang anda terbitkan tentang perniagaan anda adalah benar dan mematuhi peraturan platform itu.
+
+## 1. Fahami mengapa carian tempatan penting
+
+### Pelanggan mencari apabila mereka bersedia bertindak
+Seseorang yang mencari perniagaan berdekatan sering bersedia untuk melawat atau menelefon tidak lama lagi. Mudah ditemui pada saat itu sangat bernilai.
+
+### Profil sering menjadi tanggapan pertama
+Sebelum pelanggan melihat kedai anda, mereka melihat nama, foto, waktu operasi dan ulasan anda pada telefon mereka. Panduan kami tentang penjenamaan untuk perniagaan kecil menerangkan cara mengekalkan imej yang konsisten.
+
+### Ia berfungsi bersama saluran anda yang lain
+Profil tidak menggantikan media sosial atau laman web anda, tetapi ia membantu orang mengesahkan bahawa anda wujud dan di mana untuk mencari anda. Panduan kami tentang mencipta laman web perniagaan yang mudah menerangkan cara membina pangkalan dalam talian.
+
+### Ia memerlukan masa, bukan wang
+Menuntut profil adalah percuma, tetapi ia memerlukan penjagaan berkala, jadi rancang beberapa minit setiap minggu. Letakkan peringatan dalam telefon anda supaya menyemak profil menjadi tabiat dan bukan sesuatu yang anda ingat hanya apabila pelanggan merungut.
+
+## 2. Tuntut dan sahkan profil anda
+
+### Semak sama ada ia sudah wujud
+Cari nama dan alamat perniagaan anda di Google Maps. Ramai perniagaan sudah mempunyai penyenaraian, yang dicipta oleh Google atau pelanggan, yang boleh anda tuntut.
+
+### Log masuk dengan akaun yang betul
+Gunakan akaun yang dimiliki oleh perniagaan, bukan akaun peribadi kakitangan, supaya anda tidak kehilangan akses apabila seseorang berhenti. Panduan kami tentang keselamatan siber untuk perniagaan kecil Malaysia menerangkan cara melindungi akaun.
+
+### Ikut langkah pengesahan Google
+Google meminta anda membuktikan bahawa anda menjalankan perniagaan itu. Kaedahnya boleh berbeza dan boleh berubah, jadi ikut langkah yang dipaparkan pada skrin dan semak halaman bantuan Google jika anda tersekat.
+
+### Beri masa untuk pengesahan
+Pengesahan boleh mengambil sedikit masa, jadi mulakan awal dan jangan cipta profil pendua semasa menunggu.
+
+### Kongsi akses dengan selamat
+Jika rakan kongsi atau pengurus perlu membantu, tambah mereka melalui tetapan profil itu sendiri dan bukannya berkongsi kata laluan anda.
+
+## 3. Isi butiran yang tepat
+
+### Gunakan nama perniagaan sebenar anda
+Gunakan nama yang pelanggan lihat pada papan tanda anda. Menambah kata kunci tambahan pada nama boleh melanggar peraturan platform dan membahayakan penyenaraian anda.
+
+### Semak alamat dan pin peta anda
+Pastikan alamat betul, dan pin terletak di pintu masuk sebenar anda. Jika kedai anda sukar dicari, tambah nota ringkas tentang cara untuk ke sana.
+
+### Pilih kategori yang betul
+Pilih kategori utama yang paling menggambarkan perniagaan anda, dan tambah beberapa lagi jika ia benar-benar terpakai.
+
+### Tambah butiran telefon dan laman web
+Gunakan nombor yang akan anda jawab, dan pautan ke laman web atau halaman sembang anda jika ada. Panduan kami tentang melayani pelanggan di WhatsApp menerangkan cara mengendalikan pertanyaan sembang.
+
+### Pastikan waktu operasi anda tepat
+Tetapkan waktu operasi biasa anda, dan kemas kini waktu khas untuk cuti umum dan tempoh perayaan. Waktu yang salah ialah salah satu aduan paling biasa yang dibangkitkan pelanggan, dan ia mudah dielakkan.
+
+## 4. Pilih foto dan penerangan yang kuat
+
+### Tunjukkan apa yang pelanggan akan temui
+Muat naik foto yang jelas dan cerah tentang bahagian hadapan, dalaman, produk dan pasukan anda. Gunakan foto yang anda ambil sendiri atau yang anda berhak menggunakannya.
+
+### Elakkan imej yang berselerak atau mengelirukan
+Foto harus kelihatan seperti perniagaan sebenar anda. Jangan gunakan gambar yang mengelirukan pelanggan tentang apa yang anda tawarkan.
+
+### Tulis penerangan ringkas
+Terangkan apa yang anda jual, siapa yang anda layani dan apa yang menjadikan anda berbeza, dengan perkataan yang mudah. Elakkan dakwaan yang tidak disokong, dan letakkan perkara terpenting dahulu, kerana hanya baris pembuka mungkin kelihatan sekali pandang.
+
+### Senaraikan perkhidmatan atau produk
+Jika profil membenarkan, tambah perkhidmatan atau produk utama anda dan, jika mahu, harga petunjuk. Pastikan ia terkini.
+
+### Gunakan lebih daripada satu bahasa
+Pertimbangkan untuk menulis penerangan anda dalam bahasa yang digunakan pelanggan anda, seperti bahasa Inggeris, Cina dan Melayu.
+
+## 5. Lihat apa yang pelanggan lihat
+
+### Cari diri anda sendiri
+Cari nama perniagaan anda pada telefon anda, seperti yang dilakukan pelanggan. Semak bahawa nama, foto, waktu operasi dan alamat semuanya kelihatan betul.
+
+### Minta orang lain mencuba
+Minta rakan yang tidak mengenali kawasan anda mencari anda hanya menggunakan peta, dan catat di mana mereka tersesat.
+
+### Semak dari tempat yang berbeza
+Cari jenis perniagaan yang anda jalankan tanpa menggunakan nama anda, dan lihat sama ada anda muncul dalam keputusan berdekatan.
+
+### Betulkan apa yang kelihatan salah
+Jika ada yang salah, betulkan dalam profil, atau gunakan alat Google untuk mencadangkan suntingan. Sesetengah perubahan mungkin mengambil sedikit masa untuk muncul, jadi semak semula selepas beberapa hari.
+
+## 6. Siarkan kemas kini dan balas ulasan
+
+### Siarkan dengan kerap
+Gunakan kemas kini untuk berkongsi tawaran, produk baharu dan waktu cuti, apabila ciri itu tersedia. Pastikan siaran ringkas, benar dan berguna.
+
+### Balas ulasan dengan sopan
+Berterima kasih kepada pelanggan yang menulis ulasan baik, dan balas kritikan dengan tenang dan profesional. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna di Malaysia menerangkan caranya.
+
+> Anggap setiap ulasan dan soalan sebagai perbualan awam dengan pelanggan masa depan, jadi jawab dengan segera, sopan dan jujur.
+
+### Jangan sekali-kali memalsukan atau membeli ulasan
+Menyiarkan ulasan palsu atau membayar untuknya boleh melanggar peraturan platform dan mengelirukan pelanggan. Sebaliknya jemput pelanggan tulen untuk memberi maklum balas yang jujur, dan semak peraturan tentang cara meminta. Panduan kami tentang mengumpul dan menggunakan maklum balas pelanggan menerangkan caranya.
+
+### Jawab soalan
+Balas soalan pelanggan dengan cepat, dan pastikan jawapan yang berguna kekal tepat.
+
+### Laporkan masalah sebenar
+Jika anda menemui ulasan atau penyenaraian yang melanggar dasar platform, gunakan alat pelaporan yang betul dan bukannya bertengkar secara terbuka.
+
+## 7. Pastikan butiran konsisten di seluruh web
+
+### Gunakan satu versi butiran anda
+Nama, alamat dan nombor telefon anda harus sepadan merentas profil, laman web, halaman media sosial dan direktori anda. Perbezaan kecil mengelirukan pelanggan dan sistem carian.
+
+### Kemas kini di mana-mana apabila anda berubah
+Jika anda berpindah, menukar waktu atau mendapat nombor baharu, kemas kini setiap tempat serentak. Panduan kami tentang berkembang ke outlet kedua menerangkan apa yang perlu dikemas kini.
+
+### Sertai direktori
+Anda boleh [layari direktori](/ms) untuk melihat bagaimana perniagaan Malaysia lain mempersembahkan diri, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan juga boleh menemui nama, butiran hubungan dan penerangan anda di sana.
+
+### Perhatikan pendua dan penyenaraian lama
+Cari cawangan yang telah ditutup, alamat lama atau profil kedua untuk tempat yang sama, dan minta platform menggabungkan atau membuangnya. Pendua memecahkan ulasan anda dan mengelirukan pelanggan tentang yang mana satu yang sebenar, jadi berbaloi untuk membersihkannya.
+
+## 8. Jejaki hasil dan terus bertambah baik
+
+### Lihat pandangan
+Profil menunjukkan bagaimana pelanggan menemui anda dan apa yang mereka lakukan, seperti menelefon, meminta arah atau melawat laman web anda. Semak ini setiap bulan.
+
+### Tanya pelanggan bagaimana mereka menemui anda
+Soalan ringkas di kaunter memberitahu anda sama ada profil berkesan. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara menggunakan nombor yang mudah.
+
+### Uji perubahan kecil
+Kemas kini foto, tulis semula penerangan atau tukar kategori anda, kemudian lihat sama ada panggilan dan kunjungan berubah.
+
+### Kekalkan rutin yang ringkas
+Setiap minggu, semak ulasan dan soalan baharu. Setiap bulan, semak waktu, foto dan pandangan. Tulis rutin itu dan kongsikan dengan sesiapa yang membantu anda, supaya kerja itu tidak bergantung pada seorang sahaja.
+
+### Rancang untuk cuti
+Kemas kini waktu sebelum tempoh perayaan supaya pelanggan tidak tiba di pintu yang tertutup. Panduan kami tentang menutup kedai semasa cuti dan berehat menerangkan cara bersedia.
+
+## Kesilapan biasa PKS Malaysia dengan Profil Perniagaan Google
+
+- **Tidak pernah menuntut atau menyemak penyenaraian.** Profil yang tidak dituntut boleh menunjukkan waktu yang salah atau alamat lama, jadi tuntut dan semaknya dengan kerap.
+- **Membiarkan waktu dan butiran ketinggalan zaman.** Pelanggan yang tiba di kedai yang tutup jarang kembali, jadi kemas kini waktu untuk cuti dan perubahan.
+- **Mengabaikan ulasan atau cuba memalsukannya.** Berdiam diri kelihatan cuai dan ulasan palsu melanggar peraturan, jadi balas dengan jujur dan jemput maklum balas tulen.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Cari perniagaan anda, tuntut profil anda dan lengkapkan pengesahan.
+- **Seterusnya:** Betulkan nama, alamat, waktu, kategori, nombor telefon dan pin peta anda.
+- **Kemudian:** Muat naik foto yang jelas dan tulis penerangan ringkas.
+- **Setiap minggu:** Semak ulasan dan soalan, dan pastikan waktu terkini untuk cuti.
+
+Profil Perniagaan Google membantu pelanggan berdekatan menemui anda, mempercayai anda dan menghubungi anda. Pastikan ia tepat, jawab orang dengan mesra, dan anggap ia sebahagian daripada ruang depan kedai anda.`,
+        faqs: [
+          {
+            question: "Mengapa perniagaan saya patut mempunyai Profil Perniagaan Google?",
+            answer:
+              "Orang yang mencari berdekatan sering bersedia untuk melawat atau menelefon. Profil yang dituntut dan tepat membantu mereka menemui anda, melihat waktu dan foto anda, serta mempercayai anda sebelum tiba. Menuntutnya adalah percuma.",
+          },
+          {
+            question: "Bagaimana saya menuntut profil saya?",
+            answer:
+              "Cari perniagaan anda di Google Maps, log masuk dengan akaun yang dimiliki oleh perniagaan, dan ikut langkah pengesahan Google. Kaedahnya boleh berbeza dan berubah, jadi semak halaman bantuan semasa Google.",
+          },
+          {
+            question: "Butiran mana yang mesti betul?",
+            answer:
+              "Nama perniagaan sebenar anda, alamat dan pin peta, kategori utama, nombor telefon yang akan anda jawab, pautan laman web atau sembang, dan waktu operasi yang tepat, termasuk waktu khas untuk cuti dan tempoh perayaan.",
+          },
+          {
+            question: "Apakah yang menjadikan foto dan penerangan yang baik?",
+            answer:
+              "Foto yang jelas dan cerah tentang bahagian hadapan, dalaman, produk dan pasukan anda yang anda miliki atau berhak menggunakannya, serta penerangan ringkas dan jujur yang mengatakan apa yang anda jual dan siapa yang anda layani, dengan perkara utama dahulu.",
+          },
+          {
+            question: "Bagaimana saya patut mengendalikan ulasan?",
+            answer:
+              "Berterima kasih kepada pengulas yang baik, balas kritikan dengan tenang dan profesional, jawab soalan dengan cepat, dan laporkan ulasan yang melanggar dasar platform. Jangan sekali-kali memalsukan atau membeli ulasan. Jemput pelanggan tulen memberi maklum balas yang jujur.",
+          },
+          {
+            question: "Bolehkah saya menggunakan lebih daripada satu bahasa?",
+            answer:
+              "Ya, pertimbangkan untuk menulis penerangan anda dalam bahasa yang digunakan pelanggan anda, seperti bahasa Inggeris, Cina dan Melayu, dan pastikan terjemahan tepat serta konsisten.",
+          },
+          {
+            question: "Mengapa konsistensi merentas penyenaraian penting?",
+            answer:
+              "Nama, alamat dan nombor telefon anda harus sepadan merentas profil, laman web, halaman sosial dan direktori anda. Perbezaan mengelirukan pelanggan dan sistem carian, jadi kemas kini setiap tempat serentak apabila ada perubahan.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada profil berkesan?",
+            answer:
+              "Semak pandangan profil setiap bulan untuk panggilan, permintaan arah dan lawatan laman web, tanya pelanggan bagaimana mereka menemui anda, dan uji satu perubahan kecil pada satu masa. Ciri platform boleh berubah, jadi semak halaman bantuan Google.",
+          },
+        ],
+      },
+    },
+  },
 ];
