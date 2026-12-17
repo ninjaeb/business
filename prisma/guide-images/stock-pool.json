@@ -729,7 +729,7 @@
         "phone"
       ],
       "description": "Smiling Asian florist in an apron on a smartphone with a tablet at a counter with tulips",
-      "usedBy": "building-customer-loyalty-and-repeat-business-in-malaysia-florist.webp"
+      "usedBy": "getting-found-locally-with-google-business-profile-for-malaysian-smes-cover.webp"
     },
     {
       "id": 8297074,
@@ -2406,6 +2406,36 @@
       ],
       "description": "Woman packing wrapped items into a carton box",
       "usedBy": "preparing-your-business-for-floods-and-storms-in-malaysia-packing.webp"
+    },
+    {
+      "id": 4253319,
+      "tags": [
+        "restaurant",
+        "chef",
+        "kitchen"
+      ],
+      "description": "Chef adding finishing sauce to a dish in a professional kitchen",
+      "usedBy": "designing-a-profitable-menu-for-your-malaysian-cafe-or-restaurant-cover.webp"
+    },
+    {
+      "id": 5448155,
+      "tags": [
+        "phone",
+        "navigation",
+        "street"
+      ],
+      "description": "Adult using a navigation app on a smartphone on an urban street",
+      "usedBy": "getting-found-locally-with-google-business-profile-for-malaysian-smes-maps.webp"
+    },
+    {
+      "id": 6297198,
+      "tags": [
+        "restaurant",
+        "food",
+        "plating"
+      ],
+      "description": "Gourmet salmon with couscous and roasted vegetables, artfully plated",
+      "usedBy": "designing-a-profitable-menu-for-your-malaysian-cafe-or-restaurant-plating.webp"
     }
   ]
 }
