@@ -76510,4 +76510,1296 @@ Profil Perniagaan Google membantu pelanggan berdekatan menemui anda, mempercayai
       },
     },
   },
+  {
+    slug: "selling-on-consignment-and-working-with-resellers-for-malaysian-smes",
+    title: "Selling on Consignment and Working with Resellers for Malaysian SMEs",
+    seoTitle: "Selling on Consignment and Working with Resellers",
+    seoDescription:
+      "Sell on consignment safely: pick the right shops, agree written terms, track stock and sales, handle payment and unsold goods, protect your brand.",
+    coverImage: {
+      file: "selling-on-consignment-and-working-with-resellers-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling woman with glasses and wavy blonde hair holding a notebook and pen at a boutique table with wrapped parcels, white boxes, red handbags, a clothing rack and wrapping paper",
+      altTranslations: {
+        zh: "一位戴眼镜、留着波浪金发的微笑女士在精品店的桌旁拿着笔记本和笔，桌上有包好的包裹、白色盒子，旁边有红色手提包、衣架和包装纸",
+        ms: "Seorang wanita tersenyum berkaca mata dengan rambut perang beralun memegang buku nota dan pen di meja butik dengan bungkusan, kotak putih, beg tangan merah, rak pakaian dan kertas pembungkus",
+      },
+    },
+    contentImages: {
+      rack: {
+        file: "selling-on-consignment-and-working-with-resellers-for-malaysian-smes-rack.webp",
+        mimeType: "image/webp",
+        alt: "Colourful handmade crochet toys and keyrings, including avocados and bears with bow ties, hanging from a wooden branch beside a crocheted bag display in a craft shop",
+        altTranslations: {
+          zh: "色彩缤纷的手工钩织玩具和钥匙扣，包括牛油果和系着领结的小熊，挂在手工艺品店里一根木枝上，旁边是钩织包的陈列",
+          ms: "Mainan dan gantungan kunci kait tangan yang berwarna-warni, termasuk avokado dan beruang berpita, tergantung pada dahan kayu bersebelahan paparan beg kait di kedai kraf",
+        },
+        after: "Display consigned items neatly with a clear price and a short story about the maker.",
+        afterTranslations: {
+          zh: "把寄售的商品整齐地陈列出来，附上清楚的价格和一段关于制作者的小故事。",
+          ms: "Pamerkan item konsainan dengan kemas bersama harga yang jelas dan kisah ringkas tentang pembuatnya.",
+        },
+      },
+    },
+    excerpt:
+      "Consignment lets you place goods in someone else's shop and get paid when they sell, but loose terms lead to lost stock and late payments. This guide helps Malaysian SMEs choose partners, agree written terms, track stock, display goods, handle payment and unsold items, protect their brand and pricing, and review which partners are worth keeping.",
+    body: `Consignment means one business places its goods in another business's shop or channel, and is paid only when the goods sell. A home baker leaves cookies at a cafe counter, a craftsperson places handmade bags in a boutique, or a small brand lets a retailer stock its products without buying them upfront. Done well, it widens your reach with little cash; done carelessly, it leads to lost stock, late payments, and broken friendships.
+
+This guide shows how to decide whether consignment suits you, choose the right partners and products, agree terms in writing, track stock and sales, display goods well, handle payments and unsold items, protect your brand, and review which partners are worth keeping. It is written for both sides: the supplier who consigns goods, and the shop that takes them.
+
+This is general information, not legal, tax, or accounting advice. How consigned goods are treated for ownership, tax, and contracts can depend on your arrangement, so confirm the details with an accountant or legal adviser before you rely on any of it.
+
+## 1. Understand how consignment works
+
+### The supplier keeps ownership
+In a typical arrangement the goods stay yours until a customer buys them. The shop sells on your behalf and pays you after the sale, usually after taking an agreed commission.
+
+### The shop takes less risk
+The shop does not pay upfront for stock that may not sell, which makes it easier to try new products. Our guide on managing inventory and stock explains the cost of unsold stock.
+
+### The supplier takes more risk
+You wait for payment, and your stock sits in someone else's premises. Choose partners carefully, and send only what you can afford to have tied up.
+
+### It differs from wholesale and reselling
+In wholesale, the buyer pays for the goods and owns them. Our guide on wholesale and bulk orders explains that model, and our guide on becoming a reseller, agent, or dropshipper explains buying goods to resell.
+
+### Know when it fits
+Consignment suits new, unusual, or seasonal products, small-batch makers, and shops that want variety without heavy investment. It suits less well when margins are thin or goods are fragile and easily damaged.
+
+## 2. Choose the right partners and products
+
+### Look for a good match
+Choose a shop whose customers are the ones you want, and whose style fits your brand. A good location with the wrong customers will not sell your goods.
+
+### Visit before you commit
+Look at how the shop displays goods, keeps them clean, and treats customers. Our guide on customer service standards and training explains what good service looks like.
+
+### Check how reliable they are
+Ask other suppliers how quickly the shop pays and how well it looks after stock. Be cautious with a shop that is vague about its sales.
+
+### Start with a small trial
+Send a limited range for a fixed period before sending more. A trial shows whether the shop can really sell your goods, and it limits how much stock is at risk while you learn how the partner works.
+
+### Pick products that suit the setting
+Choose items with clear value, easy handling, and a story. Our guide on product photography and content creation explains how to present them.
+
+## 3. Agree terms in writing
+
+### Write down the basics
+Record what goods are being consigned, their retail prices, the commission or share each side receives, and who owns the stock until it sells.
+
+### Agree payment timing
+Decide how often the shop reports sales and when it pays, such as monthly, and what happens if payment is late. Clear timing protects both sides.
+
+### Decide who bears the risk
+Say who is responsible for theft, damage, and loss while the goods are in the shop. Our guide on business insurance explains what may be covered, and you should confirm the details with your insurer.
+
+### Set a review and exit rule
+Agree how long the arrangement lasts, how either side can end it, and how unsold goods are returned.
+
+> Put every consignment term in writing before the goods leave your hands, because clear terms on ownership, prices, payment, and returns prevent most disputes.
+
+### Keep it simple and signed
+A short, plain agreement signed by both sides is better than a verbal promise. Our guide on contracts and terms for small businesses explains how to write one, and a legal adviser can check it.
+
+## 4. Track stock and sales carefully
+
+### Make a stock list
+Record every item sent, with a code, quantity, price, and date, and have the shop sign to confirm receipt.
+
+### Share a simple report
+Agree how the shop will report what sold, such as a weekly or monthly list. Our guide on keeping business records explains how to keep tidy files.
+
+### Count regularly
+Visit or ask for a count from time to time, and compare it with your records. Our guide on preventing theft, fraud, and shrinkage explains how to spot gaps.
+
+### Label items clearly
+Use tags or codes so that each item can be traced to you and its price is clear.
+
+### Keep your own copy
+Keep your own record of stock, even if the shop also has one. If the two records ever differ, a dated list signed by both sides settles the question quickly and keeps the relationship friendly.
+
+## 5. Present and promote the goods
+
+### Present the goods well
+Display consigned items neatly with a clear price and a short story about the maker. Good display lifts sales for both sides.
+
+### Agree where they go
+Ask for a visible spot, and refresh the display from time to time with new items.
+
+### Help the shop sell
+Give staff a short briefing on the product, its materials, and care. Our guide on upselling, cross-selling, and bundles explains how to help customers add to a purchase.
+
+### Promote together
+Share the shop's name on your own page and ask the shop to do the same. Our guide on social media marketing explains how.
+
+### Keep the stock fresh
+Rotate items, remove damaged goods, and replace them quickly so shelves do not look tired. Customers who see fresh, tidy stock are more likely to buy and to come back.
+
+## 6. Handle payments, tax, and unsold goods
+
+### Invoice and pay on time
+Use the agreed schedule, and keep clear statements showing what sold and what is owed. Our guide on invoicing basics explains how to follow up.
+
+### Record it properly
+Record consigned stock separately from stock you own, and record sales when they happen. Our guide on bookkeeping and accounting basics explains how.
+
+### Confirm the tax treatment
+How consigned goods and commissions are treated for tax can vary, so confirm with an accountant. Our guide on SST registration in Malaysia explains one area to check.
+
+### Deal with unsold stock
+Agree in advance whether unsold goods are returned, discounted, or swapped, and by when.
+
+### Handle damage and loss
+Follow the agreed rules, and take photos of damage when it happens.
+
+## 7. Protect your brand and pricing
+
+### Keep your pricing consistent
+Agree a retail price so that the shop does not undercut your other sellers or your own page. Our guide on pricing products and services in Malaysia explains how to set a fair price.
+
+### Protect your name and designs
+Do not hand over more rights than you intend to. Our guide on trademark registration in Malaysia explains how to protect a brand name.
+
+### Control quality
+Check that goods arrive in good condition, and that the shop stores and displays them properly.
+
+### Be careful about exclusivity
+If a shop asks to be your only stockist, think about the effect on your other sales and put the limit and length in writing.
+
+## 8. Review and grow
+
+### Look at the numbers
+Compare sales, returns, and payment speed by shop, and note which partners earn their place.
+
+### Talk to your partners
+Ask the shop what customers say, and share what you have learned. Our guide on collecting customer feedback explains how.
+
+### Drop weak partners politely
+End arrangements that do not work, following the agreed exit rules, and recover your stock.
+
+### Add partners gradually
+Grow one reliable partner at a time, so you can keep records and quality under control.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find shops, accountants, and advisers near you, and [create a free business listing](/en/signup) so that potential partners and customers can find your business.
+
+## Common mistakes Malaysian SMEs make with consignment
+
+- **Relying on a verbal agreement.** Without written terms on prices, payment, and returns, disputes are hard to settle, so put it in writing.
+- **Not tracking what you send.** Without a signed stock list and regular counts, you cannot tell what is sold, lost, or damaged, so record everything.
+- **Consigning too much to one shop at once.** A large stock tied up with an untested partner can hurt your cash flow, so start small.
+
+## Where to start
+
+- **This week:** Choose one or two shops that match your customers, and visit them.
+- **Next:** Write a short agreement covering ownership, prices, commission, payment timing, and returns.
+- **Then:** Send a small trial range with a signed stock list and clear labels.
+- **Every month:** Reconcile sales, payments, and stock, and decide whether to expand or stop.
+
+Consignment can open new shelves for your products with little cash upfront. Choose partners carefully, agree clear terms, track every item, and treat each shop as a long-term relationship.`,
+    faqs: [
+      {
+        question: "What is consignment?",
+        answer:
+          "You place your goods in another business's shop or channel, you keep ownership until they sell, and the shop pays you after the sale, usually after taking an agreed commission.",
+      },
+      {
+        question: "Who takes the risk in consignment?",
+        answer:
+          "The shop avoids paying upfront for stock, so the supplier carries more risk: waiting for payment, and having stock in someone else's premises. Choose partners carefully and send only what you can afford to have tied up.",
+      },
+      {
+        question: "How do I choose a good consignment partner?",
+        answer:
+          "Look for a shop whose customers and style match your brand, visit it, ask other suppliers how reliably it pays, and start with a small trial range for a fixed period before sending more.",
+      },
+      {
+        question: "What should a consignment agreement cover?",
+        answer:
+          "What goods are consigned, retail prices, commission, who owns the stock until sold, how often sales are reported and paid, who bears theft or damage, how long it lasts, and how unsold goods are returned. Write it down and have a legal adviser check it.",
+      },
+      {
+        question: "How do I keep track of consigned stock?",
+        answer:
+          "Make a signed stock list with codes, quantities, prices, and dates, agree a regular sales report, check counts from time to time, label items clearly, and keep your own records.",
+      },
+      {
+        question: "How do I help consigned goods sell?",
+        answer:
+          "Ask for a visible spot, display items neatly with clear prices and a short story about the maker, brief the staff, promote the shop on your own channels, and keep the stock fresh.",
+      },
+      {
+        question: "What about tax and payments?",
+        answer:
+          "Invoice and pay on the agreed schedule, record consigned stock separately from stock you own, and confirm the tax treatment of consigned goods and commissions with an accountant, since it can vary.",
+      },
+      {
+        question: "How do I protect my brand and pricing?",
+        answer:
+          "Agree a consistent retail price, do not hand over more rights than you intend, check quality and storage, be careful with exclusivity, and review each partner's results before expanding.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的寄售与转售伙伴合作指南",
+        excerpt:
+          "寄售让您把货品放在别人的店里，卖出后才收款，但松散的条款会导致货品遗失和付款延迟。本指南帮助马来西亚中小企业选择伙伴，以书面形式商定条款，追踪库存，陈列货品，处理付款和未售出的货品，保护品牌和价格，并检讨哪些伙伴值得保留。",
+        body: `寄售是指一家企业把自己的货品放在另一家企业的店铺或渠道里，货品卖出后才收款。例如家庭烘焙师把曲奇放在咖啡馆的柜台，手工艺人把手工包放在精品店，或小品牌让零售商无需预先买断就陈列其产品。做得好，可以用很少的现金扩大您的销路；做得马虎，则会导致货品遗失、付款延迟和友谊破裂。
+
+本指南将说明如何判断寄售是否适合您，选择合适的伙伴和产品，以书面形式商定条款，追踪库存和销售，把货品陈列好，处理付款和未售出的货品，保护您的品牌，以及检讨哪些伙伴值得保留。本指南适用于双方：寄售货品的供应商，以及接收货品的店铺。
+
+这只是一般性信息，不构成法律、税务或会计建议。寄售货品在所有权、税务和合同方面如何处理，可能取决于您的安排，所以在依赖其中任何内容之前，请先向会计师或法律顾问确认细节。
+
+## 1. 了解寄售如何运作
+
+### 供应商保留所有权
+在典型的安排中，货品在顾客购买之前仍属于您。店铺代您销售，并在售出后付款给您，通常是在扣除双方商定的佣金之后。
+
+### 店铺承担较小的风险
+店铺无需预先为可能卖不出去的存货付款，这使它更容易尝试新产品。我们关于管理库存和存货的指南说明了未售出存货的成本。
+
+### 供应商承担较大的风险
+您要等待付款，而您的存货放在别人的场所里。要谨慎选择伙伴，并且只寄出您承受得起被占用的货量。
+
+### 它不同于批发和转售
+在批发中，买家付款并拥有货品。我们关于批发和大批量订单的指南说明了这种模式，而我们关于成为经销商、代理或代发货商的指南说明了买入货品转售。
+
+### 知道什么时候适合
+寄售适合新颖、特别或季节性的产品、小批量制作的工匠，以及想要在不大量投资的情况下增加品种的店铺。当利润微薄，或货品易碎、容易损坏时，则不太适合。
+
+## 2. 选择合适的伙伴和产品
+
+### 寻找合适的搭配
+选择顾客正是您想要的那类人、风格也与您的品牌相配的店铺。地点好但顾客不对，也卖不出您的货品。
+
+### 承诺之前先去看看
+看看这家店如何陈列货品、保持清洁以及对待顾客。我们关于客户服务标准与培训的指南说明了良好的服务是什么样子。
+
+### 检查他们是否可靠
+询问其他供应商这家店付款多快，以及对存货照料得如何。对销售情况含糊其辞的店铺要保持谨慎。
+
+### 从小规模试行开始
+在寄出更多之前，先在固定期间寄出有限的品种。试行能显示这家店是否真的能卖出您的货品，并且在您了解伙伴如何运作的同时，限制处于风险中的存货量。
+
+### 挑选适合该环境的产品
+选择价值清晰、容易处理并有故事的商品。我们关于产品摄影和内容创作的指南说明了如何呈现它们。
+
+## 3. 以书面形式商定条款
+
+### 写下基本内容
+记录寄售的是哪些货品、它们的零售价、双方各得的佣金或分成，以及在货品售出之前所有权属于谁。
+
+### 商定付款时间
+决定店铺多久报告一次销售以及何时付款，例如每月一次，以及付款延迟时会怎样。清楚的时间安排保护双方。
+
+### 决定由谁承担风险
+说明货品在店里期间，被盗、损坏和遗失由谁负责。我们关于商业保险的指南说明了可能涵盖的内容，您应该向保险公司确认细节。
+
+### 设定检讨和退出规则
+商定安排持续多久，任何一方如何终止，以及未售出的货品如何退回。
+
+> 在货品离开您的手之前，把每一项寄售条款都写成书面形式，因为清楚的所有权、价格、付款和退货条款能预防大多数纠纷。
+
+### 保持简单并签署
+一份双方签署的简短明了的协议，胜过口头承诺。我们关于小型企业合同与条款的指南说明了如何撰写，法律顾问也可以帮您检查。
+
+## 4. 仔细追踪库存和销售
+
+### 制作库存清单
+记录寄出的每一件货品，包括编号、数量、价格和日期，并请店铺签字确认收到。
+
+### 共享简单的报告
+商定店铺如何报告卖出了什么，例如每周或每月的清单。我们关于保存商业记录的指南说明了如何保持文件整齐。
+
+### 定期盘点
+不时前往查看或要求对方盘点，并与您的记录对照。我们关于防止盗窃、欺诈和损耗的指南说明了如何发现差异。
+
+### 清楚贴上标签
+使用标签或编号，让每件商品都能追溯到您，价格也清楚明了。
+
+### 保留您自己的副本
+即使店铺也有记录，您也要保留自己的存货记录。如果两份记录有出入，一份由双方签署并注明日期的清单能迅速解决问题，并让关系保持友好。
+
+## 5. 陈列和推广货品
+
+### 把货品陈列好
+把寄售的商品整齐地陈列出来，附上清楚的价格和一段关于制作者的小故事。良好的陈列能为双方提升销售。
+
+### 商定摆放位置
+要求一个显眼的位置，并不时用新品更新陈列。
+
+### 帮助店铺销售
+向员工简要介绍产品、用料和保养方法。我们关于追加销售、交叉销售和组合优惠的指南说明了如何帮助顾客增加购买。
+
+### 一起推广
+在您自己的页面上分享店铺的名称，并请店铺也这样做。我们关于社交媒体营销的指南说明了方法。
+
+### 保持存货新鲜
+轮换商品，撤掉损坏的货品并迅速补上，这样货架不会显得陈旧。看到新鲜整齐存货的顾客更有可能购买并再次光顾。
+
+## 6. 处理付款、税务和未售出的货品
+
+### 准时开发票并付款
+按商定的时间表办理，并保留清楚的对账单，显示卖出了什么以及欠款多少。我们关于开发票基础知识的指南说明了如何跟进。
+
+### 妥善记录
+把寄售的存货与您自己拥有的存货分开记录，并在销售发生时记录。我们关于簿记和会计基础的指南说明了方法。
+
+### 确认税务处理
+寄售货品和佣金在税务上如何处理可能有所不同，所以请向会计师确认。我们关于马来西亚 SST 登记的指南说明了需要检查的一个方面。
+
+### 处理未售出的存货
+事先商定未售出的货品是退回、打折还是交换，以及期限。
+
+### 处理损坏和遗失
+遵循商定的规则，并在损坏发生时拍照。
+
+## 7. 保护您的品牌和价格
+
+### 保持价格一致
+商定一个零售价，这样店铺不会压低您其他销售渠道或您自己页面上的价格。我们关于马来西亚产品与服务定价的指南说明了如何定出公平的价格。
+
+### 保护您的名称和设计
+不要交出超出您本意的权利。我们关于马来西亚商标注册的指南说明了如何保护品牌名称。
+
+### 控制品质
+检查货品是否完好送达，以及店铺是否妥善存放和陈列。
+
+### 对独家经营要小心
+如果店铺要求成为您唯一的供货点，请考虑它对您其他销售的影响，并把限制和期限写成书面形式。
+
+## 8. 检讨和成长
+
+### 看看数字
+按店铺比较销售、退货和付款速度，并留意哪些伙伴值得保留。
+
+### 与您的伙伴交谈
+问问店铺顾客说了什么，并分享您所学到的。我们关于收集顾客反馈的指南说明了方法。
+
+### 礼貌地放弃表现差的伙伴
+按照商定的退出规则终止行不通的安排，并取回您的存货。
+
+### 逐步增加伙伴
+一次发展一个可靠的伙伴，这样您就能控制好记录和品质。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的店铺、会计师和顾问，并[创建免费的商家列表](/zh/signup)，让潜在的伙伴和顾客能够找到您的企业。
+
+## 马来西亚中小企业在寄售上常犯的错误
+
+- **依赖口头协议。** 没有关于价格、付款和退货的书面条款，纠纷很难解决，所以要写成书面形式。
+- **不追踪寄出的货品。** 没有签署的库存清单和定期盘点，您就无法知道什么已售出、遗失或损坏，所以要记录一切。
+- **一次向一家店寄售太多。** 大量存货被未经考验的伙伴占用，可能损害您的现金流，所以要从小规模开始。
+
+## 从哪里开始
+
+- **本周：** 选择一两家与您的顾客相配的店铺，并前往参观。
+- **接下来：** 写一份简短的协议，涵盖所有权、价格、佣金、付款时间和退货。
+- **然后：** 寄出一小批试行的品种，附上签署的库存清单和清楚的标签。
+- **每个月：** 对账销售、付款和存货，并决定是扩大还是停止。
+
+寄售能够在很少的前期现金下为您的产品打开新的货架。要谨慎选择伙伴，商定清楚的条款，追踪每一件商品，并把每家店铺当作长期的关系。`,
+        faqs: [
+          {
+            question: "什么是寄售？",
+            answer:
+              "您把货品放在另一家企业的店铺或渠道里，在货品售出之前您保留所有权，店铺在售出后付款给您，通常是在扣除双方商定的佣金之后。",
+          },
+          {
+            question: "寄售中由谁承担风险？",
+            answer:
+              "店铺无需预先为存货付款，所以供应商承担较大的风险：要等待付款，而且存货放在别人的场所里。要谨慎选择伙伴，并且只寄出您承受得起被占用的货量。",
+          },
+          {
+            question: "我如何选择好的寄售伙伴？",
+            answer:
+              "寻找顾客和风格与您的品牌相配的店铺，亲自去看看，询问其他供应商这家店付款是否可靠，并在寄出更多之前先在固定期间寄出一小批试行的品种。",
+          },
+          {
+            question: "寄售协议应该涵盖什么？",
+            answer:
+              "寄售的是哪些货品、零售价、佣金、在售出之前所有权属于谁、多久报告一次销售和付款、被盗或损坏由谁承担、协议持续多久，以及未售出的货品如何退回。要写成书面形式，并请法律顾问检查。",
+          },
+          {
+            question: "我如何追踪寄售的存货？",
+            answer:
+              "制作一份带有编号、数量、价格和日期并经签署的库存清单，商定定期的销售报告，不时检查盘点，清楚地给商品贴上标签，并保留您自己的记录。",
+          },
+          {
+            question: "我如何帮助寄售的货品卖出去？",
+            answer:
+              "要求一个显眼的位置，把商品整齐地陈列出来并附上清楚的价格和一段关于制作者的小故事，向员工简报，在您自己的渠道上推广这家店，并保持存货新鲜。",
+          },
+          {
+            question: "税务和付款方面呢？",
+            answer:
+              "按商定的时间表开发票和付款，把寄售的存货与您自己拥有的存货分开记录，并向会计师确认寄售货品和佣金的税务处理，因为它可能有所不同。",
+          },
+          {
+            question: "我如何保护我的品牌和价格？",
+            answer:
+              "商定一致的零售价，不要交出超出您本意的权利，检查品质和存放情况，对独家经营要小心，并在扩大之前检讨每个伙伴的成果。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menjual Secara Konsainan dan Bekerja dengan Penjual Semula untuk PKS Malaysia",
+        excerpt:
+          "Konsainan membolehkan anda meletakkan barangan di kedai orang lain dan dibayar apabila ia terjual, tetapi terma yang longgar membawa kepada stok hilang dan bayaran lewat. Panduan ini membantu PKS Malaysia memilih rakan kongsi, bersetuju dengan terma bertulis, menjejaki stok, mempamerkan barangan, mengendalikan bayaran dan item yang tidak terjual, melindungi jenama dan harga, serta menyemak rakan kongsi mana yang berbaloi dikekalkan.",
+        body: `Konsainan bermaksud satu perniagaan meletakkan barangannya di kedai atau saluran perniagaan lain, dan dibayar hanya apabila barangan itu terjual. Pembuat kuih di rumah meninggalkan biskut di kaunter kafe, tukang kraf meletakkan beg buatan tangan di butik, atau jenama kecil membenarkan peruncit menyimpan produknya tanpa membelinya terlebih dahulu. Jika dilakukan dengan baik, ia meluaskan jangkauan anda dengan sedikit wang tunai; jika dilakukan dengan cuai, ia membawa kepada stok hilang, bayaran lewat dan persahabatan yang retak.
+
+Panduan ini menunjukkan cara menentukan sama ada konsainan sesuai untuk anda, memilih rakan kongsi dan produk yang betul, bersetuju dengan terma secara bertulis, menjejaki stok dan jualan, mempamerkan barangan dengan baik, mengendalikan bayaran dan barangan yang tidak terjual, melindungi jenama anda, dan menyemak rakan kongsi mana yang berbaloi dikekalkan. Ia ditulis untuk kedua-dua pihak: pembekal yang menyerahkan barangan secara konsainan, dan kedai yang menerimanya.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau perakaunan. Cara barangan konsainan dilayan dari segi pemilikan, cukai dan kontrak boleh bergantung pada susunan anda, jadi sahkan butirannya dengan akauntan atau penasihat undang-undang sebelum anda bergantung pada mana-mana daripadanya.
+
+## 1. Fahami cara konsainan berfungsi
+
+### Pembekal mengekalkan pemilikan
+Dalam susunan biasa, barangan kekal milik anda sehingga pelanggan membelinya. Kedai menjual bagi pihak anda dan membayar anda selepas jualan, biasanya selepas mengambil komisen yang dipersetujui.
+
+### Kedai menanggung risiko yang lebih kecil
+Kedai tidak membayar terlebih dahulu untuk stok yang mungkin tidak laku, yang menjadikannya lebih mudah untuk mencuba produk baharu. Panduan kami tentang menguruskan inventori dan stok menerangkan kos stok yang tidak terjual.
+
+### Pembekal menanggung risiko yang lebih besar
+Anda menunggu bayaran, dan stok anda berada di premis orang lain. Pilih rakan kongsi dengan teliti, dan hantar hanya apa yang anda mampu biarkan terikat.
+
+### Ia berbeza daripada borong dan jual semula
+Dalam borong, pembeli membayar untuk barangan dan memilikinya. Panduan kami tentang pesanan borong dan pukal menerangkan model itu, dan panduan kami tentang menjadi penjual semula, ejen atau dropshipper menerangkan membeli barangan untuk dijual semula.
+
+### Tahu bila ia sesuai
+Konsainan sesuai untuk produk baharu, luar biasa atau bermusim, pembuat kelompok kecil, dan kedai yang mahukan kepelbagaian tanpa pelaburan besar. Ia kurang sesuai apabila margin nipis atau barangan mudah pecah dan mudah rosak.
+
+## 2. Pilih rakan kongsi dan produk yang betul
+
+### Cari padanan yang baik
+Pilih kedai yang pelanggannya ialah yang anda mahu, dan yang gayanya sesuai dengan jenama anda. Lokasi yang baik dengan pelanggan yang salah tidak akan menjual barangan anda.
+
+### Lawat sebelum anda berkomitmen
+Lihat cara kedai mempamerkan barangan, memastikannya bersih dan melayan pelanggan. Panduan kami tentang piawaian dan latihan perkhidmatan pelanggan menerangkan rupa perkhidmatan yang baik.
+
+### Semak sejauh mana mereka boleh dipercayai
+Tanya pembekal lain betapa cepat kedai itu membayar dan betapa baik ia menjaga stok. Berhati-hati dengan kedai yang kabur tentang jualannya.
+
+### Mulakan dengan percubaan kecil
+Hantar julat terhad untuk tempoh tetap sebelum menghantar lebih banyak. Percubaan menunjukkan sama ada kedai benar-benar boleh menjual barangan anda, dan ia mengehadkan berapa banyak stok yang berisiko semasa anda belajar bagaimana rakan kongsi itu bekerja.
+
+### Pilih produk yang sesuai dengan suasana
+Pilih item yang mempunyai nilai yang jelas, mudah dikendalikan dan mempunyai kisah. Panduan kami tentang fotografi produk dan penciptaan kandungan menerangkan cara mempersembahkannya.
+
+## 3. Bersetuju dengan terma secara bertulis
+
+### Tulis perkara asas
+Rekodkan barangan apa yang dikonsainkan, harga runcitnya, komisen atau bahagian yang diterima setiap pihak, dan siapa yang memiliki stok sehingga ia terjual.
+
+### Bersetuju tentang masa pembayaran
+Tentukan berapa kerap kedai melaporkan jualan dan bila ia membayar, seperti setiap bulan, dan apa yang berlaku jika pembayaran lewat. Masa yang jelas melindungi kedua-dua pihak.
+
+### Tentukan siapa yang menanggung risiko
+Nyatakan siapa yang bertanggungjawab atas kecurian, kerosakan dan kehilangan semasa barangan berada di kedai. Panduan kami tentang insurans perniagaan menerangkan apa yang mungkin dilindungi, dan anda patut mengesahkan butirannya dengan penanggung insurans anda.
+
+### Tetapkan peraturan semakan dan keluar
+Bersetuju berapa lama susunan itu berlangsung, bagaimana mana-mana pihak boleh menamatkannya, dan bagaimana barangan yang tidak terjual dipulangkan.
+
+> Letakkan setiap terma konsainan secara bertulis sebelum barangan meninggalkan tangan anda, kerana terma yang jelas tentang pemilikan, harga, bayaran dan pemulangan mencegah kebanyakan pertikaian.
+
+### Pastikan ia mudah dan bertandatangan
+Perjanjian yang ringkas dan mudah difahami yang ditandatangani kedua-dua pihak lebih baik daripada janji lisan. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan cara menulisnya, dan penasihat undang-undang boleh menyemaknya.
+
+## 4. Jejaki stok dan jualan dengan teliti
+
+### Buat senarai stok
+Rekodkan setiap item yang dihantar, dengan kod, kuantiti, harga dan tarikh, dan minta kedai menandatangani untuk mengesahkan penerimaan.
+
+### Kongsi laporan yang mudah
+Bersetuju bagaimana kedai akan melaporkan apa yang terjual, seperti senarai mingguan atau bulanan. Panduan kami tentang menyimpan rekod perniagaan menerangkan cara menyimpan fail dengan kemas.
+
+### Kira dengan kerap
+Lawat atau minta kiraan dari semasa ke semasa, dan bandingkan dengan rekod anda. Panduan kami tentang mencegah kecurian, penipuan dan kehilangan stok menerangkan cara mengesan jurang.
+
+### Labelkan item dengan jelas
+Gunakan tag atau kod supaya setiap item boleh dikesan kepada anda dan harganya jelas.
+
+### Simpan salinan anda sendiri
+Simpan rekod stok anda sendiri, walaupun kedai juga mempunyainya. Jika kedua-dua rekod berbeza, senarai bertarikh yang ditandatangani oleh kedua-dua pihak menyelesaikan soalan dengan cepat dan mengekalkan hubungan yang mesra.
+
+## 5. Pamerkan dan promosikan barangan
+
+### Pamerkan barangan dengan baik
+Pamerkan item konsainan dengan kemas bersama harga yang jelas dan kisah ringkas tentang pembuatnya. Paparan yang baik meningkatkan jualan untuk kedua-dua pihak.
+
+### Bersetuju di mana ia diletakkan
+Minta tempat yang kelihatan, dan segarkan paparan dari semasa ke semasa dengan item baharu.
+
+### Bantu kedai menjual
+Beri kakitangan taklimat ringkas tentang produk, bahannya dan penjagaannya. Panduan kami tentang upselling, cross-selling dan pakej menerangkan cara membantu pelanggan menambah pembelian.
+
+### Promosi bersama
+Kongsi nama kedai pada halaman anda sendiri dan minta kedai berbuat demikian juga. Panduan kami tentang pemasaran media sosial menerangkan caranya.
+
+### Pastikan stok sentiasa segar
+Putar item, keluarkan barangan yang rosak, dan gantikan dengan cepat supaya rak tidak kelihatan lesu. Pelanggan yang melihat stok yang segar dan kemas lebih cenderung untuk membeli dan kembali.
+
+## 6. Kendalikan bayaran, cukai dan barangan yang tidak terjual
+
+### Keluarkan invois dan bayar tepat pada masanya
+Gunakan jadual yang dipersetujui, dan simpan penyata yang jelas yang menunjukkan apa yang terjual dan apa yang terhutang. Panduan kami tentang asas pengeluaran invois menerangkan cara membuat susulan.
+
+### Rekodkan dengan betul
+Rekodkan stok konsainan secara berasingan daripada stok yang anda miliki, dan rekodkan jualan apabila ia berlaku. Panduan kami tentang asas simpan kira dan perakaunan menerangkan caranya.
+
+### Sahkan layanan cukai
+Cara barangan konsainan dan komisen dilayan untuk cukai boleh berbeza, jadi sahkan dengan akauntan. Panduan kami tentang pendaftaran SST di Malaysia menerangkan satu bidang untuk disemak.
+
+### Uruskan stok yang tidak terjual
+Bersetuju terlebih dahulu sama ada barangan yang tidak terjual dipulangkan, didiskaunkan atau ditukar, dan menjelang bila.
+
+### Kendalikan kerosakan dan kehilangan
+Ikut peraturan yang dipersetujui, dan ambil gambar kerosakan apabila ia berlaku.
+
+## 7. Lindungi jenama dan harga anda
+
+### Kekalkan harga yang konsisten
+Bersetuju tentang harga runcit supaya kedai tidak menjual lebih murah daripada penjual anda yang lain atau halaman anda sendiri. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menetapkan harga yang adil.
+
+### Lindungi nama dan reka bentuk anda
+Jangan serahkan lebih banyak hak daripada yang anda maksudkan. Panduan kami tentang pendaftaran tanda dagangan di Malaysia menerangkan cara melindungi nama jenama.
+
+### Kawal kualiti
+Semak bahawa barangan tiba dalam keadaan baik, dan kedai menyimpan serta mempamerkannya dengan betul.
+
+### Berhati-hati tentang eksklusiviti
+Jika kedai meminta menjadi satu-satunya penyimpan stok anda, fikirkan kesannya pada jualan anda yang lain dan letakkan had serta tempohnya secara bertulis.
+
+## 8. Semak dan kembangkan
+
+### Lihat nombor
+Bandingkan jualan, pemulangan dan kelajuan bayaran mengikut kedai, dan catat rakan kongsi mana yang layak berada di situ.
+
+### Berbual dengan rakan kongsi anda
+Tanya kedai apa yang dikatakan pelanggan, dan kongsi apa yang anda pelajari. Panduan kami tentang mengumpul maklum balas pelanggan menerangkan caranya.
+
+### Tinggalkan rakan kongsi yang lemah dengan sopan
+Tamatkan susunan yang tidak berjalan, dengan mengikut peraturan keluar yang dipersetujui, dan dapatkan semula stok anda.
+
+### Tambah rakan kongsi secara beransur-ansur
+Kembangkan satu rakan kongsi yang boleh dipercayai pada satu masa, supaya anda dapat mengawal rekod dan kualiti.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari kedai, akauntan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya bakal rakan kongsi dan pelanggan boleh menemui perniagaan anda.
+
+## Kesilapan biasa PKS Malaysia dengan konsainan
+
+- **Bergantung pada perjanjian lisan.** Tanpa terma bertulis tentang harga, bayaran dan pemulangan, pertikaian sukar diselesaikan, jadi tuliskannya.
+- **Tidak menjejaki apa yang anda hantar.** Tanpa senarai stok yang ditandatangani dan kiraan berkala, anda tidak dapat tahu apa yang terjual, hilang atau rosak, jadi rekodkan segala-galanya.
+- **Mengkonsainkan terlalu banyak kepada satu kedai sekali gus.** Stok yang banyak terikat dengan rakan kongsi yang belum teruji boleh menjejaskan aliran tunai anda, jadi mulakan dengan kecil.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Pilih satu atau dua kedai yang sepadan dengan pelanggan anda, dan lawat mereka.
+- **Seterusnya:** Tulis perjanjian ringkas yang merangkumi pemilikan, harga, komisen, masa bayaran dan pemulangan.
+- **Kemudian:** Hantar julat percubaan yang kecil dengan senarai stok yang ditandatangani dan label yang jelas.
+- **Setiap bulan:** Dapatkan penyesuaian jualan, bayaran dan stok, dan tentukan sama ada hendak mengembang atau berhenti.
+
+Konsainan boleh membuka rak baharu untuk produk anda dengan sedikit wang tunai di awal. Pilih rakan kongsi dengan teliti, bersetuju dengan terma yang jelas, jejaki setiap item, dan anggap setiap kedai sebagai hubungan jangka panjang.`,
+        faqs: [
+          {
+            question: "Apakah itu konsainan?",
+            answer:
+              "Anda meletakkan barangan di kedai atau saluran perniagaan lain, anda mengekalkan pemilikan sehingga ia terjual, dan kedai membayar anda selepas jualan, biasanya selepas mengambil komisen yang dipersetujui.",
+          },
+          {
+            question: "Siapa yang menanggung risiko dalam konsainan?",
+            answer:
+              "Kedai mengelak daripada membayar terlebih dahulu untuk stok, jadi pembekal menanggung risiko yang lebih besar: menunggu bayaran, dan mempunyai stok di premis orang lain. Pilih rakan kongsi dengan teliti dan hantar hanya apa yang anda mampu biarkan terikat.",
+          },
+          {
+            question: "Bagaimana saya memilih rakan kongsi konsainan yang baik?",
+            answer:
+              "Cari kedai yang pelanggan dan gayanya sepadan dengan jenama anda, lawatinya, tanya pembekal lain betapa boleh dipercayai ia membayar, dan mulakan dengan julat percubaan yang kecil untuk tempoh tetap sebelum menghantar lebih banyak.",
+          },
+          {
+            question: "Apakah yang patut dirangkumi oleh perjanjian konsainan?",
+            answer:
+              "Barangan apa yang dikonsainkan, harga runcit, komisen, siapa yang memiliki stok sehingga terjual, berapa kerap jualan dilaporkan dan dibayar, siapa yang menanggung kecurian atau kerosakan, berapa lama ia berlangsung, dan bagaimana barangan yang tidak terjual dipulangkan. Tuliskannya dan minta penasihat undang-undang menyemaknya.",
+          },
+          {
+            question: "Bagaimana saya menjejaki stok konsainan?",
+            answer:
+              "Buat senarai stok yang ditandatangani dengan kod, kuantiti, harga dan tarikh, bersetuju tentang laporan jualan berkala, semak kiraan dari semasa ke semasa, labelkan item dengan jelas, dan simpan rekod anda sendiri.",
+          },
+          {
+            question: "Bagaimana saya membantu barangan konsainan terjual?",
+            answer:
+              "Minta tempat yang kelihatan, pamerkan item dengan kemas bersama harga yang jelas dan kisah ringkas tentang pembuatnya, beri taklimat kepada kakitangan, promosikan kedai di saluran anda sendiri, dan pastikan stok sentiasa segar.",
+          },
+          {
+            question: "Bagaimana dengan cukai dan pembayaran?",
+            answer:
+              "Keluarkan invois dan bayar mengikut jadual yang dipersetujui, rekodkan stok konsainan secara berasingan daripada stok yang anda miliki, dan sahkan layanan cukai barangan konsainan dan komisen dengan akauntan, kerana ia boleh berbeza.",
+          },
+          {
+            question: "Bagaimana saya melindungi jenama dan harga saya?",
+            answer:
+              "Bersetuju tentang harga runcit yang konsisten, jangan serahkan lebih banyak hak daripada yang anda maksudkan, semak kualiti dan penyimpanan, berhati-hati dengan eksklusiviti, dan semak keputusan setiap rakan kongsi sebelum mengembang.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "reducing-electricity-water-and-utility-bills-for-malaysian-smes",
+    title: "Reducing Electricity, Water, and Utility Bills in a Malaysian Small Business",
+    seoTitle: "Reducing Electricity, Water and Utility Bills for SMEs",
+    seoDescription:
+      "Cut utility bills without hurting service: read your bills, find where power and water go, upgrade lighting, service cooling and fix leaks.",
+    coverImage: {
+      file: "reducing-electricity-water-and-utility-bills-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Two white LED light bulbs lying on a bright yellow surface, with plenty of empty yellow space above them",
+      altTranslations: {
+        zh: "两个白色的LED灯泡放在明亮的黄色表面上，上方留有大片空白的黄色空间",
+        ms: "Dua mentol LED putih terletak di atas permukaan kuning terang, dengan banyak ruang kuning kosong di atasnya",
+      },
+    },
+    contentImages: {
+      bulb: {
+        file: "reducing-electricity-water-and-utility-bills-for-malaysian-smes-bulb.webp",
+        mimeType: "image/webp",
+        alt: "A hand holding a white LED light bulb up against a warm brown background",
+        altTranslations: {
+          zh: "一只手把一个白色的LED灯泡举在温暖的棕色背景前",
+          ms: "Sebelah tangan memegang mentol LED putih di hadapan latar belakang coklat yang hangat",
+        },
+        after: "Replace old or failing bulbs with LED lighting as they wear out.",
+        afterTranslations: {
+          zh: "旧灯泡或故障灯泡损坏时，把它们换成 LED 照明。",
+          ms: "Gantikan mentol lama atau yang rosak dengan pencahayaan LED apabila ia haus.",
+        },
+      },
+    },
+    excerpt:
+      "Electricity and water can quietly take a big share of a small business's spending. This guide helps Malaysian SMEs read their bills, find where power and water go, make low-cost changes to lighting, cooling, equipment, and habits, work with their landlord and provider, weigh bigger investments carefully, and keep the savings going.",
+    body: `Electricity and water bills are a cost many small businesses accept without question. Yet in a shop, cafe, salon, or workshop, the air-conditioning, refrigeration, lighting, and equipment can quietly take a large share of your monthly spending, and a few simple changes can often lower it without hurting service.
+
+This guide shows how to read your bills, find where energy and water go, make low-cost changes to lighting, cooling, equipment, and habits, deal with your provider and landlord, consider bigger investments carefully, and keep the savings going over time.
+
+This is general information, not professional advice. Tariffs, rebates, incentives, and rules on billing and electrical work can change and differ by premises and provider, so confirm current details with your utility provider, the relevant authority, or a qualified electrician before you act. Do not attempt electrical repairs yourself.
+
+## 1. Understand your bills
+
+### Collect a few months of bills
+Gather your electricity and water bills for at least six to twelve months. Seasons, festive periods, and busy months change the pattern.
+
+### Learn what the bill shows
+Look at usage, the rate or tariff category, and any fixed charges. If something is unclear, ask your provider to explain.
+
+### Check the figures are plausible
+A sudden jump with no change in your business can point to a fault, a leak, or a billing error. Query it promptly, and keep a note of the date and what you were told.
+
+### Compare with your sales
+Track utility cost as a share of sales each month, because a bill that rises faster than sales is a warning sign. Our guide on tracking business performance with KPIs explains how to follow simple numbers.
+
+### Know who pays
+If you rent, check whether your meter is separate or shared with other tenants, and how shared bills are split. Our guide on renting commercial premises explains what to check in a lease.
+
+## 2. Find where the energy and water go
+
+### Walk around with a notepad
+List every major user of power and water: lights, air-conditioners, freezers, chillers, ovens, water heaters, computers, pumps, and taps.
+
+### Note running hours
+A small item that runs all day can cost more than a large one used briefly. Write down when each item is on.
+
+### Look for waste
+Lights left on in empty rooms, cold rooms with leaking doors, taps that drip, and equipment left on overnight are common leaks.
+
+### Rank by size
+Focus first on the biggest users. In many shops and kitchens, cooling and refrigeration are near the top, so small improvements there usually matter most. Write the ranked list down so you can tick items off as you deal with them.
+
+### Check with a professional if needed
+A qualified electrician can help measure and advise on equipment. Our guide on buying and maintaining business equipment explains how to look after your machines.
+
+## 3. Cut lighting costs
+
+### Switch to LED lighting
+Replace old or failing bulbs with LED lighting as they wear out. LED bulbs generally use less power for the same light, though you should check the product details and use suitable types for your fittings.
+
+### Light only what you need
+Use lighting zones, so that storerooms and quiet corners are not lit like the main shop floor.
+
+### Use natural light carefully
+Open blinds and clean windows where daylight helps, while avoiding heat and glare that push up cooling needs.
+
+### Add simple controls
+Timers or sensors in storerooms and toilets stop lights staying on. Have a qualified electrician install anything that involves wiring.
+
+### Keep fittings clean
+Dusty fixtures give less light, which tempts you to add more. A regular wipe helps, and it is a good job to add to a weekly cleaning list.
+
+## 4. Manage cooling and refrigeration
+
+### Set sensible temperatures
+Very low settings use more power. Choose a comfortable setting for customers and staff, and avoid frequent changes.
+
+### Keep equipment serviced
+Clean filters and regular servicing help air-conditioners and refrigerators work efficiently. Follow the maker's advice, and use a qualified technician.
+
+### Stop cold or cool air escaping
+Keep doors closed, repair worn door seals, and use curtains or strips where traffic is heavy.
+
+### Use fans and shading
+Ceiling fans, awnings, and window film can reduce heat entering the premises. Check what suits your building and lease.
+
+### Do not overload
+Leave space around freezers and chillers for air to circulate, and avoid stacking items that block vents. Our guide on reducing waste and spoilage explains how good storage also protects stock.
+
+## 5. Choose and use equipment wisely
+
+### Switch off what you do not use
+Turn off equipment, screens, and chargers when they are not needed, especially at closing time. Standby power adds up over a month.
+
+### Use equipment at the right load
+Run dishwashers, washing machines, and ovens when they are full or in use, instead of half-empty.
+
+### Plan replacements with running cost in mind
+When you replace a machine, compare running costs as well as the purchase price, and check the product's efficiency information. Our guide on managing business debt and loan repayments explains how to manage the cost of larger purchases.
+
+### Maintain what you have
+Worn or dirty equipment often uses more energy. Schedule regular cleaning and checks.
+
+### Use power strips carefully
+Do not overload sockets or extension leads. Overloaded circuits are a safety risk.
+
+## 6. Save water
+
+### Fix leaks fast
+A dripping tap or running toilet can waste a surprising amount of water over a month. Check pipes, taps, and flush systems regularly.
+
+### Fit simple water savers
+Aerators, spray nozzles, and flow restrictors can cut flow without affecting use. Confirm what suits your plumbing.
+
+### Change washing habits
+Use full loads, avoid running water while rinsing, and use a bucket or a timer where practical. Our guide on starting a food business in Malaysia explains hygiene needs, so never save water at the cost of safety.
+
+### Collect and reuse where safe
+In some settings, water can be reused for cleaning or plants. Make sure it is safe and permitted for your type of business.
+
+### Train your team
+Show staff where taps, valves, and meters are, and how to report a leak. A leak noticed on the day costs far less than one found at the end of the month.
+
+## 7. Involve your team, landlord, and provider
+
+### Share the goal
+Explain to staff why you are saving energy and water, and ask for their ideas. Our guide on customer service standards and training explains how to build good habits.
+
+### Make it a routine
+Add switching off lights and equipment to your opening and closing checklists. Our guide on standard operating procedures and checklists explains how.
+
+> Most utility savings come from simple habits, such as switching off, fixing leaks, and keeping equipment in good order, so build them into your daily routine before you spend on new equipment.
+
+### Talk to your landlord
+If you rent, ask about shared meters, billing, and who can approve changes such as new lighting or insulation.
+
+### Ask your provider
+Ask about your tariff category, billing options, and any current schemes or advice for businesses, and confirm the details yourself.
+
+### Check records on shared bills
+If you are billed through a landlord or building, ask how the amount is calculated and keep copies.
+
+## 8. Consider bigger investments and keep the savings
+
+### Compare costs and savings
+Before buying efficient equipment or other upgrades, estimate the likely savings and the time to recover the cost, using your own bills. Be cautious with supplier claims, and get more than one quote.
+
+### Look at incentives carefully
+Incentives, rebates, and tax treatment for efficient equipment or solar systems can change, so confirm them with the relevant authority or an adviser. Our guide on tax deductions and incentives explains what to check.
+
+### Hire qualified people
+Use licensed professionals for electrical, air-conditioning, and plumbing work.
+
+### Track the results
+Compare bills before and after each change, and note what worked. Our guide on cutting costs the smart way explains how to protect quality while you save.
+
+### Keep reviewing
+Check your bills every month, and repeat the walk-around once or twice a year, because new equipment and new habits can bring the waste back.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find electricians, air-conditioning technicians, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and see your hours.
+
+## Common mistakes Malaysian SMEs make with utility bills
+
+- **Never reading the bill.** Without checking, you will not notice leaks, faults, or errors, so review it every month.
+- **Chasing big upgrades before fixing habits.** Equipment left on or leaks left running waste money, so fix the basics first.
+- **Doing risky work yourself.** Electrical and gas work can be dangerous, so use qualified professionals and follow safety rules.
+
+## Where to start
+
+- **This week:** Collect your last six to twelve months of bills and note the trend.
+- **Next:** Walk around, list your biggest users, and fix leaks and lights left on.
+- **Then:** Replace failing bulbs with LED, service your cooling equipment, and add switching off to your closing checklist.
+- **Every month:** Compare the bill with sales and with last year, and look for anything unusual.
+
+Utility savings come from small, steady habits and well-kept equipment. Know what you use, fix the easy things first, and make saving part of how your business runs.`,
+    faqs: [
+      {
+        question: "Why look at utility bills in a small business?",
+        answer:
+          "In a shop, cafe, salon, or workshop, cooling, refrigeration, lighting, and equipment can quietly take a large share of monthly spending, and simple changes can often cut it without hurting service.",
+      },
+      {
+        question: "How do I read and check my bills?",
+        answer:
+          "Collect six to twelve months of bills, look at usage, rate category, and fixed charges, track utility cost as a share of sales, and query any sudden jump with your provider. If you rent, check whether the meter is shared.",
+      },
+      {
+        question: "How do I find where energy and water go?",
+        answer:
+          "Walk around and list every major user, note how many hours each runs, look for waste such as lights left on and leaks, and rank by size so you tackle the biggest users first.",
+      },
+      {
+        question: "What are the easiest lighting savings?",
+        answer:
+          "Replace old or failing bulbs with LED as they wear out, light only the areas you need, use daylight carefully, add timers or sensors with a qualified electrician, and keep fittings clean.",
+      },
+      {
+        question: "How can I save on cooling and refrigeration?",
+        answer:
+          "Set sensible temperatures, service equipment regularly, keep doors closed and seals in good repair, use fans and shading, and leave space for air to circulate around freezers and chillers.",
+      },
+      {
+        question: "How do I save water safely?",
+        answer:
+          "Fix leaks fast, fit simple water savers, use full loads, and train staff to report leaks. Never save water at the expense of hygiene or safety, especially in food businesses.",
+      },
+      {
+        question: "Should I invest in bigger upgrades or solar?",
+        answer:
+          "Estimate savings and payback from your own bills, get more than one quote, and use licensed professionals. Rebates, incentives, and tax treatment can change, so confirm them with the relevant authority or an adviser.",
+      },
+      {
+        question: "How do I keep the savings going?",
+        answer:
+          "Build switching off and checking for leaks into opening and closing routines, talk to your landlord and provider, compare bills before and after each change, and repeat the walk-around once or twice a year.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "降低马来西亚小型企业的电费、水费和公用事业账单",
+        excerpt:
+          "电和水可能悄悄占去小型企业开销的一大部分。本指南帮助马来西亚中小企业看懂账单，找出电和水用在哪里，对照明、冷却、设备和习惯做出低成本的改变，与房东和供应商合作，谨慎权衡较大的投资，并让节省持续下去。",
+        body: `电费和水费是许多小型企业不加质疑就接受的成本。然而在店铺、咖啡馆、美发店或工作坊里，空调、冷藏、照明和设备可能悄悄占去每月开销的一大部分，而几个简单的改变往往可以在不影响服务的情况下降低开销。
+
+本指南将说明如何看懂账单，找出能源和水用在哪里，对照明、冷却、设备和习惯做出低成本的改变，与供电或供水机构及房东打交道，谨慎考虑较大的投资，并让节省持续下去。
+
+这只是一般性信息，不构成专业建议。电价、回扣、优惠以及关于账单和电气工程的规定可能会改变，并因场所和供应机构而异，所以在行动之前，请先向您的公用事业供应商、相关机构或合格的电工确认最新的细节。请不要自行尝试电气维修。
+
+## 1. 了解您的账单
+
+### 收集几个月的账单
+收集您至少六到十二个月的电费和水费账单。季节、节庆期间和繁忙的月份会改变用量的模式。
+
+### 了解账单显示什么
+看看用量、费率或电价类别以及任何固定费用。如果有不清楚的地方，请供应商解释。
+
+### 检查数字是否合理
+在您的业务没有变化的情况下突然飙升，可能意味着故障、漏水或账单错误。要及时查询，并记下日期和对方的答复。
+
+### 与您的销售额比较
+每个月追踪公用事业成本占销售额的比例，因为账单增长得比销售快是一个警示信号。我们关于用关键绩效指标追踪业务表现的指南说明了如何跟踪简单的数字。
+
+### 知道谁来付款
+如果您是租户，请检查您的电表是独立的还是与其他租户共用，以及共用账单如何分摊。我们关于租用商业场所的指南说明了在租约中要检查什么。
+
+## 2. 找出能源和水用在哪里
+
+### 带着笔记本四处走走
+列出每一项主要的用电和用水设备：灯、空调、冷冻柜、冷藏柜、烤箱、热水器、电脑、水泵和水龙头。
+
+### 记下运行时间
+一件整天运行的小设备，可能比短时间使用的大设备花费更多。写下每件设备何时开着。
+
+### 寻找浪费
+空房间里开着的灯、门漏冷气的冷藏室、滴水的水龙头以及通宵开着的设备，都是常见的漏洞。
+
+### 按大小排序
+先集中处理最大的用户。在许多店铺和厨房里，冷却和冷藏名列前茅，所以那里的小改进通常最重要。把排好序的清单写下来，处理完一项就划掉一项。
+
+### 需要时请专业人士检查
+合格的电工可以协助测量并就设备提供建议。我们关于购买和维护商业设备的指南说明了如何保养您的机器。
+
+## 3. 降低照明成本
+
+### 改用 LED 照明
+旧灯泡或故障灯泡损坏时，把它们换成 LED 照明。LED 灯泡通常在相同亮度下耗电较少，不过您应该查看产品详情，并选用适合您灯具的类型。
+
+### 只照亮需要的地方
+使用分区照明，这样储物室和安静的角落不会像主要店面那样明亮。
+
+### 谨慎利用自然光
+在日光有帮助的地方拉开百叶窗并擦干净窗户，同时避免增加冷却需求的热量和眩光。
+
+### 加装简单的控制装置
+储物室和洗手间里的定时器或感应器可以防止灯一直亮着。任何涉及接线的安装都请合格的电工来做。
+
+### 保持灯具清洁
+积满灰尘的灯具亮度较低，会让您想要多装几盏。定期擦拭会有帮助，这也是适合加入每周清洁清单的工作。
+
+## 4. 管理冷却和冷藏
+
+### 设定合理的温度
+过低的设定会耗费更多电力。选择对顾客和员工都舒适的设定，并避免频繁更改。
+
+### 让设备保持保养
+清洁滤网和定期保养有助于空调和冰箱高效运作。请遵循制造商的建议，并聘请合格的技术员。
+
+### 防止冷气或凉气外泄
+保持门关闭，修理磨损的门封条，并在人流频繁的地方使用门帘或挡风条。
+
+### 使用风扇和遮阳
+吊扇、遮阳篷和窗户贴膜可以减少进入场所的热量。请查明什么适合您的建筑和租约。
+
+### 不要过度塞满
+在冷冻柜和冷藏柜周围留出空间让空气流通，并避免堆放会堵住通风口的物品。我们关于减少浪费与变质的指南说明了良好的存放也能保护存货。
+
+## 5. 明智地选择和使用设备
+
+### 关掉不用的设备
+在不需要时关掉设备、屏幕和充电器，尤其是在打烊时。待机用电一个月下来会累积不少。
+
+### 以适当的负载使用设备
+在洗碗机、洗衣机和烤箱装满或需要使用时才运行，而不是半空着运行。
+
+### 更换时考虑运行成本
+更换机器时，除了购买价格也要比较运行成本，并查看产品的能效信息。我们关于管理商业债务和贷款还款的指南说明了如何管理较大笔购买的成本。
+
+### 维护现有的设备
+磨损或肮脏的设备往往耗能更多。安排定期清洁和检查。
+
+### 谨慎使用电源插座
+不要让插座或延长线过载。过载的电路有安全风险。
+
+## 6. 节约用水
+
+### 迅速修理漏水
+一个滴水的水龙头或不停流水的马桶，一个月下来可能浪费惊人的水量。定期检查水管、水龙头和冲水系统。
+
+### 安装简单的节水装置
+起泡器、喷头和限流器可以在不影响使用的情况下减少水流。请查明什么适合您的水管系统。
+
+### 改变清洗习惯
+装满再洗，冲洗时不要一直开着水，并在可行的地方使用水桶或计时器。我们关于在马来西亚创办食品业务的指南说明了卫生要求，所以绝不要为了节水而牺牲安全。
+
+### 在安全的地方收集和再利用
+在某些情况下，水可以重复用于清洁或浇灌植物。请确保这对您这类业务是安全且被允许的。
+
+### 培训您的团队
+向员工展示水龙头、阀门和水表的位置，以及如何报告漏水。当天发现的漏水，成本远低于月底才发现的漏水。
+
+## 7. 让团队、房东和供应商参与
+
+### 分享目标
+向员工解释您为什么要节约能源和水，并征求他们的想法。我们关于客户服务标准与培训的指南说明了如何培养良好的习惯。
+
+### 让它成为例行工作
+把关灯和关设备加入您的开店和打烊清单。我们关于标准作业程序和清单的指南说明了方法。
+
+> 大部分公用事业的节省来自简单的习惯，例如关掉电器、修理漏水并保持设备良好，所以在花钱买新设备之前，先把这些习惯融入您的日常。
+
+### 与您的房东沟通
+如果您是租户，询问共用电表、账单，以及谁可以批准更换新照明或隔热等改动。
+
+### 询问您的供应商
+询问您的电价类别、账单选项以及任何当前针对企业的计划或建议，并自行确认细节。
+
+### 检查共用账单的记录
+如果您是通过房东或大厦收取账单，请询问金额如何计算，并保留副本。
+
+## 8. 考虑较大的投资并持续节省
+
+### 比较成本和节省
+在购买高能效设备或其他升级之前，用您自己的账单估算可能的节省以及收回成本所需的时间。对供应商的说法要谨慎，并取得不止一份报价。
+
+### 谨慎看待优惠
+高能效设备或太阳能系统的优惠、回扣和税务处理可能会改变，所以请向相关机构或顾问确认。我们关于税务扣除和优惠的指南说明了需要检查什么。
+
+### 聘请合格的人员
+电气、空调和水管工程请使用持牌的专业人员。
+
+### 追踪结果
+比较每次改变前后的账单，并记下什么有效。我们关于聪明地削减成本的指南说明了如何在节省的同时保护品质。
+
+### 持续检讨
+每个月检查账单，并每年重复一两次巡查。因为新设备和新习惯可能让浪费卷土重来。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的电工、空调技术员和顾问，并[创建免费的商家列表](/zh/signup)，让顾客能够找到您的企业并查看您的营业时间。
+
+## 马来西亚中小企业在公用事业账单上常犯的错误
+
+- **从不看账单。** 不检查就不会发现漏水、故障或错误，所以每个月都要审阅。
+- **在改善习惯之前就追求大升级。** 一直开着的设备或不停漏的水都在浪费钱，所以先修好基本功。
+- **自己做有风险的工程。** 电气和燃气工程可能很危险，所以要使用合格的专业人员并遵守安全规定。
+
+## 从哪里开始
+
+- **本周：** 收集您过去六到十二个月的账单，并记下趋势。
+- **接下来：** 四处走走，列出最大的用户，并修好漏水和一直亮着的灯。
+- **然后：** 把故障灯泡换成 LED，保养您的冷却设备，并把关电器加入您的打烊清单。
+- **每个月：** 把账单与销售额和去年对比，并留意任何异常。
+
+公用事业的节省来自细小而稳定的习惯和保养良好的设备。了解您的用量，先处理容易的事，并让节约成为您企业运作的一部分。`,
+        faqs: [
+          {
+            question: "为什么小型企业要关注公用事业账单？",
+            answer:
+              "在店铺、咖啡馆、美发店或工作坊里，冷却、冷藏、照明和设备可能悄悄占去每月开销的一大部分，而简单的改变往往可以在不影响服务的情况下降低它。",
+          },
+          {
+            question: "我如何看懂和检查我的账单？",
+            answer:
+              "收集六到十二个月的账单，查看用量、费率类别和固定费用，追踪公用事业成本占销售额的比例，并就任何突然的飙升向供应商查询。如果您是租户，请检查电表是否共用。",
+          },
+          {
+            question: "我如何找出能源和水用在哪里？",
+            answer:
+              "四处走走，列出每一项主要的用户，记下每件设备运行多少小时，寻找开着的灯和漏水等浪费，并按大小排序，先处理最大的用户。",
+          },
+          {
+            question: "最容易的照明节省方法是什么？",
+            answer:
+              "旧灯泡或故障灯泡损坏时换成 LED，只照亮您需要的区域，谨慎利用日光，请合格的电工加装定时器或感应器，并保持灯具清洁。",
+          },
+          {
+            question: "我如何在冷却和冷藏上节省？",
+            answer:
+              "设定合理的温度，定期保养设备，保持门关闭并让封条状况良好，使用风扇和遮阳，并在冷冻柜和冷藏柜周围留出空间让空气流通。",
+          },
+          {
+            question: "我如何安全地节约用水？",
+            answer:
+              "迅速修理漏水，安装简单的节水装置，装满再洗，并训练员工报告漏水。绝不要以牺牲卫生或安全为代价来节水，尤其是在食品业务中。",
+          },
+          {
+            question: "我应该投资较大的升级或太阳能吗？",
+            answer:
+              "用您自己的账单估算节省和回收期，取得不止一份报价，并使用持牌的专业人员。回扣、优惠和税务处理可能会改变，所以请向相关机构或顾问确认。",
+          },
+          {
+            question: "我如何让节省持续下去？",
+            answer:
+              "把关电器和检查漏水纳入开店和打烊的例行工作，与房东和供应商沟通，比较每次改变前后的账单，并每年重复一两次巡查。",
+          },
+        ],
+      },
+      ms: {
+        title: "Mengurangkan Bil Elektrik, Air dan Utiliti dalam Perniagaan Kecil Malaysia",
+        excerpt:
+          "Elektrik dan air boleh diam-diam mengambil bahagian besar perbelanjaan perniagaan kecil. Panduan ini membantu PKS Malaysia membaca bil mereka, mencari ke mana kuasa dan air pergi, membuat perubahan kos rendah pada pencahayaan, penyejukan, peralatan dan tabiat, bekerja dengan tuan tanah dan pembekal, menimbang pelaburan yang lebih besar dengan teliti, dan mengekalkan penjimatan.",
+        body: `Bil elektrik dan air ialah kos yang diterima begitu sahaja oleh ramai perniagaan kecil. Namun di kedai, kafe, salun atau bengkel, penyaman udara, penyejukan, pencahayaan dan peralatan boleh diam-diam mengambil sebahagian besar perbelanjaan bulanan anda, dan beberapa perubahan mudah selalunya boleh menurunkannya tanpa menjejaskan perkhidmatan.
+
+Panduan ini menunjukkan cara membaca bil anda, mencari ke mana tenaga dan air pergi, membuat perubahan kos rendah pada pencahayaan, penyejukan, peralatan dan tabiat, berurusan dengan pembekal dan tuan tanah anda, mempertimbangkan pelaburan yang lebih besar dengan teliti, dan mengekalkan penjimatan dari masa ke masa.
+
+Ini ialah maklumat umum, bukan nasihat profesional. Tarif, rebat, insentif, dan peraturan tentang bil dan kerja elektrik boleh berubah dan berbeza mengikut premis dan pembekal, jadi sahkan butiran semasa dengan pembekal utiliti anda, pihak berkuasa berkaitan atau juruelektrik yang bertauliah sebelum anda bertindak. Jangan cuba membuat pembaikan elektrik sendiri.
+
+## 1. Fahami bil anda
+
+### Kumpulkan bil beberapa bulan
+Kumpulkan bil elektrik dan air anda sekurang-kurangnya enam hingga dua belas bulan. Musim, tempoh perayaan dan bulan yang sibuk mengubah coraknya.
+
+### Pelajari apa yang ditunjukkan bil
+Lihat penggunaan, kadar atau kategori tarif, dan sebarang caj tetap. Jika ada yang tidak jelas, minta pembekal anda menerangkannya.
+
+### Semak sama ada angka itu munasabah
+Lonjakan mendadak tanpa perubahan dalam perniagaan anda boleh menunjukkan kerosakan, kebocoran atau kesilapan bil. Tanyakannya dengan segera, dan catat tarikh serta apa yang diberitahu kepada anda.
+
+### Bandingkan dengan jualan anda
+Jejaki kos utiliti sebagai bahagian jualan setiap bulan, kerana bil yang naik lebih pantas daripada jualan ialah tanda amaran. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti nombor yang mudah.
+
+### Ketahui siapa yang membayar
+Jika anda menyewa, semak sama ada meter anda berasingan atau dikongsi dengan penyewa lain, dan bagaimana bil yang dikongsi dibahagikan. Panduan kami tentang menyewa premis komersial menerangkan apa yang perlu disemak dalam sewaan.
+
+## 2. Cari ke mana tenaga dan air pergi
+
+### Berjalan sambil membawa buku nota
+Senaraikan setiap pengguna utama kuasa dan air: lampu, penyaman udara, peti sejuk beku, peti sejuk, ketuhar, pemanas air, komputer, pam dan paip.
+
+### Catat jam operasi
+Item kecil yang berjalan sepanjang hari boleh menelan kos lebih daripada item besar yang digunakan sebentar. Tulis bila setiap item dibuka.
+
+### Cari pembaziran
+Lampu yang dibiarkan menyala di bilik kosong, bilik sejuk dengan pintu yang bocor, paip yang menitis dan peralatan yang dibiarkan hidup semalaman ialah kebocoran biasa.
+
+### Susun mengikut saiz
+Tumpukan dahulu pada pengguna terbesar. Di banyak kedai dan dapur, penyejukan dan peti sejuk berada di bahagian atas, jadi penambahbaikan kecil di situ biasanya paling penting. Tulis senarai yang disusun itu supaya anda boleh menandakan item apabila anda menanganinya.
+
+### Semak dengan profesional jika perlu
+Juruelektrik bertauliah boleh membantu mengukur dan memberi nasihat tentang peralatan. Panduan kami tentang membeli dan menyelenggara peralatan perniagaan menerangkan cara menjaga mesin anda.
+
+## 3. Kurangkan kos pencahayaan
+
+### Tukar kepada pencahayaan LED
+Gantikan mentol lama atau yang rosak dengan pencahayaan LED apabila ia haus. Mentol LED biasanya menggunakan kuasa yang lebih sedikit untuk cahaya yang sama, walaupun anda patut menyemak butiran produk dan menggunakan jenis yang sesuai untuk lekapan anda.
+
+### Terangi hanya apa yang anda perlukan
+Gunakan zon pencahayaan, supaya bilik stor dan sudut yang sunyi tidak diterangi seperti lantai kedai utama.
+
+### Gunakan cahaya semula jadi dengan berhati-hati
+Buka bidai dan bersihkan tingkap di mana cahaya siang membantu, sambil mengelakkan haba dan silau yang menaikkan keperluan penyejukan.
+
+### Tambah kawalan yang mudah
+Pemasa atau penderia di bilik stor dan tandas menghalang lampu daripada kekal menyala. Minta juruelektrik bertauliah memasang apa-apa yang melibatkan pendawaian.
+
+### Pastikan lekapan bersih
+Lekapan yang berhabuk memberi cahaya yang kurang, yang menggoda anda menambah lebih banyak. Mengelapnya dengan kerap membantu, dan ia kerja yang baik untuk ditambah pada senarai pembersihan mingguan.
+
+## 4. Urus penyejukan dan peti sejuk
+
+### Tetapkan suhu yang munasabah
+Tetapan yang sangat rendah menggunakan lebih banyak kuasa. Pilih tetapan yang selesa untuk pelanggan dan kakitangan, dan elakkan perubahan yang kerap.
+
+### Pastikan peralatan diservis
+Penapis yang bersih dan servis berkala membantu penyaman udara dan peti sejuk berfungsi dengan cekap. Ikut nasihat pengeluar, dan gunakan juruteknik bertauliah.
+
+### Halang udara sejuk daripada terlepas
+Pastikan pintu tertutup, baiki getah pintu yang haus, dan gunakan langsir atau jalur di mana lalu lintas banyak.
+
+### Gunakan kipas dan teduhan
+Kipas siling, awning dan filem tingkap boleh mengurangkan haba yang masuk ke premis. Semak apa yang sesuai dengan bangunan dan sewaan anda.
+
+### Jangan terlalu penuh
+Tinggalkan ruang di sekeliling peti sejuk beku dan peti sejuk untuk udara beredar, dan elakkan menyusun barang yang menghalang lubang pengudaraan. Panduan kami tentang mengurangkan pembaziran dan kerosakan menerangkan bagaimana penyimpanan yang baik juga melindungi stok.
+
+## 5. Pilih dan gunakan peralatan dengan bijak
+
+### Matikan apa yang tidak anda gunakan
+Matikan peralatan, skrin dan pengecas apabila tidak diperlukan, terutamanya pada waktu tutup. Kuasa siap sedia terkumpul dalam sebulan.
+
+### Gunakan peralatan pada beban yang betul
+Jalankan mesin basuh pinggan, mesin basuh dan ketuhar apabila ia penuh atau sedang digunakan, bukannya separuh kosong.
+
+### Rancang penggantian dengan mengambil kira kos operasi
+Apabila anda menggantikan mesin, bandingkan kos operasi serta harga pembelian, dan semak maklumat kecekapan produk. Panduan kami tentang menguruskan hutang dan bayaran pinjaman perniagaan menerangkan cara menguruskan kos pembelian yang lebih besar.
+
+### Selenggara apa yang anda ada
+Peralatan yang haus atau kotor sering menggunakan lebih banyak tenaga. Jadualkan pembersihan dan pemeriksaan berkala.
+
+### Gunakan palam berbilang dengan berhati-hati
+Jangan membebankan soket atau kabel sambungan. Litar yang berlebihan beban ialah risiko keselamatan.
+
+## 6. Jimatkan air
+
+### Baiki kebocoran dengan segera
+Paip yang menitis atau tandas yang mengalir boleh membazirkan jumlah air yang mengejutkan dalam sebulan. Semak paip, kepala paip dan sistem siram dengan kerap.
+
+### Pasang penjimat air yang mudah
+Aerator, muncung semburan dan penghad aliran boleh mengurangkan aliran tanpa menjejaskan penggunaan. Sahkan apa yang sesuai dengan paip anda.
+
+### Ubah tabiat membasuh
+Gunakan beban penuh, elakkan membiarkan air mengalir semasa membilas, dan gunakan baldi atau pemasa di mana praktikal. Panduan kami tentang memulakan perniagaan makanan di Malaysia menerangkan keperluan kebersihan, jadi jangan sekali-kali menjimatkan air dengan mengorbankan keselamatan.
+
+### Kumpul dan guna semula di mana selamat
+Dalam sesetengah keadaan, air boleh digunakan semula untuk pembersihan atau tumbuhan. Pastikan ia selamat dan dibenarkan untuk jenis perniagaan anda.
+
+### Latih pasukan anda
+Tunjukkan kepada kakitangan di mana paip, injap dan meter berada, dan cara melaporkan kebocoran. Kebocoran yang disedari pada hari itu menelan kos yang jauh lebih rendah daripada yang ditemui pada hujung bulan.
+
+## 7. Libatkan pasukan, tuan tanah dan pembekal anda
+
+### Kongsi matlamat
+Terangkan kepada kakitangan mengapa anda menjimatkan tenaga dan air, dan minta idea mereka. Panduan kami tentang piawaian dan latihan perkhidmatan pelanggan menerangkan cara membina tabiat yang baik.
+
+### Jadikan ia rutin
+Tambah mematikan lampu dan peralatan pada senarai semak pembukaan dan penutupan anda. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan caranya.
+
+> Kebanyakan penjimatan utiliti datang daripada tabiat yang mudah, seperti mematikan suis, membaiki kebocoran dan memastikan peralatan dalam keadaan baik, jadi bina ia dalam rutin harian anda sebelum anda berbelanja untuk peralatan baharu.
+
+### Berbincang dengan tuan tanah anda
+Jika anda menyewa, tanya tentang meter yang dikongsi, bil, dan siapa yang boleh meluluskan perubahan seperti pencahayaan baharu atau penebat.
+
+### Tanya pembekal anda
+Tanya tentang kategori tarif anda, pilihan bil, dan sebarang skim atau nasihat semasa untuk perniagaan, dan sahkan butirannya sendiri.
+
+### Semak rekod pada bil yang dikongsi
+Jika anda dibilkan melalui tuan tanah atau bangunan, tanya bagaimana jumlah itu dikira dan simpan salinan.
+
+## 8. Pertimbangkan pelaburan yang lebih besar dan kekalkan penjimatan
+
+### Bandingkan kos dan penjimatan
+Sebelum membeli peralatan cekap atau peningkatan lain, anggarkan penjimatan yang mungkin dan masa untuk mendapat balik kos, menggunakan bil anda sendiri. Berhati-hati dengan dakwaan pembekal, dan dapatkan lebih daripada satu sebut harga.
+
+### Lihat insentif dengan teliti
+Insentif, rebat dan layanan cukai untuk peralatan cekap atau sistem solar boleh berubah, jadi sahkan dengan pihak berkuasa berkaitan atau penasihat. Panduan kami tentang potongan dan insentif cukai menerangkan apa yang perlu disemak.
+
+### Upah orang yang bertauliah
+Gunakan profesional berlesen untuk kerja elektrik, penyaman udara dan paip.
+
+### Jejaki hasilnya
+Bandingkan bil sebelum dan selepas setiap perubahan, dan catat apa yang berkesan. Panduan kami tentang mengurangkan kos dengan bijak menerangkan cara melindungi kualiti semasa anda menjimatkan.
+
+### Teruskan menyemak
+Semak bil anda setiap bulan, dan ulangi lawatan keliling sekali atau dua kali setahun, kerana peralatan baharu dan tabiat baharu boleh membawa pembaziran kembali.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari juruelektrik, juruteknik penyaman udara dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan boleh menemui perniagaan anda dan melihat waktu operasi anda.
+
+## Kesilapan biasa PKS Malaysia dengan bil utiliti
+
+- **Tidak pernah membaca bil.** Tanpa menyemak, anda tidak akan perasan kebocoran, kerosakan atau kesilapan, jadi semaknya setiap bulan.
+- **Mengejar peningkatan besar sebelum membetulkan tabiat.** Peralatan yang dibiarkan hidup atau kebocoran yang dibiarkan mengalir membazirkan wang, jadi baiki perkara asas dahulu.
+- **Melakukan kerja berisiko sendiri.** Kerja elektrik dan gas boleh berbahaya, jadi gunakan profesional bertauliah dan ikut peraturan keselamatan.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Kumpulkan bil enam hingga dua belas bulan terakhir anda dan catat trendnya.
+- **Seterusnya:** Berjalan keliling, senaraikan pengguna terbesar anda, dan baiki kebocoran serta lampu yang dibiarkan menyala.
+- **Kemudian:** Gantikan mentol yang rosak dengan LED, servis peralatan penyejukan anda, dan tambah mematikan suis pada senarai semak penutupan anda.
+- **Setiap bulan:** Bandingkan bil dengan jualan dan dengan tahun lepas, dan cari apa-apa yang luar biasa.
+
+Penjimatan utiliti datang daripada tabiat yang kecil dan stabil serta peralatan yang dijaga dengan baik. Ketahui apa yang anda gunakan, baiki perkara mudah dahulu, dan jadikan penjimatan sebahagian daripada cara perniagaan anda berjalan.`,
+        faqs: [
+          {
+            question: "Mengapa melihat bil utiliti dalam perniagaan kecil?",
+            answer:
+              "Di kedai, kafe, salun atau bengkel, penyejukan, peti sejuk, pencahayaan dan peralatan boleh diam-diam mengambil bahagian besar perbelanjaan bulanan, dan perubahan mudah selalunya boleh mengurangkannya tanpa menjejaskan perkhidmatan.",
+          },
+          {
+            question: "Bagaimana saya membaca dan menyemak bil saya?",
+            answer:
+              "Kumpulkan bil enam hingga dua belas bulan, lihat penggunaan, kategori kadar dan caj tetap, jejaki kos utiliti sebagai bahagian jualan, dan tanya pembekal tentang sebarang lonjakan mendadak. Jika anda menyewa, semak sama ada meter dikongsi.",
+          },
+          {
+            question: "Bagaimana saya mencari ke mana tenaga dan air pergi?",
+            answer:
+              "Berjalan keliling dan senaraikan setiap pengguna utama, catat berapa jam setiap satu berjalan, cari pembaziran seperti lampu yang dibiarkan menyala dan kebocoran, dan susun mengikut saiz supaya anda menangani pengguna terbesar dahulu.",
+          },
+          {
+            question: "Apakah penjimatan pencahayaan yang paling mudah?",
+            answer:
+              "Gantikan mentol lama atau yang rosak dengan LED apabila ia haus, terangi hanya kawasan yang anda perlukan, gunakan cahaya siang dengan berhati-hati, tambah pemasa atau penderia dengan juruelektrik bertauliah, dan pastikan lekapan bersih.",
+          },
+          {
+            question: "Bagaimana saya boleh menjimatkan penyejukan dan peti sejuk?",
+            answer:
+              "Tetapkan suhu yang munasabah, servis peralatan dengan kerap, pastikan pintu tertutup dan getah dalam keadaan baik, gunakan kipas dan teduhan, dan tinggalkan ruang untuk udara beredar di sekeliling peti sejuk beku dan peti sejuk.",
+          },
+          {
+            question: "Bagaimana saya menjimatkan air dengan selamat?",
+            answer:
+              "Baiki kebocoran dengan segera, pasang penjimat air yang mudah, gunakan beban penuh, dan latih kakitangan melaporkan kebocoran. Jangan sekali-kali menjimatkan air dengan mengorbankan kebersihan atau keselamatan, terutamanya dalam perniagaan makanan.",
+          },
+          {
+            question: "Patutkah saya melabur dalam peningkatan yang lebih besar atau solar?",
+            answer:
+              "Anggarkan penjimatan dan tempoh pulangan daripada bil anda sendiri, dapatkan lebih daripada satu sebut harga, dan gunakan profesional berlesen. Rebat, insentif dan layanan cukai boleh berubah, jadi sahkan dengan pihak berkuasa berkaitan atau penasihat.",
+          },
+          {
+            question: "Bagaimana saya mengekalkan penjimatan?",
+            answer:
+              "Bina mematikan suis dan memeriksa kebocoran dalam rutin pembukaan dan penutupan, berbincang dengan tuan tanah dan pembekal, bandingkan bil sebelum dan selepas setiap perubahan, dan ulangi lawatan keliling sekali atau dua kali setahun.",
+          },
+        ],
+      },
+    },
+  },
 ];
