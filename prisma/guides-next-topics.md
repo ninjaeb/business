@@ -15,20 +15,23 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Selling on Consignment and Working with Resellers for Malaysian SMEs**
-   — Why consignment and resale can widen your reach, choosing partners
-   and products, agreeing commission, stock ownership, pricing and
-   payment timing in writing, tracking stock sent, sold and returned,
-   handling damage, unsold items and disputes, protecting your brand and
-   pricing, paying and invoicing correctly (to hedge, confirm tax and
-   contract points with an adviser), and reviewing which partners are
-   worth keeping.
+1. **Cash Handling, Daily Cash-Up, and Closing Routines for Malaysian SMEs**
+   — Why cash discipline protects small businesses, setting an opening
+   float, counting and recording cash at close, separating personal and
+   business money, safe storage and banking, spotting and preventing
+   errors, short counts and counterfeit notes, who may handle cash and
+   how to split duties, reconciling cash with digital payments and sales
+   records, simple checklists for closing, and what to do when the
+   numbers do not match (to hedge, confirm banking and record-keeping
+   requirements with the bank or an adviser).
 
-2. **Delivery and Last-Mile Fulfilment for Malaysian Small Businesses**
-   — Why delivery shapes customer experience and cost, choosing between
-   self-delivery, couriers, and platform riders, setting delivery areas,
-   fees and cut-off times, packing so goods arrive safely, tracking
-   orders and keeping customers informed, handling late, damaged and
-   lost parcels, cash-on-delivery risks, costing delivery honestly into
-   your prices, and reviewing courier performance (to hedge, courier and
-   platform terms and fees change, so check current terms).
+2. **Making Your Premises Welcoming and Accessible to Elderly, Disabled, and Family Customers in Malaysia**
+   — Why accessibility widens your customer base, simple checks of
+   entrances, steps, aisles, seating, toilets and lighting, low-cost
+   changes such as ramps, clear walkways and readable signs, serving
+   customers who need extra time or help, welcoming families with
+   children and prams, training staff to ask and listen, online
+   information about access, and common mistakes (to hedge, building
+   and accessibility rules differ by premises and can change, so confirm
+   requirements with the local council or relevant authority, and with
+   your landlord).
