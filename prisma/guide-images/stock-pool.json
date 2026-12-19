@@ -2476,6 +2476,46 @@
       ],
       "description": "Close-up of a hand holding an LED bulb",
       "usedBy": "reducing-electricity-water-and-utility-bills-for-malaysian-smes-bulb.webp"
+    },
+    {
+      "id": 7698349,
+      "tags": [
+        "accessibility",
+        "cafe",
+        "wheelchair"
+      ],
+      "description": "Two men in wheelchairs at a coffee shop counter with a barista",
+      "usedBy": "making-your-premises-welcoming-and-accessible-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 4064023,
+      "tags": [
+        "accessibility",
+        "cafe",
+        "payment"
+      ],
+      "description": "Smiling woman in wheelchair paying by smartphone at a cafe",
+      "usedBy": "making-your-premises-welcoming-and-accessible-for-malaysian-smes-paying.webp"
+    },
+    {
+      "id": 3801439,
+      "tags": [
+        "retail",
+        "cashier",
+        "sales"
+      ],
+      "description": "Cashier processing sales in a store",
+      "usedBy": "cash-handling-daily-cash-up-and-closing-routines-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 8422734,
+      "tags": [
+        "retail",
+        "clerk",
+        "payment"
+      ],
+      "description": "Male store clerk helping a customer with payment",
+      "usedBy": "cash-handling-daily-cash-up-and-closing-routines-for-malaysian-smes-clerk.webp"
     }
   ]
 }

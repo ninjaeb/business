@@ -15,23 +15,21 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Cash Handling, Daily Cash-Up, and Closing Routines for Malaysian SMEs**
-   — Why cash discipline protects small businesses, setting an opening
-   float, counting and recording cash at close, separating personal and
-   business money, safe storage and banking, spotting and preventing
-   errors, short counts and counterfeit notes, who may handle cash and
-   how to split duties, reconciling cash with digital payments and sales
-   records, simple checklists for closing, and what to do when the
-   numbers do not match (to hedge, confirm banking and record-keeping
-   requirements with the bank or an adviser).
+1. **Planning a Grand Opening for Your New Shop, Cafe, or Clinic in Malaysia**
+   — Why a good opening builds early momentum, setting a realistic
+   budget and date, checking licences and readiness first (to hedge,
+   confirm local licensing and any opening-day rules with the relevant
+   authority), building anticipation before opening day, soft opening
+   versus big launch, offers that do not hurt margins, cultural
+   considerations and traditions, staffing and stock for the first
+   weeks, collecting contacts and feedback, photos and follow-up
+   content, and reviewing results afterwards.
 
-2. **Making Your Premises Welcoming and Accessible to Elderly, Disabled, and Family Customers in Malaysia**
-   — Why accessibility widens your customer base, simple checks of
-   entrances, steps, aisles, seating, toilets and lighting, low-cost
-   changes such as ramps, clear walkways and readable signs, serving
-   customers who need extra time or help, welcoming families with
-   children and prams, training staff to ask and listen, online
-   information about access, and common mistakes (to hedge, building
-   and accessibility rules differ by premises and can change, so confirm
-   requirements with the local council or relevant authority, and with
-   your landlord).
+2. **Moving or Relocating Your Business to New Premises in Malaysia**
+   — Why and when to move, comparing the cost of staying with the cost
+   of moving, checking the new lease and licences (to hedge, confirm
+   lease, licensing and tax details with an adviser and the relevant
+   authority), planning the timeline and budget, telling customers,
+   suppliers and authorities your new address, updating online
+   listings, packing and moving stock and equipment safely, minimising
+   downtime, handling the old premises and deposit, and settling in.

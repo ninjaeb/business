@@ -77802,4 +77802,1296 @@ Penjimatan utiliti datang daripada tabiat yang kecil dan stabil serta peralatan 
       },
     },
   },
+  {
+    slug: "cash-handling-daily-cash-up-and-closing-routines-for-malaysian-smes",
+    title: "Cash Handling, Daily Cash-Up, and Closing Routines for Malaysian SMEs",
+    seoTitle: "Cash Handling, Daily Cash-Up and Closing Routines",
+    seoDescription:
+      "Protect your takings: set an opening float, handle cash carefully, do a daily cash-up, bank safely, split duties and reconcile cash with digital payments.",
+    coverImage: {
+      file: "cash-handling-daily-cash-up-and-closing-routines-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A young woman in an orange t-shirt and striped apron standing at a black point-of-sale screen on a wooden counter in a cafe with a rustic painted wall and a bright window behind her",
+      altTranslations: {
+        zh: "一位身穿橙色T恤和条纹围裙的年轻女士站在咖啡馆的木制柜台前操作黑色销售点屏幕，身后是粗犷彩绘的墙壁和明亮的窗户",
+        ms: "Seorang wanita muda berbaju-T oren dan apron berjalur berdiri di skrin titik jualan hitam pada kaunter kayu di sebuah kafe dengan dinding bercat kasar dan tingkap terang di belakangnya",
+      },
+    },
+    contentImages: {
+      clerk: {
+        file: "cash-handling-daily-cash-up-and-closing-routines-for-malaysian-smes-clerk.webp",
+        mimeType: "image/webp",
+        alt: "A smiling shop assistant in a brown apron and blue shirt holding a card payment device towards a customer in a teal top, with shelves of products behind him",
+        altTranslations: {
+          zh: "一位身穿棕色围裙和蓝色衬衫的微笑店员，把刷卡设备递向一位身穿青绿色上衣的顾客，身后是摆满商品的货架",
+          ms: "Seorang pembantu kedai tersenyum berapron coklat dan berkemeja biru menghulurkan peranti bayaran kad kepada pelanggan berbaju hijau kebiruan, dengan rak produk di belakangnya",
+        },
+        after: "Count change back to the customer aloud and place notes on the counter until the sale is complete.",
+        afterTranslations: {
+          zh: "大声向顾客点清找零，并在交易完成之前把钞票放在柜台上。",
+          ms: "Kira baki kepada pelanggan dengan kuat dan letakkan wang kertas di atas kaunter sehingga jualan selesai.",
+        },
+      },
+    },
+    excerpt:
+      "Cash goes missing most easily through small, untracked errors. This guide helps Malaysian SMEs set an opening float, handle cash carefully during the day, do a daily cash-up at closing, store and bank cash safely, split duties, reconcile cash with digital payments, and deal with differences calmly.",
+    body: `Cash is still part of daily trade for many Malaysian businesses, from morning market stalls to neighbourhood shops and kopitiams. It is also where money goes missing most easily: a wrong change here, a short count there, a note put in a pocket and forgotten. Small amounts that nobody tracks can add up to a real loss over a year.
+
+This guide shows how to set up a simple cash routine: an opening float, careful handling during the day, a daily cash-up at closing, safe storage and banking, clear roles, and a plan for when the numbers do not match. It works for a one-person stall and a small team alike.
+
+This is general information, not legal, banking, or accounting advice. Banking practices, cash-handling limits, record-keeping requirements, and tax rules can change and depend on your business, so confirm what applies with your bank, the relevant authority, or an accountant. For counterfeit notes, rely on current official guidance rather than guesswork.
+
+## 1. Understand why cash discipline matters
+
+### Cash is easy to lose and hard to trace
+Unlike a card or bank transfer, cash leaves no automatic record. Without a routine, you cannot tell whether a difference came from a mistake, a theft, or a missed sale.
+
+### Small gaps add up
+A few ringgit short each day becomes a large figure over months. Our guide on managing cash flow explains why every ringgit counts.
+
+### Good habits protect honest staff
+A clear routine shows who handled what, so honest people are not blamed for others' mistakes.
+
+### Cash records feed your books
+Accurate daily figures make your accounts and tax records easier. Our guide on keeping business records explains what to keep.
+
+### Keep it simple
+A short, repeatable routine that your team actually follows beats a complicated system that nobody uses. Start with a one-page sheet, then add steps only when you find a real gap.
+
+## 2. Set up your opening float and daily routine
+
+### Decide a standard float
+A float is the cash you start the day with so that you can give change. Choose a fixed amount and a mix of notes and coins that suits your sales.
+
+### Count and record it each morning
+Count the float at opening, write the amount down, and have a second person sign if you have one. If the float is wrong at the start of the day, you will not be able to trust anything you count at the end.
+
+### Keep personal money separate
+Do not mix your own money with the till. Our guide on opening a business bank account explains why separate accounts matter.
+
+### Assign one cash drawer per person
+When each person has their own drawer or float, any difference can be traced to one shift.
+
+### Keep the till tidy
+Sort notes by value, keep coins in their slots, and clear away receipts so counting is quick. A tidy till also makes a missing note easier to spot during the day, not just at closing.
+
+## 3. Handle cash carefully during the day
+
+### Take payment carefully
+Count change back to the customer aloud and place notes on the counter until the sale is complete. This avoids disputes about what was handed over.
+
+### Ring up every sale
+Record each sale as it happens, even for regulars and small items. Our guide on accepting digital payments in Malaysia explains how to keep cash and digital sales together.
+
+### Avoid leaving the till open or unattended
+Close the drawer after each sale, and never leave it unattended, even briefly.
+
+### Remove excess cash during the day
+Move larger amounts to a safe or a secure place at set times, so there is less cash at risk if something goes wrong. Keep a small note of each removal, with the time, amount, and who did it.
+
+### Watch for fake notes
+Know how to check notes using current official guidance, and train staff to do the same. If you suspect a note is counterfeit, follow the official advice on what to do, and do not hand it back into circulation.
+
+## 4. Do a daily cash-up at closing
+
+### Count the till
+At closing, count everything in the till, separating notes and coins by value, and write down the total.
+
+### Work out what it should be
+Add the opening float to the day's cash sales and subtract any cash taken out for approved reasons, such as a supplier payment with a receipt.
+
+### Compare and note the difference
+Compare the counted cash with the expected figure. Record any difference, even a small one, and what you think caused it.
+
+> A daily cash-up takes ten minutes but tells you every night whether your cash is safe, so count, compare, and record before you lock up, and never skip it because you are tired.
+
+### Sign and date the record
+The person who counted signs the sheet, and a second person checks it if possible.
+
+### Leave the float and bank the rest
+Set aside tomorrow's float, and prepare the remainder for banking.
+
+## 5. Store and bank cash safely
+
+### Use a proper safe
+Keep cash in a safe that is fixed down and hard to remove, and limit who knows the combination or holds the key.
+
+### Bank regularly
+Deposit cash as often as practical, rather than letting it build up. Our guide on preventing theft, fraud, and shrinkage explains how to reduce risk.
+
+### Vary your routine and route
+Do not make bank runs at the same time and by the same route every day. For larger sums, consider asking your bank about safer options.
+
+### Keep deposit records
+Keep deposit slips and match them to your daily cash-up sheets.
+
+### Check bank rules
+Ask your bank about cash deposit options, any limits, and any fees, since these can change. Some banks offer deposit machines or collection services, so compare what suits your volume and hours.
+
+## 6. Set clear roles and controls
+
+### Limit who handles cash
+Only trained, trusted people should open the till or do the cash-up.
+
+### Split duties where you can
+Ideally the person who counts the cash is not the only person who records it or banks it. Even in a small business, a second pair of eyes helps.
+
+### Use simple approvals
+Require a note or your approval for refunds, voids, and cash taken out of the till.
+
+### Be fair and clear with staff
+Explain the routine and why it exists, and handle mistakes calmly and consistently. Make it clear that the routine protects everyone, not only the owner. Our guide on handling workplace conflict and staff complaints explains how to deal with disputes fairly.
+
+### Train new people
+Walk each new person through the routine before they handle cash alone.
+
+## 7. Reconcile cash with digital payments and sales records
+
+### Separate the payment types
+Split the day's takings into cash, card, and e-wallet or bank transfer, and compare each with your sales record.
+
+### Check digital payments arrive
+Match settlements from your payment providers with your records. Our guide on accepting digital payments in Malaysia explains what to expect.
+
+### Review weekly
+Once a week, look at the cash-up sheets together, note any patterns, and follow up on unusual differences. Share a short summary with your team so that they see the routine is taken seriously.
+
+### Keep records for as long as needed
+Keep your cash-up sheets and deposit records for the period that applies, and confirm the requirement with an accountant or the relevant authority.
+
+### Use simple tools
+A printed sheet or a basic spreadsheet is enough. Our guide on bookkeeping and accounting basics explains how to record it.
+
+## 8. Deal with differences and improve
+
+### Do not panic or accuse
+A small difference is often a counting or change error. Recount, check receipts, and look at the sales record before drawing conclusions.
+
+### Look for patterns
+Differences that happen on the same shift, day, or person, or that keep growing, need a closer look.
+
+### Fix the cause
+Retrain on change, tighten till control, or adjust the float, depending on what you find. If you suspect theft, record the facts calmly and get advice before you act or accuse anyone.
+
+### Decide your tolerance
+For a small difference, decide in advance what you will accept and when you will investigate.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants, safe suppliers, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business.
+
+## Common mistakes Malaysian SMEs make with cash
+
+- **Skipping the daily cash-up.** Without a nightly count, differences stay hidden and grow, so count and record every day.
+- **Mixing personal and business cash.** It hides the true numbers and makes losses harder to trace, so keep them separate.
+- **Letting one person do everything.** When one person takes the money, records it, and banks it, mistakes and theft are easier to miss, so share the steps.
+
+## Where to start
+
+- **This week:** Decide your standard float and start counting and recording it each morning.
+- **Next:** Begin a simple daily cash-up sheet and fill it in every night.
+- **Then:** Set times for moving cash to the safe and for banking.
+- **Every week:** Review the sheets, look for patterns, and follow up on differences.
+
+Good cash habits are simple and boring, and they protect your money and your team. Count every night, record every difference, and make the routine part of closing.`,
+    faqs: [
+      {
+        question: "Why do I need a daily cash-up?",
+        answer:
+          "Cash leaves no automatic record, so without a nightly count you cannot tell whether a difference came from a mistake, a theft, or a missed sale. A cash-up takes about ten minutes and shows you every night whether your cash is safe.",
+      },
+      {
+        question: "What is an opening float?",
+        answer:
+          "It is the fixed amount of cash you start the day with so that you can give change. Count it each morning, write it down, and keep it separate from your own money.",
+      },
+      {
+        question: "How do I do a daily cash-up?",
+        answer:
+          "Count everything in the till at closing, work out what it should be by adding the float to cash sales and subtracting approved cash taken out, compare the two, record any difference and the likely cause, then sign and date the sheet.",
+      },
+      {
+        question: "How should I handle cash during the day?",
+        answer:
+          "Ring up every sale, count change back aloud, keep the drawer closed and attended, move excess cash to a safe at set times, and keep a short note of each removal.",
+      },
+      {
+        question: "How do I deal with counterfeit notes?",
+        answer:
+          "Learn how to check notes using current official guidance and train your staff to do the same. If you suspect a note is fake, follow the official advice on what to do, and do not hand it back into circulation.",
+      },
+      {
+        question: "How should I store and bank cash?",
+        answer:
+          "Keep cash in a fixed, hard-to-move safe with limited access, bank as often as practical, vary your timing and route, keep deposit slips, and ask your bank about deposit options, limits, and fees.",
+      },
+      {
+        question: "Who should handle the cash?",
+        answer:
+          "Only trained and trusted people. Where you can, split duties so that the person who counts cash is not the only one who records or banks it, and use simple approvals for refunds, voids, and cash taken out.",
+      },
+      {
+        question: "What if the cash does not match?",
+        answer:
+          "Do not panic or accuse anyone. Recount, check receipts and the sales record, look for patterns by shift or day, fix the cause, and decide in advance how large a difference triggers a closer look.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的现金处理、每日现金结算和打烊例行程序",
+        excerpt:
+          "现金最容易因为细小、没有追踪的失误而不见。本指南帮助马来西亚中小企业设定开店备用金，白天谨慎处理现金，打烊时做每日现金结算，安全存放和存入现金，分开职责，把现金与数字支付对账，并冷静地处理差额。",
+        body: `现金仍然是许多马来西亚企业日常交易的一部分，从清晨的市场摊位到邻里商店和咖啡店都是如此。它也是钱最容易不见的地方：这里找错了钱，那里点少了，一张钞票放进口袋后就忘了。没有人追踪的小额金额，一年下来可能累积成一笔真正的损失。
+
+本指南将说明如何建立简单的现金例行工作：开店备用金、白天谨慎处理、打烊时的每日现金结算、安全存放和存入银行、清楚的分工，以及数字对不上时的应对计划。无论是单人摊位还是小团队，这套方法都适用。
+
+这只是一般性信息，不构成法律、银行或会计建议。银行做法、现金处理限额、记录保存要求和税务规定可能会改变，并取决于您的业务，所以请向您的银行、相关机构或会计师确认适用的规定。关于假钞，请依靠最新的官方指引，而不是凭猜测。
+
+## 1. 了解现金纪律为何重要
+
+### 现金容易丢失而且难以追查
+与银行卡或银行转账不同，现金不会自动留下记录。没有例行程序，您就无法判断差额是来自失误、盗窃还是漏记的一笔销售。
+
+### 小差额会累积
+每天少几令吉，几个月下来就是一个很大的数字。我们关于管理现金流的指南说明了为什么每一令吉都重要。
+
+### 良好的习惯保护诚实的员工
+清楚的例行程序显示谁处理了什么，所以诚实的人不会为别人的失误受责。
+
+### 现金记录是您账簿的来源
+准确的每日数字让您的账目和税务记录更容易处理。我们关于保存商业记录的指南说明了需要保留什么。
+
+### 保持简单
+一个您的团队真正会遵守的简短、可重复的例行程序，胜过没人使用的复杂系统。先从一页纸的表格开始，只有在发现真正的漏洞时才增加步骤。
+
+## 2. 设定开店备用金和每日例行程序
+
+### 决定标准的备用金
+备用金是您每天开始时手头上用来找零的现金。选择一个固定的金额，以及适合您销售情况的钞票和硬币组合。
+
+### 每天早上清点并记录
+开店时清点备用金，写下金额，如果有第二个人，请他签名。如果一天开始时备用金就不对，您就无法相信打烊时清点的任何数字。
+
+### 把个人的钱分开
+不要把您自己的钱与钱箱混在一起。我们关于开设商业银行账户的指南说明了为什么分开账户很重要。
+
+### 每人分配一个钱箱
+当每个人都有自己的钱箱或备用金时，任何差额都可以追溯到某一个班次。
+
+### 保持钱箱整齐
+把钞票按面额分类，硬币放在各自的格子里，并清走收据，这样清点会很快。整齐的钱箱也让您在白天（而不只是打烊时）更容易发现少了一张钞票。
+
+## 3. 白天谨慎处理现金
+
+### 谨慎地收款
+大声向顾客点清找零，并在交易完成之前把钞票放在柜台上。这样可以避免关于交出了什么的争议。
+
+### 记录每一笔销售
+每一笔销售发生时就记录，即使是熟客和小件商品。我们关于在马来西亚接受数字支付的指南说明了如何把现金和数字销售放在一起。
+
+### 避免让钱箱敞开或无人看管
+每笔销售后关上钱箱，并且即使只是片刻也绝不要让它无人看管。
+
+### 白天取出多余的现金
+在固定的时间把较大的金额移到保险箱或安全的地方，这样一旦出事，处于风险中的现金就更少。每次取出都简单记一笔，写下时间、金额和经手人。
+
+### 提防假钞
+了解如何根据最新的官方指引检查钞票，并训练员工也这样做。如果您怀疑某张钞票是假的，请遵循官方关于如何处理的建议，并且不要把它再放回流通。
+
+## 4. 打烊时做每日现金结算
+
+### 清点钱箱
+打烊时清点钱箱里的一切，按面额把钞票和硬币分开，并写下总额。
+
+### 算出应有的金额
+把开店备用金加上当天的现金销售，再减去出于获准原因取出的现金，例如附有收据的供应商付款。
+
+### 比较并记下差额
+把清点出的现金与预期的数字比较。记录任何差额，即使很小，也记下您认为的原因。
+
+> 每日现金结算只需要十分钟，却能在每天晚上告诉您现金是否安全，所以在锁门之前先清点、比较并记录，绝不要因为疲倦而省略。
+
+### 签名并注明日期
+清点的人在表格上签名，如有可能，由第二个人检查。
+
+### 留下备用金并把其余的存入银行
+留出明天的备用金，并把剩余的准备好存入银行。
+
+## 5. 安全地存放和存入现金
+
+### 使用合适的保险箱
+把现金放在固定住且难以搬走的保险箱里，并限制谁知道密码或持有钥匙。
+
+### 定期存入银行
+尽可能频繁地存入现金，而不是让它不断积累。我们关于防止盗窃、欺诈和损耗的指南说明了如何降低风险。
+
+### 变换您的作息和路线
+不要每天在同一时间、走同一条路线去银行。如果金额较大，可以考虑向您的银行咨询更安全的选择。
+
+### 保留存款记录
+保留存款单，并把它们与您的每日现金结算表对照。
+
+### 查明银行的规定
+向您的银行询问现金存款的选择、任何限额以及任何费用，因为这些可能会改变。有些银行提供存款机或收款服务，所以请比较哪一种适合您的金额和营业时间。
+
+## 6. 设定清楚的分工和控制
+
+### 限制谁可以处理现金
+只有受过培训、值得信任的人才能打开钱箱或做现金结算。
+
+### 尽可能分开职责
+理想情况下，清点现金的人不应该是唯一负责记录或存款的人。即使在小企业里，多一双眼睛也有帮助。
+
+### 使用简单的审批
+退款、作废和从钱箱取出的现金，都要求留下备注或经您批准。
+
+### 对员工公平而清楚
+向员工解释这套例行程序以及它存在的原因，并冷静且一致地处理失误。要让大家明白，这套程序保护的是每一个人，而不只是业主。
+
+### 培训新人
+在新人单独处理现金之前，先带他走一遍例行程序。我们关于处理职场冲突和员工投诉的指南说明了如何公平地处理纠纷。
+
+## 7. 把现金与数字支付和销售记录对账
+
+### 把支付类型分开
+把当天的收入分成现金、银行卡以及电子钱包或银行转账，并分别与您的销售记录比较。
+
+### 检查数字支付是否到账
+把您的支付服务商的结算与您的记录对照。我们关于在马来西亚接受数字支付的指南说明了会有什么情况。
+
+### 每周检讨
+每周一起查看现金结算表，留意任何规律，并跟进不寻常的差额。与您的团队分享一份简短的总结，让他们看到这套程序是被认真对待的。
+
+### 按需要的期限保存记录
+按适用的期限保存您的现金结算表和存款记录，并向会计师或相关机构确认要求。
+
+### 使用简单的工具
+一张打印的表格或基本的电子表格就够了。我们关于簿记和会计基础的指南说明了如何记录。
+
+## 8. 处理差额并改进
+
+### 不要惊慌或指责
+小差额往往是点钞或找零的失误。在下结论之前，先重新清点，检查收据，并查看销售记录。
+
+### 寻找规律
+差额总是发生在同一个班次、同一天或同一个人身上，或者不断扩大，就需要仔细查看。
+
+### 解决原因
+根据您发现的情况，重新培训找零，加强对钱箱的控制，或调整备用金。如果您怀疑有盗窃，请冷静地记录事实，并在采取行动或指责任何人之前先寻求意见。
+
+### 决定您的容忍度
+对于小差额，事先决定您会接受多少以及何时进行调查。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的会计师、保险箱供应商和顾问，并[创建免费的商家列表](/zh/signup)，让顾客能够找到您的企业。
+
+## 马来西亚中小企业在现金上常犯的错误
+
+- **省略每日现金结算。** 没有每晚的清点，差额会隐藏并不断扩大，所以每天都要清点和记录。
+- **混用个人和企业的现金。** 这会掩盖真实的数字，使损失更难追查，所以要把两者分开。
+- **让一个人包办一切。** 当同一个人收钱、记录并存款时，失误和盗窃更容易被忽略，所以要分摊这些步骤。
+
+## 从哪里开始
+
+- **本周：** 决定您的标准备用金，并开始每天早上清点和记录。
+- **接下来：** 开始使用一张简单的每日现金结算表，并每晚填写。
+- **然后：** 设定把现金移到保险箱和存入银行的时间。
+- **每周：** 检讨这些表格，寻找规律，并跟进差额。
+
+良好的现金习惯简单而乏味，却能保护您的钱和您的团队。每晚清点，记录每一个差额，并让这套例行程序成为打烊的一部分。`,
+        faqs: [
+          {
+            question: "为什么我需要每日现金结算？",
+            answer:
+              "现金不会自动留下记录，所以没有每晚的清点，您就无法判断差额是来自失误、盗窃还是漏记的销售。现金结算大约只需十分钟，每天晚上都能让您知道现金是否安全。",
+          },
+          {
+            question: "什么是开店备用金？",
+            answer:
+              "它是您每天开始时手头上用来找零的固定现金金额。每天早上清点并写下，并与您自己的钱分开。",
+          },
+          {
+            question: "我如何做每日现金结算？",
+            answer:
+              "打烊时清点钱箱里的一切，用备用金加上现金销售再减去获准取出的现金算出应有的金额，把两者比较，记录任何差额及可能的原因，然后在表格上签名并注明日期。",
+          },
+          {
+            question: "白天我应该如何处理现金？",
+            answer:
+              "记录每一笔销售，大声点清找零，保持钱箱关闭并有人看管，在固定时间把多余的现金移到保险箱，并为每次取出简单记一笔。",
+          },
+          {
+            question: "我如何应对假钞？",
+            answer:
+              "根据最新的官方指引学习如何检查钞票，并训练员工也这样做。如果您怀疑某张钞票是假的，请遵循官方关于如何处理的建议，并且不要把它再放回流通。",
+          },
+          {
+            question: "我应该如何存放和存入现金？",
+            answer:
+              "把现金放在固定住、难以搬走并限制接触的保险箱里，尽可能频繁地存入银行，变换时间和路线，保留存款单，并向您的银行询问存款选择、限额和费用。",
+          },
+          {
+            question: "谁应该处理现金？",
+            answer:
+              "只有受过培训且值得信任的人。在可能的情况下分开职责，使清点现金的人不是唯一负责记录或存款的人，并对退款、作废和取出的现金使用简单的审批。",
+          },
+          {
+            question: "如果现金对不上怎么办？",
+            answer:
+              "不要惊慌或指责任何人。重新清点，检查收据和销售记录，寻找按班次或日子出现的规律，解决原因，并事先决定多大的差额需要进一步查看。",
+          },
+        ],
+      },
+      ms: {
+        title: "Pengendalian Tunai, Pengiraan Tunai Harian dan Rutin Penutupan untuk PKS Malaysia",
+        excerpt:
+          "Tunai paling mudah hilang melalui kesilapan kecil yang tidak dijejaki. Panduan ini membantu PKS Malaysia menetapkan wang modal pembukaan, mengendalikan tunai dengan teliti sepanjang hari, membuat pengiraan tunai harian pada waktu tutup, menyimpan dan membankkan tunai dengan selamat, memisahkan tugas, memadankan tunai dengan pembayaran digital, dan menangani perbezaan dengan tenang.",
+        body: `Wang tunai masih menjadi sebahagian daripada perniagaan harian ramai perniagaan Malaysia, daripada gerai pasar pagi hingga kedai kejiranan dan kopitiam. Di situlah juga wang paling mudah hilang: baki yang salah di sini, kiraan yang kurang di sana, sehelai wang kertas dimasukkan ke dalam poket dan terlupa. Jumlah kecil yang tiada sesiapa jejaki boleh terkumpul menjadi kerugian sebenar dalam setahun.
+
+Panduan ini menunjukkan cara menyediakan rutin tunai yang mudah: wang modal pembukaan, pengendalian yang teliti sepanjang hari, pengiraan tunai harian pada waktu tutup, penyimpanan dan pembankan yang selamat, peranan yang jelas, dan pelan apabila nombor tidak sepadan. Ia sesuai untuk gerai seorang diri mahupun pasukan kecil.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, perbankan atau perakaunan. Amalan perbankan, had pengendalian tunai, keperluan penyimpanan rekod dan peraturan cukai boleh berubah dan bergantung pada perniagaan anda, jadi sahkan apa yang terpakai dengan bank anda, pihak berkuasa berkaitan atau akauntan. Untuk wang kertas palsu, bergantunglah pada panduan rasmi semasa dan bukan andaian.
+
+## 1. Fahami mengapa disiplin tunai penting
+
+### Tunai mudah hilang dan sukar dijejaki
+Tidak seperti kad atau pindahan bank, tunai tidak meninggalkan rekod automatik. Tanpa rutin, anda tidak dapat tahu sama ada perbezaan datang daripada kesilapan, kecurian atau jualan yang tertinggal.
+
+### Jurang kecil terkumpul
+Kekurangan beberapa ringgit setiap hari menjadi jumlah besar dalam beberapa bulan. Panduan kami tentang menguruskan aliran tunai menerangkan mengapa setiap ringgit penting.
+
+### Tabiat baik melindungi kakitangan yang jujur
+Rutin yang jelas menunjukkan siapa mengendalikan apa, jadi orang yang jujur tidak dipersalahkan atas kesilapan orang lain.
+
+### Rekod tunai menyuap buku anda
+Angka harian yang tepat memudahkan akaun dan rekod cukai anda. Panduan kami tentang menyimpan rekod perniagaan menerangkan apa yang perlu disimpan.
+
+### Pastikan ia mudah
+Rutin yang ringkas dan boleh diulang yang benar-benar diikuti pasukan anda lebih baik daripada sistem rumit yang tiada siapa gunakan. Mulakan dengan helaian satu muka surat, kemudian tambah langkah hanya apabila anda menemui jurang yang sebenar.
+
+## 2. Sediakan wang modal pembukaan dan rutin harian
+
+### Tentukan wang modal standard
+Wang modal ialah tunai yang anda mulakan hari dengannya supaya anda boleh memberi baki. Pilih jumlah tetap dan campuran wang kertas serta syiling yang sesuai dengan jualan anda.
+
+### Kira dan rekod setiap pagi
+Kira wang modal semasa dibuka, tulis jumlahnya, dan minta orang kedua menandatangani jika ada. Jika wang modal salah pada awal hari, anda tidak akan dapat mempercayai apa-apa yang anda kira pada penghujungnya.
+
+### Asingkan wang peribadi
+Jangan campurkan wang anda sendiri dengan laci tunai. Panduan kami tentang membuka akaun bank perniagaan menerangkan mengapa akaun berasingan penting.
+
+### Tetapkan satu laci tunai bagi setiap orang
+Apabila setiap orang mempunyai laci atau wang modal sendiri, sebarang perbezaan boleh dikesan kepada satu syif.
+
+### Pastikan laci tunai kemas
+Susun wang kertas mengikut nilai, simpan syiling di tempatnya, dan buang resit supaya pengiraan cepat. Laci yang kemas juga memudahkan anda melihat wang kertas yang hilang pada waktu siang, bukan hanya pada waktu tutup.
+
+## 3. Kendalikan tunai dengan teliti sepanjang hari
+
+### Terima bayaran dengan teliti
+Kira baki kepada pelanggan dengan kuat dan letakkan wang kertas di atas kaunter sehingga jualan selesai. Ini mengelakkan pertikaian tentang apa yang diserahkan.
+
+### Daftarkan setiap jualan
+Rekodkan setiap jualan apabila ia berlaku, walaupun untuk pelanggan tetap dan item kecil. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan cara menyatukan jualan tunai dan digital.
+
+### Elakkan membiarkan laci terbuka atau tidak dijaga
+Tutup laci selepas setiap jualan, dan jangan sekali-kali tinggalkannya tanpa jagaan, walaupun sebentar.
+
+### Keluarkan tunai berlebihan pada waktu siang
+Alihkan jumlah yang lebih besar ke peti besi atau tempat selamat pada waktu yang ditetapkan, supaya kurang tunai yang berisiko jika sesuatu berlaku. Simpan nota ringkas setiap pengeluaran, dengan masa, jumlah dan siapa yang melakukannya.
+
+### Perhatikan wang kertas palsu
+Ketahui cara menyemak wang kertas menggunakan panduan rasmi semasa, dan latih kakitangan melakukan perkara yang sama. Jika anda mengesyaki wang kertas itu palsu, ikut nasihat rasmi tentang apa yang perlu dilakukan, dan jangan serahkan semula ke dalam edaran.
+
+## 4. Buat pengiraan tunai harian pada waktu tutup
+
+### Kira laci tunai
+Pada waktu tutup, kira semua yang ada di dalam laci, asingkan wang kertas dan syiling mengikut nilai, dan tulis jumlahnya.
+
+### Kira apa yang sepatutnya ada
+Tambah wang modal pembukaan kepada jualan tunai hari itu dan tolak sebarang tunai yang dikeluarkan atas sebab yang diluluskan, seperti bayaran pembekal dengan resit.
+
+### Bandingkan dan catat perbezaan
+Bandingkan tunai yang dikira dengan angka yang dijangka. Rekodkan sebarang perbezaan, walaupun kecil, dan apa yang anda fikir menyebabkannya.
+
+> Pengiraan tunai harian mengambil sepuluh minit tetapi memberitahu anda setiap malam sama ada tunai anda selamat, jadi kira, bandingkan dan rekod sebelum anda mengunci kedai, dan jangan sekali-kali melangkaunya kerana letih.
+
+### Tandatangan dan tarikhkan rekod
+Orang yang mengira menandatangani helaian itu, dan orang kedua menyemaknya jika boleh.
+
+### Tinggalkan wang modal dan bankkan selebihnya
+Asingkan wang modal untuk esok, dan sediakan bakinya untuk dibankkan.
+
+## 5. Simpan dan bankkan tunai dengan selamat
+
+### Gunakan peti besi yang sesuai
+Simpan tunai dalam peti besi yang dipasang tetap dan sukar dialihkan, dan hadkan siapa yang tahu kombinasi atau memegang kunci.
+
+### Bankkan dengan kerap
+Deposit tunai seberapa kerap yang praktikal, dan jangan biarkan ia terkumpul. Panduan kami tentang mencegah kecurian, penipuan dan kehilangan stok menerangkan cara mengurangkan risiko.
+
+### Ubah rutin dan laluan anda
+Jangan pergi ke bank pada masa yang sama dan melalui laluan yang sama setiap hari. Untuk jumlah yang lebih besar, pertimbangkan bertanya bank anda tentang pilihan yang lebih selamat.
+
+### Simpan rekod deposit
+Simpan slip deposit dan padankannya dengan helaian pengiraan tunai harian anda.
+
+### Semak peraturan bank
+Tanya bank anda tentang pilihan deposit tunai, sebarang had dan sebarang yuran, kerana ini boleh berubah. Sesetengah bank menawarkan mesin deposit atau perkhidmatan kutipan, jadi bandingkan apa yang sesuai dengan jumlah dan waktu anda.
+
+## 6. Tetapkan peranan dan kawalan yang jelas
+
+### Hadkan siapa yang mengendalikan tunai
+Hanya orang yang terlatih dan dipercayai patut membuka laci atau membuat pengiraan tunai.
+
+### Pisahkan tugas jika boleh
+Sebaik-baiknya orang yang mengira tunai bukan satu-satunya orang yang merekod atau membankkannya. Walaupun dalam perniagaan kecil, sepasang mata kedua membantu.
+
+### Gunakan kelulusan yang mudah
+Perlukan nota atau kelulusan anda untuk bayaran balik, pembatalan dan tunai yang dikeluarkan daripada laci.
+
+### Bersikap adil dan jelas dengan kakitangan
+Terangkan rutin dan mengapa ia wujud, dan kendalikan kesilapan dengan tenang dan konsisten. Jelaskan bahawa rutin itu melindungi semua orang, bukan hanya pemilik.
+
+### Latih orang baharu
+Bimbing setiap orang baharu melalui rutin itu sebelum mereka mengendalikan tunai seorang diri. Panduan kami tentang konflik tempat kerja dan aduan kakitangan menerangkan cara menangani pertikaian dengan adil.
+
+## 7. Padankan tunai dengan pembayaran digital dan rekod jualan
+
+### Asingkan jenis bayaran
+Pecahkan kutipan hari itu kepada tunai, kad, dan e-dompet atau pindahan bank, dan bandingkan setiap satu dengan rekod jualan anda.
+
+### Semak pembayaran digital tiba
+Padankan penyelesaian daripada pembekal pembayaran anda dengan rekod anda. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan apa yang boleh dijangka.
+
+### Semak setiap minggu
+Sekali seminggu, lihat helaian pengiraan tunai bersama-sama, catat sebarang corak, dan ikuti perbezaan yang luar biasa. Kongsi ringkasan pendek dengan pasukan anda supaya mereka melihat rutin itu dipandang serius.
+
+### Simpan rekod selama yang diperlukan
+Simpan helaian pengiraan tunai dan rekod deposit anda untuk tempoh yang terpakai, dan sahkan keperluannya dengan akauntan atau pihak berkuasa berkaitan.
+
+### Gunakan alat yang mudah
+Helaian bercetak atau hamparan asas sudah memadai. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara merekodnya.
+
+## 8. Tangani perbezaan dan perbaiki
+
+### Jangan panik atau menuduh
+Perbezaan kecil sering kali kesilapan mengira atau memberi baki. Kira semula, semak resit, dan lihat rekod jualan sebelum membuat kesimpulan.
+
+### Cari corak
+Perbezaan yang berlaku pada syif, hari atau orang yang sama, atau yang terus membesar, perlu dilihat dengan lebih teliti.
+
+### Betulkan puncanya
+Latih semula tentang baki, ketatkan kawalan laci, atau laraskan wang modal, bergantung pada apa yang anda temui. Jika anda mengesyaki kecurian, rekodkan fakta dengan tenang dan dapatkan nasihat sebelum anda bertindak atau menuduh sesiapa.
+
+### Tentukan toleransi anda
+Untuk perbezaan kecil, tentukan terlebih dahulu apa yang akan anda terima dan bila anda akan menyiasat.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan, pembekal peti besi dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan boleh menemui perniagaan anda.
+
+## Kesilapan biasa PKS Malaysia dengan tunai
+
+- **Melangkau pengiraan tunai harian.** Tanpa kiraan setiap malam, perbezaan kekal tersembunyi dan membesar, jadi kira dan rekod setiap hari.
+- **Mencampurkan tunai peribadi dan perniagaan.** Ia menyembunyikan nombor sebenar dan menyukarkan pengesanan kerugian, jadi asingkan kedua-duanya.
+- **Membiarkan satu orang melakukan segala-galanya.** Apabila seorang mengambil wang, merekodnya dan membankkannya, kesilapan dan kecurian lebih mudah terlepas, jadi bahagikan langkahnya.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Tentukan wang modal standard anda dan mula mengira serta merekodnya setiap pagi.
+- **Seterusnya:** Mulakan helaian pengiraan tunai harian yang mudah dan isi setiap malam.
+- **Kemudian:** Tetapkan masa untuk memindahkan tunai ke peti besi dan untuk pembankan.
+- **Setiap minggu:** Semak helaian itu, cari corak, dan ikuti perbezaan.
+
+Tabiat tunai yang baik adalah mudah dan membosankan, dan ia melindungi wang serta pasukan anda. Kira setiap malam, rekod setiap perbezaan, dan jadikan rutin itu sebahagian daripada waktu tutup.`,
+        faqs: [
+          {
+            question: "Mengapa saya memerlukan pengiraan tunai harian?",
+            answer:
+              "Tunai tidak meninggalkan rekod automatik, jadi tanpa kiraan setiap malam anda tidak dapat tahu sama ada perbezaan datang daripada kesilapan, kecurian atau jualan yang tertinggal. Pengiraan tunai mengambil kira-kira sepuluh minit dan menunjukkan anda setiap malam sama ada tunai anda selamat.",
+          },
+          {
+            question: "Apakah wang modal pembukaan?",
+            answer:
+              "Ia ialah jumlah tunai tetap yang anda mulakan hari dengannya supaya anda boleh memberi baki. Kira setiap pagi, tulis, dan asingkan daripada wang anda sendiri.",
+          },
+          {
+            question: "Bagaimana saya membuat pengiraan tunai harian?",
+            answer:
+              "Kira semua yang ada di dalam laci pada waktu tutup, kira apa yang sepatutnya ada dengan menambah wang modal kepada jualan tunai dan menolak tunai yang diluluskan untuk dikeluarkan, bandingkan keduanya, rekodkan sebarang perbezaan dan punca yang mungkin, kemudian tandatangan dan tarikhkan helaian itu.",
+          },
+          {
+            question: "Bagaimana saya patut mengendalikan tunai pada waktu siang?",
+            answer:
+              "Daftarkan setiap jualan, kira baki dengan kuat, pastikan laci tertutup dan dijaga, alihkan tunai berlebihan ke peti besi pada waktu yang ditetapkan, dan simpan nota ringkas setiap pengeluaran.",
+          },
+          {
+            question: "Bagaimana saya menangani wang kertas palsu?",
+            answer:
+              "Pelajari cara menyemak wang kertas menggunakan panduan rasmi semasa dan latih kakitangan melakukan perkara yang sama. Jika anda mengesyaki wang kertas itu palsu, ikut nasihat rasmi tentang apa yang perlu dilakukan, dan jangan serahkan semula ke dalam edaran.",
+          },
+          {
+            question: "Bagaimana saya patut menyimpan dan membankkan tunai?",
+            answer:
+              "Simpan tunai dalam peti besi yang tetap dan sukar dialihkan dengan akses terhad, bankkan seberapa kerap yang praktikal, ubah masa dan laluan anda, simpan slip deposit, dan tanya bank anda tentang pilihan deposit, had dan yuran.",
+          },
+          {
+            question: "Siapa yang patut mengendalikan tunai?",
+            answer:
+              "Hanya orang yang terlatih dan dipercayai. Jika boleh, pisahkan tugas supaya orang yang mengira tunai bukan satu-satunya yang merekod atau membankkannya, dan gunakan kelulusan yang mudah untuk bayaran balik, pembatalan dan tunai yang dikeluarkan.",
+          },
+          {
+            question: "Bagaimana jika tunai tidak sepadan?",
+            answer:
+              "Jangan panik atau menuduh sesiapa. Kira semula, semak resit dan rekod jualan, cari corak mengikut syif atau hari, betulkan puncanya, dan tentukan terlebih dahulu berapa besar perbezaan yang mencetuskan pemeriksaan lebih teliti.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "making-your-premises-welcoming-and-accessible-for-malaysian-smes",
+    title: "Making Your Premises Welcoming and Accessible to Elderly, Disabled, and Family Customers in Malaysia",
+    seoTitle: "Making Your Premises Welcoming and Accessible",
+    seoDescription:
+      "Welcome more customers: check your entrance, aisles and seating, make low-cost changes, serve people who need help, train staff and share honest access details.",
+    coverImage: {
+      file: "making-your-premises-welcoming-and-accessible-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Two men in wheelchairs, seen from behind, at a black coffee-shop counter beside an espresso machine, one in a red t-shirt and blue cap and one in a dark shirt, on a patterned tile floor",
+      altTranslations: {
+        zh: "两位坐轮椅的男士背对镜头，在咖啡店黑色柜台旁的咖啡机边，一位身穿红色T恤、戴蓝色帽子，另一位身穿深色衬衫，地面铺着有花纹的瓷砖",
+        ms: "Dua lelaki berkerusi roda, dilihat dari belakang, di kaunter kedai kopi hitam bersebelahan mesin espresso, seorang berbaju-T merah dan bertopi biru dan seorang lagi berkemeja gelap, di atas lantai jubin bercorak",
+      },
+    },
+    contentImages: {
+      paying: {
+        file: "making-your-premises-welcoming-and-accessible-for-malaysian-smes-paying.webp",
+        mimeType: "image/webp",
+        alt: "A smiling woman with glasses in a pink corduroy blazer, seated in a wheelchair at a tiled cafe counter, paying by phone on a card terminal held out by a staff member",
+        altTranslations: {
+          zh: "一位戴眼镜、身穿粉红色灯芯绒外套的微笑女士坐在轮椅上，在铺有瓷砖的咖啡馆柜台前，用手机在员工递出的刷卡终端机上付款",
+          ms: "Seorang wanita tersenyum berkaca mata dan berblazer korduroi merah jambu, duduk di atas kerusi roda di kaunter kafe berjubin, membayar dengan telefon pada terminal kad yang dihulurkan oleh seorang kakitangan",
+        },
+        after: "Make sure your payment counter and terminal can be reached from a seated position.",
+        afterTranslations: {
+          zh: "确保您的付款柜台和终端机在坐着的情况下也能够到。",
+          ms: "Pastikan kaunter pembayaran dan terminal anda boleh dicapai dari kedudukan duduk.",
+        },
+      },
+    },
+    excerpt:
+      "Customers who cannot get through your door, reach your counter, or read your menu simply go elsewhere. This guide helps Malaysian SMEs check their premises from a customer's view, make low-cost changes, serve people who need extra help, welcome families, train staff, share honest access details online, and keep improving.",
+    body: `A customer who cannot get through your door, reach your counter, or read your menu will not complain. They will simply go somewhere else. Malaysia has many older customers, people with disabilities (often called OKU locally), parents with prams, and people who are temporarily injured or carrying heavy shopping. Making your premises easy to use for all of them widens your customer base and makes life easier for everyone.
+
+This guide shows how to check your entrance, aisles, seating, and toilets from a customer's point of view, make low-cost changes, serve people who need extra time or help, welcome families, train your team, share clear access information online, and avoid common mistakes.
+
+This is general information, not legal or technical advice. Building, safety, and accessibility requirements differ by premises and can change, and some changes need your landlord's or the local council's approval, so confirm what applies with the relevant authority, your landlord, and a qualified professional before you make structural changes.
+
+## 1. Understand why accessibility matters
+
+### More customers can use your business
+Older people, wheelchair users, people with limited sight or hearing, and parents with young children are all potential customers. If you are hard to use, you lose them.
+
+### Many people benefit from the same changes
+A ramp helps wheelchair users, but also prams, trolleys, and delivery carts. Clear signs and good lighting help everyone.
+
+### It builds goodwill and loyalty
+Customers remember being treated with respect, and tell their families and friends. Our guide on building customer loyalty and repeat business explains why this matters.
+
+### Many fixes cost little
+Moving a display, clearing a walkway, or training staff to ask politely costs very little compared with its value.
+
+### Start from the customer's side
+Think about the whole journey, from finding you, to arriving, entering, choosing, paying, and leaving. A problem at any one step can undo all the others.
+
+## 2. Check your premises from a customer's point of view
+
+### Walk the route
+Starting at the road or car park, walk the path to your door as an older person, a wheelchair user, or a parent with a pram would. Note steps, kerbs, slopes, and narrow gaps.
+
+### Check the entrance
+Look at the door width, how heavy it is to open, any steps or thresholds, and whether the entrance is clearly visible.
+
+### Look at the aisles and layout
+Check that walkways are wide enough and free of boxes, cables, and displays. Our guide on store layout and visual merchandising explains how to arrange a shop clearly.
+
+### Check seating, counters, and toilets
+Look at whether counters and tables can be reached from a seated position, whether there are seats for people who tire easily, and whether any toilet is usable and kept clean.
+
+### Ask someone to test it
+Ask a customer, friend, or someone from a local disability or senior group to try your premises and tell you what is hard. People who face these barriers every day will notice things you never see.
+
+## 3. Make low-cost physical improvements
+
+### Clear the way
+Keep entrances, aisles, and exits free of stock, bins, and signboards. This costs nothing and helps at once, and it is also good for fire safety, so check the current rules for your premises.
+
+### Deal with steps and thresholds
+Where there is a small step, a portable or fixed ramp may help, but check what is safe, suitable, and permitted before you install one. Our guide on working with local councils and neighbours explains how to ask.
+
+### Improve lighting and flooring
+Good lighting makes steps and signs easier to see. Make sure floors are not slippery when wet, and mats do not curl up.
+
+### Add seating and rest spots
+A chair near the entrance or counter helps older customers and anyone who tires quickly.
+
+### Mark and keep accessible spots free
+If you have parking or a drop-off point, make it easy to find and keep it clear for those who need it.
+
+## 4. Serve people who need extra time or help
+
+### Greet and offer help without assuming
+Say hello, and ask "How can I help?" rather than assuming what someone needs. Follow their lead.
+
+### Speak and listen clearly
+Face the customer, speak at a natural pace, and be patient. For someone with hearing difficulty, write things down if needed.
+
+### Be ready with simple tools
+Keep a pen and paper, a magnifier or large-print menu, and a clear price list ready to use.
+
+### Offer easy ways to pay
+Make sure your payment counter and terminal can be reached from a seated position. Our guide on accepting digital payments in Malaysia explains how to offer several ways to pay, so that customers can choose what suits them.
+
+### Allow help from a companion or assistant
+Speak to the customer directly, even when a companion is with them, and let them choose who helps. If a guide dog or support animal comes with a customer, check what applies to your premises and handle it politely.
+
+## 5. Welcome families with young children
+
+### Make space for prams
+Leave room near the door and between tables, and tell customers where they can park a pram.
+
+### Offer simple comforts
+A highchair, a clean baby-changing spot if you can manage one, and water for children make a visit easier. Our guide on serving a multicultural market and tourists explains how to welcome different groups.
+
+### Keep hazards away from children
+Keep hot drinks, sharp tools, and breakables out of reach, and keep walkways clear so children do not trip.
+
+### Be patient and warm
+A relaxed greeting for a family with a noisy toddler can win lifelong customers. Parents remember which places made them feel welcome, and they tell other parents.
+
+### Think about your menu and products
+Offer smaller portions or simple options where it makes sense for your business.
+
+## 6. Train your team
+
+### Explain why it matters
+Show staff the walk-through, and ask them to see the premises as customers do. Our guide on customer service standards and training explains how to build good habits.
+
+> Good access starts with attitude, so train your team to ask, listen, and adapt, because a polite offer of help matters as much as any ramp.
+
+### Practise common situations
+Role-play helping someone read a menu, move a chair, or reach the counter, so that staff feel confident.
+
+### Teach respectful language
+Use "person with a disability" or ask people how they prefer to be addressed, and avoid pity or assumptions.
+
+### Agree a simple procedure
+Decide who helps if a customer needs more support, and how to handle an emergency, such as a fall. Our guide on standard operating procedures and checklists explains how to write one.
+
+### Welcome feedback
+Make it easy for customers to tell you what is hard, and act on it.
+
+## 7. Share clear access information online
+
+### Say what you offer
+Put short access details on your page and profile, such as step-free entrance, seating, and toilet availability, but only if they are accurate.
+
+### Keep it honest
+If your premises have steps or limited space, say so. Honest information helps people decide, and avoids frustrating trips.
+
+### Use clear photos and directions
+Show the entrance and describe how to get there. Our guide on creating a simple business website explains how to put this on a page.
+
+### Offer ways to contact you
+Give a phone number or chat link so people can ask questions before they come. Our guide on serving customers on WhatsApp explains how to answer enquiries.
+
+### List your business
+You can [browse the directory](/en) to see how other Malaysian businesses present themselves, and [create a free business listing](/en/signup) with accurate details so that customers can find you and decide with confidence.
+
+## 8. Review and keep improving
+
+### Revisit your premises regularly
+Walk the route again every few months, especially after changing the layout or adding displays.
+
+### Fix small problems quickly
+A blocked walkway or a broken mat is easier to fix today than after someone has been hurt. Keep a short list of access issues with a name and a date beside each one.
+
+### Learn from complaints
+Treat every access complaint as useful information. Our guide on handling difficult customers and online reviews explains how to respond.
+
+### Plan bigger changes carefully
+For structural work, get quotes, check the rules, and talk to your landlord and the local authority first.
+
+### Share your progress
+Tell customers what you have improved. It shows that you care and invites more feedback.
+
+## Common mistakes Malaysian SMEs make with accessibility
+
+- **Blocking the way with stock or signboards.** A blocked entrance or aisle can stop someone from coming in at all, so keep the routes clear.
+- **Assuming what people need.** Guessing can offend or miss the point, so offer help politely and let the customer lead.
+- **Making promises online that the premises cannot keep.** Wrong access information wastes people's time, so keep your details accurate and honest.
+
+## Where to start
+
+- **This week:** Walk the route from the road to your counter and clear anything in the way.
+- **Next:** Ask one or two customers to tell you what is hard, and fix the easy items.
+- **Then:** Brief your team, and add honest access details to your online page.
+- **Every few months:** Walk the route again and check for new obstacles.
+
+A welcoming, accessible business is good for people and good for trade. Start with small, practical steps, listen to your customers, and keep improving.`,
+    faqs: [
+      {
+        question: "Why does accessibility matter for a small business?",
+        answer:
+          "Older people, wheelchair users, people with limited sight or hearing, and parents with young children are all potential customers. If your premises are hard to use, they simply go elsewhere, and many of the fixes help everyone.",
+      },
+      {
+        question: "How do I check my premises?",
+        answer:
+          "Walk the route from the road or car park to your counter as an older person, wheelchair user, or parent with a pram would. Check the entrance, aisles, seating, counters, and toilets, and ask someone who faces these barriers to test it.",
+      },
+      {
+        question: "What low-cost changes can I make?",
+        answer:
+          "Clear entrances and aisles, improve lighting and flooring, add a seat near the door or counter, keep accessible parking or drop-off spots free, and consider a ramp where it is safe and permitted.",
+      },
+      {
+        question: "Do I need approval for changes?",
+        answer:
+          "Possibly. Building, safety, and accessibility requirements differ by premises and can change, and some changes need your landlord or the local council. Confirm with the relevant authority, your landlord, and a qualified professional before structural work.",
+      },
+      {
+        question: "How should I serve someone who needs extra help?",
+        answer:
+          "Greet them and offer help without assuming what they need, speak clearly and patiently, keep pen and paper and large-print options ready, speak to the customer directly, and let them choose who assists.",
+      },
+      {
+        question: "How can I welcome families with young children?",
+        answer:
+          "Leave room for prams, offer a highchair or a baby-changing spot if you can, keep hazards out of reach, and greet families warmly, even when a toddler is noisy.",
+      },
+      {
+        question: "How should I train my team?",
+        answer:
+          "Walk staff through the premises as customers experience them, role-play common situations, teach respectful language, agree who helps when more support is needed, and welcome feedback from customers.",
+      },
+      {
+        question: "What access information should I share online?",
+        answer:
+          "Short, honest details such as step-free entrance, seating, and toilet availability, with clear photos and directions and a way to ask questions. If you have steps or limited space, say so.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "让您的场所对马来西亚的年长、残障和家庭顾客友好且无障碍",
+        excerpt:
+          "无法通过您的门口、够不到您的柜台或看不清您的菜单的顾客，只会去别的地方。本指南帮助马来西亚中小企业从顾客的角度检查场所，进行低成本的改变，为需要额外协助的人服务，欢迎家庭顾客，培训员工，在网上分享诚实的无障碍详情，并持续改进。",
+        body: `一位无法通过您的门口、够不到您的柜台或看不清您的菜单的顾客，是不会抱怨的。他们只会去别的地方。马来西亚有许多年长的顾客、残障人士（本地常称为 OKU）、推着婴儿车的父母，以及暂时受伤或提着沉重购物袋的人。让您的场所对所有这些人都好用，既能扩大您的顾客群，也能让每个人的生活更轻松。
+
+本指南将说明如何从顾客的角度检查您的入口、通道、座位和洗手间，进行低成本的改善，为需要额外时间或协助的人提供服务，欢迎家庭顾客，培训您的团队，在网上分享清楚的无障碍信息，并避免常见的错误。
+
+这只是一般性信息，不构成法律或技术建议。建筑、安全和无障碍的要求因场所而异，并可能会改变，有些改动需要房东或地方政府的批准，所以在进行结构性改动之前，请先向相关机构、您的房东和合格的专业人士确认适用的规定。
+
+## 1. 了解无障碍为何重要
+
+### 更多顾客能够使用您的业务
+年长者、轮椅使用者、视力或听力有限的人以及带着年幼孩子的父母，都是潜在的顾客。如果您难以使用，您就会失去他们。
+
+### 许多人受益于同样的改动
+坡道能帮助轮椅使用者，也能帮助婴儿车、购物推车和送货推车。清楚的标识和良好的照明对每个人都有帮助。
+
+### 它建立好感和忠诚度
+顾客会记住自己受到尊重，并告诉家人和朋友。我们关于建立顾客忠诚度和回头客的指南说明了为什么这很重要。
+
+### 许多改善花费很少
+挪开一个陈列架、清出一条通道，或训练员工礼貌地询问，与其价值相比花费极少。
+
+### 从顾客的角度出发
+想一想整个过程，从找到您、抵达、进入、挑选、付款到离开。任何一个步骤出问题，都可能抵消其他步骤的努力。
+
+## 2. 从顾客的角度检查您的场所
+
+### 走一遍路线
+从马路或停车场开始，像一位年长者、轮椅使用者或推着婴儿车的父母那样，走一遍通往您店门的路径。记下台阶、路缘、斜坡和狭窄的缝隙。
+
+### 检查入口
+查看门的宽度、开门的重量、任何台阶或门槛，以及入口是否清楚可见。
+
+### 查看通道和布局
+检查通道是否足够宽，是否没有箱子、电线和陈列品。我们关于店铺布局和视觉陈列的指南说明了如何清楚地布置店铺。
+
+### 检查座位、柜台和洗手间
+查看柜台和桌子是否能在坐着的情况下够到，是否为容易疲倦的人设有座位，以及是否有可使用且保持清洁的洗手间。
+
+### 请人测试
+请一位顾客、朋友或本地残障人士或长者团体的人试用您的场所，并告诉您哪里困难。每天面对这些障碍的人会注意到您从未看见的东西。
+
+## 3. 做出低成本的实体改善
+
+### 清出通路
+让入口、通道和出口没有存货、垃圾桶和招牌。这不花钱，立刻就有帮助，对消防安全也有好处，所以请查看您的场所当前的规定。
+
+### 处理台阶和门槛
+如果有一个小台阶，活动或固定的坡道可能有帮助，但在安装之前，请先查明什么是安全、合适且被允许的。我们关于与地方政府和邻居合作的指南说明了如何提出申请。
+
+### 改善照明和地面
+良好的照明让台阶和标识更容易看见。确保地面潮湿时不会打滑，脚垫不会卷边。
+
+### 增加座位和休息处
+入口或柜台附近的一张椅子，能帮助年长的顾客和任何容易疲倦的人。
+
+### 标示并保持无障碍车位畅通
+如果您有停车位或上落客点，要让它容易找到，并为需要的人保持空出。
+
+## 4. 为需要额外时间或协助的人服务
+
+### 问候并主动询问，但不要假设
+打声招呼，问一句"我能怎么帮您？"，而不是假设对方需要什么。按照他们的意思去做。
+
+### 清楚地说话和倾听
+面对顾客，以自然的速度说话，并保持耐心。对听力有困难的人，必要时把话写下来。
+
+### 准备好简单的工具
+准备好笔和纸、放大镜或大字体菜单，以及清楚的价目表，随时可用。
+
+### 提供简便的付款方式
+确保您的付款柜台和终端机在坐着的情况下也能够到。我们关于在马来西亚接受数字支付的指南说明了如何提供多种付款方式，让顾客选择适合自己的方式。
+
+### 允许陪同者或助手协助
+即使有陪同者在场，也要直接与顾客交谈，并让他们选择由谁来协助。如果顾客带着导盲犬或辅助动物，请查明您的场所适用什么规定，并礼貌地处理。
+
+## 5. 欢迎带着年幼孩子的家庭
+
+### 为婴儿车留出空间
+在门口附近和桌子之间留出空间，并告诉顾客可以把婴儿车停在哪里。
+
+### 提供简单的便利
+一张儿童高脚椅、一个干净的换尿布处（如果您能做到），以及给孩子的水，会让来访更轻松。我们关于服务多元文化市场和游客的指南说明了如何欢迎不同的群体。
+
+### 让孩子远离危险
+把热饮、锐利的工具和易碎品放在够不到的地方，并保持通道畅通，以免孩子绊倒。
+
+### 保持耐心和热情
+对带着吵闹幼儿的家庭给予轻松的问候，可能赢得终身的顾客。父母会记住哪些地方让他们感到受欢迎，并告诉其他父母。
+
+### 考虑您的菜单和产品
+在适合您业务的情况下，提供较小的份量或简单的选择。
+
+## 6. 培训您的团队
+
+### 解释为什么重要
+带员工走一遍路线，并请他们像顾客那样看待场所。我们关于客户服务标准与培训的指南说明了如何培养良好的习惯。
+
+> 良好的无障碍从态度开始，所以要训练您的团队询问、倾听和调整，因为一句礼貌的协助提议，与任何坡道一样重要。
+
+### 练习常见的情况
+通过角色扮演练习帮助某人看菜单、挪椅子或够到柜台，让员工有信心。
+
+### 教导尊重的用语
+使用"残障人士"，或询问对方喜欢怎样被称呼，并避免怜悯或假设。
+
+### 商定简单的程序
+决定如果顾客需要更多支持由谁来帮忙，以及如何处理紧急情况，例如跌倒。我们关于标准作业程序和清单的指南说明了如何撰写。
+
+### 欢迎反馈
+让顾客容易告诉您哪里困难，并采取行动。
+
+## 7. 在网上分享清楚的无障碍信息
+
+### 说明您提供什么
+在您的页面和资料上写下简短的无障碍详情，例如无台阶入口、座位和洗手间的情况，但前提是它们准确。
+
+### 保持诚实
+如果您的场所有台阶或空间有限，要说明。诚实的信息帮助人们做决定，也避免白跑一趟。
+
+### 使用清楚的照片和指引
+展示入口并描述如何前往。我们关于创建简单商业网站的指南说明了如何把这些放到页面上。
+
+### 提供联系方式
+提供电话号码或聊天链接，让人们在来之前可以提问。我们关于在 WhatsApp 上服务顾客的指南说明了如何回答咨询。
+
+### 列出您的企业
+您可以[浏览目录](/zh)看看其他马来西亚商家如何展示自己，并[创建免费的商家列表](/zh/signup)，填写准确的详情，让顾客能够找到您并放心地做决定。
+
+## 8. 检讨并持续改进
+
+### 定期重新检视您的场所
+每隔几个月再走一遍路线，尤其是在更改布局或增加陈列品之后。
+
+### 迅速解决小问题
+今天修好一条被堵住的通道或一块破损的脚垫，比有人受伤之后再修容易得多。把无障碍问题列一份简短的清单，每项旁边写上负责人和日期。
+
+### 从投诉中学习
+把每一次无障碍方面的投诉都当作有用的信息。我们关于处理难缠顾客和网络评价的指南说明了如何回应。
+
+### 谨慎规划较大的改动
+对于结构性工程，要先取得报价，查明规定，并与您的房东和地方机构商量。
+
+### 分享您的进展
+告诉顾客您改进了什么。这显示您在乎，也邀请更多的反馈。
+
+## 马来西亚中小企业在无障碍上常犯的错误
+
+- **用存货或招牌堵住通路。** 被堵住的入口或通道可能让人根本无法进来，所以要保持通路畅通。
+- **假设人们需要什么。** 猜测可能冒犯别人或没有抓住重点，所以要礼貌地提出协助，让顾客主导。
+- **在网上做出场所无法兑现的承诺。** 错误的无障碍信息浪费人们的时间，所以要保持您的详情准确而诚实。
+
+## 从哪里开始
+
+- **本周：** 走一遍从马路到您柜台的路线，清走任何挡路的东西。
+- **接下来：** 请一两位顾客告诉您哪里困难，并解决容易处理的项目。
+- **然后：** 向团队简报，并在您的网上页面加入诚实的无障碍详情。
+- **每隔几个月：** 再走一遍路线，检查是否有新的障碍。
+
+一个热情好客、无障碍的企业对人好，对生意也好。从小而实际的步骤开始，倾听您的顾客，并持续改进。`,
+        faqs: [
+          {
+            question: "为什么无障碍对小型企业很重要？",
+            answer:
+              "年长者、轮椅使用者、视力或听力有限的人以及带着年幼孩子的父母，都是潜在的顾客。如果您的场所难以使用，他们只会去别的地方，而许多改善对每个人都有帮助。",
+          },
+          {
+            question: "我如何检查我的场所？",
+            answer:
+              "像一位年长者、轮椅使用者或推着婴儿车的父母那样，走一遍从马路或停车场到您柜台的路线。检查入口、通道、座位、柜台和洗手间，并请面对这些障碍的人来测试。",
+          },
+          {
+            question: "我可以做哪些低成本的改变？",
+            answer:
+              "清出入口和通道，改善照明和地面，在门口或柜台附近增加一张座椅，让无障碍车位或上落客点保持空出，并在安全且被允许的情况下考虑坡道。",
+          },
+          {
+            question: "改动需要批准吗？",
+            answer:
+              "可能需要。建筑、安全和无障碍的要求因场所而异，并可能会改变，有些改动需要房东或地方政府。在进行结构性工程之前，请向相关机构、您的房东和合格的专业人士确认。",
+          },
+          {
+            question: "我应该如何服务需要额外协助的人？",
+            answer:
+              "打招呼并主动提出协助，但不要假设对方需要什么，清楚耐心地说话，准备好笔和纸以及大字体选项，直接与顾客交谈，并让他们选择由谁来协助。",
+          },
+          {
+            question: "我如何欢迎带着年幼孩子的家庭？",
+            answer:
+              "为婴儿车留出空间，如果可以的话提供儿童高脚椅或换尿布处，让危险物品远离孩子，并热情问候家庭顾客，即使幼儿吵闹也一样。",
+          },
+          {
+            question: "我应该如何培训我的团队？",
+            answer:
+              "带员工像顾客体验的那样走一遍场所，通过角色扮演练习常见的情况，教导尊重的用语，商定需要更多支持时由谁来帮忙，并欢迎顾客的反馈。",
+          },
+          {
+            question: "我应该在网上分享哪些无障碍信息？",
+            answer:
+              "简短而诚实的详情，例如无台阶入口、座位和洗手间的情况，附上清楚的照片和指引以及提问的方式。如果您有台阶或空间有限，要说明。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menjadikan Premis Anda Mesra dan Boleh Dicapai oleh Pelanggan Warga Emas, Kurang Upaya dan Keluarga di Malaysia",
+        excerpt:
+          "Pelanggan yang tidak dapat melalui pintu anda, mencapai kaunter anda atau membaca menu anda hanya akan pergi ke tempat lain. Panduan ini membantu PKS Malaysia menyemak premis mereka dari sudut pandangan pelanggan, membuat perubahan kos rendah, melayani orang yang memerlukan bantuan tambahan, mengalu-alukan keluarga, melatih kakitangan, berkongsi butiran akses yang jujur dalam talian, dan terus bertambah baik.",
+        body: `Pelanggan yang tidak dapat melalui pintu anda, mencapai kaunter anda atau membaca menu anda tidak akan merungut. Mereka hanya akan pergi ke tempat lain. Malaysia mempunyai ramai pelanggan warga emas, orang kurang upaya (sering dipanggil OKU di sini), ibu bapa dengan kereta sorong bayi, dan orang yang cedera sementara atau membawa barang belian yang berat. Menjadikan premis anda mudah digunakan oleh mereka semua meluaskan pangkalan pelanggan anda dan memudahkan kehidupan semua orang.
+
+Panduan ini menunjukkan cara menyemak pintu masuk, lorong, tempat duduk dan tandas anda dari sudut pandangan pelanggan, membuat perubahan kos rendah, melayani orang yang memerlukan masa atau bantuan tambahan, mengalu-alukan keluarga, melatih pasukan anda, berkongsi maklumat akses yang jelas dalam talian, dan mengelakkan kesilapan biasa.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau teknikal. Keperluan bangunan, keselamatan dan kebolehcapaian berbeza mengikut premis dan boleh berubah, dan sesetengah perubahan memerlukan kelulusan tuan tanah atau pihak berkuasa tempatan, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan, tuan tanah anda dan profesional bertauliah sebelum anda membuat perubahan struktur.
+
+## 1. Fahami mengapa kebolehcapaian penting
+
+### Lebih ramai pelanggan boleh menggunakan perniagaan anda
+Warga emas, pengguna kerusi roda, orang yang penglihatan atau pendengarannya terhad, dan ibu bapa dengan anak kecil semuanya bakal pelanggan. Jika anda sukar digunakan, anda kehilangan mereka.
+
+### Ramai orang mendapat manfaat daripada perubahan yang sama
+Tanjakan membantu pengguna kerusi roda, tetapi juga kereta sorong bayi, troli dan kereta sorong penghantaran. Papan tanda yang jelas dan pencahayaan yang baik membantu semua orang.
+
+### Ia membina muhibah dan kesetiaan
+Pelanggan ingat dilayan dengan hormat, dan memberitahu keluarga serta rakan mereka. Panduan kami tentang membina kesetiaan pelanggan dan pelanggan berulang menerangkan mengapa ini penting.
+
+### Banyak pembaikan memerlukan kos yang kecil
+Mengalihkan paparan, mengosongkan lorong, atau melatih kakitangan bertanya dengan sopan memerlukan kos yang sangat kecil berbanding nilainya.
+
+### Mulakan dari sebelah pelanggan
+Fikirkan seluruh perjalanan, daripada menemui anda, ke tiba, masuk, memilih, membayar dan keluar. Masalah pada mana-mana satu langkah boleh membatalkan semua yang lain.
+
+## 2. Semak premis anda dari sudut pandangan pelanggan
+
+### Berjalan di laluan itu
+Bermula di jalan atau tempat letak kereta, berjalan di laluan ke pintu anda sebagai warga emas, pengguna kerusi roda, atau ibu bapa dengan kereta sorong bayi. Catat tangga, bahu jalan, cerun dan celah yang sempit.
+
+### Semak pintu masuk
+Lihat lebar pintu, betapa berat untuk membukanya, sebarang tangga atau ambang, dan sama ada pintu masuk jelas kelihatan.
+
+### Lihat lorong dan reka letak
+Semak bahawa laluan cukup lebar dan bebas daripada kotak, kabel dan paparan. Panduan kami tentang reka letak kedai dan paparan visual menerangkan cara menyusun kedai dengan jelas.
+
+### Semak tempat duduk, kaunter dan tandas
+Lihat sama ada kaunter dan meja boleh dicapai dari kedudukan duduk, sama ada ada tempat duduk untuk orang yang mudah letih, dan sama ada ada tandas yang boleh digunakan dan dijaga kebersihannya.
+
+### Minta seseorang mengujinya
+Minta pelanggan, rakan atau seseorang daripada kumpulan orang kurang upaya atau warga emas tempatan mencuba premis anda dan memberitahu apa yang sukar. Orang yang menghadapi halangan ini setiap hari akan perasan perkara yang anda tidak pernah nampak.
+
+## 3. Buat penambahbaikan fizikal kos rendah
+
+### Bersihkan laluan
+Pastikan pintu masuk, lorong dan pintu keluar bebas daripada stok, tong sampah dan papan tanda. Ini tidak memerlukan kos dan membantu serta-merta, dan ia juga baik untuk keselamatan kebakaran, jadi semak peraturan semasa untuk premis anda.
+
+### Tangani tangga dan ambang
+Jika ada tangga kecil, tanjakan mudah alih atau tetap mungkin membantu, tetapi semak apa yang selamat, sesuai dan dibenarkan sebelum anda memasangnya. Panduan kami tentang bekerja dengan pihak berkuasa tempatan dan jiran menerangkan cara memohon.
+
+### Perbaiki pencahayaan dan lantai
+Pencahayaan yang baik memudahkan tangga dan papan tanda dilihat. Pastikan lantai tidak licin apabila basah, dan pelapik kaki tidak melengkung.
+
+### Tambah tempat duduk dan tempat berehat
+Sebuah kerusi berhampiran pintu masuk atau kaunter membantu pelanggan warga emas dan sesiapa yang cepat letih.
+
+### Tandakan dan pastikan tempat akses sentiasa kosong
+Jika anda mempunyai tempat letak kereta atau tempat menurunkan penumpang, jadikan ia mudah dicari dan pastikan ia kosong untuk mereka yang memerlukannya.
+
+## 4. Layani orang yang memerlukan masa atau bantuan tambahan
+
+### Sapa dan tawarkan bantuan tanpa membuat andaian
+Ucap salam, dan tanya "Apa yang boleh saya bantu?" dan bukannya menganggap apa yang seseorang perlukan. Ikut arahan mereka.
+
+### Bercakap dan mendengar dengan jelas
+Hadap pelanggan, bercakap dengan kadar semula jadi, dan bersabar. Untuk orang yang bermasalah pendengaran, tulis jika perlu.
+
+### Sediakan alat yang mudah
+Sediakan pen dan kertas, kanta pembesar atau menu bercetak besar, dan senarai harga yang jelas yang sedia digunakan.
+
+### Tawarkan cara bayaran yang mudah
+Pastikan kaunter pembayaran dan terminal anda boleh dicapai dari kedudukan duduk. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan cara menawarkan beberapa cara bayaran, supaya pelanggan boleh memilih apa yang sesuai dengan mereka.
+
+### Benarkan bantuan daripada teman atau pembantu
+Bercakap terus dengan pelanggan, walaupun teman bersama mereka, dan biarkan mereka memilih siapa yang membantu. Jika anjing pemandu atau haiwan sokongan datang bersama pelanggan, semak apa yang terpakai untuk premis anda dan kendalikannya dengan sopan.
+
+## 5. Alu-alukan keluarga dengan anak kecil
+
+### Sediakan ruang untuk kereta sorong bayi
+Tinggalkan ruang berhampiran pintu dan di antara meja, dan beritahu pelanggan di mana mereka boleh meletakkan kereta sorong bayi.
+
+### Tawarkan keselesaan yang mudah
+Kerusi tinggi bayi, tempat menukar lampin yang bersih jika anda mampu menyediakannya, dan air untuk kanak-kanak menjadikan lawatan lebih mudah. Panduan kami tentang melayani pasaran pelbagai budaya dan pelancong menerangkan cara mengalu-alukan kumpulan yang berbeza.
+
+### Jauhkan bahaya daripada kanak-kanak
+Letakkan minuman panas, alatan tajam dan barang mudah pecah di luar capaian, dan pastikan laluan bersih supaya kanak-kanak tidak tersandung.
+
+### Bersabar dan mesra
+Sapaan yang santai kepada keluarga dengan kanak-kanak yang bising boleh memenangi pelanggan seumur hidup. Ibu bapa ingat tempat mana yang membuat mereka berasa disambut, dan mereka memberitahu ibu bapa lain.
+
+### Fikirkan menu dan produk anda
+Tawarkan hidangan yang lebih kecil atau pilihan yang mudah jika sesuai untuk perniagaan anda.
+
+## 6. Latih pasukan anda
+
+### Terangkan mengapa ia penting
+Tunjukkan kepada kakitangan laluan itu, dan minta mereka melihat premis seperti yang dilihat pelanggan. Panduan kami tentang piawaian dan latihan perkhidmatan pelanggan menerangkan cara membina tabiat yang baik.
+
+> Akses yang baik bermula dengan sikap, jadi latih pasukan anda untuk bertanya, mendengar dan menyesuaikan diri, kerana tawaran bantuan yang sopan sama pentingnya dengan mana-mana tanjakan.
+
+### Amalkan situasi biasa
+Lakonkan membantu seseorang membaca menu, mengalihkan kerusi atau mencapai kaunter, supaya kakitangan berasa yakin.
+
+### Ajar bahasa yang hormat
+Gunakan "orang kurang upaya" atau tanya orang bagaimana mereka suka dipanggil, dan elakkan rasa kasihan atau andaian.
+
+### Setujui prosedur yang mudah
+Tentukan siapa yang membantu jika pelanggan memerlukan sokongan lebih, dan bagaimana mengendalikan kecemasan, seperti terjatuh. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara menulisnya.
+
+### Alu-alukan maklum balas
+Jadikan mudah untuk pelanggan memberitahu anda apa yang sukar, dan bertindak atasnya.
+
+## 7. Kongsi maklumat akses yang jelas dalam talian
+
+### Nyatakan apa yang anda tawarkan
+Letakkan butiran akses ringkas pada halaman dan profil anda, seperti pintu masuk tanpa tangga, tempat duduk dan ketersediaan tandas, tetapi hanya jika ia tepat.
+
+### Kekal jujur
+Jika premis anda mempunyai tangga atau ruang terhad, nyatakannya. Maklumat yang jujur membantu orang membuat keputusan, dan mengelakkan perjalanan yang mengecewakan.
+
+### Gunakan foto dan arah yang jelas
+Tunjukkan pintu masuk dan terangkan cara untuk ke sana. Panduan kami tentang mencipta laman web perniagaan yang mudah menerangkan cara meletakkannya pada halaman.
+
+### Tawarkan cara untuk menghubungi anda
+Beri nombor telefon atau pautan sembang supaya orang boleh bertanya sebelum datang. Panduan kami tentang melayani pelanggan di WhatsApp menerangkan cara menjawab pertanyaan.
+
+### Senaraikan perniagaan anda
+Anda boleh [layari direktori](/ms) untuk melihat bagaimana perniagaan Malaysia lain mempersembahkan diri, dan [cipta penyenaraian perniagaan percuma](/ms/signup) dengan butiran yang tepat supaya pelanggan boleh menemui anda dan membuat keputusan dengan yakin.
+
+## 8. Semak dan terus bertambah baik
+
+### Lawati semula premis anda dengan kerap
+Berjalan di laluan itu semula setiap beberapa bulan, terutamanya selepas menukar reka letak atau menambah paparan.
+
+### Baiki masalah kecil dengan segera
+Lorong yang tersekat atau pelapik kaki yang rosak lebih mudah dibaiki hari ini daripada selepas seseorang tercedera. Simpan senarai ringkas isu akses dengan nama dan tarikh di sebelah setiap satu.
+
+### Belajar daripada aduan
+Anggap setiap aduan akses sebagai maklumat yang berguna. Panduan kami tentang menangani pelanggan yang sukar dan ulasan dalam talian menerangkan cara menjawab.
+
+### Rancang perubahan yang lebih besar dengan teliti
+Untuk kerja struktur, dapatkan sebut harga, semak peraturan, dan berbincang dengan tuan tanah dan pihak berkuasa tempatan terlebih dahulu.
+
+### Kongsi kemajuan anda
+Beritahu pelanggan apa yang telah anda perbaiki. Ia menunjukkan bahawa anda mengambil berat dan menjemput lebih banyak maklum balas.
+
+## Kesilapan biasa PKS Malaysia dengan kebolehcapaian
+
+- **Menghalang laluan dengan stok atau papan tanda.** Pintu masuk atau lorong yang tersekat boleh menghalang seseorang daripada masuk langsung, jadi pastikan laluan bersih.
+- **Mengandaikan apa yang orang perlukan.** Meneka boleh menyinggung atau terlepas maksud, jadi tawarkan bantuan dengan sopan dan biarkan pelanggan memimpin.
+- **Membuat janji dalam talian yang tidak dapat dipenuhi premis anda.** Maklumat akses yang salah membazirkan masa orang, jadi pastikan butiran anda tepat dan jujur.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Berjalan di laluan dari jalan ke kaunter anda dan alihkan apa-apa yang menghalang.
+- **Seterusnya:** Minta seorang dua pelanggan memberitahu apa yang sukar, dan baiki item yang mudah.
+- **Kemudian:** Beri taklimat kepada pasukan anda, dan tambah butiran akses yang jujur pada halaman dalam talian anda.
+- **Setiap beberapa bulan:** Berjalan di laluan itu semula dan semak halangan baharu.
+
+Perniagaan yang mesra dan boleh dicapai baik untuk manusia dan baik untuk perdagangan. Mulakan dengan langkah kecil dan praktikal, dengar pelanggan anda, dan terus bertambah baik.`,
+        faqs: [
+          {
+            question: "Mengapa kebolehcapaian penting untuk perniagaan kecil?",
+            answer:
+              "Warga emas, pengguna kerusi roda, orang yang penglihatan atau pendengarannya terhad, dan ibu bapa dengan anak kecil semuanya bakal pelanggan. Jika premis anda sukar digunakan, mereka hanya akan pergi ke tempat lain, dan banyak pembaikan membantu semua orang.",
+          },
+          {
+            question: "Bagaimana saya menyemak premis saya?",
+            answer:
+              "Berjalan di laluan dari jalan atau tempat letak kereta ke kaunter anda sebagai warga emas, pengguna kerusi roda atau ibu bapa dengan kereta sorong bayi. Semak pintu masuk, lorong, tempat duduk, kaunter dan tandas, dan minta seseorang yang menghadapi halangan ini mengujinya.",
+          },
+          {
+            question: "Apakah perubahan kos rendah yang boleh saya buat?",
+            answer:
+              "Bersihkan pintu masuk dan lorong, perbaiki pencahayaan dan lantai, tambah tempat duduk berhampiran pintu atau kaunter, pastikan tempat letak kereta atau tempat menurunkan penumpang yang boleh diakses kekal kosong, dan pertimbangkan tanjakan jika selamat dan dibenarkan.",
+          },
+          {
+            question: "Adakah saya memerlukan kelulusan untuk perubahan?",
+            answer:
+              "Mungkin. Keperluan bangunan, keselamatan dan kebolehcapaian berbeza mengikut premis dan boleh berubah, dan sesetengah perubahan memerlukan tuan tanah atau pihak berkuasa tempatan. Sahkan dengan pihak berkuasa berkaitan, tuan tanah anda dan profesional bertauliah sebelum kerja struktur.",
+          },
+          {
+            question: "Bagaimana saya patut melayani seseorang yang memerlukan bantuan tambahan?",
+            answer:
+              "Sapa mereka dan tawarkan bantuan tanpa mengandaikan apa yang mereka perlukan, bercakap dengan jelas dan sabar, sediakan pen dan kertas serta pilihan cetakan besar, bercakap terus dengan pelanggan, dan biarkan mereka memilih siapa yang membantu.",
+          },
+          {
+            question: "Bagaimana saya boleh mengalu-alukan keluarga dengan anak kecil?",
+            answer:
+              "Tinggalkan ruang untuk kereta sorong bayi, tawarkan kerusi tinggi bayi atau tempat menukar lampin jika boleh, jauhkan bahaya daripada capaian, dan sapa keluarga dengan mesra, walaupun kanak-kanak bising.",
+          },
+          {
+            question: "Bagaimana saya patut melatih pasukan saya?",
+            answer:
+              "Bawa kakitangan melalui premis seperti yang dialami pelanggan, lakonkan situasi biasa, ajar bahasa yang hormat, setujui siapa yang membantu apabila sokongan lebih diperlukan, dan alu-alukan maklum balas daripada pelanggan.",
+          },
+          {
+            question: "Apakah maklumat akses yang patut saya kongsi dalam talian?",
+            answer:
+              "Butiran ringkas dan jujur seperti pintu masuk tanpa tangga, tempat duduk dan ketersediaan tandas, dengan foto dan arah yang jelas serta cara untuk bertanya soalan. Jika anda mempunyai tangga atau ruang terhad, nyatakannya.",
+          },
+        ],
+      },
+    },
+  },
 ];
