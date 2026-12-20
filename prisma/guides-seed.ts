@@ -79094,4 +79094,1287 @@ Perniagaan yang mesra dan boleh dicapai baik untuk manusia dan baik untuk perdag
       },
     },
   },
+  {
+    slug: "planning-a-grand-opening-for-your-malaysian-shop-cafe-or-clinic",
+    title: "Planning a Grand Opening for Your New Shop, Cafe, or Clinic in Malaysia",
+    seoTitle: "Planning a Grand Opening for Your New Shop or Cafe",
+    seoDescription:
+      "Plan an opening that works: decide the format, check readiness and licences, set a budget, build buzz, use offers wisely, collect feedback and follow up.",
+    coverImage: {
+      file: "planning-a-grand-opening-for-your-malaysian-shop-cafe-or-clinic-cover.webp",
+      mimeType: "image/webp",
+      alt: "A man in a beige shirt cutting a red ribbon across a doorway with orange scissors, flanked by a woman in a yellow sari and a man in a navy vest, with red and white balloons around the entrance",
+      altTranslations: {
+        zh: "一位身穿米色衬衫的男士用橙色剪刀剪开门口的红色丝带，旁边站着一位身穿黄色纱丽的女士和一位身穿藏青色背心的男士，入口周围挂着红色和白色的气球",
+        ms: "Seorang lelaki berbaju kemeja krim memotong reben merah di muka pintu dengan gunting oren, diapit seorang wanita berpakaian sari kuning dan seorang lelaki berjaket tanpa lengan biru tua, dengan belon merah dan putih di sekeliling pintu masuk",
+      },
+    },
+    contentImages: {
+      ribbon: {
+        file: "planning-a-grand-opening-for-your-malaysian-shop-cafe-or-clinic-ribbon.webp",
+        mimeType: "image/webp",
+        alt: "Close-up of several hands in dark suits holding a red, white and blue ribbon while one pair of hands cuts it with orange-handled scissors",
+        altTranslations: {
+          zh: "特写数双穿着深色西装的手拿着红白蓝三色丝带，其中一双手正用橙色手柄的剪刀剪开它",
+          ms: "Gambar dekat beberapa tangan berpakaian sut gelap memegang reben merah, putih dan biru sementara sepasang tangan memotongnya dengan gunting berpemegang oren",
+        },
+        after: "Keep the ribbon-cutting short, so guests can quickly enjoy the shop and place their first orders.",
+        afterTranslations: {
+          zh: "让剪彩简短，这样宾客可以迅速享受店铺并下第一张订单。",
+          ms: "Pastikan upacara memotong reben singkat, supaya tetamu boleh cepat menikmati kedai dan membuat pesanan pertama mereka.",
+        },
+      },
+    },
+    excerpt:
+      "A grand opening is your first chance to tell the neighbourhood you exist, but it can drain your budget if the basics are not ready. This guide helps Malaysian SMEs choose an opening style, check readiness and licences, set a budget and date, build interest, plan the day, use offers wisely, and collect feedback to follow up.",
+    body: `A grand opening is the first chance to tell your neighbourhood that you exist. Done well, it fills the shop on day one, builds a list of customers who want to come back, and gives you stories and photos to share for weeks. Done badly, it can drain your budget on decorations and giveaways while the basics, such as stock, staff, and licences, are not ready.
+
+This guide shows how to decide what kind of opening suits you, check that you are truly ready, set a realistic budget and date, build excitement beforehand, plan the day, use offers without hurting your margins, look after staff and stock in the first weeks, collect contacts and feedback, and review how it went.
+
+This is general information, not legal or professional advice. Licensing, signage, noise, food safety, performance, and road or pavement use rules differ by location and can change, so confirm what applies with your local council and the relevant authority before you plan an opening event.
+
+## 1. Decide what kind of opening you need
+
+### Soft opening or big launch
+A soft opening lets friends, family, and early customers try the business quietly so you can fix problems. A big launch invites the public to a larger event. Many businesses do both, with the soft opening first.
+
+### Match the event to your business
+A cafe may suit a relaxed morning with free tastings, a clinic a quiet open day, and a retail shop a day of special offers. Our guide on hosting events, workshops, and open days explains how to run one.
+
+### Set a clear goal
+Decide what success looks like, such as a number of new customers, sign-ups, or first-week sales, so that you can judge the result.
+
+### Think about your customers
+Consider who you want to attract and when they are free, such as weekends, lunchtimes, or evenings.
+
+### Keep it proportionate
+Spend in line with your budget and size. A simple, friendly opening often works better than an expensive one, because customers remember how they were treated far more than how much was spent on balloons.
+
+## 2. Make sure you are truly ready
+
+### Check licences and approvals
+Confirm that your business licences, premises approvals, and any signboard permissions are in place before you open to the public. Our guide on working with local councils and neighbours explains who to ask.
+
+### Test your systems
+Try your payment methods, point of sale, internet, and lighting beforehand. Our guide on accepting digital payments in Malaysia explains how to set up payments.
+
+### Stock up sensibly
+Have enough popular items, but avoid buying too much on a guess. Our guide on managing inventory and stock explains how to judge quantities.
+
+### Train and rehearse
+Run a practice day with staff so that service, queues, and handovers go smoothly. Our guide on customer service standards and training explains what to practise.
+
+### Prepare a plan B
+Think about what could go wrong, such as a late delivery, bad weather, or a crowd bigger than expected, and decide in advance how you will respond.
+
+## 3. Set a realistic budget and date
+
+### List every cost
+Include decorations, printing, snacks, music, photography, staff hours, and any permits. Add a margin for surprises.
+
+### Choose a good date
+Avoid clashes with big local events, and think about festive periods, school holidays, and paydays. Our guide on planning for festive peaks and slow seasons explains how timing affects demand.
+
+### Allow lead time
+Give yourself enough weeks to prepare, promote, and fix problems, and set the date only when the premises are almost ready.
+
+### Be ready to move the date
+It is better to open a week later than to open with a half-finished shop. If you do postpone, tell the people you invited as early as you can and give them the new date.
+
+### Track what you spend
+Record costs against the budget so you know what each part cost. Our guide on keeping business records explains how to do it simply.
+
+## 4. Build interest before opening day
+
+### Tell people early
+Announce the opening date on your social pages and chat groups, put up a sign at the premises, and tell neighbours. Our guide on social media marketing explains how to share the news.
+
+### Show the story
+Share photos of the shop being prepared, introduce your team, and explain what makes you different. Our guide on building a brand on a small budget explains how to keep your message consistent.
+
+### Invite your network
+Ask friends, family, suppliers, and nearby businesses to attend and to share the invitation.
+
+### Use a simple call to action
+Tell people what to do, such as visit on opening day, or sign up for a reminder.
+
+### Make it easy to find you
+Add your location to online maps and listings early. Our guide on getting found locally with a Google Business Profile explains how.
+
+## 5. Plan the day itself
+
+### Create a simple schedule
+List who does what, from setup to opening, to the first rush, to clean-up, and give each person a role.
+
+### Plan the ceremony
+Keep the ribbon-cutting short, so guests can quickly enjoy the shop and place their first orders. Think about local traditions that matter to your community, and check whether any performance, music, or decoration needs a permit.
+
+### Welcome people warmly
+Greet each guest, show them around, and make sure they can easily try your products.
+
+### Manage queues and space
+Keep walkways clear, prepare for crowds, and have enough staff on the floor. Our guide on making your premises welcoming and accessible explains how to look after all customers.
+
+### Capture photos and moments
+Assign someone to take photos and short videos, with people's permission, to use afterwards.
+
+## 6. Use offers without hurting your margins
+
+### Choose offers that bring people back
+A small welcome gift, a stamp card, or a discount on a second visit can work better than a deep one-time discount. Our guide on running promotions and discounts explains how to protect your profit.
+
+### Limit the offer
+Set a time or quantity limit, so the offer feels special and the cost is controlled.
+
+### Do the maths first
+Work out your margin on each offer and what happens if more people come than expected. Our guide on pricing products and services in Malaysia explains how.
+
+### Bundle rather than discount
+Combos and free add-ons can raise the value of each order without cutting your price. Our guide on upselling, cross-selling, and bundles explains how.
+
+### Be honest in your advertising
+Make sure offers are clear and true, and confirm advertising and promotion rules with the relevant authority where needed.
+
+## 7. Look after staff and stock in the first weeks
+
+### Expect a busy start and a dip
+Many businesses see a rush on opening week and then a quieter period. Plan your cash and staffing for both.
+
+### Watch stock closely
+Check what sells out and what does not, and reorder quickly. Our guide on managing supplier relationships and negotiating better terms explains how to keep supply steady.
+
+### Look after your team
+Rest, breaks, and thanks matter after a long opening day. Our guide on staff wellbeing and mental health at work explains why.
+
+### Fix problems quickly
+Note every complaint or hiccup during the first days and solve the ones that repeat.
+
+### Keep the doors open reliably
+Keep your hours consistent, so that new customers can trust that you will be there.
+
+## 8. Collect contacts, feedback, and review the results
+
+### Collect sign-ups with permission
+Invite people to join a list or chat group, explain how you will use their details, and respect their choices. Our guide on PDPA compliance for Malaysian SMEs explains the basics.
+
+> The real value of a grand opening is the relationships it starts, so collect contacts, listen to feedback, and follow up quickly while people still remember you.
+
+### Ask for feedback
+Ask guests what they liked and what could be better. Our guide on collecting customer feedback and surveys explains how.
+
+### Follow up
+Thank people, share photos, and invite them back with a simple offer within a week or two. A short, friendly message sent soon after the day is far more effective than one sent a month later.
+
+### Compare results with your goal
+Look at sales, sign-ups, costs, and what you learned, then decide what to repeat and what to drop.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find printers, suppliers, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your new business.
+
+## Common mistakes Malaysian SMEs make with grand openings
+
+- **Opening before the basics are ready.** Missing licences, stock, or trained staff can spoil the first impression, so check readiness first.
+- **Spending on decorations and giveaways without a goal.** Without a target, you cannot tell whether the money worked, so set a clear goal and budget.
+- **Forgetting to follow up.** Guests forget quickly, so collect contacts and invite them back soon.
+
+## Where to start
+
+- **This week:** Decide your kind of opening, your goal, and a realistic budget.
+- **Next:** Check licences, test your systems, and rehearse with staff.
+- **Then:** Announce the date, share your story, and invite your network.
+- **After the day:** Collect feedback, follow up, and review the results.
+
+A good opening is friendly, prepared, and focused on starting relationships. Get the basics right, keep the costs under control, and make every guest want to return.`,
+    faqs: [
+      {
+        question: "What is the difference between a soft opening and a grand opening?",
+        answer:
+          "A soft opening lets friends, family, and early customers try the business quietly so you can fix problems. A grand opening invites the public to a bigger event. Many businesses do the soft opening first, then the big launch.",
+      },
+      {
+        question: "How do I know I am ready to open?",
+        answer:
+          "Confirm that licences, premises approvals, and signboard permissions are in place, test payments, internet, and lighting, stock sensibly, rehearse with staff, and prepare a plan B for late deliveries, bad weather, or bigger crowds.",
+      },
+      {
+        question: "How much should I spend?",
+        answer:
+          "Spend in line with your budget and size. List every cost, including decorations, printing, snacks, photography, staff hours, and permits, add a buffer, and track what you spend. A simple, friendly opening often works better than an expensive one.",
+      },
+      {
+        question: "When is the best time to open?",
+        answer:
+          "Avoid clashes with big local events and think about festive periods, school holidays, and paydays. Give yourself weeks to prepare, and be ready to move the date rather than open a half-finished shop.",
+      },
+      {
+        question: "How do I build interest before opening day?",
+        answer:
+          "Announce the date early on your pages and chat groups, put up a sign at the premises, share photos and your story, invite your network, and add your location to online maps and listings.",
+      },
+      {
+        question: "What offers work without hurting my margins?",
+        answer:
+          "Small welcome gifts, stamp cards, bundles, and second-visit discounts, with time or quantity limits. Work out your margin first, keep offers honest, and confirm advertising rules with the relevant authority where needed.",
+      },
+      {
+        question: "Do I need permits for a ceremony or performance?",
+        answer:
+          "Possibly. Rules on performances, music, signage, and use of roads or pavements differ by location and can change, so check with your local council and the relevant authority before you plan the event.",
+      },
+      {
+        question: "What should I do after the opening?",
+        answer:
+          "Collect sign-ups with permission, ask guests for feedback, thank them and invite them back within a week or two, compare results with your goal, and decide what to repeat and what to drop.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "在马来西亚为您的新店铺、咖啡馆或诊所策划盛大开幕",
+        excerpt:
+          "盛大开幕是您第一次告诉附近居民您的存在的机会，但如果基本功没准备好，它可能耗尽您的预算。本指南帮助马来西亚中小企业选择开幕形式，检查准备情况和执照，设定预算和日期，营造兴趣，规划当天的安排，明智地运用优惠，并收集反馈以便跟进。",
+        body: `盛大开幕是您第一次告诉附近居民您的存在的机会。做得好，它能在第一天挤满店铺，建立一份想要回头的顾客名单，并为您提供数周可分享的故事和照片。做得不好，它可能把预算耗在装饰和赠品上，而存货、员工和执照等基本功却还没准备好。
+
+本指南将说明如何决定适合您的开幕形式，确认您真的准备好了，设定切实的预算和日期，在开幕前营造期待，规划当天的安排，在不损害利润率的情况下运用优惠，在最初几周照顾好员工和存货，收集联系方式和反馈，并检讨开幕的成效。
+
+这只是一般性信息，不构成法律或专业建议。关于执照、招牌、噪音、食品安全、表演以及道路或人行道使用的规定因地点而异，并可能会改变，所以在规划开幕活动之前，请先向您的地方政府和相关机构确认适用的规定。
+
+## 1. 决定您需要哪种开幕
+
+### 试营业或大型开幕
+试营业让朋友、家人和早期顾客安静地试用，让您可以修正问题。大型开幕则邀请公众参加较大型的活动。许多企业两者都做，先试营业。
+
+### 让活动与您的业务相配
+咖啡馆可能适合一个提供免费试吃的轻松早晨，诊所适合安静的开放日，零售店则适合特价优惠的一天。我们关于举办活动、工作坊和开放日的指南说明了如何举办。
+
+### 设定清楚的目标
+决定成功是什么样子，例如新顾客数量、登记人数或第一周的销售额，这样您才能评判结果。
+
+### 想一想您的顾客
+考虑您想吸引谁，以及他们何时有空，例如周末、午餐时间或晚上。
+
+### 保持适度
+按照您的预算和规模来花费。简单而友善的开幕往往比昂贵的开幕更有效，因为顾客记住的是他们受到怎样的对待，而不是在气球上花了多少钱。
+
+## 2. 确保您真的准备好了
+
+### 检查执照和批准
+在向公众开放之前，确认您的营业执照、场所批准和任何招牌许可都已就绪。我们关于与地方政府和邻居合作的指南说明了该问谁。
+
+### 测试您的系统
+事先试一试您的付款方式、销售点系统、网络和照明。我们关于在马来西亚接受数字支付的指南说明了如何设置付款。
+
+### 合理备货
+准备足够的热门商品，但避免凭猜测买太多。我们关于管理库存和存货的指南说明了如何判断数量。
+
+### 培训并演练
+与员工进行一次演练日，让服务、排队和交接顺利进行。我们关于客户服务标准与培训的指南说明了要练习什么。
+
+### 准备备用方案
+想一想可能出什么问题，例如送货延迟、天气不佳或人潮超出预期，并事先决定您将如何应对。
+
+## 3. 设定切实的预算和日期
+
+### 列出每一项成本
+包括装饰、印刷、小吃、音乐、摄影、员工工时以及任何许可证。再加上应付意外的余地。
+
+### 选择好的日期
+避开本地的大型活动，并考虑节庆期间、学校假期和发薪日。我们关于为节庆高峰和淡季做计划的指南说明了时间如何影响需求。
+
+### 留出准备时间
+给自己足够的几个星期来准备、宣传和解决问题，并且只在场所接近完成时才定下日期。
+
+### 准备好改期
+晚一个星期开业，好过带着半成品的店铺开业。如果您确实延期，请尽早告诉您邀请的人，并给他们新的日期。
+
+### 追踪您的花费
+对照预算记录成本，让您知道每一部分花了多少。我们关于保存商业记录的指南说明了如何简单地做到。
+
+## 4. 在开幕日之前营造兴趣
+
+### 及早告知大家
+在您的社交页面和聊天群里宣布开幕日期，在场所张贴告示，并告诉邻居。我们关于社交媒体营销的指南说明了如何分享消息。
+
+### 讲述您的故事
+分享店铺筹备的照片，介绍您的团队，并说明您的与众不同之处。我们关于以小预算打造品牌的指南说明了如何保持信息一致。
+
+### 邀请您的人脉
+请朋友、家人、供应商和附近的商家出席并转发邀请。
+
+### 使用简单的行动号召
+告诉人们该做什么，例如在开幕日光临，或登记接收提醒。
+
+### 让人们容易找到您
+及早把您的位置加入线上地图和列表。我们关于通过 Google 商家资料让本地顾客找到您的指南说明了方法。
+
+## 5. 规划当天的安排
+
+### 制定简单的时间表
+列出谁负责什么，从布置到开门、第一波人潮再到清理，并给每个人一个角色。
+
+### 规划仪式
+让剪彩简短，这样宾客可以迅速享受店铺并下第一张订单。想一想对您的社群重要的本地传统，并查明任何表演、音乐或装饰是否需要许可证。
+
+### 热情地欢迎大家
+问候每一位宾客，带他们参观，并确保他们可以轻松地试用您的产品。
+
+### 管理排队和空间
+保持通道畅通，为人潮做准备，并在场内安排足够的员工。我们关于让场所友好且无障碍的指南说明了如何照顾所有顾客。
+
+### 捕捉照片和精彩时刻
+指派一个人拍摄照片和短视频（须征得对方同意），以便日后使用。
+
+## 6. 运用优惠而不损害利润率
+
+### 选择能让人回头的优惠
+一份小小的欢迎礼、一张集章卡，或第二次光临的折扣，可能比一次性的大折扣更有效。我们关于举办促销和折扣的指南说明了如何保护您的利润。
+
+### 限制优惠
+设定时间或数量限制，让优惠显得特别，成本也受到控制。
+
+### 先算好账
+算出每项优惠的利润率，以及来的人比预期多时会怎样。我们关于马来西亚产品与服务定价的指南说明了方法。
+
+### 用组合代替折扣
+套餐和免费加购可以在不降价的情况下提高每张订单的价值。我们关于追加销售、交叉销售和组合优惠的指南说明了方法。
+
+### 广告要诚实
+确保优惠清楚而属实，并在需要时向相关机构确认关于广告和促销的规定。
+
+## 7. 在最初几周照顾好员工和存货
+
+### 预期忙碌的开始和随后的低谷
+许多企业在开幕那一周迎来人潮，之后进入较清淡的时期。要为两者规划您的现金和人手。
+
+### 密切留意存货
+检查什么卖光了、什么没卖掉，并迅速补货。我们关于管理供应商关系并争取更好条款的指南说明了如何保持供应稳定。
+
+### 照顾好您的团队
+在漫长的开幕日之后，休息、中场休息和感谢都很重要。我们关于员工福祉和职场心理健康的指南说明了原因。
+
+### 迅速解决问题
+记下最初几天的每一次投诉或小失误，并解决反复出现的那些。
+
+### 可靠地开门营业
+保持营业时间一致，让新顾客相信您一定会在。
+
+## 8. 收集联系方式、反馈并检讨成果
+
+### 在征得同意的情况下收集登记
+邀请人们加入名单或聊天群，说明您将如何使用他们的资料，并尊重他们的选择。我们关于马来西亚中小企业 PDPA 合规的指南说明了基本知识。
+
+> 盛大开幕真正的价值在于它所开启的关系，所以要收集联系方式，倾听反馈，并在人们还记得您的时候迅速跟进。
+
+### 征求反馈
+问问宾客喜欢什么、有什么可以改进。我们关于收集顾客反馈和调查的指南说明了方法。
+
+### 跟进
+感谢人们，分享照片，并在一两个星期内以简单的优惠邀请他们回来。活动后不久发出的一条简短而友善的信息，远比一个月后发出的更有效。
+
+### 把结果与您的目标比较
+查看销售额、登记人数、成本以及您学到的东西，然后决定重复什么、放弃什么。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的印刷商、供应商和顾问，并[创建免费的商家列表](/zh/signup)，让顾客能够找到您的新企业。
+
+## 马来西亚中小企业在盛大开幕上常犯的错误
+
+- **在基本功没准备好之前就开业。** 缺少执照、存货或受过培训的员工，会毁掉第一印象，所以要先检查是否准备就绪。
+- **没有目标就在装饰和赠品上花钱。** 没有目标，您就无法判断这笔钱是否有效，所以要设定清楚的目标和预算。
+- **忘了跟进。** 宾客很快就会忘记，所以要收集联系方式并尽快邀请他们回来。
+
+## 从哪里开始
+
+- **本周：** 决定您的开幕形式、目标和切实的预算。
+- **接下来：** 检查执照，测试您的系统，并与员工演练。
+- **然后：** 宣布日期，分享您的故事，并邀请您的人脉。
+- **活动之后：** 收集反馈，跟进，并检讨成果。
+
+好的开幕友善、有准备，并专注于开启关系。把基本功做好，控制好成本，让每一位宾客都想再来。`,
+        faqs: [
+          {
+            question: "试营业和盛大开幕有什么区别？",
+            answer:
+              "试营业让朋友、家人和早期顾客安静地试用，让您可以修正问题。盛大开幕则邀请公众参加较大型的活动。许多企业先试营业，再大型开幕。",
+          },
+          {
+            question: "我怎么知道自己准备好开业了？",
+            answer:
+              "确认执照、场所批准和招牌许可都已就绪，测试付款、网络和照明，合理备货，与员工演练，并为送货延迟、天气不佳或人潮超出预期准备备用方案。",
+          },
+          {
+            question: "我应该花多少钱？",
+            answer:
+              "按照您的预算和规模来花费。列出每一项成本，包括装饰、印刷、小吃、摄影、员工工时和许可证，加上缓冲，并追踪花费。简单而友善的开幕往往比昂贵的更有效。",
+          },
+          {
+            question: "什么时候开业最好？",
+            answer:
+              "避开本地的大型活动，并考虑节庆期间、学校假期和发薪日。给自己几个星期来准备，并准备好改期，而不是带着半成品的店铺开业。",
+          },
+          {
+            question: "我如何在开幕日之前营造兴趣？",
+            answer:
+              "及早在您的页面和聊天群宣布日期，在场所张贴告示，分享照片和您的故事，邀请您的人脉，并把您的位置加入线上地图和列表。",
+          },
+          {
+            question: "哪些优惠不会损害我的利润率？",
+            answer:
+              "小小的欢迎礼、集章卡、组合优惠和第二次光临的折扣，并设定时间或数量限制。先算好利润率，保持优惠诚实，并在需要时向相关机构确认广告规定。",
+          },
+          {
+            question: "仪式或表演需要许可证吗？",
+            answer:
+              "可能需要。关于表演、音乐、招牌以及道路或人行道使用的规定因地点而异，并可能会改变，所以在规划活动之前，请先向地方政府和相关机构查询。",
+          },
+          {
+            question: "开幕之后我应该做什么？",
+            answer:
+              "在征得同意的情况下收集登记，向宾客征求反馈，在一两个星期内感谢并邀请他们回来，把结果与您的目标比较，并决定重复什么、放弃什么。",
+          },
+        ],
+      },
+      ms: {
+        title: "Merancang Pembukaan Besar-besaran untuk Kedai, Kafe atau Klinik Baharu Anda di Malaysia",
+        excerpt:
+          "Pembukaan besar-besaran ialah peluang pertama anda untuk memberitahu kawasan kejiranan bahawa anda wujud, tetapi ia boleh menghabiskan bajet anda jika perkara asas belum bersedia. Panduan ini membantu PKS Malaysia memilih gaya pembukaan, menyemak kesediaan dan lesen, menetapkan bajet dan tarikh, membina minat, merancang hari itu, menggunakan tawaran dengan bijak, dan mengumpul maklum balas untuk susulan.",
+        body: `Pembukaan besar-besaran ialah peluang pertama untuk memberitahu kawasan kejiranan anda bahawa anda wujud. Jika dilakukan dengan baik, ia memenuhkan kedai pada hari pertama, membina senarai pelanggan yang mahu kembali, dan memberi anda cerita serta foto untuk dikongsi selama beberapa minggu. Jika dilakukan dengan buruk, ia boleh menghabiskan bajet anda untuk hiasan dan hadiah percuma sedangkan perkara asas, seperti stok, kakitangan dan lesen, belum bersedia.
+
+Panduan ini menunjukkan cara menentukan jenis pembukaan yang sesuai untuk anda, memastikan anda benar-benar bersedia, menetapkan bajet dan tarikh yang realistik, membina keterujaan sebelum itu, merancang hari itu, menggunakan tawaran tanpa menjejaskan margin anda, menjaga kakitangan dan stok pada minggu-minggu pertama, mengumpul kenalan dan maklum balas, dan menyemak bagaimana ia berlangsung.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau profesional. Peraturan tentang lesen, papan tanda, bunyi bising, keselamatan makanan, persembahan, dan penggunaan jalan atau kaki lima berbeza mengikut lokasi dan boleh berubah, jadi sahkan apa yang terpakai dengan majlis tempatan anda dan pihak berkuasa berkaitan sebelum anda merancang acara pembukaan.
+
+## 1. Tentukan jenis pembukaan yang anda perlukan
+
+### Pembukaan percubaan atau pelancaran besar
+Pembukaan percubaan membolehkan rakan, keluarga dan pelanggan awal mencuba perniagaan dengan senyap supaya anda dapat membetulkan masalah. Pelancaran besar menjemput orang ramai ke acara yang lebih besar. Ramai perniagaan melakukan kedua-duanya, dengan pembukaan percubaan dahulu.
+
+### Padankan acara dengan perniagaan anda
+Kafe mungkin sesuai dengan pagi yang santai dengan rasa percuma, klinik dengan hari terbuka yang tenang, dan kedai runcit dengan hari tawaran istimewa. Panduan kami tentang menganjurkan acara, bengkel dan hari terbuka menerangkan cara menganjurkannya.
+
+### Tetapkan matlamat yang jelas
+Tentukan rupa kejayaan, seperti bilangan pelanggan baharu, pendaftaran atau jualan minggu pertama, supaya anda dapat menilai hasilnya.
+
+### Fikirkan pelanggan anda
+Pertimbangkan siapa yang anda mahu tarik dan bila mereka lapang, seperti hujung minggu, waktu makan tengah hari atau waktu petang.
+
+### Pastikan ia berpatutan
+Berbelanja selaras dengan bajet dan saiz anda. Pembukaan yang mudah dan mesra sering berfungsi lebih baik daripada yang mahal, kerana pelanggan lebih ingat bagaimana mereka dilayan daripada berapa banyak dibelanjakan untuk belon.
+
+## 2. Pastikan anda benar-benar bersedia
+
+### Semak lesen dan kelulusan
+Sahkan bahawa lesen perniagaan, kelulusan premis dan sebarang kebenaran papan tanda anda sudah ada sebelum anda dibuka kepada orang ramai. Panduan kami tentang bekerja dengan pihak berkuasa tempatan dan jiran menerangkan siapa yang perlu ditanya.
+
+### Uji sistem anda
+Cuba kaedah pembayaran, sistem titik jualan, internet dan pencahayaan anda terlebih dahulu. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan cara menyediakan pembayaran.
+
+### Sediakan stok dengan munasabah
+Sediakan item popular yang mencukupi, tetapi elakkan membeli terlalu banyak berdasarkan tekaan. Panduan kami tentang menguruskan inventori dan stok menerangkan cara menilai kuantiti.
+
+### Latih dan berlatih
+Jalankan hari latihan dengan kakitangan supaya perkhidmatan, barisan dan serah tugas berjalan lancar. Panduan kami tentang piawaian dan latihan perkhidmatan pelanggan menerangkan apa yang perlu dilatih.
+
+### Sediakan pelan B
+Fikirkan apa yang mungkin tidak kena, seperti penghantaran lewat, cuaca buruk atau orang ramai lebih besar daripada yang dijangka, dan tentukan terlebih dahulu bagaimana anda akan bertindak balas.
+
+## 3. Tetapkan bajet dan tarikh yang realistik
+
+### Senaraikan setiap kos
+Sertakan hiasan, percetakan, snek, muzik, fotografi, jam kakitangan dan sebarang permit. Tambah ruang untuk kejutan.
+
+### Pilih tarikh yang baik
+Elakkan pertembungan dengan acara tempatan yang besar, dan fikirkan tempoh perayaan, cuti sekolah dan hari gaji. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan bagaimana masa mempengaruhi permintaan.
+
+### Beri masa persediaan
+Beri diri anda beberapa minggu yang mencukupi untuk bersedia, mempromosi dan membetulkan masalah, dan tetapkan tarikh hanya apabila premis hampir siap.
+
+### Bersedia mengubah tarikh
+Lebih baik dibuka seminggu lewat daripada dibuka dengan kedai yang separuh siap. Jika anda menangguhkan, beritahu orang yang anda jemput secepat mungkin dan beri mereka tarikh baharu.
+
+### Jejaki apa yang anda belanjakan
+Rekodkan kos berbanding bajet supaya anda tahu berapa kos setiap bahagian. Panduan kami tentang menyimpan rekod perniagaan menerangkan cara melakukannya dengan mudah.
+
+## 4. Bina minat sebelum hari pembukaan
+
+### Beritahu orang awal
+Umumkan tarikh pembukaan di halaman sosial dan kumpulan sembang anda, pasang papan tanda di premis, dan beritahu jiran. Panduan kami tentang pemasaran media sosial menerangkan cara berkongsi berita itu.
+
+### Tunjukkan kisah anda
+Kongsi foto kedai yang sedang disiapkan, perkenalkan pasukan anda, dan terangkan apa yang menjadikan anda berbeza. Panduan kami tentang membina jenama dengan bajet kecil menerangkan cara mengekalkan mesej yang konsisten.
+
+### Jemput rangkaian anda
+Minta rakan, keluarga, pembekal dan perniagaan berdekatan hadir dan berkongsi jemputan itu.
+
+### Gunakan seruan tindakan yang mudah
+Beritahu orang apa yang perlu dilakukan, seperti melawat pada hari pembukaan, atau mendaftar untuk peringatan.
+
+### Jadikan anda mudah ditemui
+Tambah lokasi anda pada peta dan penyenaraian dalam talian lebih awal. Panduan kami tentang mudah ditemui secara tempatan dengan Profil Perniagaan Google menerangkan caranya.
+
+## 5. Rancang hari itu sendiri
+
+### Cipta jadual yang mudah
+Senaraikan siapa melakukan apa, daripada persiapan hingga pembukaan, kesibukan pertama dan pembersihan, dan beri setiap orang peranan.
+
+### Rancang upacara
+Pastikan upacara memotong reben singkat, supaya tetamu boleh cepat menikmati kedai dan membuat pesanan pertama mereka. Fikirkan tradisi tempatan yang penting kepada komuniti anda, dan semak sama ada sebarang persembahan, muzik atau hiasan memerlukan permit.
+
+### Alu-alukan orang dengan mesra
+Sapa setiap tetamu, bawa mereka melihat sekeliling, dan pastikan mereka boleh mencuba produk anda dengan mudah.
+
+### Urus barisan dan ruang
+Pastikan laluan bersih, bersedia untuk orang ramai, dan sediakan kakitangan yang mencukupi di lantai. Panduan kami tentang menjadikan premis mesra dan boleh dicapai menerangkan cara menjaga semua pelanggan.
+
+### Tangkap foto dan detik-detik
+Tugaskan seseorang mengambil foto dan video pendek, dengan kebenaran orang berkenaan, untuk digunakan kemudian.
+
+## 6. Gunakan tawaran tanpa menjejaskan margin anda
+
+### Pilih tawaran yang membawa orang kembali
+Hadiah sambutan kecil, kad cop, atau diskaun untuk lawatan kedua boleh berfungsi lebih baik daripada diskaun besar sekali sahaja. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara melindungi keuntungan anda.
+
+### Hadkan tawaran
+Tetapkan had masa atau kuantiti, supaya tawaran terasa istimewa dan kos terkawal.
+
+### Buat pengiraan dahulu
+Kira margin anda pada setiap tawaran dan apa yang berlaku jika lebih ramai orang datang daripada yang dijangka. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan caranya.
+
+### Bungkus dan bukannya diskaun
+Kombo dan tambahan percuma boleh meningkatkan nilai setiap pesanan tanpa memotong harga anda. Panduan kami tentang upselling, cross-selling dan pakej menerangkan caranya.
+
+### Jujur dalam pengiklanan anda
+Pastikan tawaran jelas dan benar, dan sahkan peraturan pengiklanan serta promosi dengan pihak berkuasa berkaitan jika perlu.
+
+## 7. Jaga kakitangan dan stok pada minggu-minggu pertama
+
+### Jangkakan permulaan yang sibuk dan kemudian penurunan
+Ramai perniagaan mengalami kesibukan pada minggu pembukaan dan kemudian tempoh yang lebih tenang. Rancang tunai dan kakitangan anda untuk kedua-duanya.
+
+### Perhatikan stok dengan teliti
+Semak apa yang habis dijual dan apa yang tidak, dan buat pesanan semula dengan cepat. Panduan kami tentang menguruskan hubungan pembekal dan merunding terma yang lebih baik menerangkan cara mengekalkan bekalan yang stabil.
+
+### Jaga pasukan anda
+Rehat, waktu rehat dan ucapan terima kasih penting selepas hari pembukaan yang panjang. Panduan kami tentang kesejahteraan dan kesihatan mental kakitangan di tempat kerja menerangkan sebabnya.
+
+### Betulkan masalah dengan segera
+Catat setiap aduan atau masalah kecil pada hari-hari pertama dan selesaikan yang berulang.
+
+### Buka pintu dengan boleh dipercayai
+Kekalkan waktu operasi anda konsisten, supaya pelanggan baharu boleh percaya bahawa anda akan ada.
+
+## 8. Kumpulkan kenalan, maklum balas dan semak hasil
+
+### Kumpulkan pendaftaran dengan kebenaran
+Jemput orang menyertai senarai atau kumpulan sembang, terangkan bagaimana anda akan menggunakan butiran mereka, dan hormati pilihan mereka. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan asasnya.
+
+> Nilai sebenar pembukaan besar-besaran ialah hubungan yang dimulakannya, jadi kumpulkan kenalan, dengar maklum balas, dan buat susulan dengan segera sementara orang masih ingat anda.
+
+### Minta maklum balas
+Tanya tetamu apa yang mereka suka dan apa yang boleh diperbaiki. Panduan kami tentang mengumpul maklum balas dan tinjauan pelanggan menerangkan caranya.
+
+### Buat susulan
+Berterima kasih kepada orang, kongsi foto, dan jemput mereka kembali dengan tawaran mudah dalam masa seminggu atau dua. Mesej ringkas dan mesra yang dihantar sejurus selepas hari itu jauh lebih berkesan daripada yang dihantar sebulan kemudian.
+
+### Bandingkan hasil dengan matlamat anda
+Lihat jualan, pendaftaran, kos dan apa yang anda pelajari, kemudian tentukan apa yang hendak diulang dan apa yang hendak ditinggalkan.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pencetak, pembekal dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan boleh menemui perniagaan baharu anda.
+
+## Kesilapan biasa PKS Malaysia dengan pembukaan besar-besaran
+
+- **Membuka sebelum perkara asas bersedia.** Lesen, stok atau kakitangan terlatih yang tiada boleh merosakkan tanggapan pertama, jadi semak kesediaan dahulu.
+- **Berbelanja untuk hiasan dan hadiah percuma tanpa matlamat.** Tanpa sasaran, anda tidak dapat tahu sama ada wang itu berkesan, jadi tetapkan matlamat dan bajet yang jelas.
+- **Lupa membuat susulan.** Tetamu cepat lupa, jadi kumpulkan kenalan dan jemput mereka kembali tidak lama lagi.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Tentukan jenis pembukaan anda, matlamat anda dan bajet yang realistik.
+- **Seterusnya:** Semak lesen, uji sistem anda, dan berlatih dengan kakitangan.
+- **Kemudian:** Umumkan tarikh, kongsi kisah anda, dan jemput rangkaian anda.
+- **Selepas hari itu:** Kumpulkan maklum balas, buat susulan, dan semak hasilnya.
+
+Pembukaan yang baik adalah mesra, bersedia, dan tertumpu pada memulakan hubungan. Pastikan perkara asas betul, kawal kos, dan buat setiap tetamu mahu kembali.`,
+        faqs: [
+          {
+            question: "Apakah perbezaan antara pembukaan percubaan dan pembukaan besar-besaran?",
+            answer:
+              "Pembukaan percubaan membolehkan rakan, keluarga dan pelanggan awal mencuba perniagaan dengan senyap supaya anda dapat membetulkan masalah. Pembukaan besar-besaran menjemput orang ramai ke acara yang lebih besar. Ramai perniagaan melakukan pembukaan percubaan dahulu, kemudian pelancaran besar.",
+          },
+          {
+            question: "Bagaimana saya tahu saya bersedia untuk dibuka?",
+            answer:
+              "Sahkan bahawa lesen, kelulusan premis dan kebenaran papan tanda sudah ada, uji pembayaran, internet dan pencahayaan, sediakan stok dengan munasabah, berlatih dengan kakitangan, dan sediakan pelan B untuk penghantaran lewat, cuaca buruk atau orang ramai yang lebih besar.",
+          },
+          {
+            question: "Berapa banyak yang patut saya belanjakan?",
+            answer:
+              "Berbelanja selaras dengan bajet dan saiz anda. Senaraikan setiap kos, termasuk hiasan, percetakan, snek, fotografi, jam kakitangan dan permit, tambah penampan, dan jejaki apa yang anda belanjakan. Pembukaan yang mudah dan mesra sering berfungsi lebih baik daripada yang mahal.",
+          },
+          {
+            question: "Bilakah masa terbaik untuk dibuka?",
+            answer:
+              "Elakkan pertembungan dengan acara tempatan yang besar dan fikirkan tempoh perayaan, cuti sekolah dan hari gaji. Beri diri anda beberapa minggu untuk bersedia, dan bersedia mengubah tarikh dan bukannya membuka kedai yang separuh siap.",
+          },
+          {
+            question: "Bagaimana saya membina minat sebelum hari pembukaan?",
+            answer:
+              "Umumkan tarikh awal di halaman dan kumpulan sembang anda, pasang papan tanda di premis, kongsi foto dan kisah anda, jemput rangkaian anda, dan tambah lokasi anda pada peta serta penyenaraian dalam talian.",
+          },
+          {
+            question: "Tawaran apakah yang berfungsi tanpa menjejaskan margin saya?",
+            answer:
+              "Hadiah sambutan kecil, kad cop, pakej dan diskaun lawatan kedua, dengan had masa atau kuantiti. Kira margin anda dahulu, pastikan tawaran jujur, dan sahkan peraturan pengiklanan dengan pihak berkuasa berkaitan jika perlu.",
+          },
+          {
+            question: "Adakah saya memerlukan permit untuk upacara atau persembahan?",
+            answer:
+              "Mungkin. Peraturan tentang persembahan, muzik, papan tanda dan penggunaan jalan atau kaki lima berbeza mengikut lokasi dan boleh berubah, jadi semak dengan majlis tempatan anda dan pihak berkuasa berkaitan sebelum anda merancang acara.",
+          },
+          {
+            question: "Apakah yang patut saya lakukan selepas pembukaan?",
+            answer:
+              "Kumpulkan pendaftaran dengan kebenaran, minta maklum balas tetamu, berterima kasih dan jemput mereka kembali dalam masa seminggu atau dua, bandingkan hasil dengan matlamat anda, dan tentukan apa yang hendak diulang dan apa yang hendak ditinggalkan.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "relocating-your-business-to-new-premises-in-malaysia",
+    title: "Moving or Relocating Your Business to New Premises in Malaysia",
+    seoTitle: "Relocating Your Business to New Premises in Malaysia",
+    seoDescription:
+      "Move without losing customers: compare costs, check the lease and licences, plan the timeline, tell customers and authorities, update listings and pack safely.",
+    coverImage: {
+      file: "relocating-your-business-to-new-premises-in-malaysia-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling woman in a green top holding a large cardboard box in a bright room with a leafy plant and more boxes stacked behind her",
+      altTranslations: {
+        zh: "一位身穿绿色上衣的微笑女士抱着一个大纸箱，站在明亮的房间里，旁边有一盆绿叶植物，身后还堆着更多的箱子",
+        ms: "Seorang wanita tersenyum berbaju hijau memeluk kotak kadbod besar di dalam bilik terang dengan pokok berdaun dan lebih banyak kotak disusun di belakangnya",
+      },
+    },
+    contentImages: {
+      boxes: {
+        file: "relocating-your-business-to-new-premises-in-malaysia-boxes.webp",
+        mimeType: "image/webp",
+        alt: "A man in a green t-shirt carrying two large stacked cardboard boxes, the top one open, in front of a plain white wall",
+        altTranslations: {
+          zh: "一位身穿绿色T恤的男士抱着两个叠在一起的大纸箱，上面那个是敞开的，背景是素白的墙壁",
+          ms: "Seorang lelaki berbaju-T hijau membawa dua kotak kadbod besar yang disusun, kotak atas terbuka, di hadapan dinding putih kosong",
+        },
+        after: "Pack stock and equipment by area and label every box with its contents and its new location.",
+        afterTranslations: {
+          zh: "按区域打包存货和设备，并在每个箱子上标明内容和它在新地方的位置。",
+          ms: "Bungkus stok dan peralatan mengikut kawasan dan labelkan setiap kotak dengan kandungannya dan lokasi barunya.",
+        },
+      },
+    },
+    excerpt:
+      "A move can bring better space or lower costs, but it can also lose customers who cannot find you. This guide helps Malaysian SMEs compare the true costs, check the new lease and licences, plan the timeline, tell customers and authorities, update listings, pack and move safely, keep downtime short, and settle in.",
+    body: `Moving your business is more than carrying boxes. Customers need to find you, suppliers need the right address, your licences and records may need updating, and every day you are closed or disorganised costs you sales. A well-planned move can bring you better space, a better location, or lower costs. A rushed one can lose customers who simply could not find you.
+
+This guide shows how to decide whether to move, compare the true costs, check the new lease and licences, plan the timeline and budget, tell customers, suppliers, and authorities, update your listings, pack and move safely, keep downtime short, deal with the old premises and deposit, and settle in at the new place.
+
+This is general information, not legal, tax, or professional advice. Lease terms, licensing, tax, insurance, and notification requirements differ by business and premises and can change, so confirm the details with your lawyer or adviser, your landlord, and the relevant authority before you commit to a move.
+
+## 1. Decide whether and when to move
+
+### Know why you want to move
+Common reasons include more space, a better location, lower rent, a lease ending, or a landlord's decision. Be clear on yours, because it shapes what you look for.
+
+### Compare staying with moving
+Include rent, renovation, moving costs, lost sales during the move, and the chance of losing customers. Our guide on renting commercial premises explains what to check.
+
+### Talk to your current landlord first
+Sometimes renewing on better terms is cheaper than moving. Ask what is possible before you decide, and get any new offer in writing so that you can compare it fairly.
+
+### Test the demand at the new location
+Look at foot traffic, nearby businesses, parking, and whether your customers can reach it easily. Our guide on understanding your customers explains how to check.
+
+### Choose your timing
+Avoid moving in your busiest season. Our guide on planning for festive peaks and slow seasons explains how to find a quieter window.
+
+## 2. Check the new lease, licences, and costs
+
+### Read the lease carefully
+Check the rent, deposit, length, renewal terms, who pays for repairs, and any restrictions on signage or use. Have a lawyer or adviser review it before you sign. Our guide on contracts and terms for small businesses explains the basics.
+
+### Confirm the premises suit your business
+Check that the space, utilities, and any permitted use fit what you do, and ask the landlord and local council about approvals you may need.
+
+### Check licences and registrations
+Your licences and registered business address may need updating or a new application. Confirm what applies with the relevant authority. Our guide on staying compliant with SSM records explains one area to check.
+
+### Count the whole cost
+Add the deposit, fit-out, moving, new signage, printing, utilities connections, and downtime. Our guide on managing cash flow explains how to plan for the gap.
+
+### Check insurance
+Ask your insurer how your cover applies during the move and at the new premises. Our guide on business insurance explains what to ask.
+
+## 3. Plan the timeline and budget
+
+### Build a countdown
+Work backwards from your move date, listing tasks with owners and deadlines, from signing the lease to your first day.
+
+### Set a realistic budget
+Include a buffer of extra money for delays and surprises, and track what you spend. Our guide on keeping business records explains how.
+
+### Decide the downtime
+Choose whether to close for a few days, move over a weekend, or run both places for a short time. Think about what protects sales best.
+
+### Assign roles
+Decide who manages the move, who packs, who deals with suppliers, and who handles customers. Our guide on delegating and avoiding owner burnout explains how to share the load.
+
+### Keep one master list
+A single shared checklist stops tasks falling through the cracks. Review it with your team every few days as the move date gets closer.
+
+## 4. Tell customers, suppliers, and authorities
+
+### Tell customers early
+Announce your new address and date on your page, chat groups, receipts, and in the shop. Our guide on serving customers on WhatsApp explains how to reach them quickly.
+
+### Make the change easy to follow
+Share a map, photos of the new entrance, and clear directions, and keep a sign at the old place pointing to the new one for some time. Regular customers who arrive at a shuttered door often will not try a second time.
+
+### Update suppliers and partners
+Tell suppliers, couriers, banks, and landlords the new address and move date, and check delivery arrangements.
+
+### Notify the right authorities
+Update your registered address and any licences or accounts as required, and confirm the steps and timing with each authority.
+
+### Update your records and materials
+Change your address on invoices, quotations, receipts, packaging, and email signatures.
+
+## 5. Update your online presence
+
+### Update your listings
+Correct your address and hours on maps, directories, social pages, and your website. Our guide on getting found locally with a Google Business Profile explains how.
+
+### Keep details consistent
+Use exactly the same name, address, and phone number everywhere. Differences confuse customers and search systems.
+
+### Handle the old location online
+Mark the old premises as closed or moved where the platform allows, so people are not sent to the wrong place.
+
+### Update your directory listing
+You can [browse the directory](/en) to see how other Malaysian businesses present themselves, and [create a free business listing](/en/signup) with your new address so that customers can find you after the move.
+
+### Announce the move
+Post a short announcement with photos and a welcome offer to draw people to the new place. A reopening is a good reason for customers to come and see what has changed.
+
+## 6. Pack and move safely
+
+### Pack by zone
+Pack stock and equipment by area and label every box with its contents and its new location. This saves hours of searching later.
+
+### Protect fragile and valuable items
+Use proper padding and containers, and move cash, records, and valuables yourself or with trusted people. Our guide on buying and maintaining business equipment explains how to look after your machines.
+
+### Plan the transport
+Get quotes from more than one mover, confirm what they cover, and agree the date and access times in writing.
+
+### Keep essentials separate
+Pack a box with the items you need on the first day, such as the till, chargers, and cleaning supplies.
+
+### Take photos and make an inventory
+Photograph equipment before it moves and keep a list, so you can check everything arrives and support any claim. Tick items off as they are unloaded, and report any damage to the mover the same day.
+
+## 7. Keep downtime short and handle the old premises
+
+### Set up in the right order
+Install key items first, such as power, internet, payments, and shelving, and test them before you stock up. Our guide on accepting digital payments in Malaysia explains how to check payments.
+
+### Open in stages if needed
+A smaller range on the first day is better than a long closure.
+
+### Keep customers informed
+Post updates on progress and the reopening date so people do not think you have closed for good.
+
+### Handle the old premises properly
+Follow the lease on notice, repairs, and handover, and take dated photos of the condition. Our guide on closing for holidays and taking breaks explains how to communicate closures.
+
+### Recover your deposit
+Ask for a written record of the handover and any deductions, and follow up on the deposit return in writing.
+
+## 8. Settle in and review
+
+### Walk the new layout
+Check how customers move through the space, and adjust displays and signs. Our guide on store layout and visual merchandising explains how to improve it.
+
+### Welcome your community
+Introduce yourself to neighbours and nearby businesses. Our guide on working with local councils and neighbours explains how to build good relationships.
+
+> A move succeeds when customers can still find you and staff know what to do, so tell people early, keep your details consistent, and check that nothing has been left behind.
+
+### Watch sales and feedback
+Track sales, walk-ins, and complaints for the first weeks, and fix problems quickly. Our guide on tracking business performance with KPIs explains how.
+
+### Review what you learned
+Note what went well and what did not, so that your next move or expansion is easier.
+
+## Common mistakes Malaysian SMEs make when relocating
+
+- **Not telling customers early enough.** People who cannot find you simply go elsewhere, so announce the move well in advance and keep signs at the old place.
+- **Signing the lease without a careful check.** Hidden costs, restrictions, or unsuitable use can hurt later, so have it reviewed and confirm licences first.
+- **Forgetting to update online listings and records.** Wrong details send customers and deliveries to the wrong place, so update everything at once.
+
+## Where to start
+
+- **This week:** Write down why you are moving, and compare the full cost of staying and moving.
+- **Next:** Review the new lease with an adviser and confirm licences, insurance, and approvals.
+- **Then:** Build a countdown, a budget, and a master checklist, and announce the move.
+- **After the move:** Update listings, check sales, and review what you learned.
+
+A good move protects your customers, your stock, and your cash. Plan early, communicate clearly, and keep your details consistent so that people can still find you.`,
+    faqs: [
+      {
+        question: "How do I decide whether to move?",
+        answer:
+          "Be clear on why you want to move, compare the full cost of staying and moving, including rent, fit-out, moving costs, and lost sales, talk to your current landlord about renewal terms, and test demand at the new location.",
+      },
+      {
+        question: "What should I check before signing a new lease?",
+        answer:
+          "Rent, deposit, length, renewal terms, who pays for repairs, restrictions on signage or use, and whether the premises and permitted use suit your business. Have a lawyer or adviser review it before you sign.",
+      },
+      {
+        question: "Do I need to update my licences and registrations?",
+        answer:
+          "Possibly. Your licences and registered business address may need updating or a new application, and rules differ by business and premises. Confirm the steps and timing with each relevant authority.",
+      },
+      {
+        question: "How much will the move really cost?",
+        answer:
+          "Add the deposit, fit-out, moving, new signage, printing, utility connections, and downtime, plus a buffer for delays. Keep a budget and track actual spending.",
+      },
+      {
+        question: "How do I tell customers and suppliers?",
+        answer:
+          "Announce the new address and date early on your page, chat groups, receipts, and in the shop, share a map and photos, keep a sign at the old place, and tell suppliers, couriers, banks, and landlords.",
+      },
+      {
+        question: "What online details need updating?",
+        answer:
+          "Your address and hours on maps, directories, social pages, and your website, plus invoices, receipts, packaging, and email signatures. Use exactly the same name, address, and phone number everywhere.",
+      },
+      {
+        question: "How can I keep downtime short?",
+        answer:
+          "Plan a countdown with owners and deadlines, pack by zone and label every box, set up key items first, such as power, internet, and payments, and consider opening in stages.",
+      },
+      {
+        question: "What about the old premises and deposit?",
+        answer:
+          "Follow the lease on notice, repairs, and handover, take dated photos of the condition, ask for a written handover record and any deductions, and follow up on the deposit return in writing.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "在马来西亚把您的企业搬迁到新场所",
+        excerpt:
+          "搬迁可以带来更好的空间或更低的成本，但也可能失去找不到您的顾客。本指南帮助马来西亚中小企业比较真正的成本，检查新的租约和执照，规划时间表，通知顾客和相关机构，更新列表，安全地打包和搬运，缩短停业时间，并安顿下来。",
+        body: `搬迁企业不只是搬运箱子。顾客需要找到您，供应商需要正确的地址，您的执照和记录可能需要更新，而每一天关门或杂乱无章都会让您损失销售。规划得当的搬迁可以带来更好的空间、更好的位置或更低的成本。仓促的搬迁则可能失去那些根本找不到您的顾客。
+
+本指南将说明如何决定是否搬迁，比较真正的成本，检查新的租约和执照，规划时间表和预算，通知顾客、供应商和相关机构，更新您的列表，安全地打包和搬运，缩短停业时间，处理旧场所和押金，并在新地方安顿下来。
+
+这只是一般性信息，不构成法律、税务或专业建议。租约条款、执照、税务、保险和通知要求因企业和场所而异，并可能会改变，所以在您决定搬迁之前，请先向您的律师或顾问、房东以及相关机构确认细节。
+
+## 1. 决定是否搬迁以及何时搬迁
+
+### 知道您为什么想搬
+常见的原因包括需要更多空间、更好的位置、更低的租金、租约到期，或房东的决定。要弄清楚您自己的原因，因为它决定您要找什么。
+
+### 比较留下与搬迁
+包括租金、装修、搬迁成本、搬迁期间损失的销售，以及失去顾客的可能性。我们关于租用商业场所的指南说明了要检查什么。
+
+### 先与现任房东商量
+有时以更好的条件续租比搬迁更便宜。在做决定之前先问问有什么可能，并让任何新的报价以书面形式提出，以便公平地比较。
+
+### 测试新地点的需求
+查看人流、附近的商家、停车位，以及您的顾客是否容易到达。我们关于了解您的顾客的指南说明了如何检查。
+
+### 选择您的时机
+避免在最繁忙的季节搬迁。我们关于为节庆高峰和淡季做计划的指南说明了如何找到较清闲的时段。
+
+## 2. 检查新的租约、执照和成本
+
+### 仔细阅读租约
+检查租金、押金、租期、续约条款、谁负责维修，以及对招牌或用途的任何限制。在签字之前，请律师或顾问审阅。我们关于小型企业合同与条款的指南说明了基本知识。
+
+### 确认场所适合您的业务
+检查空间、公用设施和任何获准的用途是否符合您的业务，并向房东和地方政府询问您可能需要的批准。
+
+### 检查执照和注册
+您的执照和注册营业地址可能需要更新或重新申请。请向相关机构确认适用的规定。我们关于遵守 SSM 记录的指南说明了需要检查的一个方面。
+
+### 算清整体成本
+加上押金、装修、搬迁、新招牌、印刷、公用设施接通和停业损失。我们关于管理现金流的指南说明了如何规划这段空档。
+
+### 检查保险
+询问您的保险公司，您的保障在搬迁期间以及在新场所如何适用。我们关于商业保险的指南说明了该问什么。
+
+## 3. 规划时间表和预算
+
+### 建立倒计时
+从搬迁日期倒推，列出任务、负责人和期限，从签署租约到第一天营业。
+
+### 设定切实的预算
+加上一笔应付延误和意外的缓冲资金，并追踪您的花费。我们关于保存商业记录的指南说明了方法。
+
+### 决定停业时间
+选择是关门几天、在周末搬迁，还是短时间内同时运作两个地方。想一想怎样最能保护销售。
+
+### 分配角色
+决定由谁管理搬迁、谁打包、谁与供应商打交道以及谁处理顾客。我们关于授权和避免业主倦怠的指南说明了如何分担工作。
+
+### 保持一份总清单
+一份共享的清单可以防止任务被遗漏。随着搬迁日期临近，每隔几天与您的团队检视一次。
+
+## 4. 通知顾客、供应商和相关机构
+
+### 及早告诉顾客
+在您的页面、聊天群、收据和店内宣布新的地址和日期。我们关于在 WhatsApp 上服务顾客的指南说明了如何迅速联系他们。
+
+### 让变更容易跟上
+分享地图、新入口的照片和清楚的指引，并在旧地方保留一块指向新地方的告示一段时间。来到紧闭大门的熟客往往不会再试第二次。
+
+### 更新供应商和合作伙伴
+告诉供应商、快递公司、银行和房东新的地址和搬迁日期，并确认送货安排。
+
+### 通知正确的机构
+按要求更新您的注册地址以及任何执照或账户，并向每个机构确认步骤和时间。
+
+### 更新您的记录和材料
+在发票、报价单、收据、包装和电邮签名上更改地址。
+
+## 5. 更新您的线上形象
+
+### 更新您的列表
+在地图、目录、社交页面和您的网站上更正地址和营业时间。我们关于通过 Google 商家资料让本地顾客找到您的指南说明了方法。
+
+### 保持信息一致
+在各处使用完全相同的名称、地址和电话号码。差异会让顾客和搜索系统感到困惑。
+
+### 处理旧地点的线上信息
+在平台允许的情况下，把旧场所标记为已关闭或已搬迁，以免人们被引到错误的地方。
+
+### 更新您的目录列表
+您可以[浏览目录](/zh)看看其他马来西亚商家如何展示自己，并用您的新地址[创建免费的商家列表](/zh/signup)，让顾客在搬迁之后仍能找到您。
+
+### 宣布搬迁
+发布一则附有照片和欢迎优惠的简短公告，吸引人们前往新的地方。重新开业是顾客来看看有什么变化的好理由。
+
+## 6. 安全地打包和搬运
+
+### 按区域打包
+按区域打包存货和设备，并在每个箱子上标明内容和它在新地方的位置。这样可以省下日后数小时的寻找时间。
+
+### 保护易碎和贵重的物品
+使用适当的衬垫和容器，并由您自己或可信任的人搬运现金、记录和贵重物品。我们关于购买和维护商业设备的指南说明了如何保养您的机器。
+
+### 规划运输
+向不止一家搬运公司取得报价，确认他们涵盖什么，并以书面形式商定日期和进场时间。
+
+### 把必需品分开放
+打包一个装有第一天所需物品的箱子，例如收银机、充电器和清洁用品。
+
+### 拍照并建立清单
+在设备搬运之前拍照并保留一份清单，这样您可以检查是否全部到达，并支持任何索赔。卸货时逐项打勾，并在当天向搬运公司报告任何损坏。
+
+## 7. 缩短停业时间并处理旧场所
+
+### 按正确的顺序布置
+先安装关键的东西，例如电力、网络、付款和货架，并在备货之前测试。我们关于在马来西亚接受数字支付的指南说明了如何检查付款。
+
+### 必要时分阶段开业
+第一天以较少的品种开业，比长时间关门更好。
+
+### 让顾客知情
+发布进度和重新开业日期的更新，这样人们不会以为您永久关门了。
+
+### 妥善处理旧场所
+按租约处理通知、维修和交接，并拍下带日期的状况照片。我们关于假期停业和休息的指南说明了如何传达关门的消息。
+
+### 取回您的押金
+索取交接和任何扣款的书面记录，并以书面形式跟进押金的退还。
+
+## 8. 安顿下来并检讨
+
+### 走一遍新的布局
+查看顾客如何在空间中走动，并调整陈列和标识。我们关于店铺布局和视觉陈列的指南说明了如何改进。
+
+### 欢迎您的社群
+向邻居和附近的商家自我介绍。我们关于与地方政府和邻居合作的指南说明了如何建立良好的关系。
+
+> 搬迁成功的标志是顾客仍然能找到您，员工也知道该做什么，所以要及早告诉人们，保持您的信息一致，并检查没有任何东西被遗留。
+
+### 留意销售和反馈
+在最初几周追踪销售、上门的人数和投诉，并迅速解决问题。我们关于用关键绩效指标追踪业务表现的指南说明了方法。
+
+### 检讨您的收获
+记下哪些顺利、哪些不顺，让您下一次搬迁或扩张更容易。
+
+## 马来西亚中小企业在搬迁时常犯的错误
+
+- **没有及早告诉顾客。** 找不到您的人只会去别处，所以要提前很久宣布搬迁，并在旧地方保留告示。
+- **没有仔细检查就签署租约。** 隐藏的成本、限制或不适合的用途日后会造成伤害，所以要请人审阅并先确认执照。
+- **忘记更新线上列表和记录。** 错误的详情会把顾客和货物送到错误的地方，所以要一次性更新所有内容。
+
+## 从哪里开始
+
+- **本周：** 写下您为什么要搬，并比较留下与搬迁的全部成本。
+- **接下来：** 请顾问审阅新的租约，并确认执照、保险和批准。
+- **然后：** 建立倒计时、预算和总清单，并宣布搬迁。
+- **搬迁之后：** 更新列表，检查销售，并检讨您的收获。
+
+好的搬迁保护您的顾客、存货和现金。及早规划，清楚沟通，并保持您的信息一致，让人们仍然能找到您。`,
+        faqs: [
+          {
+            question: "我如何决定是否搬迁？",
+            answer:
+              "弄清楚您为什么想搬，比较留下与搬迁的全部成本，包括租金、装修、搬迁成本和损失的销售，与现任房东商量续租条件，并测试新地点的需求。",
+          },
+          {
+            question: "签署新租约之前我应该检查什么？",
+            answer:
+              "租金、押金、租期、续约条款、谁负责维修、对招牌或用途的限制，以及场所和获准的用途是否适合您的业务。在签字之前请律师或顾问审阅。",
+          },
+          {
+            question: "我需要更新执照和注册吗？",
+            answer:
+              "可能需要。您的执照和注册营业地址可能需要更新或重新申请，而规定因企业和场所而异。请向每个相关机构确认步骤和时间。",
+          },
+          {
+            question: "搬迁到底要花多少钱？",
+            answer:
+              "加上押金、装修、搬迁、新招牌、印刷、公用设施接通和停业损失，再加上应付延误的缓冲。制定预算并追踪实际花费。",
+          },
+          {
+            question: "我如何通知顾客和供应商？",
+            answer:
+              "及早在您的页面、聊天群、收据和店内宣布新的地址和日期，分享地图和照片，在旧地方保留告示，并告诉供应商、快递公司、银行和房东。",
+          },
+          {
+            question: "哪些线上信息需要更新？",
+            answer:
+              "您在地图、目录、社交页面和网站上的地址和营业时间，以及发票、收据、包装和电邮签名。在各处使用完全相同的名称、地址和电话号码。",
+          },
+          {
+            question: "我如何缩短停业时间？",
+            answer:
+              "制定带有负责人和期限的倒计时，按区域打包并给每个箱子贴标签，先布置电力、网络和付款等关键项目，并考虑分阶段开业。",
+          },
+          {
+            question: "旧场所和押金怎么办？",
+            answer:
+              "按租约处理通知、维修和交接，拍下带日期的状况照片，索取交接和任何扣款的书面记录，并以书面形式跟进押金的退还。",
+          },
+        ],
+      },
+      ms: {
+        title: "Berpindah atau Memindahkan Perniagaan Anda ke Premis Baharu di Malaysia",
+        excerpt:
+          "Perpindahan boleh membawa ruang yang lebih baik atau kos yang lebih rendah, tetapi ia juga boleh menyebabkan kehilangan pelanggan yang tidak dapat menemui anda. Panduan ini membantu PKS Malaysia membandingkan kos sebenar, menyemak sewaan dan lesen baharu, merancang garis masa, memberitahu pelanggan dan pihak berkuasa, mengemas kini penyenaraian, mengemas dan mengalih dengan selamat, memendekkan masa henti, dan menetap.",
+        body: `Memindahkan perniagaan anda lebih daripada mengangkat kotak. Pelanggan perlu menemui anda, pembekal memerlukan alamat yang betul, lesen dan rekod anda mungkin perlu dikemas kini, dan setiap hari anda tutup atau tidak teratur menelan kos jualan anda. Perpindahan yang dirancang dengan baik boleh membawa ruang yang lebih baik, lokasi yang lebih baik atau kos yang lebih rendah. Perpindahan yang tergesa-gesa boleh menyebabkan kehilangan pelanggan yang tidak dapat menemui anda.
+
+Panduan ini menunjukkan cara menentukan sama ada hendak berpindah, membandingkan kos sebenar, menyemak sewaan dan lesen baharu, merancang garis masa dan bajet, memberitahu pelanggan, pembekal dan pihak berkuasa, mengemas kini penyenaraian anda, mengemas dan mengalih dengan selamat, memendekkan masa henti, menguruskan premis lama dan deposit, dan menetap di tempat baharu.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau profesional. Terma sewaan, pelesenan, cukai, insurans dan keperluan pemberitahuan berbeza mengikut perniagaan dan premis dan boleh berubah, jadi sahkan butirannya dengan peguam atau penasihat anda, tuan tanah anda dan pihak berkuasa berkaitan sebelum anda berkomitmen untuk berpindah.
+
+## 1. Tentukan sama ada dan bila hendak berpindah
+
+### Ketahui mengapa anda mahu berpindah
+Sebab biasa termasuk lebih banyak ruang, lokasi yang lebih baik, sewa yang lebih rendah, sewaan yang tamat, atau keputusan tuan tanah. Jelaskan sebab anda, kerana ia menentukan apa yang anda cari.
+
+### Bandingkan kekal dengan berpindah
+Sertakan sewa, pengubahsuaian, kos berpindah, jualan yang hilang semasa perpindahan, dan kemungkinan kehilangan pelanggan. Panduan kami tentang menyewa premis komersial menerangkan apa yang perlu disemak.
+
+### Berbincang dengan tuan tanah semasa anda dahulu
+Kadangkala memperbaharui dengan terma yang lebih baik lebih murah daripada berpindah. Tanya apa yang mungkin sebelum anda membuat keputusan, dan dapatkan sebarang tawaran baharu secara bertulis supaya anda boleh membandingkannya dengan adil.
+
+### Uji permintaan di lokasi baharu
+Lihat lalu lintas pejalan kaki, perniagaan berdekatan, tempat letak kereta, dan sama ada pelanggan anda boleh sampai dengan mudah. Panduan kami tentang memahami pelanggan anda menerangkan cara menyemaknya.
+
+### Pilih masa anda
+Elakkan berpindah pada musim paling sibuk anda. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan cara mencari tempoh yang lebih tenang.
+
+## 2. Semak sewaan, lesen dan kos baharu
+
+### Baca sewaan dengan teliti
+Semak sewa, deposit, tempoh, terma pembaharuan, siapa yang membayar pembaikan, dan sebarang sekatan pada papan tanda atau penggunaan. Minta peguam atau penasihat menyemaknya sebelum anda menandatangani. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan asasnya.
+
+### Sahkan premis sesuai dengan perniagaan anda
+Semak bahawa ruang, utiliti dan sebarang penggunaan yang dibenarkan sesuai dengan apa yang anda lakukan, dan tanya tuan tanah serta majlis tempatan tentang kelulusan yang mungkin anda perlukan.
+
+### Semak lesen dan pendaftaran
+Lesen dan alamat perniagaan berdaftar anda mungkin perlu dikemas kini atau memerlukan permohonan baharu. Sahkan apa yang terpakai dengan pihak berkuasa berkaitan. Panduan kami tentang mematuhi rekod SSM menerangkan satu bidang untuk disemak.
+
+### Kira keseluruhan kos
+Tambah deposit, pengubahsuaian, perpindahan, papan tanda baharu, percetakan, sambungan utiliti dan masa henti. Panduan kami tentang menguruskan aliran tunai menerangkan cara merancang untuk jurang itu.
+
+### Semak insurans
+Tanya penanggung insurans anda bagaimana perlindungan anda terpakai semasa perpindahan dan di premis baharu. Panduan kami tentang insurans perniagaan menerangkan apa yang perlu ditanya.
+
+## 3. Rancang garis masa dan bajet
+
+### Bina kiraan detik
+Bekerja ke belakang dari tarikh perpindahan anda, senaraikan tugas dengan pemilik dan tarikh akhir, daripada menandatangani sewaan hingga hari pertama anda.
+
+### Tetapkan bajet yang realistik
+Sertakan penampan wang tambahan untuk kelewatan dan kejutan, dan jejaki apa yang anda belanjakan. Panduan kami tentang menyimpan rekod perniagaan menerangkan caranya.
+
+### Tentukan masa henti
+Pilih sama ada hendak tutup beberapa hari, berpindah pada hujung minggu, atau menjalankan kedua-dua tempat untuk tempoh singkat. Fikirkan apa yang paling melindungi jualan.
+
+### Tetapkan peranan
+Tentukan siapa yang menguruskan perpindahan, siapa yang mengemas, siapa yang berurusan dengan pembekal, dan siapa yang mengendalikan pelanggan. Panduan kami tentang mewakilkan tugas dan mengelakkan keletihan pemilik menerangkan cara berkongsi beban.
+
+### Simpan satu senarai induk
+Satu senarai semak yang dikongsi menghalang tugas daripada tercicir. Semak bersama pasukan anda setiap beberapa hari apabila tarikh perpindahan semakin dekat.
+
+## 4. Beritahu pelanggan, pembekal dan pihak berkuasa
+
+### Beritahu pelanggan awal
+Umumkan alamat dan tarikh baharu anda di halaman, kumpulan sembang, resit anda, dan di dalam kedai. Panduan kami tentang melayani pelanggan di WhatsApp menerangkan cara menghubungi mereka dengan cepat.
+
+### Jadikan perubahan mudah diikuti
+Kongsi peta, foto pintu masuk baharu, dan arah yang jelas, dan kekalkan papan tanda di tempat lama yang menunjuk ke tempat baharu untuk beberapa lama. Pelanggan tetap yang tiba di pintu yang tertutup sering tidak akan mencuba kali kedua.
+
+### Kemas kini pembekal dan rakan kongsi
+Beritahu pembekal, kurier, bank dan tuan tanah alamat baharu dan tarikh perpindahan, dan semak susunan penghantaran.
+
+### Maklumkan pihak berkuasa yang betul
+Kemas kini alamat berdaftar anda dan sebarang lesen atau akaun seperti yang dikehendaki, dan sahkan langkah dan masa dengan setiap pihak berkuasa.
+
+### Kemas kini rekod dan bahan anda
+Tukar alamat anda pada invois, sebut harga, resit, pembungkusan dan tandatangan e-mel.
+
+## 5. Kemas kini kehadiran dalam talian anda
+
+### Kemas kini penyenaraian anda
+Betulkan alamat dan waktu anda pada peta, direktori, halaman sosial dan laman web anda. Panduan kami tentang mudah ditemui secara tempatan dengan Profil Perniagaan Google menerangkan caranya.
+
+### Pastikan butiran konsisten
+Gunakan nama, alamat dan nombor telefon yang sama sepenuhnya di mana-mana. Perbezaan mengelirukan pelanggan dan sistem carian.
+
+### Uruskan lokasi lama dalam talian
+Tandakan premis lama sebagai ditutup atau dipindahkan di mana platform membenarkan, supaya orang tidak dihantar ke tempat yang salah.
+
+### Kemas kini penyenaraian direktori anda
+Anda boleh [layari direktori](/ms) untuk melihat bagaimana perniagaan Malaysia lain mempersembahkan diri, dan [cipta penyenaraian perniagaan percuma](/ms/signup) dengan alamat baharu anda supaya pelanggan boleh menemui anda selepas perpindahan.
+
+### Umumkan perpindahan
+Siarkan pengumuman ringkas dengan foto dan tawaran sambutan untuk menarik orang ke tempat baharu. Pembukaan semula ialah alasan yang baik untuk pelanggan datang melihat apa yang berubah.
+
+## 6. Kemas dan alih dengan selamat
+
+### Kemas mengikut zon
+Bungkus stok dan peralatan mengikut kawasan dan labelkan setiap kotak dengan kandungannya dan lokasi barunya. Ini menjimatkan berjam-jam mencari kemudian.
+
+### Lindungi barang rapuh dan bernilai
+Gunakan pelapik dan bekas yang sesuai, dan alihkan tunai, rekod dan barang berharga sendiri atau bersama orang yang dipercayai. Panduan kami tentang membeli dan menyelenggara peralatan perniagaan menerangkan cara menjaga mesin anda.
+
+### Rancang pengangkutan
+Dapatkan sebut harga daripada lebih daripada satu pengalih, sahkan apa yang mereka liputi, dan setujui tarikh serta waktu akses secara bertulis.
+
+### Asingkan barang penting
+Kemas satu kotak dengan barang yang anda perlukan pada hari pertama, seperti mesin tunai, pengecas dan bahan pembersihan.
+
+### Ambil foto dan buat inventori
+Ambil foto peralatan sebelum ia dialihkan dan simpan senarai, supaya anda boleh menyemak semuanya tiba dan menyokong sebarang tuntutan. Tandakan item apabila ia diturunkan, dan laporkan sebarang kerosakan kepada pengalih pada hari yang sama.
+
+## 7. Pendekkan masa henti dan uruskan premis lama
+
+### Sediakan mengikut urutan yang betul
+Pasang item utama dahulu, seperti kuasa, internet, pembayaran dan rak, dan uji sebelum anda mengisi stok. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan cara menyemak pembayaran.
+
+### Buka secara berperingkat jika perlu
+Julat yang lebih kecil pada hari pertama lebih baik daripada penutupan yang panjang.
+
+### Maklumkan pelanggan
+Siarkan kemas kini tentang kemajuan dan tarikh pembukaan semula supaya orang tidak menyangka anda telah tutup selama-lamanya.
+
+### Uruskan premis lama dengan betul
+Ikut sewaan tentang notis, pembaikan dan serah tugas, dan ambil foto keadaan yang bertarikh. Panduan kami tentang menutup kedai semasa cuti dan berehat menerangkan cara menyampaikan penutupan.
+
+### Dapatkan semula deposit anda
+Minta rekod bertulis tentang serah tugas dan sebarang potongan, dan buat susulan tentang pemulangan deposit secara bertulis.
+
+## 8. Menetap dan semak
+
+### Lihat reka letak baharu
+Semak bagaimana pelanggan bergerak dalam ruang itu, dan laraskan paparan serta papan tanda. Panduan kami tentang reka letak kedai dan paparan visual menerangkan cara memperbaikinya.
+
+### Alu-alukan komuniti anda
+Perkenalkan diri kepada jiran dan perniagaan berdekatan. Panduan kami tentang bekerja dengan pihak berkuasa tempatan dan jiran menerangkan cara membina hubungan yang baik.
+
+> Perpindahan berjaya apabila pelanggan masih boleh menemui anda dan kakitangan tahu apa yang perlu dilakukan, jadi beritahu orang awal, kekalkan butiran anda konsisten, dan semak bahawa tiada apa yang tertinggal.
+
+### Perhatikan jualan dan maklum balas
+Jejaki jualan, pelanggan yang datang dan aduan pada minggu-minggu pertama, dan betulkan masalah dengan segera. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan caranya.
+
+### Semak apa yang anda pelajari
+Catat apa yang berjalan lancar dan apa yang tidak, supaya perpindahan atau pengembangan anda yang seterusnya lebih mudah.
+
+## Kesilapan biasa PKS Malaysia semasa berpindah
+
+- **Tidak memberitahu pelanggan cukup awal.** Orang yang tidak dapat menemui anda hanya akan pergi ke tempat lain, jadi umumkan perpindahan lama sebelumnya dan kekalkan papan tanda di tempat lama.
+- **Menandatangani sewaan tanpa semakan yang teliti.** Kos tersembunyi, sekatan atau penggunaan yang tidak sesuai boleh merugikan kemudian, jadi minta ia disemak dan sahkan lesen dahulu.
+- **Lupa mengemas kini penyenaraian dalam talian dan rekod.** Butiran yang salah menghantar pelanggan dan penghantaran ke tempat yang salah, jadi kemas kini semuanya sekali gus.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Tulis mengapa anda berpindah, dan bandingkan kos penuh untuk kekal dan berpindah.
+- **Seterusnya:** Semak sewaan baharu dengan penasihat dan sahkan lesen, insurans dan kelulusan.
+- **Kemudian:** Bina kiraan detik, bajet dan senarai semak induk, dan umumkan perpindahan.
+- **Selepas berpindah:** Kemas kini penyenaraian, semak jualan, dan semak apa yang anda pelajari.
+
+Perpindahan yang baik melindungi pelanggan, stok dan tunai anda. Rancang awal, berkomunikasi dengan jelas, dan kekalkan butiran anda konsisten supaya orang masih boleh menemui anda.`,
+        faqs: [
+          {
+            question: "Bagaimana saya menentukan sama ada hendak berpindah?",
+            answer:
+              "Jelaskan mengapa anda mahu berpindah, bandingkan kos penuh untuk kekal dan berpindah, termasuk sewa, pengubahsuaian, kos berpindah dan jualan yang hilang, berbincang dengan tuan tanah semasa tentang terma pembaharuan, dan uji permintaan di lokasi baharu.",
+          },
+          {
+            question: "Apakah yang patut saya semak sebelum menandatangani sewaan baharu?",
+            answer:
+              "Sewa, deposit, tempoh, terma pembaharuan, siapa yang membayar pembaikan, sekatan pada papan tanda atau penggunaan, dan sama ada premis serta penggunaan yang dibenarkan sesuai dengan perniagaan anda. Minta peguam atau penasihat menyemaknya sebelum anda menandatangani.",
+          },
+          {
+            question: "Adakah saya perlu mengemas kini lesen dan pendaftaran saya?",
+            answer:
+              "Mungkin. Lesen dan alamat perniagaan berdaftar anda mungkin perlu dikemas kini atau memerlukan permohonan baharu, dan peraturan berbeza mengikut perniagaan dan premis. Sahkan langkah dan masa dengan setiap pihak berkuasa berkaitan.",
+          },
+          {
+            question: "Berapakah kos sebenar perpindahan?",
+            answer:
+              "Tambah deposit, pengubahsuaian, perpindahan, papan tanda baharu, percetakan, sambungan utiliti dan masa henti, serta penampan untuk kelewatan. Simpan bajet dan jejaki perbelanjaan sebenar.",
+          },
+          {
+            question: "Bagaimana saya memberitahu pelanggan dan pembekal?",
+            answer:
+              "Umumkan alamat dan tarikh baharu awal di halaman, kumpulan sembang, resit dan di dalam kedai, kongsi peta dan foto, kekalkan papan tanda di tempat lama, dan beritahu pembekal, kurier, bank dan tuan tanah.",
+          },
+          {
+            question: "Apakah butiran dalam talian yang perlu dikemas kini?",
+            answer:
+              "Alamat dan waktu anda pada peta, direktori, halaman sosial dan laman web anda, serta invois, resit, pembungkusan dan tandatangan e-mel. Gunakan nama, alamat dan nombor telefon yang sama sepenuhnya di mana-mana.",
+          },
+          {
+            question: "Bagaimana saya boleh memendekkan masa henti?",
+            answer:
+              "Rancang kiraan detik dengan pemilik dan tarikh akhir, kemas mengikut zon dan labelkan setiap kotak, sediakan item utama dahulu, seperti kuasa, internet dan pembayaran, dan pertimbangkan membuka secara berperingkat.",
+          },
+          {
+            question: "Bagaimana dengan premis lama dan deposit?",
+            answer:
+              "Ikut sewaan tentang notis, pembaikan dan serah tugas, ambil foto keadaan yang bertarikh, minta rekod bertulis tentang serah tugas dan sebarang potongan, dan buat susulan tentang pemulangan deposit secara bertulis.",
+          },
+        ],
+      },
+    },
+  },
 ];
