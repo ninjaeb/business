@@ -15,21 +15,22 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Planning a Grand Opening for Your New Shop, Cafe, or Clinic in Malaysia**
-   — Why a good opening builds early momentum, setting a realistic
-   budget and date, checking licences and readiness first (to hedge,
-   confirm local licensing and any opening-day rules with the relevant
-   authority), building anticipation before opening day, soft opening
-   versus big launch, offers that do not hurt margins, cultural
-   considerations and traditions, staffing and stock for the first
-   weeks, collecting contacts and feedback, photos and follow-up
-   content, and reviewing results afterwards.
+1. **Pricing Your Time: Hourly Rates, Retainers, and Project Fees for Malaysian Service Providers**
+   — Why underpricing time is a common trap, working out what an hour
+   really costs (including unbilled time, tools and slack periods),
+   choosing between hourly, fixed project and monthly retainer pricing,
+   scoping work and setting boundaries, handling revisions and extra
+   requests, deposits and milestone payments, raising rates with
+   existing clients, writing clear quotes, tracking time, and reviewing
+   which work is profitable (to hedge, confirm tax and invoicing points
+   with an adviser).
 
-2. **Moving or Relocating Your Business to New Premises in Malaysia**
-   — Why and when to move, comparing the cost of staying with the cost
-   of moving, checking the new lease and licences (to hedge, confirm
-   lease, licensing and tax details with an adviser and the relevant
-   authority), planning the timeline and budget, telling customers,
-   suppliers and authorities your new address, updating online
-   listings, packing and moving stock and equipment safely, minimising
-   downtime, handling the old premises and deposit, and settling in.
+2. **Managing Queues, Waiting Times, and Peak-Hour Crowds in Your Shop or Cafe**
+   — Why waiting time shapes customer experience, measuring peak hours
+   and how long customers actually wait, simple layout and signage fixes,
+   staffing and scheduling for the rush, speeding up ordering and
+   payment, pre-orders, numbered tickets or simple booking, keeping
+   waiting customers informed and comfortable, handling walk-aways and
+   complaints, safe crowd management in small premises (to hedge,
+   confirm any occupancy or safety rules with the local council or
+   relevant authority), and reviewing results.
