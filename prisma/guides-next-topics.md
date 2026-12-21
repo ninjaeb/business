@@ -15,22 +15,21 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Pricing Your Time: Hourly Rates, Retainers, and Project Fees for Malaysian Service Providers**
-   — Why underpricing time is a common trap, working out what an hour
-   really costs (including unbilled time, tools and slack periods),
-   choosing between hourly, fixed project and monthly retainer pricing,
-   scoping work and setting boundaries, handling revisions and extra
-   requests, deposits and milestone payments, raising rates with
-   existing clients, writing clear quotes, tracking time, and reviewing
-   which work is profitable (to hedge, confirm tax and invoicing points
-   with an adviser).
+1. **Raising Your Prices Without Losing Customers: Handling Rising Costs in Malaysia**
+   — Why rising costs squeeze margins, spotting when a price rise is due,
+   working out how much you really need, deciding between raising
+   prices, shrinking portions, or changing the offer, timing and
+   announcing the change, explaining value honestly, protecting loyal
+   customers, handling pushback, testing small increases, price
+   display and honesty (to hedge, confirm price display, tax and
+   consumer rules with the relevant authority), and reviewing the
+   effect on sales.
 
-2. **Managing Queues, Waiting Times, and Peak-Hour Crowds in Your Shop or Cafe**
-   — Why waiting time shapes customer experience, measuring peak hours
-   and how long customers actually wait, simple layout and signage fixes,
-   staffing and scheduling for the rush, speeding up ordering and
-   payment, pre-orders, numbered tickets or simple booking, keeping
-   waiting customers informed and comfortable, handling walk-aways and
-   complaints, safe crowd management in small premises (to hedge,
-   confirm any occupancy or safety rules with the local council or
-   relevant authority), and reviewing results.
+2. **Understanding Profit Margins and Break-Even Points for Malaysian SMEs**
+   — Why sales are not profit, gross versus net margin in plain
+   language, fixed and variable costs, working out your break-even
+   point for a month and for a single product, using margins to decide
+   prices and promotions, spotting which products or services make or
+   lose money, simple worksheets or spreadsheets, common mistakes such
+   as forgetting your own pay, and reviewing the numbers regularly (to
+   hedge, confirm accounting and tax treatment with an accountant).

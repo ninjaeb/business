@@ -80377,4 +80377,1296 @@ Perpindahan yang baik melindungi pelanggan, stok dan tunai anda. Rancang awal, b
       },
     },
   },
+  {
+    slug: "pricing-your-time-hourly-rates-retainers-and-project-fees-for-malaysian-service-providers",
+    title: "Pricing Your Time: Hourly Rates, Retainers, and Project Fees for Malaysian Service Providers",
+    seoTitle: "Pricing Your Time: Hourly, Retainer and Project Fees",
+    seoDescription:
+      "Price your time with confidence: find your real hourly cost, choose hourly, project or retainer fees, scope work, take deposits and raise rates fairly.",
+    coverImage: {
+      file: "pricing-your-time-hourly-rates-retainers-and-project-fees-for-malaysian-service-providers-cover.webp",
+      mimeType: "image/webp",
+      alt: "A man in a dark collarless shirt speaking across a dark table to a woman seen from behind, with a grey laptop and papers on the table and a blank whiteboard on the wall behind him",
+      altTranslations: {
+        zh: "一位身穿深色无领衬衫的男士隔着深色桌子与一位背对镜头的女士交谈，桌上有一台灰色笔记本电脑和文件，身后的墙上挂着一块空白白板",
+        ms: "Seorang lelaki berkemeja gelap tanpa kolar bercakap merentasi meja gelap kepada seorang wanita yang dilihat dari belakang, dengan komputer riba kelabu dan kertas di atas meja serta papan putih kosong di dinding di belakangnya",
+      },
+    },
+    contentImages: {
+      desk: {
+        file: "pricing-your-time-hourly-rates-retainers-and-project-fees-for-malaysian-service-providers-desk.webp",
+        mimeType: "image/webp",
+        alt: "A woman's hands typing on a laptop at a blue table, with an open notebook, a white cup and saucer and a vase of cream roses beside her",
+        altTranslations: {
+          zh: "一位女士的双手在蓝色桌子上的笔记本电脑上打字，旁边有一本打开的笔记本、一套白色杯碟和一瓶奶油色玫瑰",
+          ms: "Tangan seorang wanita menaip pada komputer riba di meja biru, dengan buku nota terbuka, cawan dan piring putih serta pasu ros berwarna krim di sebelahnya",
+        },
+        after: "Record how long each type of job really takes, including the small tasks that never appear on an invoice.",
+        afterTranslations: {
+          zh: "记录每一类工作真正花多长时间，包括那些从不出现在发票上的小任务。",
+          ms: "Rekodkan berapa lama setiap jenis kerja sebenarnya mengambil masa, termasuk tugas kecil yang tidak pernah muncul pada invois.",
+        },
+      },
+    },
+    excerpt:
+      "When you sell your time, guessing a price quietly eats your income through hours you never bill. This guide helps Malaysian service providers work out what an hour really costs, choose between hourly, project, and retainer pricing, scope work clearly, handle changes, take deposits, raise rates fairly, and track which work pays.",
+    body: `If you sell your time, such as a consultant, designer, tutor, therapist, photographer, or technician, pricing is not just a number. It decides how much of your week you can sell, how stressed you feel, and whether a busy month actually leaves you with money. Many service providers set a price by guessing what the market will bear, then find that the hours they never billed are quietly eating their income.
+
+This guide shows how to work out what an hour really costs, choose between hourly, project, and retainer pricing, scope work clearly, handle changes and extra requests, take deposits, raise rates with existing clients, write clear quotes, track your time, and review which work is worth doing.
+
+This is general information, not legal, tax, or accounting advice. Tax, invoicing, registration, and contract rules can change and depend on your business structure and the kind of work you do, so confirm the details with an accountant or the relevant authority before you set your prices.
+
+## 1. Understand why pricing your time is hard
+
+### You sell hours you cannot get back
+Unlike stock, an unsold hour is gone for good. Every hour you work for too little is an hour you could have sold for more.
+
+### Not all hours are billable
+Emails, quotes, travel, learning, admin, and chasing payments all take time that no client pays for. Your price must cover them.
+
+### Comparing yourself to others can mislead
+Another provider's rate may not cover your costs, experience, or goals. Use it as one reference, not as the answer.
+
+### Low prices attract the wrong clients
+Very cheap work can bring clients who demand the most and value the least. Our guide on pricing products and services in Malaysia explains how value shapes price.
+
+### Your price sends a message
+A confident, clear price signals quality, while a vague or constantly changing one signals doubt. Clients often trust a firm, well-explained price more than a bargain.
+
+## 2. Work out what an hour really costs
+
+### Start with the income you need
+Add up what you need to earn in a year after your costs, including your own living costs, savings, and a margin for tax, then work backwards. Our guide on keeping business records explains how to find your real costs.
+
+### Add your business costs
+Include software, equipment, insurance, transport, training, marketing, and anything else you pay for to do the work. Our guide on business insurance explains one cost to check.
+
+### Count only the billable hours
+Estimate how many hours a week you can realistically bill, after admin, sales, and rest. This is usually far fewer than the hours you work.
+
+### Divide to find a floor
+Divide the money you need by the hours you can bill. That gives a minimum hourly figure below which you lose money.
+
+### Add a margin
+A price at the floor leaves nothing for slow months or growth, so add a margin for profit and for the unexpected. Review the figure whenever your costs or your skills change.
+
+## 3. Choose a pricing model
+
+### Hourly pricing
+Charging by the hour is simple and fair when the scope is unclear, but it can reward slowness and make clients nervous about the total.
+
+### Fixed project pricing
+A set price for a defined result suits work you can scope well. It rewards efficiency, but you carry the risk if the work takes longer.
+
+### Monthly retainers
+A regular monthly fee for an agreed amount of work gives you steadier income and clients easier access. Our guide on subscription and membership models explains regular billing.
+
+### Package or tiered pricing
+Offering a few clear packages, such as basic, standard, and premium, helps clients choose and makes your work easier to explain.
+
+### Mix models where it helps
+You might price a project at a fixed fee but charge hourly for extras, or offer a retainer with a set number of hours.
+
+## 4. Scope the work and set boundaries
+
+### Write down what is included
+List the tasks, deliverables, number of revisions, timeline, and what the client must provide. Our guide on quotations, proposals, and written estimates explains how.
+
+### Say what is not included
+Name common extras, such as extra rounds of changes, rush work, travel, or additional meetings, and say how they are charged.
+
+### Agree how changes are handled
+Explain that changes to scope will change the price or timeline, and ask for approval in writing before you do extra work.
+
+### Set communication rules
+Say when you are available, how fast you reply, and how the client should send requests.
+
+### Write it down
+Put the main terms in a short agreement. Our guide on contracts and terms for small businesses explains the basics, and a legal adviser can check it.
+
+## 5. Handle revisions, extra requests, and scope creep
+
+### Notice scope creep early
+A small extra request here and there can add up to many unpaid hours. Point out the extra work politely when it first appears.
+
+### Give clients a clear choice
+Offer to do the extra work for an additional fee, swap it for something in the original scope, or leave it for later.
+
+### Use revision limits
+Include a set number of revisions, and charge for more. This keeps feedback focused.
+
+### Keep a record of requests
+Save emails or messages that show what was agreed and when, so that any disagreement can be settled calmly.
+
+### Learn from every project
+Note where scope grew, and improve your next quote. After a few projects you will see which questions to ask clients before you price the work.
+
+## 6. Take deposits and use milestone payments
+
+### Ask for a deposit
+A deposit before work starts shows commitment, covers early costs, and reduces the risk of non-payment. Our guide on invoicing basics explains how to bill clearly.
+
+### Split larger projects into milestones
+Tie payments to stages, such as after the first draft and on delivery, so you are never far ahead of what you have been paid.
+
+> The price you quote is only worth what you actually collect, so agree the scope, the deposit, and the payment dates in writing before you start work.
+
+### State the payment terms
+Say when invoices are due, how clients can pay, and what happens if payment is late. Our guide on accepting digital payments in Malaysia explains options.
+
+### Follow up politely and promptly
+Send reminders on time, and keep a calm, friendly tone. Most late payments are forgetfulness, and a prompt, polite reminder usually solves them.
+
+### Confirm tax and invoicing requirements
+How you must invoice and whether tax applies can depend on your situation, so check with an accountant. Our guide on e-invoicing in Malaysia explains one area to check.
+
+## 7. Raise your rates and write clear quotes
+
+### Review your rates regularly
+Costs rise and your skills grow, so look at your pricing at least once a year.
+
+### Give existing clients notice
+Tell them in advance, explain briefly why, and apply the new rate to new work from a clear date.
+
+### Offer choices when you can
+Give clients the option of a package that fits their budget, rather than only a single price.
+
+### Write quotes that are easy to approve
+Keep them short, state the price and what is included, and give a clear next step. Our guide on winning corporate customers explains how to present to businesses.
+
+### Do not apologise for your price
+Explain the value calmly, and be ready to say no to work that does not fit.
+
+## 8. Track your time and review what pays
+
+### Track your time honestly
+Record how long each type of job really takes, including the small tasks that never appear on an invoice. A simple timer or notebook is enough.
+
+### Work out the real hourly rate
+Divide what you earned on a job by the hours you actually spent. You may find that some clients or services pay far less than others.
+
+### Decide what to keep, change, or drop
+Raise prices on work that takes longer than expected, improve the process on work that is slow, and stop work that does not pay. Our guide on weekly planning and time management explains how to protect your time.
+
+### Protect your capacity
+Do not fill every hour. Leave room for admin, sales, and rest, so that your quality does not slip.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants and advisers near you, and [create a free business listing](/en/signup) so that clients can find you and see what you offer.
+
+## Common mistakes Malaysian service providers make when pricing their time
+
+- **Pricing by guesswork.** Without knowing your costs and billable hours, you may charge less than you need, so work out your floor first.
+- **Letting scope grow for free.** Unpaid extras quietly cut your real hourly rate, so write down the scope and charge for changes.
+- **Never raising rates.** Costs rise every year, so review your pricing regularly and give clients fair notice.
+
+## Where to start
+
+- **This week:** Work out the income you need and the billable hours you realistically have, and find your floor.
+- **Next:** Choose a pricing model and write a short scope for your main service.
+- **Then:** Add deposits and payment dates to your quotes.
+- **Every month:** Track your time, check your real hourly rate, and adjust.
+
+Pricing your time well means valuing it clearly, protecting it with a good scope, and collecting what you earn. Know your numbers, write things down, and review your rates often.`,
+    faqs: [
+      {
+        question: "Why is pricing my time so hard?",
+        answer:
+          "An unsold hour is gone for good, not all hours are billable, and low prices tend to attract demanding clients. Emails, quotes, travel, admin, and chasing payments all take unpaid time that your price must cover.",
+      },
+      {
+        question: "How do I work out my hourly rate?",
+        answer:
+          "Add up the income you need after costs, add your business costs, divide by the hours you can realistically bill after admin and rest, and add a margin for slow months and the unexpected. The result is a floor below which you lose money.",
+      },
+      {
+        question: "Should I charge hourly, by project, or on retainer?",
+        answer:
+          "Hourly suits unclear scope, fixed project pricing suits well-defined work and rewards efficiency, and retainers give steadier income for ongoing work. Packages or a mix of models can also work.",
+      },
+      {
+        question: "How do I avoid scope creep?",
+        answer:
+          "Write down what is included, name common extras and how they are charged, limit revisions, agree changes in writing before extra work, and point out extra requests politely when they first appear.",
+      },
+      {
+        question: "Should I take a deposit?",
+        answer:
+          "Yes, a deposit before work starts shows commitment, covers early costs, and reduces the risk of non-payment. For larger projects, tie further payments to milestones and state your payment terms clearly.",
+      },
+      {
+        question: "How do I raise my rates with existing clients?",
+        answer:
+          "Review your rates at least once a year, give clients advance notice, explain briefly why, apply the new rate to new work from a clear date, and offer package choices where you can.",
+      },
+      {
+        question: "What should a good quote include?",
+        answer:
+          "The price, what is included and not included, the timeline, revision limits, payment terms, and a clear next step. Keep it short and easy to approve.",
+      },
+      {
+        question: "How do I know which work is worth doing?",
+        answer:
+          "Track your time on each job, divide what you earned by the hours you actually spent, and compare. Raise prices on work that takes longer than expected, improve slow processes, and drop work that does not pay.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "为时间定价：马来西亚服务提供者的按小时费率、月度预付和项目费用",
+        excerpt:
+          "当您出售自己的时间时，凭猜测定价会通过那些从未收费的时间悄悄吞噬您的收入。本指南帮助马来西亚服务提供者算出一小时真正的成本，在按小时、按项目和按月预付定价之间做出选择，清楚地界定范围，处理变更，收取订金，公平地调涨费率，并追踪哪些工作赚钱。",
+        body: `如果您出售的是自己的时间，例如顾问、设计师、导师、治疗师、摄影师或技术员，定价就不只是一个数字。它决定您每周能出售多少时间，您承受多大压力，以及忙碌的一个月是否真的让您赚到钱。许多服务提供者靠猜测市场能承受的价格来定价，却发现那些从未收费的时间正悄悄吞噬他们的收入。
+
+本指南将说明如何算出一小时真正的成本，在按小时、按项目和按月预付定价之间做出选择，清楚地界定工作范围，处理变更和额外要求，收取订金，向现有客户调涨费率，撰写清楚的报价，追踪您的时间，并检讨哪些工作值得做。
+
+这只是一般性信息，不构成法律、税务或会计建议。税务、开发票、注册和合同的规定可能会改变，并取决于您的企业结构和所做的工作类型，所以在您定价之前，请先向会计师或相关机构确认细节。
+
+## 1. 了解为什么为时间定价很难
+
+### 您出售的是无法挽回的时间
+与存货不同，没有卖出的一个小时就永远消失了。您每为太低的报酬工作一个小时，就是少卖了一个本可以卖得更高的小时。
+
+### 并非所有的时间都可收费
+电邮、报价、路上往返、学习、行政工作和追款都要花时间，却没有客户为此付费。您的价格必须涵盖这些时间。
+
+### 与别人比较可能会误导
+另一位服务提供者的费率未必涵盖您的成本、经验或目标。把它当作参考之一，而不是答案。
+
+### 低价会吸引错误的客户
+非常便宜的工作可能带来要求最多却最不看重的客户。我们关于马来西亚产品与服务定价的指南说明了价值如何塑造价格。
+
+### 您的价格传达一种信息
+自信而清楚的价格显示品质，而含糊或不断变动的价格则显示犹豫。客户往往更信任坚定而解释清楚的价格，而不是便宜货。
+
+## 2. 算出一小时真正的成本
+
+### 从您需要的收入开始
+算出您一年在扣除成本之后需要赚多少，包括您自己的生活费、储蓄以及税务的余地，然后倒推。我们关于保存商业记录的指南说明了如何找出您真正的成本。
+
+### 加上您的业务成本
+包括软件、设备、保险、交通、培训、营销，以及为了做这份工作而付出的其他任何费用。我们关于商业保险的指南说明了需要检查的一项成本。
+
+### 只计算可收费的时间
+估算在扣除行政、销售和休息之后，您每周实际上能收费的小时数。这通常远少于您工作的小时数。
+
+### 相除得出底线
+把您需要的金额除以您能收费的小时数。这就得出一个最低的每小时数字，低于它您就会亏本。
+
+### 加上利润空间
+定在底线的价格不会给淡月或成长留下任何空间，所以要为利润和意外加上一点余地。每当成本或技能有变化时，就重新检视这个数字。
+
+## 3. 选择定价模式
+
+### 按小时定价
+按小时收费简单，在范围不清楚时也公平，但可能奖励缓慢，并让客户对总额感到紧张。
+
+### 固定项目定价
+为明确的成果订下固定价格，适合您能清楚界定范围的工作。它奖励效率，但如果工作花的时间更长，风险由您承担。
+
+### 按月预付
+为约定数量的工作每月收取固定费用，能给您更稳定的收入，也让客户更容易联系您。我们关于订阅和会员模式的指南说明了定期收费。
+
+### 套餐或分级定价
+提供几个清楚的套餐，例如基本、标准和高级，有助于客户选择，也让您的工作更容易解释。
+
+### 在有帮助时混合模式
+您可以用固定费用为项目定价，额外的部分则按小时收费，或者提供含有固定小时数的月度预付方案。
+
+## 4. 界定工作范围并设定界限
+
+### 写下包含什么
+列出任务、交付成果、修改次数、时间表以及客户必须提供什么。我们关于报价单、提案和书面估价的指南说明了方法。
+
+### 说明不包含什么
+点出常见的额外项目，例如额外几轮修改、加急工作、交通或额外的会议，并说明如何收费。
+
+### 商定如何处理变更
+解释范围的变更会改变价格或时间表，并在做额外工作之前要求以书面形式批准。
+
+### 设定沟通规则
+说明您何时有空、回复多快，以及客户应如何提出要求。
+
+### 写下来
+把主要条款写成简短的协议。我们关于小型企业合同与条款的指南说明了基本知识，法律顾问也可以帮您检查。
+
+## 5. 处理修改、额外要求和范围蔓延
+
+### 及早察觉范围蔓延
+这里一个、那里一个的小额外要求，可能累积成许多没有报酬的小时。额外工作一出现，就礼貌地指出来。
+
+### 给客户清楚的选择
+提出以额外费用完成额外工作，用它来交换原范围中的某项，或留待以后处理。
+
+### 使用修改次数的限制
+包含固定的修改次数，更多的要收费。这能让反馈保持集中。
+
+### 保留要求的记录
+保存能显示约定了什么以及何时约定的电邮或信息，这样任何分歧都能冷静地解决。
+
+### 从每个项目中学习
+记下范围在哪里扩大了，并改进您的下一份报价。几个项目之后，您就会知道在为工作定价之前该问客户哪些问题。
+
+## 6. 收取订金并使用阶段性付款
+
+### 要求订金
+工作开始之前的订金显示承诺，涵盖早期成本，并降低不付款的风险。我们关于开发票基础知识的指南说明了如何清楚地收费。
+
+### 把较大的项目分成阶段
+把付款与各个阶段挂钩，例如初稿之后和交付时，这样您的工作永远不会领先于您已收到的款项太远。
+
+> 您报出的价格只值您实际收到的部分，所以在开始工作之前，要以书面形式商定范围、订金和付款日期。
+
+### 说明付款条款
+说明发票何时到期、客户如何付款，以及付款延迟会怎样。我们关于在马来西亚接受数字支付的指南说明了各种选择。
+
+### 礼貌而及时地跟进
+按时发出提醒，并保持冷静友善的语气。大多数延迟付款只是因为忘记，及时而礼貌的提醒通常就能解决。
+
+### 确认税务和开发票的要求
+您必须如何开发票以及是否适用税项可能取决于您的情况，所以请向会计师查询。我们关于马来西亚电子发票的指南说明了需要检查的一个方面。
+
+## 7. 调涨费率并撰写清楚的报价
+
+### 定期检视您的费率
+成本在上升，您的技能也在成长，所以至少每年检视一次您的定价。
+
+### 向现有客户发出通知
+提前告诉他们，简短地解释原因，并从一个明确的日期起对新的工作适用新费率。
+
+### 尽可能提供选择
+让客户可以选择适合他们预算的套餐，而不是只有单一价格。
+
+### 撰写容易获批的报价
+保持简短，说明价格和包含的内容，并给出清楚的下一步。我们关于争取企业客户的指南说明了如何向企业展示。
+
+### 不要为您的价格道歉
+冷静地解释价值，并准备好对不适合的工作说不。
+
+## 8. 追踪您的时间并检讨什么赚钱
+
+### 诚实地追踪您的时间
+记录每一类工作真正花多长时间，包括那些从不出现在发票上的小任务。一个简单的计时器或笔记本就够了。
+
+### 算出真正的每小时费率
+把您在一项工作上赚到的钱除以您实际花的小时数。您可能发现有些客户或服务的报酬远低于其他的。
+
+### 决定保留、改变还是放弃
+对花的时间比预期长的工作提高价格，改善缓慢工作的流程，并停止不赚钱的工作。我们关于每周规划和时间管理的指南说明了如何保护您的时间。
+
+### 保护您的承载量
+不要把每一个小时都排满。为行政、销售和休息留出空间，这样您的品质才不会下滑。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的会计师和顾问，并[创建免费的商家列表](/zh/signup)，让客户能够找到您并看到您提供什么。
+
+## 马来西亚服务提供者在为时间定价时常犯的错误
+
+- **凭猜测定价。** 如果不知道自己的成本和可收费的小时数，您收的可能比需要的少，所以先算出您的底线。
+- **让范围免费扩大。** 没有报酬的额外工作悄悄拉低您真正的每小时费率，所以要写下范围并为变更收费。
+- **从不调涨费率。** 成本每年都在上升，所以要定期检视定价，并给客户合理的通知。
+
+## 从哪里开始
+
+- **本周：** 算出您需要的收入和实际拥有的可收费小时数，并找出您的底线。
+- **接下来：** 选择定价模式，并为您的主要服务写一份简短的范围说明。
+- **然后：** 在您的报价中加入订金和付款日期。
+- **每个月：** 追踪您的时间，检查真正的每小时费率，并加以调整。
+
+为时间好好定价，意味着清楚地重视它，用良好的范围保护它，并收到您所赚的钱。了解您的数字，把事情写下来，并经常检讨您的费率。`,
+        faqs: [
+          {
+            question: "为时间定价为什么这么难？",
+            answer:
+              "没有卖出的一个小时就永远消失了，并非所有的时间都可收费，而低价往往吸引要求苛刻的客户。电邮、报价、路上往返、行政工作和追款都要花没有报酬的时间，您的价格必须涵盖这些。",
+          },
+          {
+            question: "我如何算出我的每小时费率？",
+            answer:
+              "算出扣除成本后您需要的收入，加上您的业务成本，除以在扣除行政和休息之后您实际能收费的小时数，再为淡月和意外加上利润空间。结果就是一条底线，低于它您就会亏本。",
+          },
+          {
+            question: "我应该按小时、按项目还是按月预付收费？",
+            answer:
+              "按小时适合范围不清楚的情况，固定项目定价适合明确的工作并奖励效率，月度预付则为持续的工作带来更稳定的收入。套餐或混合模式也可行。",
+          },
+          {
+            question: "我如何避免范围蔓延？",
+            answer:
+              "写下包含什么，点出常见的额外项目及其收费方式，限制修改次数，在做额外工作之前以书面形式商定变更，并在额外要求一出现时就礼貌地指出来。",
+          },
+          {
+            question: "我应该收订金吗？",
+            answer:
+              "应该，工作开始之前的订金显示承诺，涵盖早期成本，并降低不付款的风险。对于较大的项目，把后续付款与阶段挂钩，并清楚地说明您的付款条款。",
+          },
+          {
+            question: "我如何向现有客户调涨费率？",
+            answer:
+              "至少每年检视一次您的费率，提前通知客户，简短地解释原因，从一个明确的日期起对新工作适用新费率，并尽可能提供套餐选择。",
+          },
+          {
+            question: "好的报价应该包含什么？",
+            answer:
+              "价格、包含和不包含的内容、时间表、修改次数限制、付款条款以及清楚的下一步。保持简短并容易获批。",
+          },
+          {
+            question: "我怎么知道哪些工作值得做？",
+            answer:
+              "追踪每项工作所花的时间，把您赚到的钱除以实际花的小时数并加以比较。对花的时间比预期长的工作提高价格，改善缓慢的流程，并放弃不赚钱的工作。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menetapkan Harga Masa Anda: Kadar Sejam, Pengekal dan Yuran Projek untuk Penyedia Perkhidmatan Malaysia",
+        excerpt:
+          "Apabila anda menjual masa anda, meneka harga diam-diam memakan pendapatan anda melalui jam yang tidak pernah dibilkan. Panduan ini membantu penyedia perkhidmatan Malaysia mengira kos sebenar satu jam, memilih antara harga mengikut jam, projek dan pengekal, menentukan skop dengan jelas, mengendalikan perubahan, mengambil deposit, menaikkan kadar dengan adil, dan menjejaki kerja mana yang membawa bayaran.",
+        body: `Jika anda menjual masa anda, seperti perunding, pereka, tutor, ahli terapi, jurugambar atau juruteknik, penetapan harga bukan sekadar satu nombor. Ia menentukan berapa banyak minggu anda boleh dijual, betapa tertekan perasaan anda, dan sama ada bulan yang sibuk benar-benar meninggalkan wang untuk anda. Ramai penyedia perkhidmatan menetapkan harga dengan meneka apa yang pasaran sanggup tanggung, kemudian mendapati jam yang tidak pernah dibilkan diam-diam memakan pendapatan mereka.
+
+Panduan ini menunjukkan cara mengira kos sebenar satu jam, memilih antara harga mengikut jam, projek dan pengekal, menentukan skop kerja dengan jelas, mengendalikan perubahan dan permintaan tambahan, mengambil deposit, menaikkan kadar dengan pelanggan sedia ada, menulis sebut harga yang jelas, menjejaki masa anda, dan menyemak kerja mana yang berbaloi.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau perakaunan. Peraturan cukai, pengeluaran invois, pendaftaran dan kontrak boleh berubah dan bergantung pada struktur perniagaan anda serta jenis kerja yang anda lakukan, jadi sahkan butirannya dengan akauntan atau pihak berkuasa berkaitan sebelum anda menetapkan harga anda.
+
+## 1. Fahami mengapa menetapkan harga masa itu sukar
+
+### Anda menjual jam yang tidak boleh diperoleh semula
+Tidak seperti stok, satu jam yang tidak terjual hilang selama-lamanya. Setiap jam anda bekerja dengan bayaran terlalu rendah ialah satu jam yang boleh anda jual dengan harga lebih tinggi.
+
+### Bukan semua jam boleh dibilkan
+E-mel, sebut harga, perjalanan, belajar, kerja pentadbiran dan mengejar bayaran semuanya memakan masa yang tiada pelanggan bayar. Harga anda mesti menampungnya.
+
+### Membandingkan diri dengan orang lain boleh mengelirukan
+Kadar penyedia lain mungkin tidak menampung kos, pengalaman atau matlamat anda. Gunakannya sebagai satu rujukan, bukan jawapan.
+
+### Harga rendah menarik pelanggan yang salah
+Kerja yang sangat murah boleh membawa pelanggan yang menuntut paling banyak dan menghargai paling sedikit. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan bagaimana nilai membentuk harga.
+
+### Harga anda menghantar mesej
+Harga yang yakin dan jelas menandakan kualiti, manakala harga yang kabur atau sentiasa berubah menandakan keraguan. Pelanggan sering lebih mempercayai harga yang tegas dan diterangkan dengan baik daripada harga murah.
+
+## 2. Kira kos sebenar satu jam
+
+### Mulakan dengan pendapatan yang anda perlukan
+Jumlahkan apa yang anda perlu peroleh dalam setahun selepas kos anda, termasuk kos sara hidup sendiri, simpanan dan ruang untuk cukai, kemudian bekerja ke belakang. Panduan kami tentang menyimpan rekod perniagaan menerangkan cara mencari kos sebenar anda.
+
+### Tambah kos perniagaan anda
+Sertakan perisian, peralatan, insurans, pengangkutan, latihan, pemasaran, dan apa-apa lagi yang anda bayar untuk melakukan kerja itu. Panduan kami tentang insurans perniagaan menerangkan satu kos untuk disemak.
+
+### Kira hanya jam yang boleh dibilkan
+Anggarkan berapa jam seminggu yang anda boleh bilkan dengan realistik, selepas kerja pentadbiran, jualan dan rehat. Ini biasanya jauh lebih sedikit daripada jam yang anda bekerja.
+
+### Bahagi untuk mencari paras terendah
+Bahagikan wang yang anda perlukan dengan jam yang boleh anda bilkan. Itu memberi angka minimum sejam yang di bawahnya anda rugi.
+
+### Tambah margin
+Harga pada paras terendah tidak meninggalkan apa-apa untuk bulan perlahan atau pertumbuhan, jadi tambah margin untuk keuntungan dan perkara yang tidak dijangka. Semak semula angka itu setiap kali kos atau kemahiran anda berubah.
+
+## 3. Pilih model harga
+
+### Harga mengikut jam
+Mengenakan bayaran mengikut jam adalah mudah dan adil apabila skop tidak jelas, tetapi ia boleh memberi ganjaran kepada kelambatan dan membuat pelanggan bimbang tentang jumlahnya.
+
+### Harga projek tetap
+Harga tetap untuk hasil yang ditakrifkan sesuai untuk kerja yang boleh anda tentukan skopnya dengan baik. Ia memberi ganjaran kepada kecekapan, tetapi anda menanggung risiko jika kerja mengambil masa lebih lama.
+
+### Pengekal bulanan
+Yuran bulanan tetap untuk jumlah kerja yang dipersetujui memberi anda pendapatan yang lebih stabil dan pelanggan akses yang lebih mudah. Panduan kami tentang model langganan dan keahlian menerangkan pengebilan berkala.
+
+### Harga pakej atau berperingkat
+Menawarkan beberapa pakej yang jelas, seperti asas, standard dan premium, membantu pelanggan memilih dan memudahkan kerja anda diterangkan.
+
+### Campurkan model jika membantu
+Anda mungkin menetapkan harga projek dengan yuran tetap tetapi mengenakan bayaran mengikut jam untuk tambahan, atau menawarkan pengekal dengan bilangan jam yang tetap.
+
+## 4. Tentukan skop kerja dan tetapkan sempadan
+
+### Tulis apa yang disertakan
+Senaraikan tugas, hasil yang diserahkan, bilangan semakan, garis masa, dan apa yang mesti disediakan pelanggan. Panduan kami tentang sebut harga, cadangan dan anggaran bertulis menerangkan caranya.
+
+### Nyatakan apa yang tidak disertakan
+Namakan tambahan yang biasa, seperti pusingan perubahan tambahan, kerja segera, perjalanan atau mesyuarat tambahan, dan nyatakan bagaimana ia dicaj.
+
+### Setujui bagaimana perubahan dikendalikan
+Terangkan bahawa perubahan pada skop akan mengubah harga atau garis masa, dan minta kelulusan secara bertulis sebelum anda melakukan kerja tambahan.
+
+### Tetapkan peraturan komunikasi
+Nyatakan bila anda ada, betapa cepat anda membalas, dan bagaimana pelanggan patut menghantar permintaan.
+
+### Tuliskannya
+Letakkan terma utama dalam perjanjian yang ringkas. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan asasnya, dan penasihat undang-undang boleh menyemaknya.
+
+## 5. Kendalikan semakan, permintaan tambahan dan skop yang merebak
+
+### Sedari skop yang merebak awal
+Permintaan tambahan kecil di sana sini boleh terkumpul menjadi banyak jam tanpa bayaran. Tunjukkan kerja tambahan itu dengan sopan apabila ia mula muncul.
+
+### Beri pelanggan pilihan yang jelas
+Tawarkan untuk melakukan kerja tambahan dengan yuran tambahan, menukarnya dengan sesuatu dalam skop asal, atau meninggalkannya untuk kemudian.
+
+### Gunakan had semakan
+Sertakan bilangan semakan yang tetap, dan caj untuk lebih. Ini memastikan maklum balas tertumpu.
+
+### Simpan rekod permintaan
+Simpan e-mel atau mesej yang menunjukkan apa yang dipersetujui dan bila, supaya sebarang perselisihan dapat diselesaikan dengan tenang.
+
+### Belajar daripada setiap projek
+Catat di mana skop membesar, dan perbaiki sebut harga anda yang seterusnya. Selepas beberapa projek, anda akan tahu soalan apa yang perlu ditanya kepada pelanggan sebelum anda menetapkan harga kerja.
+
+## 6. Ambil deposit dan gunakan bayaran berperingkat
+
+### Minta deposit
+Deposit sebelum kerja bermula menunjukkan komitmen, menampung kos awal, dan mengurangkan risiko tidak dibayar. Panduan kami tentang asas pengeluaran invois menerangkan cara membil dengan jelas.
+
+### Pecahkan projek yang lebih besar kepada peringkat
+Kaitkan bayaran dengan peringkat, seperti selepas draf pertama dan semasa penyerahan, supaya anda tidak pernah terlalu jauh mendahului apa yang telah dibayar kepada anda.
+
+> Harga yang anda sebut hanya bernilai apa yang sebenarnya anda kutip, jadi setujui skop, deposit dan tarikh bayaran secara bertulis sebelum anda memulakan kerja.
+
+### Nyatakan terma pembayaran
+Nyatakan bila invois perlu dibayar, bagaimana pelanggan boleh membayar, dan apa yang berlaku jika bayaran lewat. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan pilihan.
+
+### Buat susulan dengan sopan dan segera
+Hantar peringatan tepat pada masanya, dan kekalkan nada yang tenang dan mesra. Kebanyakan bayaran lewat disebabkan terlupa, dan peringatan yang segera dan sopan biasanya menyelesaikannya.
+
+### Sahkan keperluan cukai dan pengeluaran invois
+Bagaimana anda mesti mengeluarkan invois dan sama ada cukai terpakai boleh bergantung pada keadaan anda, jadi semak dengan akauntan. Panduan kami tentang e-invois di Malaysia menerangkan satu bidang untuk disemak.
+
+## 7. Naikkan kadar anda dan tulis sebut harga yang jelas
+
+### Semak kadar anda dengan kerap
+Kos meningkat dan kemahiran anda berkembang, jadi lihat harga anda sekurang-kurangnya sekali setahun.
+
+### Beri notis kepada pelanggan sedia ada
+Beritahu mereka lebih awal, terangkan secara ringkas mengapa, dan gunakan kadar baharu untuk kerja baharu dari tarikh yang jelas.
+
+### Tawarkan pilihan jika boleh
+Beri pelanggan pilihan pakej yang sesuai dengan bajet mereka, dan bukannya satu harga sahaja.
+
+### Tulis sebut harga yang mudah diluluskan
+Pastikan ia ringkas, nyatakan harga dan apa yang disertakan, dan beri langkah seterusnya yang jelas. Panduan kami tentang memenangi pelanggan korporat menerangkan cara mempersembahkan kepada perniagaan.
+
+### Jangan meminta maaf atas harga anda
+Terangkan nilai dengan tenang, dan bersedia untuk berkata tidak kepada kerja yang tidak sesuai.
+
+## 8. Jejaki masa anda dan semak apa yang membawa bayaran
+
+### Jejaki masa anda dengan jujur
+Rekodkan berapa lama setiap jenis kerja sebenarnya mengambil masa, termasuk tugas kecil yang tidak pernah muncul pada invois. Pemasa yang mudah atau buku nota sudah memadai.
+
+### Kira kadar sejam yang sebenar
+Bahagikan apa yang anda peroleh pada sesuatu kerja dengan jam yang sebenarnya anda habiskan. Anda mungkin mendapati sesetengah pelanggan atau perkhidmatan membayar jauh lebih sedikit daripada yang lain.
+
+### Tentukan apa yang hendak dikekalkan, diubah atau ditinggalkan
+Naikkan harga pada kerja yang mengambil masa lebih lama daripada dijangka, perbaiki proses pada kerja yang perlahan, dan hentikan kerja yang tidak membawa bayaran. Panduan kami tentang perancangan mingguan dan pengurusan masa menerangkan cara melindungi masa anda.
+
+### Lindungi kapasiti anda
+Jangan penuhkan setiap jam. Tinggalkan ruang untuk kerja pentadbiran, jualan dan rehat, supaya kualiti anda tidak merosot.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan boleh menemui anda dan melihat apa yang anda tawarkan.
+
+## Kesilapan biasa penyedia perkhidmatan Malaysia semasa menetapkan harga masa mereka
+
+- **Menetapkan harga dengan tekaan.** Tanpa mengetahui kos dan jam yang boleh dibilkan, anda mungkin mengenakan kurang daripada yang diperlukan, jadi kira paras terendah anda dahulu.
+- **Membiarkan skop membesar secara percuma.** Tambahan tanpa bayaran diam-diam mengurangkan kadar sejam sebenar anda, jadi tuliskan skop dan caj untuk perubahan.
+- **Tidak pernah menaikkan kadar.** Kos meningkat setiap tahun, jadi semak harga anda dengan kerap dan beri notis yang adil kepada pelanggan.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Kira pendapatan yang anda perlukan dan jam yang boleh dibilkan yang anda ada dengan realistik, dan cari paras terendah anda.
+- **Seterusnya:** Pilih model harga dan tulis skop ringkas untuk perkhidmatan utama anda.
+- **Kemudian:** Tambah deposit dan tarikh bayaran pada sebut harga anda.
+- **Setiap bulan:** Jejaki masa anda, semak kadar sejam sebenar anda, dan laraskan.
+
+Menetapkan harga masa anda dengan baik bermaksud menghargainya dengan jelas, melindunginya dengan skop yang baik, dan mengutip apa yang anda peroleh. Ketahui nombor anda, tuliskan perkara, dan semak kadar anda dengan kerap.`,
+        faqs: [
+          {
+            question: "Mengapa menetapkan harga masa saya begitu sukar?",
+            answer:
+              "Satu jam yang tidak terjual hilang selama-lamanya, bukan semua jam boleh dibilkan, dan harga rendah cenderung menarik pelanggan yang menuntut. E-mel, sebut harga, perjalanan, kerja pentadbiran dan mengejar bayaran semuanya memakan masa tanpa bayaran yang mesti ditampung oleh harga anda.",
+          },
+          {
+            question: "Bagaimana saya mengira kadar sejam saya?",
+            answer:
+              "Jumlahkan pendapatan yang anda perlukan selepas kos, tambah kos perniagaan anda, bahagikan dengan jam yang boleh anda bilkan dengan realistik selepas kerja pentadbiran dan rehat, dan tambah margin untuk bulan perlahan dan perkara yang tidak dijangka. Hasilnya ialah paras terendah yang di bawahnya anda rugi.",
+          },
+          {
+            question: "Patutkah saya mengenakan bayaran mengikut jam, projek atau pengekal?",
+            answer:
+              "Mengikut jam sesuai untuk skop yang tidak jelas, harga projek tetap sesuai untuk kerja yang ditakrifkan dengan baik dan memberi ganjaran kepada kecekapan, dan pengekal memberi pendapatan yang lebih stabil untuk kerja berterusan. Pakej atau campuran model juga boleh berfungsi.",
+          },
+          {
+            question: "Bagaimana saya mengelakkan skop yang merebak?",
+            answer:
+              "Tulis apa yang disertakan, namakan tambahan biasa dan cara ia dicaj, hadkan semakan, setujui perubahan secara bertulis sebelum kerja tambahan, dan tunjukkan permintaan tambahan dengan sopan apabila ia mula muncul.",
+          },
+          {
+            question: "Patutkah saya mengambil deposit?",
+            answer:
+              "Ya, deposit sebelum kerja bermula menunjukkan komitmen, menampung kos awal, dan mengurangkan risiko tidak dibayar. Untuk projek yang lebih besar, kaitkan bayaran seterusnya dengan peringkat dan nyatakan terma pembayaran anda dengan jelas.",
+          },
+          {
+            question: "Bagaimana saya menaikkan kadar dengan pelanggan sedia ada?",
+            answer:
+              "Semak kadar anda sekurang-kurangnya sekali setahun, beri notis awal kepada pelanggan, terangkan secara ringkas mengapa, gunakan kadar baharu untuk kerja baharu dari tarikh yang jelas, dan tawarkan pilihan pakej jika boleh.",
+          },
+          {
+            question: "Apakah yang patut ada dalam sebut harga yang baik?",
+            answer:
+              "Harga, apa yang disertakan dan tidak disertakan, garis masa, had semakan, terma pembayaran dan langkah seterusnya yang jelas. Pastikan ia ringkas dan mudah diluluskan.",
+          },
+          {
+            question: "Bagaimana saya tahu kerja mana yang berbaloi dilakukan?",
+            answer:
+              "Jejaki masa anda pada setiap kerja, bahagikan apa yang anda peroleh dengan jam yang sebenarnya anda habiskan, dan bandingkan. Naikkan harga pada kerja yang mengambil masa lebih lama daripada dijangka, perbaiki proses yang perlahan, dan tinggalkan kerja yang tidak membawa bayaran.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "managing-queues-waiting-times-and-peak-hour-crowds-for-malaysian-shops-and-cafes",
+    title: "Managing Queues, Waiting Times, and Peak-Hour Crowds in Your Shop or Cafe",
+    seoTitle: "Managing Queues, Waiting Times and Peak-Hour Crowds",
+    seoDescription:
+      "Keep customers happy in the rush: measure waits and peaks, fix layout and signs, staff for busy hours, speed up payment and keep crowds safe.",
+    coverImage: {
+      file: "managing-queues-waiting-times-and-peak-hour-crowds-for-malaysian-shops-and-cafes-cover.webp",
+      mimeType: "image/webp",
+      alt: "Three customers waiting in line at a bright modern cafe counter, a young woman in a burgundy top in front with a man in a denim shirt and a woman in a denim jacket behind her, facing a staff member",
+      altTranslations: {
+        zh: "三位顾客在明亮的现代咖啡馆柜台前排队，前面是一位身穿酒红色上衣的年轻女士，身后是一位身穿牛仔衬衫的男士和一位身穿牛仔外套的女士，面对着一位店员",
+        ms: "Tiga pelanggan beratur di kaunter kafe moden yang terang, seorang wanita muda berbaju merah burgundi di hadapan dengan seorang lelaki berkemeja denim dan seorang wanita berjaket denim di belakangnya, menghadap seorang kakitangan",
+      },
+    },
+    contentImages: {
+      line: {
+        file: "managing-queues-waiting-times-and-peak-hour-crowds-for-malaysian-shops-and-cafes-line.webp",
+        mimeType: "image/webp",
+        alt: "Customers queuing at a cafe counter seen from behind, a woman in a yellow hoodie in front, under a wooden slatted ceiling with a menu board on a pillar and a bright window beyond",
+        altTranslations: {
+          zh: "从后面看顾客在咖啡馆柜台前排队，前面是一位身穿黄色连帽衫的女士，头顶是木条天花板，柱子上挂着菜单板，远处是明亮的窗户",
+          ms: "Pelanggan beratur di kaunter kafe dilihat dari belakang, seorang wanita berhud kuning di hadapan, di bawah siling kayu berbilah dengan papan menu pada tiang dan tingkap terang di sebelah sana",
+        },
+        after: "Time how long customers actually wait at your busiest hour, not how long you think they wait.",
+        afterTranslations: {
+          zh: "在您最繁忙的时段，计时顾客实际等待多久，而不是您认为他们等多久。",
+          ms: "Catat masa berapa lama pelanggan sebenarnya menunggu pada waktu paling sibuk anda, bukan berapa lama yang anda fikir mereka menunggu.",
+        },
+      },
+    },
+    excerpt:
+      "A long wait is one of the quickest ways to lose a customer, but small changes often help most. This guide helps Malaysian shops and cafes measure waits and peak hours, fix layout and signage, staff for the rush, speed up ordering and payment, keep waiting customers informed, handle walk-aways, and manage crowds safely.",
+    body: `A long wait is one of the quickest ways to lose a customer. People will forgive a plain shop, but they will not often forgive standing in a slow line, especially at lunchtime when they are short of time. For cafes, kopitiams, food stalls, clinics, and busy shops, the way you handle the rush can decide whether the same customers come back tomorrow.
+
+This guide shows how to measure your waiting times and peak hours, make simple layout and signage fixes, plan staff for the rush, speed up ordering and payment, use pre-orders and tickets, keep waiting customers informed and comfortable, handle walk-aways and complaints, and manage crowds safely in small premises.
+
+This is general information, not legal or professional advice. Rules on crowd numbers, fire safety, walkways, and use of pavements or car parks differ by premises and can change, so confirm what applies with your local council and the relevant authority, and with your landlord, before you change how people queue.
+
+## 1. Understand how waiting shapes the customer experience
+
+### Waiting feels longer than it is
+An idle wait with no information feels much longer than a busy one with clear updates. How you handle waiting matters as much as how long it lasts.
+
+### The rush is where reputations are made
+Most customers see your business at its busiest. A calm, organised rush earns trust, while a chaotic one is remembered.
+
+### Waiting costs you sales
+Customers who see a long line may walk away before ordering, and those who wait too long may not return. Our guide on building customer loyalty and repeat business explains why repeat visits matter.
+
+### Waiting also affects your team
+A constant rush without a plan stresses staff and leads to mistakes. Our guide on staff wellbeing and mental health at work explains why this matters.
+
+### Small changes can make a big difference
+You rarely need a rebuild. Clear signs, better placement, and a few steps in the routine often help most.
+
+## 2. Measure your peaks and your waiting times
+
+### Measure the wait
+Time how long customers actually wait at your busiest hour, not how long you think they wait. Use a phone timer or note the time customers join the line and the time they are served.
+
+### Find your peak hours
+Use your sales records to see which days and hours are busiest. Our guide on tracking business performance with KPIs explains how to read simple numbers.
+
+### Watch where the delays happen
+Look at whether the slowdown is at ordering, preparing, payment, or collection, because each has a different fix.
+
+### Count walk-aways
+Notice how often people join the line and leave, or look at the queue and turn around. Even a rough tally for a week shows how many sales the wait may be costing you.
+
+### Ask customers
+A quick question about what frustrates them most can show problems you do not see. Our guide on collecting customer feedback and surveys explains how.
+
+## 3. Fix layout and signage
+
+### Make the line obvious
+Show clearly where to queue and where to order, collect, and pay, so that people do not guess. Our guide on store layout and visual merchandising explains how to guide movement.
+
+### Separate the flows
+Keep ordering, waiting, and collection areas apart so that people do not block each other.
+
+### Use clear signs
+Short, simple signs with the menu, payment methods, and any wait information help customers decide before they reach the counter.
+
+### Keep walkways free
+Do not let the line block the entrance, the exit, or a path for wheelchairs and prams. Our guide on making your premises welcoming and accessible explains how.
+
+### Give people something to look at
+A readable menu displayed ahead of the counter lets customers decide while they wait, so that ordering is quicker.
+
+## 4. Staff and schedule for the rush
+
+### Match staff to demand
+Schedule more people at your busiest hours and fewer at quiet ones, using what you have measured. Our guide on payroll basics and staff scheduling explains how.
+
+### Give each person a clear role
+Assign who takes orders, who prepares, who handles payment, and who greets, so that people are not tripping over each other.
+
+### Prepare before the rush
+Prepare ingredients, restock, and set up the counter before the busiest hour, so that service is quick. Keep cups, bags, and receipt paper within reach so that nobody has to leave the counter during the rush.
+
+### Train for speed and calm
+Practise the routine, and teach staff to stay friendly under pressure. Our guide on customer service standards and training explains how.
+
+### Have a plan for sudden surges
+Decide in advance who steps in when a crowd appears unexpectedly, and what tasks can wait.
+
+## 5. Speed up ordering and payment
+
+### Offer faster ways to pay
+Accept popular digital payments so that customers do not wait for change. Our guide on accepting digital payments in Malaysia explains options.
+
+### Simplify the menu at peak times
+A shorter menu during the rush can speed up preparation. Our guide on designing a profitable menu explains how to keep a menu easy to run.
+
+### Prepare popular items ahead
+Where it is safe and keeps quality, prepare fast-selling items in advance in small batches.
+
+### Use pre-orders
+Let customers order by chat or online and collect at a set time. Our guide on serving customers on WhatsApp explains how to manage orders.
+
+### Reduce errors
+Repeat the order back, and use a clear way to pass orders to the kitchen, because mistakes cause the slowest waits of all. A remade drink or dish takes the time of two orders and annoys the whole line.
+
+## 6. Keep waiting customers informed and comfortable
+
+### Give an honest wait time
+Tell customers how long they are likely to wait, and aim to beat it. An honest estimate is better than an optimistic one.
+
+> Customers will wait if they are told the truth, treated kindly, and given a reason to trust you, so be honest about the time and warm in how you say it.
+
+### Use numbers or tickets
+A simple numbered ticket or a called name lets people wait without standing in a line, and avoids arguments about who came first.
+
+### Offer seating and shade
+Where space allows, provide seats and cover for people who are waiting, especially older customers and families.
+
+### Offer a small gesture for long waits
+A glass of water, a small apology, or a free add-on can turn a bad wait into a good memory, if used sparingly.
+
+### Keep people informed
+Call out progress, and let people know if something has run out so they can choose again quickly.
+
+## 7. Handle walk-aways, complaints, and crowds safely
+
+### Respond to complaints calmly
+Listen, apologise for the delay, and fix what you can. Our guide on handling difficult customers and online reviews explains how to respond.
+
+### Invite walk-aways back
+If customers leave because of a long line, offer pre-orders or tell them the quieter times, so that they try again.
+
+### Keep crowds safe
+Do not let numbers grow beyond what the space can safely hold, and keep exits clear. Check the local rules and your landlord's requirements.
+
+### Protect your team and customers
+Make sure staff know what to do in an emergency, and keep first aid and fire equipment accessible. Our guide on business continuity planning explains how to prepare.
+
+### Manage outside spaces carefully
+If customers queue on a pavement or car park, check that it is allowed and safe. Our guide on working with local councils and neighbours explains how to ask.
+
+## 8. Review and keep improving
+
+### Test one change at a time
+Try a new layout, a shorter peak menu, or a numbering system, then measure the wait again.
+
+### Compare before and after
+Look at waiting times, sales, walk-aways, and staff feedback after each change.
+
+### Keep what works
+Make the successful changes part of your routine, and write them down. A short checklist for opening and for the lunch rush helps new staff follow the same steps. Our guide on standard operating procedures and checklists explains how.
+
+### Plan for special occasions
+Festive periods and promotions bring bigger crowds, so prepare extra stock and staff. Our guide on planning for festive peaks and slow seasons explains how.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find equipment suppliers, printers, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business and see your hours.
+
+## Common mistakes Malaysian shops and cafes make with queues
+
+- **Guessing instead of measuring.** Without timing the wait and the peaks, you may fix the wrong thing, so measure first.
+- **Leaving people waiting without information.** Silence makes waiting feel longer, so give honest estimates and updates.
+- **Letting the line block entrances and walkways.** Crowding creates safety and access problems, so keep routes clear and check the local rules.
+
+## Where to start
+
+- **This week:** Time the wait during your busiest hour and note where the delays happen.
+- **Next:** Make one layout or signage fix, and prepare before the rush.
+- **Then:** Add a faster payment option, a peak-hour menu, or a ticket system.
+- **Every month:** Measure again, compare, and keep what works.
+
+Managing the rush well keeps customers happy and your team calm. Measure the wait, fix the biggest delay first, and be honest and kind with the people in your line.`,
+    faqs: [
+      {
+        question: "Why do waiting times matter so much?",
+        answer:
+          "Most customers see your business at its busiest. Waiting feels longer than it is when there is no information, long lines cost sales when people walk away, and a chaotic rush stresses your team and leads to mistakes.",
+      },
+      {
+        question: "How do I measure my queue?",
+        answer:
+          "Time how long customers actually wait at your busiest hour, use sales records to find your peak days and hours, note whether delays happen at ordering, preparing, payment, or collection, count walk-aways, and ask customers what frustrates them.",
+      },
+      {
+        question: "What layout and signage changes help?",
+        answer:
+          "Show clearly where to queue, order, pay, and collect, separate those flows, use short signs with the menu and payment methods, keep entrances and walkways clear, and display a readable menu before the counter.",
+      },
+      {
+        question: "How should I staff for the rush?",
+        answer:
+          "Match staff to the hours you have measured, give each person a clear role, prepare before the peak, practise the routine, and decide in advance who steps in when a sudden crowd appears.",
+      },
+      {
+        question: "How can I speed up ordering and payment?",
+        answer:
+          "Accept popular digital payments, shorten the menu at peak times, prepare fast-selling items in small batches where safe, offer pre-orders by chat or online, and repeat orders back to reduce mistakes.",
+      },
+      {
+        question: "How do I make waiting feel better?",
+        answer:
+          "Give honest wait times, use numbered tickets or called names, provide seating and shade where you can, offer a small gesture for long waits, and call out progress and sold-out items.",
+      },
+      {
+        question: "Are there safety rules for crowds?",
+        answer:
+          "Rules on crowd numbers, fire safety, walkways, and use of pavements or car parks differ by premises and can change. Confirm with your local council, the relevant authority, and your landlord, and keep exits clear.",
+      },
+      {
+        question: "How do I know whether a change worked?",
+        answer:
+          "Change one thing at a time and measure the wait again. Compare waiting times, sales, walk-aways, and staff feedback before and after, and keep what works in your written routine.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "管理您店铺或咖啡馆的排队、等待时间和高峰时段的人潮",
+        excerpt:
+          "长时间的等待是失去顾客最快的方式之一，但小小的改变往往最有帮助。本指南帮助马来西亚的店铺和咖啡馆测量等待时间和高峰时段，改善布局和标识，为高峰期安排人手，加快点单和付款，让等待中的顾客知情，处理中途离开的顾客，并安全地管理人群。",
+        body: `长时间的等待是失去顾客最快的方式之一。人们可以原谅一家简朴的店，却往往不会原谅在缓慢的队伍里站着，尤其是在午餐时间时间紧迫的时候。对咖啡馆、咖啡店、小吃摊、诊所和繁忙的店铺来说，您处理高峰的方式，可能决定同样的顾客明天会不会再来。
+
+本指南将说明如何测量您的等待时间和高峰时段，对布局和标识做简单的修正，为高峰期安排人手，加快点单和付款，使用预订和号码牌，让等待中的顾客知情并感到舒适，处理中途离开的顾客和投诉，以及在小型场所安全地管理人群。
+
+这只是一般性信息，不构成法律或专业建议。关于人数、消防安全、通道以及人行道或停车场使用的规定因场所而异，并可能会改变，所以在改变人们排队的方式之前，请先向您的地方政府、相关机构和您的房东确认适用的规定。
+
+## 1. 了解等待如何塑造顾客体验
+
+### 等待感觉比实际更长
+没有任何信息的闲等，感觉比有清楚进度更新的忙碌等待长得多。您如何处理等待，与等待多久同样重要。
+
+### 高峰期是声誉形成的地方
+大多数顾客是在您最繁忙的时候看到您的企业。一个冷静有序的高峰期赢得信任，而一个混乱的高峰期则会被人记住。
+
+### 等待让您损失销售
+看到长队的顾客可能在点单前就走了，而等得太久的顾客可能不会再来。我们关于建立顾客忠诚度和回头客的指南说明了为什么回头客很重要。
+
+### 等待也影响您的团队
+没有计划的持续高峰会给员工带来压力并导致失误。我们关于员工福祉和职场心理健康的指南说明了为什么这很重要。
+
+### 小改变能带来大不同
+您很少需要重新装修。清楚的标识、更好的摆放以及流程中的几个步骤，往往最有帮助。
+
+## 2. 测量您的高峰和等待时间
+
+### 测量等待时间
+在您最繁忙的时段，计时顾客实际等待多久，而不是您认为他们等多久。用手机计时器，或记下顾客加入队伍和被服务的时间。
+
+### 找出您的高峰时段
+用您的销售记录看看哪几天和哪些时段最繁忙。我们关于用关键绩效指标追踪业务表现的指南说明了如何阅读简单的数字。
+
+### 观察延误发生在哪里
+查看缓慢发生在点单、准备、付款还是取餐，因为每一个都有不同的解决办法。
+
+### 数一数中途离开的人
+留意有多少人加入队伍后离开，或看了看队伍就转身离开。即使是一个星期的粗略统计，也能显示等待可能让您损失了多少销售。
+
+### 询问顾客
+快速问一句最让他们沮丧的是什么，可以显示您看不到的问题。我们关于收集顾客反馈和调查的指南说明了方法。
+
+## 3. 改善布局和标识
+
+### 让队伍一目了然
+清楚地显示在哪里排队，以及在哪里点单、取餐和付款，这样人们不必猜测。我们关于店铺布局和视觉陈列的指南说明了如何引导动线。
+
+### 分开人流
+把点单、等候和取餐的区域分开，这样人们不会互相阻挡。
+
+### 使用清楚的标识
+带有菜单、付款方式和任何等待信息的简短标识，帮助顾客在走到柜台之前就做出决定。
+
+### 保持通道畅通
+不要让队伍堵住入口、出口，或轮椅和婴儿车的通道。我们关于让场所友好且无障碍的指南说明了方法。
+
+### 给人们一些可看的东西
+在柜台前展示一份易读的菜单，让顾客在等待时就可以决定，这样点单会更快。
+
+## 4. 为高峰期安排人手和排班
+
+### 让人手与需求相配
+根据您测量的结果，在最繁忙的时段安排更多的人，在清闲的时段安排较少的人。我们关于薪资基础知识和员工排班的指南说明了方法。
+
+### 给每个人清楚的角色
+分配谁接单、谁准备、谁处理付款以及谁迎接顾客，这样人们不会互相绊脚。
+
+### 在高峰之前做好准备
+在最繁忙的时段之前备好食材、补货并布置好柜台，这样服务才会快。把杯子、袋子和收据纸放在伸手可及之处，这样高峰期没有人需要离开柜台。
+
+### 训练速度与冷静
+练习这套流程，并教导员工在压力下保持友善。我们关于客户服务标准与培训的指南说明了方法。
+
+### 为突然的人潮制定计划
+事先决定当人群意外出现时由谁顶上，以及哪些工作可以等一等。
+
+## 5. 加快点单和付款
+
+### 提供更快的付款方式
+接受常用的数字支付，这样顾客不必等找零。我们关于在马来西亚接受数字支付的指南说明了各种选择。
+
+### 在高峰时段简化菜单
+高峰期使用较短的菜单可以加快准备速度。我们关于设计盈利菜单的指南说明了如何让菜单易于运作。
+
+### 提前准备热门商品
+在安全且能保持品质的情况下，以小批量提前准备畅销的商品。
+
+### 使用预订
+让顾客通过聊天或网上点单，并在约定的时间取餐。我们关于在 WhatsApp 上服务顾客的指南说明了如何管理订单。
+
+### 减少错误
+把订单复述一遍，并用清楚的方式把订单传给厨房，因为失误造成的等待是最慢的。重做一杯饮料或一道菜要花两份订单的时间，还会惹恼整条队伍。
+
+## 6. 让等待中的顾客知情并感到舒适
+
+### 给出诚实的等待时间
+告诉顾客他们可能要等多久，并力求比这更快。诚实的估计胜过乐观的估计。
+
+> 如果被告知真相、受到友善的对待，并有理由信任您，顾客是愿意等的，所以要诚实地说明时间，并以温暖的方式说出来。
+
+### 使用号码或号码牌
+一张简单的号码牌或叫名字的方式，让人们不必站在队伍里等，也避免关于谁先来的争执。
+
+### 提供座位和遮蔽
+在空间允许的情况下，为等候的人提供座位和遮阳，尤其是年长的顾客和家庭。
+
+### 为长时间的等待提供小小的心意
+一杯水、一句小小的道歉或一份免费的加购，可以把糟糕的等待变成美好的回忆，前提是适度使用。
+
+### 让人们知道进度
+喊出进度，并在某样东西卖完时告诉大家，让他们可以迅速重新选择。
+
+## 7. 处理中途离开、投诉和人群的安全
+
+### 冷静地回应投诉
+倾听，为延误道歉，并解决您能解决的。我们关于处理难缠顾客和网络评价的指南说明了如何回应。
+
+### 邀请中途离开的人回来
+如果顾客因为长队而离开，提供预订，或告诉他们较清闲的时段，让他们再次尝试。
+
+### 保持人群安全
+不要让人数超过空间能安全容纳的范围，并保持出口畅通。请查看当地的规定和您房东的要求。
+
+### 保护您的团队和顾客
+确保员工知道在紧急情况下该怎么做，并让急救和消防设备容易取用。我们关于业务持续规划的指南说明了如何准备。
+
+### 谨慎管理外部空间
+如果顾客在人行道或停车场排队，请检查这是否被允许且安全。我们关于与地方政府和邻居合作的指南说明了如何提出申请。
+
+## 8. 检讨并持续改进
+
+### 一次测试一项改变
+尝试新的布局、较短的高峰菜单或编号系统，然后再次测量等待时间。
+
+### 比较前后
+每次改变之后，查看等待时间、销售、中途离开的人数以及员工的反馈。
+
+### 保留有效的做法
+让成功的改变成为您例行工作的一部分，并写下来。一份开店和午餐高峰的简短清单，有助于新员工遵循同样的步骤。我们关于标准作业程序和清单的指南说明了方法。
+
+### 为特殊场合做计划
+节庆期间和促销会带来更大的人潮，所以要准备额外的存货和人手。我们关于为节庆高峰和淡季做计划的指南说明了方法。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的设备供应商、印刷商和顾问，并[创建免费的商家列表](/zh/signup)，让顾客能够找到您的企业并查看您的营业时间。
+
+## 马来西亚店铺和咖啡馆在排队上常犯的错误
+
+- **凭猜测而不是测量。** 不计时等待和高峰，您可能修正了错误的地方，所以先测量。
+- **让人们在没有信息的情况下等待。** 沉默让等待感觉更长，所以要给出诚实的估计和更新。
+- **让队伍堵住入口和通道。** 拥挤会造成安全和通行问题，所以要保持通路畅通并查看当地的规定。
+
+## 从哪里开始
+
+- **本周：** 在您最繁忙的时段计时等待，并记下延误发生在哪里。
+- **接下来：** 做一项布局或标识的修正，并在高峰之前做好准备。
+- **然后：** 加入更快的付款选项、高峰期菜单或号码牌系统。
+- **每个月：** 再次测量，比较，并保留有效的做法。
+
+妥善管理高峰期能让顾客开心，也让您的团队保持冷静。测量等待时间，先解决最大的延误，并对排队的人保持诚实和友善。`,
+        faqs: [
+          {
+            question: "为什么等待时间如此重要？",
+            answer:
+              "大多数顾客是在您最繁忙的时候看到您的企业。没有信息时，等待感觉比实际更长，人们因长队而离开会让您损失销售，而混乱的高峰期会给团队带来压力并导致失误。",
+          },
+          {
+            question: "我如何测量我的队伍？",
+            answer:
+              "在您最繁忙的时段计时顾客实际等待多久，用销售记录找出高峰的日子和时段，留意延误发生在点单、准备、付款还是取餐，数一数中途离开的人，并问问顾客什么让他们沮丧。",
+          },
+          {
+            question: "哪些布局和标识的改变有帮助？",
+            answer:
+              "清楚地显示在哪里排队、点单、付款和取餐，把这些人流分开，使用带有菜单和付款方式的简短标识，保持入口和通道畅通，并在柜台前展示易读的菜单。",
+          },
+          {
+            question: "我应该如何为高峰期安排人手？",
+            answer:
+              "根据您测量的时段安排人手，给每个人清楚的角色，在高峰之前做好准备，练习这套流程，并事先决定当人群突然出现时由谁顶上。",
+          },
+          {
+            question: "我如何加快点单和付款？",
+            answer:
+              "接受常用的数字支付，在高峰时段缩短菜单，在安全的情况下以小批量准备畅销商品，通过聊天或网上提供预订，并把订单复述一遍以减少失误。",
+          },
+          {
+            question: "我如何让等待的感觉更好？",
+            answer:
+              "给出诚实的等待时间，使用号码牌或叫名字，在可能的地方提供座位和遮蔽，为长时间的等待提供小小的心意，并喊出进度和已售完的商品。",
+          },
+          {
+            question: "关于人群有安全规定吗？",
+            answer:
+              "关于人数、消防安全、通道以及人行道或停车场使用的规定因场所而异，并可能会改变。请向您的地方政府、相关机构和房东确认，并保持出口畅通。",
+          },
+          {
+            question: "我怎么知道改变是否有效？",
+            answer:
+              "一次只改变一件事，然后再次测量等待时间。比较改变前后的等待时间、销售、中途离开的人数和员工的反馈，并把有效的做法保留在您的书面例行程序中。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menguruskan Barisan, Masa Menunggu dan Kesesakan Waktu Puncak di Kedai atau Kafe Anda",
+        excerpt:
+          "Penantian yang lama ialah salah satu cara paling pantas untuk kehilangan pelanggan, tetapi perubahan kecil sering membantu paling banyak. Panduan ini membantu kedai dan kafe Malaysia mengukur masa menunggu dan waktu puncak, memperbaiki reka letak dan papan tanda, mengatur kakitangan untuk kesibukan, mempercepat pesanan dan pembayaran, memastikan pelanggan yang menunggu dimaklumkan, mengendalikan pelanggan yang beredar, dan menguruskan orang ramai dengan selamat.",
+        body: `Penantian yang lama ialah salah satu cara paling pantas untuk kehilangan pelanggan. Orang akan memaafkan kedai yang ringkas, tetapi mereka jarang memaafkan berdiri dalam barisan yang perlahan, terutamanya pada waktu makan tengah hari apabila mereka kesuntukan masa. Bagi kafe, kopitiam, gerai makanan, klinik dan kedai yang sibuk, cara anda mengendalikan kesibukan boleh menentukan sama ada pelanggan yang sama kembali esok.
+
+Panduan ini menunjukkan cara mengukur masa menunggu dan waktu puncak anda, membuat pembetulan reka letak dan papan tanda yang mudah, merancang kakitangan untuk kesibukan, mempercepat pesanan dan pembayaran, menggunakan pra-pesanan dan tiket, memastikan pelanggan yang menunggu dimaklumkan dan selesa, mengendalikan pelanggan yang beredar dan aduan, dan menguruskan orang ramai dengan selamat di premis kecil.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau profesional. Peraturan tentang bilangan orang, keselamatan kebakaran, laluan, dan penggunaan kaki lima atau tempat letak kereta berbeza mengikut premis dan boleh berubah, jadi sahkan apa yang terpakai dengan majlis tempatan anda dan pihak berkuasa berkaitan, serta tuan tanah anda, sebelum anda mengubah cara orang beratur.
+
+## 1. Fahami bagaimana menunggu membentuk pengalaman pelanggan
+
+### Menunggu terasa lebih lama daripada sebenarnya
+Penantian yang kosong tanpa maklumat terasa lebih lama daripada yang sibuk dengan kemas kini yang jelas. Bagaimana anda mengendalikan penantian sama pentingnya dengan berapa lama ia berlangsung.
+
+### Kesibukan ialah tempat reputasi dibina
+Kebanyakan pelanggan melihat perniagaan anda ketika paling sibuk. Kesibukan yang tenang dan teratur memenangi kepercayaan, manakala yang kucar-kacir diingati.
+
+### Menunggu menelan kos jualan anda
+Pelanggan yang melihat barisan panjang mungkin beredar sebelum membuat pesanan, dan yang menunggu terlalu lama mungkin tidak kembali. Panduan kami tentang membina kesetiaan pelanggan dan pelanggan berulang menerangkan mengapa lawatan berulang penting.
+
+### Menunggu juga menjejaskan pasukan anda
+Kesibukan berterusan tanpa pelan menekan kakitangan dan membawa kepada kesilapan. Panduan kami tentang kesejahteraan dan kesihatan mental kakitangan di tempat kerja menerangkan mengapa ini penting.
+
+### Perubahan kecil boleh membawa perbezaan besar
+Anda jarang memerlukan pengubahsuaian semula. Papan tanda yang jelas, penempatan yang lebih baik dan beberapa langkah dalam rutin sering membantu paling banyak.
+
+## 2. Ukur kemuncak dan masa menunggu anda
+
+### Ukur masa menunggu
+Catat masa berapa lama pelanggan sebenarnya menunggu pada waktu paling sibuk anda, bukan berapa lama yang anda fikir mereka menunggu. Gunakan pemasa telefon atau catat masa pelanggan menyertai barisan dan masa mereka dilayan.
+
+### Cari waktu puncak anda
+Gunakan rekod jualan anda untuk melihat hari dan jam mana yang paling sibuk. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara membaca nombor yang mudah.
+
+### Perhatikan di mana kelewatan berlaku
+Lihat sama ada kelambatan berlaku pada pesanan, penyediaan, pembayaran atau pengambilan, kerana setiap satu mempunyai pembetulan yang berbeza.
+
+### Kira yang beredar
+Perhatikan berapa kerap orang menyertai barisan dan pergi, atau melihat barisan dan berpatah balik. Walaupun kiraan kasar selama seminggu menunjukkan berapa banyak jualan yang mungkin hilang akibat menunggu.
+
+### Tanya pelanggan
+Soalan ringkas tentang apa yang paling mengecewakan mereka boleh menunjukkan masalah yang anda tidak nampak. Panduan kami tentang mengumpul maklum balas dan tinjauan pelanggan menerangkan caranya.
+
+## 3. Perbaiki reka letak dan papan tanda
+
+### Jadikan barisan jelas
+Tunjukkan dengan jelas di mana hendak beratur dan di mana hendak memesan, mengambil dan membayar, supaya orang tidak meneka. Panduan kami tentang reka letak kedai dan paparan visual menerangkan cara membimbing pergerakan.
+
+### Asingkan aliran
+Pastikan kawasan pesanan, menunggu dan pengambilan berasingan supaya orang tidak menghalang satu sama lain.
+
+### Gunakan papan tanda yang jelas
+Papan tanda ringkas dan mudah dengan menu, kaedah pembayaran dan sebarang maklumat menunggu membantu pelanggan membuat keputusan sebelum mereka sampai ke kaunter.
+
+### Pastikan laluan bebas
+Jangan biarkan barisan menghalang pintu masuk, pintu keluar, atau laluan untuk kerusi roda dan kereta sorong bayi. Panduan kami tentang menjadikan premis mesra dan boleh dicapai menerangkan caranya.
+
+### Beri orang sesuatu untuk dilihat
+Menu yang boleh dibaca yang dipaparkan sebelum kaunter membolehkan pelanggan membuat keputusan semasa menunggu, supaya pesanan lebih cepat.
+
+## 4. Atur kakitangan dan jadual untuk kesibukan
+
+### Padankan kakitangan dengan permintaan
+Jadualkan lebih ramai orang pada waktu paling sibuk dan lebih sedikit pada waktu tenang, menggunakan apa yang telah anda ukur. Panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan caranya.
+
+### Beri setiap orang peranan yang jelas
+Tetapkan siapa yang mengambil pesanan, siapa yang menyediakan, siapa yang mengendalikan pembayaran, dan siapa yang menyambut, supaya orang tidak berlanggar sesama sendiri.
+
+### Bersedia sebelum kesibukan
+Sediakan bahan, isi semula stok, dan atur kaunter sebelum waktu paling sibuk, supaya perkhidmatan cepat. Simpan cawan, beg dan kertas resit dalam capaian supaya tiada sesiapa perlu meninggalkan kaunter semasa kesibukan.
+
+### Latih untuk kepantasan dan ketenangan
+Amalkan rutin itu, dan ajar kakitangan kekal mesra di bawah tekanan. Panduan kami tentang piawaian dan latihan perkhidmatan pelanggan menerangkan caranya.
+
+### Ada pelan untuk lonjakan mendadak
+Tentukan terlebih dahulu siapa yang membantu apabila orang ramai muncul tanpa diduga, dan tugas mana yang boleh menunggu.
+
+## 5. Percepat pesanan dan pembayaran
+
+### Tawarkan cara bayaran yang lebih pantas
+Terima pembayaran digital yang popular supaya pelanggan tidak menunggu baki. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan pilihan.
+
+### Permudahkan menu pada waktu puncak
+Menu yang lebih pendek semasa kesibukan boleh mempercepat penyediaan. Panduan kami tentang mereka menu yang menguntungkan menerangkan cara menjadikan menu mudah dijalankan.
+
+### Sediakan item popular terlebih dahulu
+Jika selamat dan mengekalkan kualiti, sediakan item yang laku keras lebih awal dalam kelompok kecil.
+
+### Gunakan pra-pesanan
+Biarkan pelanggan membuat pesanan melalui sembang atau dalam talian dan mengambilnya pada masa yang ditetapkan. Panduan kami tentang melayani pelanggan di WhatsApp menerangkan cara menguruskan pesanan.
+
+### Kurangkan kesilapan
+Ulangi pesanan kembali, dan gunakan cara yang jelas untuk menyampaikan pesanan kepada dapur, kerana kesilapan menyebabkan penantian paling lama. Minuman atau hidangan yang dibuat semula mengambil masa dua pesanan dan menjengkelkan seluruh barisan.
+
+## 6. Pastikan pelanggan yang menunggu dimaklumkan dan selesa
+
+### Beri masa menunggu yang jujur
+Beritahu pelanggan berapa lama mereka mungkin menunggu, dan berusaha mengatasinya. Anggaran yang jujur lebih baik daripada yang optimistik.
+
+> Pelanggan sanggup menunggu jika mereka diberitahu perkara yang benar, dilayan dengan baik, dan diberi sebab untuk mempercayai anda, jadi jujurlah tentang masa dan mesra dalam cara anda menyatakannya.
+
+### Gunakan nombor atau tiket
+Tiket bernombor yang mudah atau nama yang dipanggil membolehkan orang menunggu tanpa berdiri dalam barisan, dan mengelakkan pertengkaran tentang siapa yang sampai dahulu.
+
+### Sediakan tempat duduk dan teduhan
+Jika ruang membenarkan, sediakan tempat duduk dan teduhan untuk orang yang menunggu, terutamanya pelanggan warga emas dan keluarga.
+
+### Tawarkan isyarat kecil untuk penantian yang lama
+Segelas air, permohonan maaf yang kecil atau tambahan percuma boleh menjadikan penantian yang buruk sebagai kenangan yang baik, jika digunakan dengan jarang.
+
+### Maklumkan orang ramai
+Umumkan kemajuan, dan beritahu orang jika sesuatu telah habis supaya mereka boleh memilih semula dengan cepat.
+
+## 7. Kendalikan pelanggan yang beredar, aduan dan orang ramai dengan selamat
+
+### Balas aduan dengan tenang
+Dengar, minta maaf atas kelewatan, dan baiki apa yang anda boleh. Panduan kami tentang menangani pelanggan yang sukar dan ulasan dalam talian menerangkan cara menjawab.
+
+### Jemput pelanggan yang beredar kembali
+Jika pelanggan pergi kerana barisan yang panjang, tawarkan pra-pesanan atau beritahu mereka waktu yang lebih tenang, supaya mereka mencuba semula.
+
+### Pastikan orang ramai selamat
+Jangan biarkan bilangan melebihi apa yang ruang boleh tampung dengan selamat, dan pastikan pintu keluar bebas. Semak peraturan tempatan dan keperluan tuan tanah anda.
+
+### Lindungi pasukan dan pelanggan anda
+Pastikan kakitangan tahu apa yang perlu dilakukan dalam kecemasan, dan pastikan peralatan pertolongan cemas dan kebakaran mudah dicapai. Panduan kami tentang perancangan kesinambungan perniagaan menerangkan cara bersedia.
+
+### Uruskan ruang luar dengan berhati-hati
+Jika pelanggan beratur di kaki lima atau tempat letak kereta, semak bahawa ia dibenarkan dan selamat. Panduan kami tentang bekerja dengan pihak berkuasa tempatan dan jiran menerangkan cara memohon.
+
+## 8. Semak dan terus bertambah baik
+
+### Uji satu perubahan pada satu masa
+Cuba reka letak baharu, menu puncak yang lebih pendek atau sistem penomboran, kemudian ukur masa menunggu semula.
+
+### Bandingkan sebelum dan selepas
+Lihat masa menunggu, jualan, pelanggan yang beredar dan maklum balas kakitangan selepas setiap perubahan.
+
+### Kekalkan apa yang berkesan
+Jadikan perubahan yang berjaya sebahagian daripada rutin anda, dan tuliskannya. Senarai semak ringkas untuk pembukaan dan kesibukan makan tengah hari membantu kakitangan baharu mengikut langkah yang sama. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan caranya.
+
+### Rancang untuk majlis istimewa
+Tempoh perayaan dan promosi membawa orang ramai yang lebih besar, jadi sediakan stok dan kakitangan tambahan. Panduan kami tentang merancang kemuncak perayaan dan musim perlahan menerangkan caranya.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari pembekal peralatan, pencetak dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan boleh menemui perniagaan anda dan melihat waktu operasi anda.
+
+## Kesilapan biasa kedai dan kafe Malaysia dengan barisan
+
+- **Meneka dan bukannya mengukur.** Tanpa mencatat masa menunggu dan waktu puncak, anda mungkin membaiki perkara yang salah, jadi ukur dahulu.
+- **Membiarkan orang menunggu tanpa maklumat.** Berdiam diri membuat penantian terasa lebih lama, jadi beri anggaran dan kemas kini yang jujur.
+- **Membiarkan barisan menghalang pintu masuk dan laluan.** Kesesakan mencipta masalah keselamatan dan akses, jadi pastikan laluan bersih dan semak peraturan tempatan.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Catat masa menunggu pada waktu paling sibuk anda dan catat di mana kelewatan berlaku.
+- **Seterusnya:** Buat satu pembetulan reka letak atau papan tanda, dan bersedia sebelum kesibukan.
+- **Kemudian:** Tambah pilihan pembayaran yang lebih pantas, menu waktu puncak atau sistem tiket.
+- **Setiap bulan:** Ukur semula, bandingkan, dan kekalkan apa yang berkesan.
+
+Menguruskan kesibukan dengan baik memastikan pelanggan gembira dan pasukan anda tenang. Ukur masa menunggu, baiki kelewatan terbesar dahulu, dan jujur serta baik dengan orang dalam barisan anda.`,
+        faqs: [
+          {
+            question: "Mengapa masa menunggu begitu penting?",
+            answer:
+              "Kebanyakan pelanggan melihat perniagaan anda ketika paling sibuk. Menunggu terasa lebih lama daripada sebenarnya apabila tiada maklumat, barisan panjang menelan kos jualan apabila orang beredar, dan kesibukan yang kucar-kacir menekan pasukan anda dan membawa kepada kesilapan.",
+          },
+          {
+            question: "Bagaimana saya mengukur barisan saya?",
+            answer:
+              "Catat masa berapa lama pelanggan sebenarnya menunggu pada waktu paling sibuk anda, gunakan rekod jualan untuk mencari hari dan jam puncak anda, catat sama ada kelewatan berlaku pada pesanan, penyediaan, pembayaran atau pengambilan, kira yang beredar, dan tanya pelanggan apa yang mengecewakan mereka.",
+          },
+          {
+            question: "Apakah perubahan reka letak dan papan tanda yang membantu?",
+            answer:
+              "Tunjukkan dengan jelas di mana hendak beratur, memesan, membayar dan mengambil, asingkan aliran itu, gunakan papan tanda ringkas dengan menu dan kaedah pembayaran, pastikan pintu masuk dan laluan bersih, dan paparkan menu yang boleh dibaca sebelum kaunter.",
+          },
+          {
+            question: "Bagaimana saya patut mengatur kakitangan untuk kesibukan?",
+            answer:
+              "Padankan kakitangan dengan jam yang telah anda ukur, beri setiap orang peranan yang jelas, bersedia sebelum puncak, amalkan rutin itu, dan tentukan terlebih dahulu siapa yang membantu apabila orang ramai muncul secara mendadak.",
+          },
+          {
+            question: "Bagaimana saya boleh mempercepat pesanan dan pembayaran?",
+            answer:
+              "Terima pembayaran digital yang popular, pendekkan menu pada waktu puncak, sediakan item laku keras dalam kelompok kecil jika selamat, tawarkan pra-pesanan melalui sembang atau dalam talian, dan ulangi pesanan kembali untuk mengurangkan kesilapan.",
+          },
+          {
+            question: "Bagaimana saya menjadikan menunggu terasa lebih baik?",
+            answer:
+              "Beri masa menunggu yang jujur, gunakan tiket bernombor atau nama yang dipanggil, sediakan tempat duduk dan teduhan jika boleh, tawarkan isyarat kecil untuk penantian yang lama, dan umumkan kemajuan serta item yang telah habis.",
+          },
+          {
+            question: "Adakah terdapat peraturan keselamatan untuk orang ramai?",
+            answer:
+              "Peraturan tentang bilangan orang, keselamatan kebakaran, laluan, dan penggunaan kaki lima atau tempat letak kereta berbeza mengikut premis dan boleh berubah. Sahkan dengan majlis tempatan anda, pihak berkuasa berkaitan dan tuan tanah anda, dan pastikan pintu keluar bebas.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada perubahan berkesan?",
+            answer:
+              "Ubah satu perkara pada satu masa dan ukur masa menunggu semula. Bandingkan masa menunggu, jualan, pelanggan yang beredar dan maklum balas kakitangan sebelum dan selepas, dan kekalkan apa yang berkesan dalam rutin bertulis anda.",
+          },
+        ],
+      },
+    },
+  },
 ];

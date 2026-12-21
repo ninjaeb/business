@@ -1669,7 +1669,7 @@
         "asian"
       ],
       "description": "Asian man in a black shirt speaking to a colleague across a table with a laptop in front of a whiteboard",
-      "usedBy": "giving-employee-feedback-and-simple-performance-reviews-oneonone.webp"
+      "usedBy": "pricing-your-time-hourly-rates-retainers-and-project-fees-for-malaysian-service-providers-cover.webp"
     },
     {
       "id": 7643894,
@@ -2556,6 +2556,36 @@
       ],
       "description": "Man carrying a stack of opened carton boxes against a white wall",
       "usedBy": "relocating-your-business-to-new-premises-in-malaysia-boxes.webp"
+    },
+    {
+      "id": 36729753,
+      "tags": [
+        "cafe",
+        "queue",
+        "customers"
+      ],
+      "description": "Diverse customers waiting in line at a modern cafe",
+      "usedBy": "managing-queues-waiting-times-and-peak-hour-crowds-for-malaysian-shops-and-cafes-cover.webp"
+    },
+    {
+      "id": 4012966,
+      "tags": [
+        "freelancer",
+        "laptop",
+        "planner"
+      ],
+      "description": "Female freelancer with laptop and coffee at a home desk with planner",
+      "usedBy": "pricing-your-time-hourly-rates-retainers-and-project-fees-for-malaysian-service-providers-desk.webp"
+    },
+    {
+      "id": 20285653,
+      "tags": [
+        "cafe",
+        "queue",
+        "waiting"
+      ],
+      "description": "Modern cafe interior with customers waiting in line",
+      "usedBy": "managing-queues-waiting-times-and-peak-hour-crowds-for-malaysian-shops-and-cafes-line.webp"
     }
   ]
 }
