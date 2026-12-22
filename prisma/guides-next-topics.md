@@ -15,21 +15,21 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Raising Your Prices Without Losing Customers: Handling Rising Costs in Malaysia**
-   — Why rising costs squeeze margins, spotting when a price rise is due,
-   working out how much you really need, deciding between raising
-   prices, shrinking portions, or changing the offer, timing and
-   announcing the change, explaining value honestly, protecting loyal
-   customers, handling pushback, testing small increases, price
-   display and honesty (to hedge, confirm price display, tax and
-   consumer rules with the relevant authority), and reviewing the
-   effect on sales.
+1. **Selling with Live Streaming and Short Videos for Malaysian SMEs**
+   — Why live and short video sell well on social platforms, choosing a
+   platform and a simple setup (phone, light, sound), planning a
+   run-sheet and topics, showing products honestly, handling live orders
+   and payments, replying to comments, scheduling and repeating,
+   repurposing clips, measuring views and sales, common mistakes such as
+   rambling or unclear prices (to hedge, platform features, fees and
+   advertising rules change, so check each platform's current terms
+   and relevant advertising guidelines).
 
-2. **Understanding Profit Margins and Break-Even Points for Malaysian SMEs**
-   — Why sales are not profit, gross versus net margin in plain
-   language, fixed and variable costs, working out your break-even
-   point for a month and for a single product, using margins to decide
-   prices and promotions, spotting which products or services make or
-   lose money, simple worksheets or spreadsheets, common mistakes such
-   as forgetting your own pay, and reviewing the numbers regularly (to
-   hedge, confirm accounting and tax treatment with an accountant).
+2. **Working with Influencers and Micro-Creators on a Small Budget in Malaysia**
+   — Why small creators often work better for local businesses, choosing
+   creators whose audience fits, setting a clear brief and expectations,
+   free product versus paid posts versus commission, agreeing deliverables
+   and usage in writing, honest disclosure of paid or gifted content
+   (to hedge, confirm current advertising and disclosure rules with the
+   relevant authority), tracking results with codes or links, handling
+   bad outcomes, building long-term relationships, and measuring return.

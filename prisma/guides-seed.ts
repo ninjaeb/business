@@ -81669,4 +81669,1296 @@ Menguruskan kesibukan dengan baik memastikan pelanggan gembira dan pasukan anda 
       },
     },
   },
+  {
+    slug: "buying-into-or-starting-a-franchise-in-malaysia-for-small-businesses",
+    title: "Buying Into a Franchise or Franchising Your Own Business in Malaysia",
+    seoTitle: "Buying Into or Starting a Franchise in Malaysia",
+    seoDescription:
+      "Weigh a franchise with care: understand the fees and support, check the franchisor, work out the real numbers, read the agreement and plan your own franchise.",
+    coverImage: {
+      file: "buying-into-or-starting-a-franchise-in-malaysia-for-small-businesses-cover.webp",
+      mimeType: "image/webp",
+      alt: "Close-up of two people shaking hands, one in a navy pinstripe suit with a white cuff and one in a dark grey pinstripe suit, against a plain light background",
+      altTranslations: {
+        zh: "特写两个人握手，一位身穿藏青色细条纹西装、白色袖口，另一位身穿深灰色细条纹西装，背景是素净的浅色",
+        ms: "Gambar dekat dua orang berjabat tangan, seorang berbaju sut belang halus biru tua dengan kolar lengan putih dan seorang lagi berbaju sut belang halus kelabu gelap, dengan latar belakang cerah yang kosong",
+      },
+    },
+    contentImages: {
+      office: {
+        file: "buying-into-or-starting-a-franchise-in-malaysia-for-small-businesses-office.webp",
+        mimeType: "image/webp",
+        alt: "A person in a plaid shirt reaching out to shake hands with a woman in a long black coat in a bright office with shelves of leather goods and a black sofa behind them",
+        altTranslations: {
+          zh: "一位身穿格子衬衫的人向一位身穿黑色长外套的女士伸手握手，场景是明亮的办公室，身后有摆放皮具的架子和一张黑色沙发",
+          ms: "Seorang berkemeja petak menghulurkan tangan untuk berjabat tangan dengan seorang wanita berkot panjang hitam di pejabat terang dengan rak barang kulit dan sofa hitam di belakang mereka",
+        },
+        after: "Ask to meet the franchisor's team in person and to visit several existing outlets before you decide.",
+        afterTranslations: {
+          zh: "在做决定之前，要求亲自与特许经营商的团队见面，并参观几家现有的门店。",
+          ms: "Minta bertemu pasukan pemberi francais secara bersemuka dan melawat beberapa outlet sedia ada sebelum anda membuat keputusan.",
+        },
+      },
+    },
+    excerpt:
+      "A franchise can be a safe start or an expensive way to buy a job with a monthly fee, and franchising your own business brings legal and support duties. This guide helps Malaysian SMEs understand how franchising works, check the franchisor, work out the real numbers, read the agreement, run an outlet well, and prepare to franchise their own business.",
+    body: `A franchise promises a shortcut: a known brand, a tested system, and training from people who have done it before. For some owners it is the safest way to start. For others it is an expensive way to buy a job with a monthly fee attached. And if you are the one with a successful business, franchising may look like a quick way to grow, but it brings legal, support, and quality-control duties that many small owners underestimate.
+
+This guide shows how franchising works, how to decide whether buying in suits you, how to check a franchisor and work out the real numbers, what to look for in the agreement, how to run a franchised outlet, and what to think about if you want to franchise your own business.
+
+This is general information, not legal, tax, or financial advice. Malaysia has franchise legislation and registration requirements, and the rules, fees, and agreement terms can change, so confirm the current position with the relevant authority and a qualified lawyer and accountant before you sign anything or offer a franchise.
+
+## 1. Understand how franchising works
+
+### The basic deal
+A franchisor lets a franchisee use its brand, system, and support in return for fees. The franchisee runs the outlet, and the franchisor sets standards the franchisee must follow.
+
+### The fees you may pay
+These can include an upfront fee, ongoing royalties, marketing contributions, training or renewal fees, and costs for required equipment and supplies. Always ask for every fee in writing.
+
+### What you get
+A brand customers already know, a tested way of working, training, and sometimes help with sites, suppliers, and marketing. The value depends on how strong the support really is.
+
+### What you give up
+You follow someone else's rules on products, prices, suppliers, and design, and you pay for the right to use the brand. Our guide on pricing products and services in Malaysia explains how fixed prices affect your margins.
+
+### Franchise, licence, and agency are not the same
+Check what the business is actually offering, because the rights and duties differ. Our guide on becoming a reseller, agent, or dropshipper explains a different model.
+
+## 2. Decide whether buying a franchise suits you
+
+### Match it to your goals
+Think about whether you want independence or a ready system, how much risk you can bear, and how many hours you can work.
+
+### Be honest about your skills
+You still run the business day to day, so you need to manage people, stock, and cash. Our guide on writing a business plan explains how to test your idea.
+
+### Compare with starting on your own
+A franchise may cost more upfront but reduce guesswork. Starting alone costs less in fees but takes more time to build a brand. Our guide on starting a food business in Malaysia explains what a new venture needs.
+
+### Check your finances
+Work out what you can invest and how long you can last before the outlet breaks even. Our guide on SME grants and funding explains funding options to look into.
+
+### Think about the long term
+Franchise agreements run for years, so consider whether you will want to stay, renew, or sell. A brand that looks strong today may change its fees or direction before your agreement ends.
+
+## 3. Check the franchisor carefully
+
+### Confirm registration and standing
+Ask whether the franchise is properly registered under the current rules, and confirm this with the relevant authority yourself instead of relying only on the franchisor's word.
+
+### Ask for a disclosure of key facts
+Request clear information on the business, its track record, fees, support, and the number of outlets that have opened and closed.
+
+### Ask to meet the franchisor's team
+Ask to meet the franchisor's team in person and to visit several existing outlets before you decide. See how they run, and ask what the franchisor did well and what it did not.
+
+### Speak to current and former franchisees
+Ask them about real costs, real profits, support, and whether they would join again. Talk to some you find yourself, not only those you are introduced to.
+
+### Be cautious about pressure
+Be wary of promises of guaranteed income, pressure to sign quickly, or reluctance to share figures. A good franchisor is happy to give you time and answer hard questions in writing.
+
+## 4. Work out the real numbers
+
+### Add up the total investment
+Include the fee, fit-out, equipment, deposit, stock, licences, working capital, and the cost of living while the outlet ramps up.
+
+### Build a realistic forecast
+Use conservative sales and cost assumptions, not the best case. Our guide on managing cash flow for Malaysian SMEs explains how to plan the gaps.
+
+### Understand your margins
+Subtract cost of goods, rent, wages, royalties, and marketing fees from sales to see what is left. Our guide on understanding profit margins and break-even points explains how.
+
+### Estimate the break-even point
+Work out how long it will take to recover the investment under different sales levels.
+
+### Have an accountant check the model
+An independent view can catch costs you missed, and can advise on tax treatment.
+
+## 5. Read the agreement carefully
+
+### Have a lawyer review it
+Do this before you sign, and ask about every clause you do not understand. Our guide on contracts and terms for small businesses explains the basics.
+
+### Check the key terms
+Look at the length, renewal, territory, exclusivity, fees, training, support, quality standards, and what happens if sales are poor.
+
+### Understand the exit rules
+Check how you can end the agreement, sell the outlet, transfer it to family, and what restrictions apply afterward.
+
+> A franchise agreement can bind you for many years, so never sign it until a lawyer has reviewed it, an accountant has checked the numbers, and you have spoken to people who run the business.
+
+### Check the site and lease
+Find out who chooses the site, who signs the lease, and what happens to the lease if the franchise ends. Our guide on renting commercial premises explains what to check.
+
+### Keep copies of everything
+Store the agreement and all related documents safely. Our guide on keeping business records explains how.
+
+## 6. Run your franchised outlet well
+
+### Follow the system, but own the local detail
+Use the franchisor's methods, and adapt service to your neighbours and community within the rules.
+
+### Train and look after your team
+Staff make or break the experience. Our guide on customer service standards and training explains how to build good habits.
+
+### Watch the numbers
+Track sales, costs, and fees every week. Our guide on tracking business performance with KPIs explains how.
+
+### Use local marketing carefully
+Check what you are allowed to do on your own. Our guide on social media marketing explains how to reach local customers.
+
+### Keep a good relationship
+Raise problems early and politely, and keep records of requests and replies. Most franchisors want successful outlets, and a calm, well-documented approach is more likely to get results.
+
+## 7. If you want to franchise your own business
+
+### Make sure your business is ready
+It should be profitable, documented, and repeatable by someone else, not just by you. Our guide on standard operating procedures and checklists explains how to write down your system.
+
+### Protect your brand
+Register your trademark and protect your recipes, designs, and methods. Our guide on trademark registration in Malaysia explains one key step.
+
+### Understand your duties
+Franchisors may have registration, disclosure, and support duties under the law, so get legal advice before you offer a franchise.
+
+### Plan your support
+Training, site help, supply, and ongoing support take time and money, so budget for them.
+
+### Start small
+Consider a pilot with one or two franchisees before you expand. A small pilot shows whether your system works without you, and it limits the cost of fixing mistakes.
+
+## 8. Review, grow, and know when to ask for help
+
+### Review the results regularly
+Compare actual results with your forecast, and talk to your franchisor about problems.
+
+### Know your options
+If results are poor, you may be able to renegotiate, sell, or exit, so check your agreement and get advice early.
+
+### Learn from other owners
+Join franchisee groups and share lessons. Our guide on building business networks and partnerships explains how.
+
+### Plan for renewal or sale
+Think about what the outlet is worth and when to renew or sell. Our guide on selling a business or succession planning explains the next stage.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find lawyers, accountants, and advisers near you, and [create a free business listing](/en/signup) so that customers can find your outlet or business.
+
+## Common mistakes Malaysian SMEs make with franchises
+
+- **Signing before checking the numbers.** Excited buyers can underestimate costs, so work out the full investment and break-even with an accountant.
+- **Trusting only the franchisor's story.** Brochures show the best case, so speak to current and former franchisees and verify registration yourself.
+- **Skipping legal review.** Long agreements hide important terms on fees, renewal, and exit, so have a lawyer read the whole thing.
+
+## Where to start
+
+- **This week:** Write down why you want a franchise and what you can afford to invest.
+- **Next:** Shortlist franchisors, check their registration, and visit outlets.
+- **Then:** Build a conservative forecast and have an accountant and a lawyer review the deal.
+- **Before you sign:** Speak to current and former franchisees, and confirm every fee in writing.
+
+A franchise can be a good way to start or grow, but only if the numbers, the support, and the agreement all stand up to scrutiny. Take your time, ask hard questions, and get professional advice.`,
+    faqs: [
+      {
+        question: "How does a franchise work?",
+        answer:
+          "A franchisor lets a franchisee use its brand, system, and support in return for fees. The franchisee runs the outlet and must follow the franchisor's standards on products, prices, suppliers, and design.",
+      },
+      {
+        question: "What fees might I pay?",
+        answer:
+          "These can include an upfront fee, ongoing royalties, marketing contributions, training or renewal fees, and costs for required equipment and supplies. Ask for every fee in writing.",
+      },
+      {
+        question: "How do I check a franchisor?",
+        answer:
+          "Confirm that the franchise is properly registered under current rules by checking with the relevant authority yourself, ask for clear facts on track record and outlet openings and closures, meet the team, and visit existing outlets.",
+      },
+      {
+        question: "Should I talk to existing franchisees?",
+        answer:
+          "Yes. Speak to current and former franchisees, including some you find yourself, about real costs, real profits, support, and whether they would join again.",
+      },
+      {
+        question: "How do I work out whether it is worth it?",
+        answer:
+          "Add up the total investment, build a conservative forecast, subtract costs, rent, wages, royalties, and marketing fees from sales, estimate the break-even point, and have an accountant check the model.",
+      },
+      {
+        question: "What should I check in the franchise agreement?",
+        answer:
+          "Length, renewal, territory, exclusivity, fees, training, support, quality standards, what happens if sales are poor, and the rules for exit, sale, and transfer. Have a lawyer review it before you sign.",
+      },
+      {
+        question: "Can I franchise my own business?",
+        answer:
+          "Possibly, once it is profitable, documented, and repeatable by someone else. You must protect your brand, understand your legal duties, which may include registration and disclosure, and budget for training and support.",
+      },
+      {
+        question: "What are the biggest warning signs?",
+        answer:
+          "Promises of guaranteed income, pressure to sign quickly, reluctance to share figures or put things in writing, and franchisees who are unhappy or hard to reach. Take your time and get professional advice.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "在马来西亚加盟特许经营或把自己的业务特许经营出去",
+        excerpt:
+          "特许经营可以是稳妥的起步，也可能是买下一份附带月费的工作的昂贵方式，而把自己的业务特许经营出去则带来法律和支持的责任。本指南帮助马来西亚中小企业了解特许经营如何运作，检查特许经营商，算出真正的数字，阅读协议，经营好一家门店，并为特许经营自己的业务做好准备。",
+        body: `特许经营承诺了一条捷径：一个知名品牌、一套经过验证的系统，以及来自过来人的培训。对某些业主来说，这是最稳妥的创业方式。对另一些人来说，这却是买下一份附带月费的工作的昂贵方式。而如果您是拥有成功企业的人，特许经营看似快速成长的办法，但它带来的法律、支持和品质控制的责任，是许多小业主所低估的。
+
+本指南将说明特许经营如何运作，如何判断加盟是否适合您，如何检查特许经营商并算出真正的数字，在协议中要留意什么，如何经营一家加盟店，以及如果您想把自己的业务特许经营出去，需要考虑什么。
+
+这只是一般性信息，不构成法律、税务或财务建议。马来西亚有特许经营的法律和注册要求，而规定、费用和协议条款可能会改变，所以在您签署任何文件或提供特许经营之前，请先向相关机构以及合格的律师和会计师确认当前的情况。
+
+## 1. 了解特许经营如何运作
+
+### 基本的交易
+特许经营商让加盟商使用其品牌、系统和支持，并收取费用作为回报。加盟商经营门店，特许经营商则设定加盟商必须遵守的标准。
+
+### 您可能要付的费用
+这些可能包括前期费用、持续的权利金、营销分摊、培训或续约费用，以及必须购买的设备和用品的成本。务必要求以书面形式列出每一项费用。
+
+### 您得到什么
+一个顾客已经熟悉的品牌、一套经过验证的工作方式、培训，有时还有选址、供应商和营销方面的协助。其价值取决于支持究竟有多强。
+
+### 您放弃什么
+您要在产品、价格、供应商和设计上遵守别人的规则，并为使用品牌的权利付费。我们关于马来西亚产品与服务定价的指南说明了固定价格如何影响您的利润率。
+
+### 特许经营、许可和代理不是一回事
+查明这家企业实际上提供的是什么，因为权利和责任各不相同。我们关于成为经销商、代理或代发货商的指南说明了另一种模式。
+
+## 2. 决定买入特许经营是否适合您
+
+### 让它与您的目标相配
+想一想您想要的是独立性还是现成的系统，您能承担多大的风险，以及您能工作多少小时。
+
+### 诚实面对您的技能
+您仍然要每天经营业务，所以需要管理人员、存货和现金。我们关于撰写马来西亚中小企业商业计划书的指南说明了如何检验您的想法。
+
+### 与自己创业比较
+特许经营的前期成本可能更高，但减少了摸索。自己创业费用较少，但打造品牌需要更多时间。我们关于在马来西亚创办食品业务的指南说明了新事业需要什么。
+
+### 检查您的财务
+算出您能投入多少，以及门店在达到收支平衡之前您能撑多久。我们关于马来西亚中小企业补助和融资的指南说明了可以研究的融资选择。
+
+### 着眼长远
+特许经营协议一签就是数年，所以要考虑您是想继续、续约还是出售。今天看起来强大的品牌，可能在您的协议结束之前改变收费或方向。
+
+## 3. 仔细检查特许经营商
+
+### 确认注册和信誉
+询问这项特许经营是否根据当前的规定妥善注册，并自行向相关机构确认，而不是只依赖特许经营商的说法。
+
+### 要求披露关键事实
+要求提供关于业务、业绩记录、费用、支持以及已开设和已关闭的门店数量的清楚信息。
+
+### 要求与特许经营商的团队见面
+在做决定之前，要求亲自与特许经营商的团队见面，并参观几家现有的门店。看看他们如何经营，并询问特许经营商哪些做得好、哪些没做好。
+
+### 与现任和前任加盟商交谈
+问问他们真实的成本、真实的利润、支持情况，以及他们是否还会再加盟。要与您自己找到的人交谈，而不仅仅是别人介绍的那些。
+
+### 对压力保持警惕
+对保证收入的承诺、催促您尽快签约的压力或不愿分享数字的态度要保持警惕。好的特许经营商乐于给您时间，并以书面形式回答艰难的问题。
+
+## 4. 算出真正的数字
+
+### 加总总投资
+包括费用、装修、设备、押金、存货、执照、营运资金，以及门店起步阶段的生活费。
+
+### 建立切实的预测
+使用保守的销售和成本假设，而不是最好的情况。我们关于管理马来西亚中小企业现金流的指南说明了如何规划空档。
+
+### 了解您的利润率
+从销售额中减去商品成本、租金、薪水、权利金和营销费用，看看还剩下什么。我们关于了解利润率和收支平衡点的指南说明了方法。
+
+### 估算收支平衡点
+算出在不同的销售水平下，需要多长时间才能收回投资。
+
+### 请会计师检查模型
+独立的意见可以发现您遗漏的成本，并能就税务处理提供建议。
+
+## 5. 仔细阅读协议
+
+### 请律师审阅
+在签署之前这样做，并询问您不明白的每一项条款。我们关于小型企业合同与条款的指南说明了基本知识。
+
+### 检查关键条款
+查看期限、续约、区域、独家性、费用、培训、支持、质量标准，以及销售不佳时会怎样。
+
+### 了解退出规则
+检查您如何终止协议、出售门店、转让给家人，以及之后适用什么限制。
+
+> 特许经营协议可能把您绑定多年，所以在律师审阅、会计师核对数字，并且您与经营这项业务的人交谈之前，绝不要签字。
+
+### 检查场地和租约
+查明谁选择场地、谁签署租约，以及特许经营结束后租约会怎样。我们关于租用商业场所的指南说明了要检查什么。
+
+### 保留所有文件的副本
+妥善存放协议和所有相关文件。我们关于保存商业记录的指南说明了方法。
+
+## 6. 经营好您的加盟店
+
+### 遵循系统，但掌握本地的细节
+使用特许经营商的方法，并在规则范围内让服务适应您的邻居和社区。
+
+### 培训并照顾您的团队
+员工决定体验的成败。我们关于客户服务标准与培训的指南说明了如何培养良好的习惯。
+
+### 留意数字
+每周追踪销售、成本和费用。我们关于用关键绩效指标追踪业务表现的指南说明了方法。
+
+### 谨慎使用本地营销
+查明您自己可以做什么。我们关于社交媒体营销的指南说明了如何接触本地顾客。
+
+### 保持良好的关系
+及早且礼貌地提出问题，并保留要求和回复的记录。大多数特许经营商希望门店成功，冷静且有充分记录的方式更有可能得到结果。
+
+## 7. 如果您想把自己的业务特许经营出去
+
+### 确保您的业务已经准备好
+它应该盈利、有文件记录，并且别人也能重复，而不仅仅是您自己。我们关于标准作业程序和清单的指南说明了如何写下您的系统。
+
+### 保护您的品牌
+注册您的商标，并保护您的食谱、设计和方法。我们关于马来西亚商标注册的指南说明了一个关键步骤。
+
+### 了解您的责任
+特许经营商在法律上可能有注册、披露和支持的责任，所以在提供特许经营之前，请先取得法律意见。
+
+### 规划您的支持
+培训、选址协助、供应和持续的支持都需要时间和金钱，所以要为它们编列预算。
+
+### 从小规模开始
+在扩张之前，考虑先与一两位加盟商做试点。小规模的试点能显示您的系统在没有您的情况下是否可行，并限制修正错误的成本。
+
+## 8. 检讨、成长并知道何时求助
+
+### 定期检讨结果
+把实际结果与您的预测比较，并与您的特许经营商讨论问题。
+
+### 了解您的选择
+如果结果不佳，您也许可以重新协商、出售或退出，所以要查看您的协议并及早取得意见。
+
+### 向其他业主学习
+加入加盟商团体并分享经验。我们关于建立商业人脉和合作关系的指南说明了方法。
+
+### 为续约或出售做计划
+想一想门店值多少钱，以及何时续约或出售。我们关于出售企业或传承规划的指南说明了下一个阶段。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的律师、会计师和顾问，并[创建免费的商家列表](/zh/signup)，让顾客能够找到您的门店或企业。
+
+## 马来西亚中小企业在特许经营上常犯的错误
+
+- **在核对数字之前就签字。** 兴奋的买家可能低估成本，所以要与会计师算出完整的投资和收支平衡。
+- **只相信特许经营商的故事。** 宣传册展示的是最好的情况，所以要与现任和前任加盟商交谈，并自行核实注册。
+- **跳过法律审阅。** 冗长的协议里隐藏着关于费用、续约和退出的重要条款，所以要请律师读完全部内容。
+
+## 从哪里开始
+
+- **本周：** 写下您为什么想要特许经营，以及您负担得起多少投资。
+- **接下来：** 列出特许经营商的候选名单，检查它们的注册，并参观门店。
+- **然后：** 建立保守的预测，并请会计师和律师审阅这笔交易。
+- **签字之前：** 与现任和前任加盟商交谈，并以书面形式确认每一项费用。
+
+特许经营可以是创业或成长的好方式，但前提是数字、支持和协议都经得起检验。慢慢来，提出尖锐的问题，并取得专业意见。`,
+        faqs: [
+          {
+            question: "特许经营如何运作？",
+            answer:
+              "特许经营商让加盟商使用其品牌、系统和支持，并收取费用作为回报。加盟商经营门店，并必须遵守特许经营商在产品、价格、供应商和设计方面的标准。",
+          },
+          {
+            question: "我可能要付哪些费用？",
+            answer:
+              "这些可能包括前期费用、持续的权利金、营销分摊、培训或续约费用，以及必须购买的设备和用品的成本。要求以书面形式列出每一项费用。",
+          },
+          {
+            question: "我如何检查特许经营商？",
+            answer:
+              "自行向相关机构确认这项特许经营是否根据当前的规定妥善注册，要求提供关于业绩记录以及门店开设和关闭情况的清楚事实，与团队见面，并参观现有的门店。",
+          },
+          {
+            question: "我应该与现有的加盟商交谈吗？",
+            answer:
+              "应该。与现任和前任加盟商交谈，包括一些您自己找到的人，了解真实的成本、真实的利润、支持情况，以及他们是否还会再加盟。",
+          },
+          {
+            question: "我如何算出是否值得？",
+            answer:
+              "加总总投资，建立保守的预测，从销售额中减去成本、租金、薪水、权利金和营销费用，估算收支平衡点，并请会计师检查模型。",
+          },
+          {
+            question: "我应该在特许经营协议中检查什么？",
+            answer:
+              "期限、续约、区域、独家性、费用、培训、支持、质量标准、销售不佳时会怎样，以及退出、出售和转让的规则。在签字之前请律师审阅。",
+          },
+          {
+            question: "我可以把自己的业务特许经营出去吗？",
+            answer:
+              "可能可以，前提是它盈利、有文件记录，并且别人也能重复。您必须保护您的品牌，了解您的法律责任（可能包括注册和披露），并为培训和支持编列预算。",
+          },
+          {
+            question: "最大的警示信号有哪些？",
+            answer:
+              "保证收入的承诺、催促尽快签约的压力、不愿分享数字或不愿写成书面形式，以及不满意或难以联系的加盟商。慢慢来，并取得专业意见。",
+          },
+        ],
+      },
+      ms: {
+        title: "Membeli Francais atau Memfrancaiskan Perniagaan Anda Sendiri di Malaysia",
+        excerpt:
+          "Francais boleh menjadi permulaan yang selamat atau cara mahal untuk membeli pekerjaan dengan yuran bulanan, dan memfrancaiskan perniagaan anda sendiri membawa tugas undang-undang dan sokongan. Panduan ini membantu PKS Malaysia memahami cara francais berfungsi, menyemak pemberi francais, mengira nombor sebenar, membaca perjanjian, menjalankan outlet dengan baik, dan bersedia memfrancaiskan perniagaan mereka sendiri.",
+        body: `Francais menjanjikan jalan pintas: jenama yang dikenali, sistem yang telah diuji, dan latihan daripada orang yang pernah melakukannya. Bagi sesetengah pemilik, ia cara paling selamat untuk bermula. Bagi yang lain, ia cara yang mahal untuk membeli pekerjaan dengan yuran bulanan. Dan jika anda pemilik perniagaan yang berjaya, francais mungkin kelihatan seperti cara cepat untuk berkembang, tetapi ia membawa tugas undang-undang, sokongan dan kawalan kualiti yang kurang diambil kira oleh ramai pemilik kecil.
+
+Panduan ini menunjukkan cara francais berfungsi, cara menentukan sama ada membeli francais sesuai untuk anda, cara menyemak pemberi francais dan mengira nombor sebenar, apa yang perlu dilihat dalam perjanjian, cara menjalankan outlet francais, dan apa yang perlu dipertimbangkan jika anda mahu memfrancaiskan perniagaan anda sendiri.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau kewangan. Malaysia mempunyai perundangan dan keperluan pendaftaran francais, dan peraturan, yuran serta terma perjanjian boleh berubah, jadi sahkan kedudukan semasa dengan pihak berkuasa berkaitan dan peguam serta akauntan yang bertauliah sebelum anda menandatangani apa-apa atau menawarkan francais.
+
+## 1. Fahami cara francais berfungsi
+
+### Perjanjian asas
+Pemberi francais membenarkan penerima francais menggunakan jenama, sistem dan sokongannya sebagai balasan untuk yuran. Penerima francais menjalankan outlet, dan pemberi francais menetapkan piawaian yang mesti diikuti oleh penerima francais.
+
+### Yuran yang mungkin anda bayar
+Ini boleh termasuk yuran pendahuluan, royalti berterusan, sumbangan pemasaran, yuran latihan atau pembaharuan, dan kos untuk peralatan serta bekalan yang diwajibkan. Sentiasa minta setiap yuran secara bertulis.
+
+### Apa yang anda dapat
+Jenama yang pelanggan sudah kenali, cara bekerja yang telah diuji, latihan, dan kadangkala bantuan dengan tapak, pembekal dan pemasaran. Nilainya bergantung pada betapa kuat sokongan sebenar.
+
+### Apa yang anda lepaskan
+Anda mengikut peraturan orang lain tentang produk, harga, pembekal dan reka bentuk, dan anda membayar untuk hak menggunakan jenama itu. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan bagaimana harga tetap mempengaruhi margin anda.
+
+### Francais, lesen dan agensi tidak sama
+Semak apa yang sebenarnya ditawarkan oleh perniagaan itu, kerana hak dan tugas berbeza. Panduan kami tentang menjadi penjual semula, ejen atau dropshipper menerangkan model yang berbeza.
+
+## 2. Tentukan sama ada membeli francais sesuai untuk anda
+
+### Padankan dengan matlamat anda
+Fikirkan sama ada anda mahukan kebebasan atau sistem sedia ada, berapa banyak risiko yang boleh anda tanggung, dan berapa jam anda boleh bekerja.
+
+### Jujur tentang kemahiran anda
+Anda masih menjalankan perniagaan setiap hari, jadi anda perlu mengurus orang, stok dan tunai. Panduan kami tentang menulis pelan perniagaan untuk PKS Malaysia menerangkan cara menguji idea anda.
+
+### Bandingkan dengan bermula sendiri
+Francais mungkin menelan kos lebih awal tetapi mengurangkan tekaan. Bermula sendiri menelan yuran yang lebih sedikit tetapi mengambil lebih masa untuk membina jenama. Panduan kami tentang memulakan perniagaan makanan di Malaysia menerangkan apa yang diperlukan oleh usaha baharu.
+
+### Semak kewangan anda
+Kira berapa yang boleh anda labur dan berapa lama anda boleh bertahan sebelum outlet mencapai titik pulang modal. Panduan kami tentang geran dan pembiayaan PKS di Malaysia menerangkan pilihan pembiayaan untuk diteliti.
+
+### Fikirkan jangka panjang
+Perjanjian francais berjalan selama bertahun-tahun, jadi pertimbangkan sama ada anda mahu kekal, memperbaharui atau menjual. Jenama yang kelihatan kuat hari ini mungkin mengubah yuran atau hala tuju sebelum perjanjian anda tamat.
+
+## 3. Semak pemberi francais dengan teliti
+
+### Sahkan pendaftaran dan kedudukan
+Tanya sama ada francais itu didaftarkan dengan betul di bawah peraturan semasa, dan sahkan ini dengan pihak berkuasa berkaitan sendiri dan bukannya bergantung hanya pada kata-kata pemberi francais.
+
+### Minta pendedahan fakta utama
+Minta maklumat yang jelas tentang perniagaan, rekod prestasinya, yuran, sokongan, dan bilangan outlet yang telah dibuka dan ditutup.
+
+### Minta bertemu pasukan pemberi francais
+Minta bertemu pasukan pemberi francais secara bersemuka dan melawat beberapa outlet sedia ada sebelum anda membuat keputusan. Lihat bagaimana mereka beroperasi, dan tanya apa yang dilakukan dengan baik oleh pemberi francais dan apa yang tidak.
+
+### Bercakap dengan penerima francais semasa dan bekas
+Tanya mereka tentang kos sebenar, keuntungan sebenar, sokongan, dan sama ada mereka akan menyertai semula. Bercakap dengan sebahagian yang anda temui sendiri, bukan hanya yang diperkenalkan kepada anda.
+
+### Berhati-hati dengan tekanan
+Berwaspada dengan janji pendapatan terjamin, tekanan untuk menandatangani dengan cepat, atau keengganan berkongsi angka. Pemberi francais yang baik gembira memberi anda masa dan menjawab soalan sukar secara bertulis.
+
+## 4. Kira nombor sebenar
+
+### Jumlahkan jumlah pelaburan
+Sertakan yuran, pengubahsuaian, peralatan, deposit, stok, lesen, modal kerja, dan kos sara hidup semasa outlet berkembang.
+
+### Bina ramalan yang realistik
+Gunakan andaian jualan dan kos yang konservatif, bukan keadaan terbaik. Panduan kami tentang menguruskan aliran tunai untuk PKS Malaysia menerangkan cara merancang jurang itu.
+
+### Fahami margin anda
+Tolak kos barangan, sewa, gaji, royalti dan yuran pemasaran daripada jualan untuk melihat apa yang tinggal. Panduan kami tentang memahami margin keuntungan dan titik pulang modal menerangkan caranya.
+
+### Anggarkan titik pulang modal
+Kira berapa lama masa yang diambil untuk mendapat balik pelaburan pada tahap jualan yang berbeza.
+
+### Minta akauntan menyemak model itu
+Pandangan bebas boleh mengesan kos yang anda terlepas, dan boleh memberi nasihat tentang layanan cukai.
+
+## 5. Baca perjanjian dengan teliti
+
+### Minta peguam menyemaknya
+Lakukan ini sebelum anda menandatangani, dan tanya tentang setiap klausa yang anda tidak faham. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan asasnya.
+
+### Semak terma utama
+Lihat tempoh, pembaharuan, wilayah, eksklusiviti, yuran, latihan, sokongan, piawaian kualiti, dan apa yang berlaku jika jualan lemah.
+
+### Fahami peraturan keluar
+Semak bagaimana anda boleh menamatkan perjanjian, menjual outlet, memindahkannya kepada keluarga, dan sekatan apa yang terpakai selepas itu.
+
+> Perjanjian francais boleh mengikat anda selama bertahun-tahun, jadi jangan sekali-kali menandatanganinya sehingga peguam menyemaknya, akauntan memeriksa nombor, dan anda telah bercakap dengan orang yang menjalankan perniagaan itu.
+
+### Semak tapak dan sewaan
+Ketahui siapa yang memilih tapak, siapa yang menandatangani sewaan, dan apa yang berlaku kepada sewaan jika francais tamat. Panduan kami tentang menyewa premis komersial menerangkan apa yang perlu disemak.
+
+### Simpan salinan semuanya
+Simpan perjanjian dan semua dokumen berkaitan dengan selamat. Panduan kami tentang menyimpan rekod perniagaan menerangkan caranya.
+
+## 6. Jalankan outlet francais anda dengan baik
+
+### Ikut sistem, tetapi kuasai butiran tempatan
+Gunakan kaedah pemberi francais, dan sesuaikan perkhidmatan dengan jiran dan komuniti anda dalam peraturan.
+
+### Latih dan jaga pasukan anda
+Kakitangan menentukan kejayaan atau kegagalan pengalaman. Panduan kami tentang piawaian dan latihan perkhidmatan pelanggan menerangkan cara membina tabiat yang baik.
+
+### Perhatikan nombor
+Jejaki jualan, kos dan yuran setiap minggu. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan caranya.
+
+### Gunakan pemasaran tempatan dengan berhati-hati
+Semak apa yang dibenarkan untuk anda lakukan sendiri. Panduan kami tentang pemasaran media sosial menerangkan cara menjangkau pelanggan tempatan.
+
+### Kekalkan hubungan yang baik
+Bangkitkan masalah awal dan dengan sopan, dan simpan rekod permintaan serta balasan. Kebanyakan pemberi francais mahu outlet yang berjaya, dan pendekatan yang tenang dan didokumenkan dengan baik lebih berkemungkinan mendapat hasil.
+
+## 7. Jika anda mahu memfrancaiskan perniagaan anda sendiri
+
+### Pastikan perniagaan anda bersedia
+Ia sepatutnya menguntungkan, didokumenkan, dan boleh diulang oleh orang lain, bukan hanya oleh anda. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan cara menulis sistem anda.
+
+### Lindungi jenama anda
+Daftarkan tanda dagangan anda dan lindungi resipi, reka bentuk dan kaedah anda. Panduan kami tentang pendaftaran tanda dagangan di Malaysia menerangkan satu langkah utama.
+
+### Fahami tugas anda
+Pemberi francais mungkin mempunyai tugas pendaftaran, pendedahan dan sokongan di bawah undang-undang, jadi dapatkan nasihat undang-undang sebelum anda menawarkan francais.
+
+### Rancang sokongan anda
+Latihan, bantuan tapak, bekalan dan sokongan berterusan memerlukan masa dan wang, jadi sediakan bajet untuknya.
+
+### Mulakan dengan kecil
+Pertimbangkan projek perintis dengan seorang atau dua penerima francais sebelum anda berkembang. Projek perintis yang kecil menunjukkan sama ada sistem anda berfungsi tanpa anda, dan ia mengehadkan kos membetulkan kesilapan.
+
+## 8. Semak, kembangkan dan tahu bila hendak meminta bantuan
+
+### Semak hasil dengan kerap
+Bandingkan hasil sebenar dengan ramalan anda, dan bincang masalah dengan pemberi francais anda.
+
+### Ketahui pilihan anda
+Jika hasil lemah, anda mungkin boleh merunding semula, menjual atau keluar, jadi semak perjanjian anda dan dapatkan nasihat awal.
+
+### Belajar daripada pemilik lain
+Sertai kumpulan penerima francais dan kongsi pengajaran. Panduan kami tentang membina rangkaian dan perkongsian perniagaan menerangkan caranya.
+
+### Rancang untuk pembaharuan atau penjualan
+Fikirkan berapa nilai outlet itu dan bila hendak memperbaharui atau menjual. Panduan kami tentang menjual perniagaan atau perancangan penggantian menerangkan peringkat seterusnya.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari peguam, akauntan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan boleh menemui outlet atau perniagaan anda.
+
+## Kesilapan biasa PKS Malaysia dengan francais
+
+- **Menandatangani sebelum menyemak nombor.** Pembeli yang teruja boleh memandang rendah kos, jadi kira pelaburan penuh dan titik pulang modal bersama akauntan.
+- **Mempercayai hanya cerita pemberi francais.** Brosur menunjukkan keadaan terbaik, jadi bercakap dengan penerima francais semasa dan bekas serta sahkan pendaftaran sendiri.
+- **Melangkau semakan undang-undang.** Perjanjian yang panjang menyembunyikan terma penting tentang yuran, pembaharuan dan keluar, jadi minta peguam membaca keseluruhannya.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Tulis mengapa anda mahukan francais dan berapa yang mampu anda labur.
+- **Seterusnya:** Senarai pendek pemberi francais, semak pendaftaran mereka, dan lawat outlet.
+- **Kemudian:** Bina ramalan yang konservatif dan minta akauntan serta peguam menyemak perjanjian itu.
+- **Sebelum anda menandatangani:** Bercakap dengan penerima francais semasa dan bekas, dan sahkan setiap yuran secara bertulis.
+
+Francais boleh menjadi cara yang baik untuk bermula atau berkembang, tetapi hanya jika nombor, sokongan dan perjanjian semuanya tahan diteliti. Ambil masa anda, tanya soalan yang sukar, dan dapatkan nasihat profesional.`,
+        faqs: [
+          {
+            question: "Bagaimana francais berfungsi?",
+            answer:
+              "Pemberi francais membenarkan penerima francais menggunakan jenama, sistem dan sokongannya sebagai balasan untuk yuran. Penerima francais menjalankan outlet dan mesti mengikut piawaian pemberi francais tentang produk, harga, pembekal dan reka bentuk.",
+          },
+          {
+            question: "Apakah yuran yang mungkin saya bayar?",
+            answer:
+              "Ini boleh termasuk yuran pendahuluan, royalti berterusan, sumbangan pemasaran, yuran latihan atau pembaharuan, dan kos untuk peralatan serta bekalan yang diwajibkan. Minta setiap yuran secara bertulis.",
+          },
+          {
+            question: "Bagaimana saya menyemak pemberi francais?",
+            answer:
+              "Sahkan bahawa francais itu didaftarkan dengan betul di bawah peraturan semasa dengan menyemak sendiri dengan pihak berkuasa berkaitan, minta fakta yang jelas tentang rekod prestasi serta pembukaan dan penutupan outlet, bertemu pasukannya, dan lawat outlet sedia ada.",
+          },
+          {
+            question: "Patutkah saya bercakap dengan penerima francais sedia ada?",
+            answer:
+              "Ya. Bercakap dengan penerima francais semasa dan bekas, termasuk sebahagian yang anda temui sendiri, tentang kos sebenar, keuntungan sebenar, sokongan, dan sama ada mereka akan menyertai semula.",
+          },
+          {
+            question: "Bagaimana saya mengira sama ada ia berbaloi?",
+            answer:
+              "Jumlahkan jumlah pelaburan, bina ramalan yang konservatif, tolak kos, sewa, gaji, royalti dan yuran pemasaran daripada jualan, anggarkan titik pulang modal, dan minta akauntan menyemak model itu.",
+          },
+          {
+            question: "Apakah yang patut saya semak dalam perjanjian francais?",
+            answer:
+              "Tempoh, pembaharuan, wilayah, eksklusiviti, yuran, latihan, sokongan, piawaian kualiti, apa yang berlaku jika jualan lemah, dan peraturan untuk keluar, jualan dan pemindahan. Minta peguam menyemaknya sebelum anda menandatangani.",
+          },
+          {
+            question: "Bolehkah saya memfrancaiskan perniagaan saya sendiri?",
+            answer:
+              "Mungkin, apabila ia menguntungkan, didokumenkan dan boleh diulang oleh orang lain. Anda mesti melindungi jenama anda, memahami tugas undang-undang anda, yang mungkin termasuk pendaftaran dan pendedahan, dan menyediakan bajet untuk latihan serta sokongan.",
+          },
+          {
+            question: "Apakah tanda amaran terbesar?",
+            answer:
+              "Janji pendapatan terjamin, tekanan untuk menandatangani dengan cepat, keengganan berkongsi angka atau menulis perkara secara bertulis, dan penerima francais yang tidak berpuas hati atau sukar dihubungi. Ambil masa anda dan dapatkan nasihat profesional.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "understanding-profit-margins-and-break-even-points-for-malaysian-smes",
+    title: "Understanding Profit Margins and Break-Even Points for Malaysian SMEs",
+    seoTitle: "Understanding Profit Margins and Break-Even Points",
+    seoDescription:
+      "Know what you really earn: split fixed and variable costs, work out gross and net margin, find your break-even point and use margins to set prices.",
+    coverImage: {
+      file: "understanding-profit-margins-and-break-even-points-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with curly brown hair seen from behind, writing on orange sticky notes at a white desk with a pink calculator, receipts, a smartphone, a mug, a lamp and a green plant",
+      altTranslations: {
+        zh: "一位留着棕色卷发的女士背对镜头，在白色书桌前往橙色便利贴上写字，桌上有粉红色计算器、收据、智能手机、马克杯、台灯和一盆绿色植物",
+        ms: "Seorang wanita berambut perang kerinting dilihat dari belakang, menulis pada nota melekat oren di meja putih dengan kalkulator merah jambu, resit, telefon pintar, mug, lampu dan pokok hijau",
+      },
+    },
+    contentImages: {
+      docs: {
+        file: "understanding-profit-margins-and-break-even-points-for-malaysian-smes-docs.webp",
+        mimeType: "image/webp",
+        alt: "A woman with long dark hair and a polka-dot blouse writing in a small notebook at a wooden desk, with a black calculator and technical drawings in front of her and a plant in the foreground",
+        altTranslations: {
+          zh: "一位留着黑色长发、身穿波点衬衫的女士在木桌前往小笔记本上写字，面前有一台黑色计算器和技术图纸，前景有一盆植物",
+          ms: "Seorang wanita berambut panjang hitam dan berblaus bertompok menulis dalam buku nota kecil di meja kayu, dengan kalkulator hitam dan lukisan teknikal di hadapannya serta pokok di latar depan",
+        },
+        after: "Write down every cost your business pays, then mark each one as fixed or variable.",
+        afterTranslations: {
+          zh: "写下您的企业支付的每一项成本，然后把每一项标记为固定或变动。",
+          ms: "Tulis setiap kos yang dibayar oleh perniagaan anda, kemudian tandakan setiap satu sebagai tetap atau berubah.",
+        },
+      },
+    },
+    excerpt:
+      "A shop can be busy all day and still lose money, because what matters is what is left after all costs. This guide explains profit margins and break-even points in plain language, helping Malaysian SMEs separate fixed and variable costs, work out gross and net margin, find their break-even point, set prices, judge promotions, and review the numbers monthly.",
+    body: `Sales are not profit. A shop can be busy all day and still lose money, because what matters is how much is left after the cost of the goods, the rent, the wages, and everything else. Many small owners watch sales and the bank balance but cannot say what each product earns, or how much they must sell each month just to cover their costs.
+
+This guide explains profit margins and break-even points in plain language. It shows how to separate fixed and variable costs, work out your gross and net margin, find your break-even point for the whole business and for a single product, use those numbers to set prices and judge promotions, spot which items make or lose money, and keep a simple worksheet you can update each month.
+
+This is general information, not accounting or tax advice. How costs are classified and how profit is measured for tax and reporting can differ from the simple management figures here, so confirm the details with an accountant before you rely on them for tax, loans, or investment decisions.
+
+## 1. Understand why sales are not profit
+
+### Money in is not money kept
+Sales are the money coming in. Profit is what remains after you pay for the goods or service, your premises, your people, and everything else you spend.
+
+### Busy does not always mean profitable
+Heavy discounts, low prices, or high costs can make a very busy business earn very little. Our guide on pricing products and services in Malaysia explains how price affects profit.
+
+### Cash and profit are different
+A business can show a profit but run out of cash, or have cash but make a loss. Our guide on managing cash flow for Malaysian SMEs explains the difference.
+
+### Numbers guide decisions
+Knowing your margins helps you decide what to sell more of, what to raise prices on, and what to stop.
+
+### You do not need to be an accountant
+A simple worksheet and a calculator are enough to start. The first version will be rough, and it will still tell you more than looking at sales alone.
+
+## 2. Know your costs: fixed and variable
+
+### List your costs
+Write down every cost your business pays, then mark each one as fixed or variable. Include small items, because they add up.
+
+### Fixed costs
+These stay roughly the same however much you sell, such as rent, insurance, salaries, loan repayments, and subscriptions. Our guide on managing business debt and loan repayments explains one common fixed cost.
+
+### Variable costs
+These rise and fall with sales, such as ingredients, packaging, delivery, payment fees, and sales commissions.
+
+### Mixed costs
+Some costs have a fixed part and a variable part, such as electricity or a phone plan. Split them as best you can, and refine the split when you have a few months of bills.
+
+### Include your own pay
+If you work in the business, decide what you should be paid for your time, and include it. Many owners forget this and overstate their profit.
+
+## 3. Work out gross margin and net margin
+
+### Gross profit
+Gross profit is sales minus the direct cost of what you sold, such as ingredients or the cost of goods.
+
+### Gross margin
+Divide gross profit by sales, and you get gross margin as a percentage. It shows how much of each ringgit of sales is left to cover your other costs.
+
+### Net profit
+Net profit is what remains after you subtract all costs, including fixed costs, from sales.
+
+### Net margin
+Divide net profit by sales to see what share of sales you actually keep. Compare it month to month to see whether you are improving.
+
+### Margin versus markup
+Margin is a share of the selling price, while markup is a share of the cost, so the two percentages differ. Be clear which one you are using.
+
+## 4. Find your break-even point
+
+### What break-even means
+Your break-even point is the sales level where you make neither profit nor loss. Below it you lose money, and above it you earn a profit.
+
+### Work out the contribution per sale
+For one product, subtract its variable cost from its price. What is left helps pay your fixed costs and then becomes profit.
+
+### Calculate break-even in units
+Divide your total monthly fixed costs by the contribution per unit. That gives the number of units you must sell to cover your fixed costs.
+
+> Your break-even point tells you the minimum you must sell each month to stay afloat, so work it out, write it down, and check your progress against it every week.
+
+### Calculate break-even in sales
+For a business with many products, divide fixed costs by your average gross margin to estimate the monthly sales you need.
+
+### Use it as a target
+Turn the number into a daily or weekly target so that your team can see it. Knowing the day's target makes slow days feel less mysterious, and it makes a good day easy to recognise. Our guide on tracking business performance with KPIs explains how to follow it.
+
+## 5. Use margins to set prices and judge promotions
+
+### Set prices with your margin in mind
+Decide the margin you need, then check that your price delivers it after all variable costs. Our guide on raising prices without losing customers explains how to adjust.
+
+### Test a discount before you offer it
+A discount cuts your contribution, so you must sell many more units to earn the same profit. Work out how many before you commit. Our guide on running promotions and discounts explains how.
+
+### Compare channels
+Selling through a platform or a reseller may add fees that reduce your margin. Our guide on selling through marketplaces and social commerce explains the costs.
+
+### Watch rising costs
+When supplier prices rise, recalculate your margin, because a price that worked last year may not work now. Our guide on managing supplier relationships and negotiating better terms explains how to respond.
+
+### Protect your best products
+Know which items carry the highest margin, and make them easy to find and promote. Keep them in stock, display them well, and train staff to suggest them where it suits the customer.
+
+## 6. Spot what makes money and what loses money
+
+### Calculate margin by product or service
+List each item's price, variable cost, and contribution, then rank them. Our guide on designing a profitable menu for your cafe or restaurant shows one way to do this.
+
+### Look beyond sales volume
+A best seller with a thin margin may earn less than a slower item with a healthy one.
+
+### Find the hidden losers
+Items that need lots of time, waste, or returns may lose money even when they sell. Our guide on reducing waste and spoilage explains how waste eats margin.
+
+### Decide what to do
+Raise the price, cut the cost, change the recipe or package, promote it less, or drop it.
+
+### Review customers and channels too
+Some customers or sales channels cost more to serve than others.
+
+## 7. Keep a simple worksheet and review it monthly
+
+### Build a one-page worksheet
+List sales, variable costs, gross profit, fixed costs, and net profit for the month. A spreadsheet or a notebook is enough. Our guide on bookkeeping and accounting basics explains how to keep records.
+
+### Use real numbers
+Take figures from your sales records and receipts, not memory. Our guide on keeping business records explains what to keep.
+
+### Compare month to month
+Look for trends in margin, break-even, and costs, and ask why they moved.
+
+### Check against your plan
+Compare actual results with your target margin and break-even. Our guide on weekly planning and time management explains how to build the habit.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants and advisers near you, and [create a free business listing](/en/signup) so that customers can find your business.
+
+## 8. Avoid common margin mistakes
+
+### Forgetting some costs
+Packaging, delivery, payment fees, wastage, and your own time are often left out, which makes margins look better than they are.
+
+### Mixing up margin and markup
+A 50 percent markup is not a 50 percent margin, so check which one you mean before you set a price.
+
+### Ignoring changes in cost
+Margins shrink quietly when costs rise and prices stay the same, so recalculate regularly.
+
+### Chasing sales at any price
+More sales at a lower margin can leave you with less profit and more work.
+
+### Not confirming the accounting treatment
+Management figures are a guide. Check with an accountant how costs and profit should be treated for tax and reporting.
+
+## Common mistakes Malaysian SMEs make with margins and break-even
+
+- **Watching sales instead of profit.** Busy days can hide thin margins, so calculate what each sale really earns.
+- **Leaving out costs, including your own pay.** Missing costs overstate profit, so list every cost and include your time.
+- **Never working out break-even.** Without it you cannot tell what you must sell, so calculate it and review it often.
+
+## Where to start
+
+- **This week:** List all your costs and mark them as fixed or variable.
+- **Next:** Work out your gross margin and the margin on your top five products.
+- **Then:** Calculate your monthly break-even point and turn it into a weekly target.
+- **Every month:** Update your worksheet, compare with last month, and adjust prices or costs.
+
+Profit comes from knowing your numbers, not just from making sales. Know your costs, know your margins, and know the sales you need to break even.`,
+    faqs: [
+      {
+        question: "Why are sales not the same as profit?",
+        answer:
+          "Sales are money coming in. Profit is what remains after you pay for the goods or service, premises, people, and everything else. A busy business with heavy discounts or high costs can earn very little.",
+      },
+      {
+        question: "What are fixed and variable costs?",
+        answer:
+          "Fixed costs stay roughly the same however much you sell, such as rent, insurance, salaries, and loan repayments. Variable costs rise and fall with sales, such as ingredients, packaging, delivery, and payment fees.",
+      },
+      {
+        question: "What is gross margin?",
+        answer:
+          "Gross profit is sales minus the direct cost of what you sold. Divide it by sales to get gross margin as a percentage, which shows how much of each ringgit is left to cover your other costs.",
+      },
+      {
+        question: "What is net margin?",
+        answer:
+          "Net profit is what remains after all costs, including fixed costs, are subtracted from sales. Divide it by sales to see what share of sales you actually keep, and compare it month to month.",
+      },
+      {
+        question: "What is a break-even point and how do I find it?",
+        answer:
+          "It is the sales level where you make neither profit nor loss. For one product, divide monthly fixed costs by the contribution per unit, which is price minus variable cost. For the whole business, divide fixed costs by your average gross margin.",
+      },
+      {
+        question: "What is the difference between margin and markup?",
+        answer:
+          "Margin is a share of the selling price, while markup is a share of the cost, so the percentages differ. A 50 percent markup is not a 50 percent margin, so be clear which one you use.",
+      },
+      {
+        question: "How do margins help me set prices and judge discounts?",
+        answer:
+          "Decide the margin you need, check your price delivers it after variable costs, and work out how many extra units a discount requires to earn the same profit before you offer it.",
+      },
+      {
+        question: "How often should I review my numbers?",
+        answer:
+          "At least monthly. Keep a simple one-page worksheet with real figures, compare month to month, check against your target margin and break-even, and confirm accounting and tax treatment with an accountant.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "了解马来西亚中小企业的利润率和收支平衡点",
+        excerpt:
+          "一家店可以整天忙碌却依然亏钱，因为重要的是扣除所有成本之后还剩下什么。本指南用通俗的语言解释利润率和收支平衡点，帮助马来西亚中小企业区分固定成本和变动成本，算出毛利率和净利率，找出收支平衡点，定价，评判促销，并每月检讨这些数字。",
+        body: `销售额不等于利润。一家店可以整天忙碌却依然亏钱，因为重要的是扣除货品成本、租金、薪水和其他一切开销之后还剩下多少。许多小业主只看销售额和银行余额，却说不出每种产品赚多少钱，也说不出每个月至少要卖多少才能付清成本。
+
+本指南用通俗的语言解释利润率和收支平衡点。它将说明如何区分固定成本和变动成本，算出您的毛利率和净利率，找出整个业务和单一产品的收支平衡点，用这些数字来定价和评判促销，找出哪些商品赚钱、哪些亏钱，并保持一份每个月都能更新的简单工作表。
+
+这只是一般性信息，不构成会计或税务建议。成本如何分类以及利润如何衡量，在税务和报告上可能不同于这里的简单管理数字，所以在把它们用于税务、贷款或投资决定之前，请先向会计师确认细节。
+
+## 1. 了解为什么销售额不是利润
+
+### 进来的钱不等于留下的钱
+销售额是进来的钱。利润是在您付清货品或服务、场所、员工和您花的其他一切之后剩下的部分。
+
+### 忙碌不一定赚钱
+大幅折扣、低价或高成本，可能让非常忙碌的企业赚得很少。我们关于马来西亚产品与服务定价的指南说明了价格如何影响利润。
+
+### 现金和利润是不同的
+企业可能显示盈利却没有现金，也可能有现金却在亏损。我们关于管理马来西亚中小企业现金流的指南说明了其中的差别。
+
+### 数字引导决策
+了解您的利润率，有助于您决定多卖什么、哪些要涨价，以及哪些要停止。
+
+### 您不需要成为会计师
+一份简单的工作表和一个计算器就足以开始。第一个版本会很粗糙，但它告诉您的仍然比只看销售额多。
+
+## 2. 了解您的成本：固定和变动
+
+### 列出您的成本
+写下您的企业支付的每一项成本，然后把每一项标记为固定或变动。把小额的项目也算进去，因为它们会累积。
+
+### 固定成本
+无论您卖多少，它们大致保持不变，例如租金、保险、薪金、贷款还款和订阅费。我们关于管理商业债务和贷款还款的指南说明了一种常见的固定成本。
+
+### 变动成本
+它们随销售额上升和下降，例如食材、包装、送货、付款手续费和销售佣金。
+
+### 混合成本
+有些成本有固定的部分，也有变动的部分，例如电费或电话套餐。尽量把它们分开，并在有了几个月的账单之后再完善这种划分。
+
+### 把您自己的薪水算进去
+如果您在企业里工作，决定您的时间应该得到多少报酬，并把它算进去。许多业主忘了这一点，因而夸大了利润。
+
+## 3. 算出毛利率和净利率
+
+### 毛利
+毛利是销售额减去您所售商品的直接成本，例如食材或货品成本。
+
+### 毛利率
+把毛利除以销售额，就得到以百分比表示的毛利率。它显示每一令吉销售额中，有多少剩下来用于支付您的其他成本。
+
+### 净利
+净利是从销售额中减去所有成本（包括固定成本）之后剩下的部分。
+
+### 净利率
+把净利除以销售额，看看您实际保留了销售额的多大比例。逐月比较，看看您是否在进步。
+
+### 利润率与加成率
+利润率是售价的一个比例，而加成率是成本的一个比例，所以这两个百分比不同。要弄清楚您用的是哪一个。
+
+## 4. 找出您的收支平衡点
+
+### 收支平衡的意思
+您的收支平衡点是既不赚也不亏的销售水平。低于它您就亏钱，高于它您就赚钱。
+
+### 算出每笔销售的贡献
+对于一种产品，用售价减去它的变动成本。剩下的部分先帮助支付您的固定成本，之后才成为利润。
+
+### 以数量计算收支平衡
+把您每月的固定成本总额除以每单位的贡献。这就得出您必须卖出多少单位才能涵盖固定成本。
+
+> 您的收支平衡点告诉您每个月至少要卖多少才能维持，所以要算出来，写下来，并每个星期对照检查您的进度。
+
+### 以销售额计算收支平衡
+对于有许多产品的企业，把固定成本除以您的平均毛利率，估算您每月需要的销售额。
+
+### 把它当作目标
+把这个数字变成每天或每周的目标，让您的团队看得见。知道当天的目标，让清淡的日子不那么神秘，也让好日子容易被认出来。我们关于用关键绩效指标追踪业务表现的指南说明了如何跟踪。
+
+## 5. 用利润率来定价并评判促销
+
+### 定价时着眼于您的利润率
+决定您需要的利润率，然后检查您的价格在扣除所有变动成本之后能否达到。我们关于不流失顾客的涨价方法的指南说明了如何调整。
+
+### 提供折扣之前先测试
+折扣会削减您的贡献，所以您必须多卖许多单位才能赚到同样的利润。在承诺之前先算出要多卖多少。我们关于举办促销和折扣的指南说明了方法。
+
+### 比较各个渠道
+通过平台或经销商销售可能增加费用，从而降低您的利润率。我们关于通过电商平台和社交商务销售的指南说明了成本。
+
+### 留意成本上升
+当供应商涨价时，重新计算您的利润率，因为去年行得通的价格现在可能行不通。我们关于管理供应商关系并争取更好条款的指南说明了如何应对。
+
+### 保护您最好的产品
+了解哪些商品的利润率最高，并让它们容易被找到和推广。保持有货，陈列得好，并训练员工在适合顾客的时候推荐它们。
+
+## 6. 找出什么赚钱、什么亏钱
+
+### 按产品或服务计算利润率
+列出每件商品的价格、变动成本和贡献，然后排序。我们关于为咖啡馆或餐厅设计盈利菜单的指南展示了一种做法。
+
+### 不要只看销量
+一款利润率微薄的畅销品，赚的可能比一款卖得较慢但利润率健康的商品还少。
+
+### 找出隐藏的亏损者
+需要大量时间、产生浪费或退货的商品，即使卖得动也可能亏钱。我们关于减少浪费与变质的指南说明了浪费如何侵蚀利润率。
+
+### 决定怎么做
+提高价格，降低成本，改变配方或包装，减少推广，或者放弃它。
+
+### 也要检视顾客和渠道
+有些顾客或销售渠道的服务成本比其他的更高。
+
+## 7. 保持一份简单的工作表并每月检讨
+
+### 建立一页纸的工作表
+列出当月的销售额、变动成本、毛利、固定成本和净利。电子表格或笔记本就够了。我们关于簿记和会计基础的指南说明了如何保存记录。
+
+### 使用真实的数字
+从您的销售记录和收据中取得数字，而不是凭记忆。我们关于保存商业记录的指南说明了需要保留什么。
+
+### 逐月比较
+留意利润率、收支平衡和成本的趋势，并问问它们为什么变动。
+
+### 对照您的计划检查
+把实际结果与您的目标利润率和收支平衡点比较。我们关于每周规划和时间管理的指南说明了如何养成习惯。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的会计师和顾问，并[创建免费的商家列表](/zh/signup)，让顾客能够找到您的企业。
+
+## 8. 避免常见的利润率错误
+
+### 忘记某些成本
+包装、送货、付款手续费、损耗和您自己的时间常常被漏掉，使利润率看起来比实际更好。
+
+### 混淆利润率和加成率
+50% 的加成率不等于 50% 的利润率，所以在定价之前，要弄清楚您指的是哪一个。
+
+### 忽视成本的变化
+当成本上升而价格不变时，利润率会悄悄缩小，所以要定期重新计算。
+
+### 不惜一切代价追求销售
+以较低的利润率换来更多的销售，可能让您的利润更少、工作更多。
+
+### 没有确认会计处理方式
+管理数字只是一种参考。请向会计师确认成本和利润在税务和报告上应如何处理。
+
+## 马来西亚中小企业在利润率和收支平衡上常犯的错误
+
+- **只看销售额而不看利润。** 忙碌的日子可能掩盖微薄的利润率，所以要算出每笔销售真正赚多少。
+- **漏掉成本，包括您自己的薪水。** 遗漏的成本会夸大利润，所以要列出每一项成本并把您的时间算进去。
+- **从不算出收支平衡点。** 没有它，您无法知道自己必须卖多少，所以要计算并经常检讨。
+
+## 从哪里开始
+
+- **本周：** 列出您所有的成本，并标记为固定或变动。
+- **接下来：** 算出您的毛利率以及前五名产品的利润率。
+- **然后：** 计算您每月的收支平衡点，并把它变成每周的目标。
+- **每个月：** 更新您的工作表，与上个月比较，并调整价格或成本。
+
+利润来自了解您的数字，而不只是来自做成生意。了解您的成本，了解您的利润率，并知道您需要多少销售才能收支平衡。`,
+        faqs: [
+          {
+            question: "为什么销售额不等于利润？",
+            answer:
+              "销售额是进来的钱。利润是在您付清货品或服务、场所、员工和其他一切之后剩下的部分。一家有大幅折扣或高成本的忙碌企业可能赚得很少。",
+          },
+          {
+            question: "什么是固定成本和变动成本？",
+            answer:
+              "固定成本无论您卖多少都大致不变，例如租金、保险、薪金和贷款还款。变动成本则随销售额上升和下降，例如食材、包装、送货和付款手续费。",
+          },
+          {
+            question: "什么是毛利率？",
+            answer:
+              "毛利是销售额减去您所售商品的直接成本。把它除以销售额，就得到以百分比表示的毛利率，显示每一令吉中有多少剩下来用于支付您的其他成本。",
+          },
+          {
+            question: "什么是净利率？",
+            answer:
+              "净利是从销售额中减去所有成本（包括固定成本）之后剩下的部分。把它除以销售额，看看您实际保留了销售额的多大比例，并逐月比较。",
+          },
+          {
+            question: "什么是收支平衡点，我如何找出它？",
+            answer:
+              "它是既不赚也不亏的销售水平。对于一种产品，把每月固定成本除以每单位的贡献（即价格减去变动成本）。对于整个企业，把固定成本除以您的平均毛利率。",
+          },
+          {
+            question: "利润率和加成率有什么区别？",
+            answer:
+              "利润率是售价的一个比例，而加成率是成本的一个比例，所以这两个百分比不同。50% 的加成率不等于 50% 的利润率，所以要弄清楚您用的是哪一个。",
+          },
+          {
+            question: "利润率如何帮助我定价和评判折扣？",
+            answer:
+              "决定您需要的利润率，检查您的价格在扣除变动成本之后能否达到，并在提供折扣之前，算出折扣需要多卖多少单位才能赚到同样的利润。",
+          },
+          {
+            question: "我应该多久检讨一次我的数字？",
+            answer:
+              "至少每月一次。保留一份使用真实数字的一页纸简单工作表，逐月比较，对照您的目标利润率和收支平衡点检查，并向会计师确认会计和税务处理。",
+          },
+        ],
+      },
+      ms: {
+        title: "Memahami Margin Keuntungan dan Titik Pulang Modal untuk PKS Malaysia",
+        excerpt:
+          "Sebuah kedai boleh sibuk sepanjang hari dan masih rugi, kerana yang penting ialah apa yang tinggal selepas semua kos. Panduan ini menerangkan margin keuntungan dan titik pulang modal dalam bahasa yang mudah, membantu PKS Malaysia mengasingkan kos tetap dan berubah, mengira margin kasar dan bersih, mencari titik pulang modal, menetapkan harga, menilai promosi, dan menyemak nombor setiap bulan.",
+        body: `Jualan bukan keuntungan. Sebuah kedai boleh sibuk sepanjang hari dan masih rugi, kerana yang penting ialah berapa banyak yang tinggal selepas kos barangan, sewa, gaji dan segala yang lain. Ramai pemilik kecil memerhati jualan dan baki bank tetapi tidak dapat menyatakan berapa yang diperoleh setiap produk, atau berapa banyak yang mesti mereka jual setiap bulan hanya untuk menampung kos mereka.
+
+Panduan ini menerangkan margin keuntungan dan titik pulang modal dalam bahasa yang mudah. Ia menunjukkan cara mengasingkan kos tetap dan kos berubah, mengira margin kasar dan margin bersih anda, mencari titik pulang modal untuk seluruh perniagaan dan untuk satu produk, menggunakan nombor itu untuk menetapkan harga dan menilai promosi, mengesan item mana yang menjana atau merugikan wang, dan menyimpan lembaran kerja mudah yang boleh anda kemas kini setiap bulan.
+
+Ini ialah maklumat umum, bukan nasihat perakaunan atau cukai. Cara kos diklasifikasikan dan cara keuntungan diukur untuk cukai dan pelaporan boleh berbeza daripada angka pengurusan yang mudah di sini, jadi sahkan butirannya dengan akauntan sebelum anda bergantung padanya untuk keputusan cukai, pinjaman atau pelaburan.
+
+## 1. Fahami mengapa jualan bukan keuntungan
+
+### Wang masuk bukan wang yang dikekalkan
+Jualan ialah wang yang masuk. Keuntungan ialah apa yang tinggal selepas anda membayar untuk barangan atau perkhidmatan, premis, orang anda, dan segala yang lain yang anda belanjakan.
+
+### Sibuk tidak semestinya menguntungkan
+Diskaun besar, harga rendah atau kos tinggi boleh menjadikan perniagaan yang sangat sibuk memperoleh sangat sedikit. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan bagaimana harga mempengaruhi keuntungan.
+
+### Tunai dan keuntungan berbeza
+Perniagaan boleh menunjukkan keuntungan tetapi kehabisan tunai, atau mempunyai tunai tetapi mengalami kerugian. Panduan kami tentang menguruskan aliran tunai untuk PKS Malaysia menerangkan perbezaannya.
+
+### Nombor membimbing keputusan
+Mengetahui margin anda membantu anda memutuskan apa yang hendak dijual lebih banyak, apa yang hendak dinaikkan harganya, dan apa yang hendak dihentikan.
+
+### Anda tidak perlu menjadi akauntan
+Lembaran kerja yang mudah dan kalkulator sudah memadai untuk bermula. Versi pertama akan kasar, dan ia masih memberitahu anda lebih banyak daripada hanya melihat jualan.
+
+## 2. Ketahui kos anda: tetap dan berubah
+
+### Senaraikan kos anda
+Tulis setiap kos yang dibayar oleh perniagaan anda, kemudian tandakan setiap satu sebagai tetap atau berubah. Sertakan item kecil, kerana ia terkumpul.
+
+### Kos tetap
+Ini kekal lebih kurang sama tidak kira berapa banyak yang anda jual, seperti sewa, insurans, gaji, bayaran balik pinjaman dan langganan. Panduan kami tentang menguruskan hutang dan bayaran pinjaman perniagaan menerangkan satu kos tetap yang biasa.
+
+### Kos berubah
+Ini naik dan turun mengikut jualan, seperti bahan, pembungkusan, penghantaran, yuran pembayaran dan komisen jualan.
+
+### Kos campuran
+Sesetengah kos mempunyai bahagian tetap dan bahagian berubah, seperti elektrik atau pelan telefon. Pisahkan sebaik mungkin, dan perhalusi pemisahan itu apabila anda mempunyai bil beberapa bulan.
+
+### Sertakan gaji anda sendiri
+Jika anda bekerja dalam perniagaan, tentukan berapa yang patut anda dibayar untuk masa anda, dan sertakannya. Ramai pemilik terlupa ini dan melebihkan keuntungan mereka.
+
+## 3. Kira margin kasar dan margin bersih
+
+### Untung kasar
+Untung kasar ialah jualan ditolak kos langsung barangan yang anda jual, seperti bahan atau kos barangan.
+
+### Margin kasar
+Bahagikan untung kasar dengan jualan, dan anda mendapat margin kasar sebagai peratusan. Ia menunjukkan berapa banyak daripada setiap ringgit jualan yang tinggal untuk menampung kos anda yang lain.
+
+### Untung bersih
+Untung bersih ialah apa yang tinggal selepas anda menolak semua kos, termasuk kos tetap, daripada jualan.
+
+### Margin bersih
+Bahagikan untung bersih dengan jualan untuk melihat berapa bahagian jualan yang sebenarnya anda kekalkan. Bandingkan dari bulan ke bulan untuk melihat sama ada anda bertambah baik.
+
+### Margin berbanding kenaikan harga
+Margin ialah bahagian daripada harga jualan, manakala kenaikan harga ialah bahagian daripada kos, jadi kedua-dua peratusan itu berbeza. Jelaskan yang mana satu yang anda gunakan.
+
+## 4. Cari titik pulang modal anda
+
+### Maksud titik pulang modal
+Titik pulang modal anda ialah paras jualan di mana anda tidak untung dan tidak rugi. Di bawahnya anda rugi, dan di atasnya anda memperoleh keuntungan.
+
+### Kira sumbangan bagi setiap jualan
+Untuk satu produk, tolak kos berubahnya daripada harganya. Apa yang tinggal membantu membayar kos tetap anda dan kemudian menjadi keuntungan.
+
+### Kira titik pulang modal dalam unit
+Bahagikan jumlah kos tetap bulanan anda dengan sumbangan setiap unit. Itu memberi bilangan unit yang mesti anda jual untuk menampung kos tetap anda.
+
+> Titik pulang modal anda memberitahu anda jumlah minimum yang mesti dijual setiap bulan untuk terus bertahan, jadi kira, tuliskan, dan semak kemajuan anda berbanding titik itu setiap minggu.
+
+### Kira titik pulang modal dalam jualan
+Untuk perniagaan dengan banyak produk, bahagikan kos tetap dengan purata margin kasar anda untuk menganggarkan jualan bulanan yang anda perlukan.
+
+### Gunakan sebagai sasaran
+Jadikan nombor itu sasaran harian atau mingguan supaya pasukan anda dapat melihatnya. Mengetahui sasaran hari itu menjadikan hari yang perlahan kurang misteri, dan menjadikan hari yang baik mudah dikenali. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikutinya.
+
+## 5. Gunakan margin untuk menetapkan harga dan menilai promosi
+
+### Tetapkan harga dengan margin anda dalam fikiran
+Tentukan margin yang anda perlukan, kemudian semak bahawa harga anda memberikannya selepas semua kos berubah. Panduan kami tentang menaikkan harga tanpa kehilangan pelanggan menerangkan cara melaraskannya.
+
+### Uji diskaun sebelum anda menawarkannya
+Diskaun mengurangkan sumbangan anda, jadi anda mesti menjual lebih banyak unit untuk memperoleh keuntungan yang sama. Kira berapa banyak sebelum anda berkomitmen. Panduan kami tentang menjalankan promosi dan diskaun menerangkan caranya.
+
+### Bandingkan saluran
+Menjual melalui platform atau penjual semula boleh menambah yuran yang mengurangkan margin anda. Panduan kami tentang menjual melalui pasar dalam talian dan perdagangan sosial menerangkan kosnya.
+
+### Perhatikan kos yang meningkat
+Apabila harga pembekal naik, kira semula margin anda, kerana harga yang berfungsi tahun lepas mungkin tidak berfungsi sekarang. Panduan kami tentang menguruskan hubungan pembekal dan merunding terma yang lebih baik menerangkan cara bertindak balas.
+
+### Lindungi produk terbaik anda
+Ketahui item mana yang membawa margin tertinggi, dan jadikan ia mudah dicari dan dipromosikan. Pastikan ia sentiasa ada stok, paparkan dengan baik, dan latih kakitangan mencadangkannya jika sesuai untuk pelanggan.
+
+## 6. Kesan apa yang menjana wang dan apa yang merugikan
+
+### Kira margin mengikut produk atau perkhidmatan
+Senaraikan harga, kos berubah dan sumbangan setiap item, kemudian susun. Panduan kami tentang mereka menu yang menguntungkan untuk kafe atau restoran anda menunjukkan satu cara melakukannya.
+
+### Lihat melangkaui jumlah jualan
+Penjual terbaik dengan margin nipis mungkin memperoleh kurang daripada item yang lebih perlahan dengan margin yang sihat.
+
+### Cari yang merugi secara tersembunyi
+Item yang memerlukan banyak masa, pembaziran atau pemulangan boleh merugikan walaupun ia laku. Panduan kami tentang mengurangkan pembaziran dan kerosakan menerangkan bagaimana pembaziran memakan margin.
+
+### Tentukan apa yang perlu dilakukan
+Naikkan harga, kurangkan kos, ubah resipi atau pembungkusan, kurangkan promosi, atau tinggalkannya.
+
+### Semak pelanggan dan saluran juga
+Sesetengah pelanggan atau saluran jualan menelan kos lebih tinggi untuk dilayan berbanding yang lain.
+
+## 7. Simpan lembaran kerja yang mudah dan semaknya setiap bulan
+
+### Bina lembaran kerja satu muka surat
+Senaraikan jualan, kos berubah, untung kasar, kos tetap dan untung bersih untuk bulan itu. Hamparan atau buku nota sudah memadai. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara menyimpan rekod.
+
+### Gunakan nombor sebenar
+Ambil angka daripada rekod jualan dan resit anda, bukan ingatan. Panduan kami tentang menyimpan rekod perniagaan menerangkan apa yang perlu disimpan.
+
+### Bandingkan dari bulan ke bulan
+Cari aliran dalam margin, titik pulang modal dan kos, dan tanya mengapa ia berubah.
+
+### Semak berbanding pelan anda
+Bandingkan hasil sebenar dengan sasaran margin dan titik pulang modal anda. Panduan kami tentang perancangan mingguan dan pengurusan masa menerangkan cara membina tabiat itu.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan boleh menemui perniagaan anda.
+
+## 8. Elakkan kesilapan margin yang biasa
+
+### Terlupa sesetengah kos
+Pembungkusan, penghantaran, yuran pembayaran, pembaziran dan masa anda sendiri sering ditinggalkan, yang menjadikan margin kelihatan lebih baik daripada sebenarnya.
+
+### Mencampuradukkan margin dan kenaikan harga
+Kenaikan harga 50 peratus bukan margin 50 peratus, jadi semak yang mana satu yang anda maksudkan sebelum anda menetapkan harga.
+
+### Mengabaikan perubahan kos
+Margin mengecil secara senyap apabila kos naik dan harga kekal sama, jadi kira semula dengan kerap.
+
+### Mengejar jualan pada apa-apa harga
+Lebih banyak jualan pada margin yang lebih rendah boleh meninggalkan anda dengan keuntungan yang kurang dan kerja yang lebih banyak.
+
+### Tidak mengesahkan layanan perakaunan
+Angka pengurusan ialah panduan. Semak dengan akauntan bagaimana kos dan keuntungan patut dilayan untuk cukai dan pelaporan.
+
+## Kesilapan biasa PKS Malaysia dengan margin dan titik pulang modal
+
+- **Memerhati jualan dan bukannya keuntungan.** Hari yang sibuk boleh menyembunyikan margin yang nipis, jadi kira apa yang sebenarnya diperoleh setiap jualan.
+- **Meninggalkan kos, termasuk gaji anda sendiri.** Kos yang tertinggal melebihkan keuntungan, jadi senaraikan setiap kos dan sertakan masa anda.
+- **Tidak pernah mengira titik pulang modal.** Tanpanya anda tidak dapat tahu apa yang mesti anda jual, jadi kira dan semaknya dengan kerap.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Senaraikan semua kos anda dan tandakannya sebagai tetap atau berubah.
+- **Seterusnya:** Kira margin kasar anda dan margin lima produk teratas anda.
+- **Kemudian:** Kira titik pulang modal bulanan anda dan jadikannya sasaran mingguan.
+- **Setiap bulan:** Kemas kini lembaran kerja anda, bandingkan dengan bulan lepas, dan laraskan harga atau kos.
+
+Keuntungan datang daripada mengetahui nombor anda, bukan sekadar daripada membuat jualan. Ketahui kos anda, ketahui margin anda, dan ketahui jualan yang anda perlukan untuk pulang modal.`,
+        faqs: [
+          {
+            question: "Mengapa jualan tidak sama dengan keuntungan?",
+            answer:
+              "Jualan ialah wang yang masuk. Keuntungan ialah apa yang tinggal selepas anda membayar untuk barangan atau perkhidmatan, premis, orang dan segala yang lain. Perniagaan yang sibuk dengan diskaun besar atau kos tinggi boleh memperoleh sangat sedikit.",
+          },
+          {
+            question: "Apakah kos tetap dan kos berubah?",
+            answer:
+              "Kos tetap kekal lebih kurang sama tidak kira berapa banyak yang anda jual, seperti sewa, insurans, gaji dan bayaran balik pinjaman. Kos berubah naik dan turun mengikut jualan, seperti bahan, pembungkusan, penghantaran dan yuran pembayaran.",
+          },
+          {
+            question: "Apakah margin kasar?",
+            answer:
+              "Untung kasar ialah jualan ditolak kos langsung barangan yang anda jual. Bahagikan dengan jualan untuk mendapat margin kasar sebagai peratusan, yang menunjukkan berapa banyak daripada setiap ringgit yang tinggal untuk menampung kos anda yang lain.",
+          },
+          {
+            question: "Apakah margin bersih?",
+            answer:
+              "Untung bersih ialah apa yang tinggal selepas semua kos, termasuk kos tetap, ditolak daripada jualan. Bahagikan dengan jualan untuk melihat berapa bahagian jualan yang sebenarnya anda kekalkan, dan bandingkan dari bulan ke bulan.",
+          },
+          {
+            question: "Apakah titik pulang modal dan bagaimana saya mencarinya?",
+            answer:
+              "Ia ialah paras jualan di mana anda tidak untung dan tidak rugi. Untuk satu produk, bahagikan kos tetap bulanan dengan sumbangan setiap unit, iaitu harga tolak kos berubah. Untuk seluruh perniagaan, bahagikan kos tetap dengan purata margin kasar anda.",
+          },
+          {
+            question: "Apakah perbezaan antara margin dan kenaikan harga?",
+            answer:
+              "Margin ialah bahagian daripada harga jualan, manakala kenaikan harga ialah bahagian daripada kos, jadi peratusan berbeza. Kenaikan harga 50 peratus bukan margin 50 peratus, jadi jelaskan yang mana satu yang anda gunakan.",
+          },
+          {
+            question: "Bagaimana margin membantu saya menetapkan harga dan menilai diskaun?",
+            answer:
+              "Tentukan margin yang anda perlukan, semak bahawa harga anda memberikannya selepas kos berubah, dan kira berapa banyak unit tambahan yang diperlukan oleh diskaun untuk memperoleh keuntungan yang sama sebelum anda menawarkannya.",
+          },
+          {
+            question: "Berapa kerap saya patut menyemak nombor saya?",
+            answer:
+              "Sekurang-kurangnya setiap bulan. Simpan lembaran kerja satu muka surat yang mudah dengan angka sebenar, bandingkan dari bulan ke bulan, semak berbanding sasaran margin dan titik pulang modal anda, dan sahkan layanan perakaunan serta cukai dengan akauntan.",
+          },
+        ],
+      },
+    },
+  },
 ];
