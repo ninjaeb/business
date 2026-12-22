@@ -2586,6 +2586,46 @@
       ],
       "description": "Modern cafe interior with customers waiting in line",
       "usedBy": "managing-queues-waiting-times-and-peak-hour-crowds-for-malaysian-shops-and-cafes-line.webp"
+    },
+    {
+      "id": 33175650,
+      "tags": [
+        "franchise",
+        "handshake",
+        "agreement"
+      ],
+      "description": "Close-up of two businessmen shaking hands",
+      "usedBy": "buying-into-or-starting-a-franchise-in-malaysia-for-small-businesses-cover.webp"
+    },
+    {
+      "id": 6648413,
+      "tags": [
+        "franchise",
+        "handshake",
+        "office"
+      ],
+      "description": "Two professionals shaking hands in a contemporary office",
+      "usedBy": "buying-into-or-starting-a-franchise-in-malaysia-for-small-businesses-office.webp"
+    },
+    {
+      "id": 7680745,
+      "tags": [
+        "finance",
+        "calculator",
+        "desk"
+      ],
+      "description": "Woman writing with a calculator on a desk",
+      "usedBy": "understanding-profit-margins-and-break-even-points-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 5915145,
+      "tags": [
+        "finance",
+        "calculator",
+        "notebook"
+      ],
+      "description": "Woman with documents and a calculator, writing in a notebook",
+      "usedBy": "understanding-profit-margins-and-break-even-points-for-malaysian-smes-docs.webp"
     }
   ]
 }
