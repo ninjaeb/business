@@ -15,21 +15,21 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Selling with Live Streaming and Short Videos for Malaysian SMEs**
-   — Why live and short video sell well on social platforms, choosing a
-   platform and a simple setup (phone, light, sound), planning a
-   run-sheet and topics, showing products honestly, handling live orders
-   and payments, replying to comments, scheduling and repeating,
-   repurposing clips, measuring views and sales, common mistakes such as
-   rambling or unclear prices (to hedge, platform features, fees and
-   advertising rules change, so check each platform's current terms
-   and relevant advertising guidelines).
+1. **Developing Your First Supervisor or Manager Inside a Small Business in Malaysia**
+   — Why owners hit a ceiling when they do everything, spotting who is
+   ready to lead, moving from doing to supervising, setting clear
+   expectations and authority limits, simple coaching and feedback
+   routines, delegating decisions safely, pay and title considerations
+   (to hedge, confirm employment-contract and pay rules with the relevant
+   authority or an adviser), handling team friction, supporting the new
+   leader, and reviewing how it is working.
 
-2. **Working with Influencers and Micro-Creators on a Small Budget in Malaysia**
-   — Why small creators often work better for local businesses, choosing
-   creators whose audience fits, setting a clear brief and expectations,
-   free product versus paid posts versus commission, agreeing deliverables
-   and usage in writing, honest disclosure of paid or gifted content
-   (to hedge, confirm current advertising and disclosure rules with the
-   relevant authority), tracking results with codes or links, handling
-   bad outcomes, building long-term relationships, and measuring return.
+2. **Preparing a Bank-Ready Loan Application for Your Malaysian SME**
+   — Why lenders look at more than sales, deciding how much you really
+   need and what it is for, tidying financial records and statements,
+   a short business summary and repayment plan, understanding what banks
+   and financing providers typically ask for (to hedge, requirements,
+   rates, fees and schemes vary and change, so confirm directly with
+   each lender), personal and business credit records, collateral and
+   guarantees explained simply, comparing offers carefully, avoiding
+   common rejection reasons, and what to do after a decline.

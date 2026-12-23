@@ -82961,4 +82961,1296 @@ Keuntungan datang daripada mengetahui nombor anda, bukan sekadar daripada membua
       },
     },
   },
+  {
+    slug: "selling-with-live-streaming-and-short-videos-for-malaysian-smes",
+    title: "Selling with Live Streaming and Short Videos for Malaysian SMEs",
+    seoTitle: "Selling with Live Streaming and Short Videos for SMEs",
+    seoDescription:
+      "Sell with live video: pick a platform, set up a simple phone studio, plan a run-sheet, show products honestly, handle orders and measure what works.",
+    coverImage: {
+      file: "selling-with-live-streaming-and-short-videos-for-malaysian-smes-cover.webp",
+      mimeType: "image/webp",
+      alt: "A young woman in a blue sweatshirt and jeans standing behind a smartphone mounted on a tall black tripod, adjusting it, in front of a dark wall with crossed purple and white light strips above a wooden floor",
+      altTranslations: {
+        zh: "一位身穿蓝色卫衣和牛仔裤的年轻女士站在安装在黑色高三脚架上的智能手机后面调整它，背景是深色墙壁，墙上有交叉的紫色和白色灯带，地面是木地板",
+        ms: "Seorang wanita muda berbaju sweater biru dan berseluar jean berdiri di belakang telefon pintar yang dipasang pada tripod hitam tinggi sambil melaraskannya, di hadapan dinding gelap dengan jalur lampu ungu dan putih bersilang di atas lantai kayu",
+      },
+    },
+    contentImages: {
+      dress: {
+        file: "selling-with-live-streaming-and-short-videos-for-malaysian-smes-dress.webp",
+        mimeType: "image/webp",
+        alt: "Hands holding a smartphone that is recording a video of a woman holding up a blue patterned dress in a clothes shop, with the recording timer showing on screen",
+        altTranslations: {
+          zh: "双手拿着一部正在录像的智能手机，画面中一位女士在服装店里举起一件蓝色花纹连衣裙，屏幕上显示着录制计时",
+          ms: "Tangan memegang telefon pintar yang sedang merakam video seorang wanita mengangkat gaun bercorak biru di kedai pakaian, dengan pemasa rakaman dipaparkan pada skrin",
+        },
+        after: "Show the product clearly, say the price out loud, and hold each item up long enough for viewers to see it.",
+        afterTranslations: {
+          zh: "把产品展示清楚，大声说出价格，并把每件商品举得够久，让观众看得见。",
+          ms: "Tunjukkan produk dengan jelas, sebut harga dengan kuat, dan angkat setiap item cukup lama untuk penonton melihatnya.",
+        },
+      },
+    },
+    excerpt:
+      "Live streams and short videos let customers see products moving, ask questions, and hear a real person answer. This guide helps Malaysian SMEs choose a platform, set up a simple phone studio, plan a run-sheet, show products honestly, handle live orders and payments, engage viewers, reuse clips, and measure what works.",
+    body: `Live streams and short videos have changed how many Malaysians shop. Customers like to see a product moving, ask a question, and hear a real person answer. For a small business, a smartphone is often all the equipment you need to turn a quiet product page into a lively show that sells.
+
+This guide shows how to choose a platform, set up a simple and affordable studio, plan a run-sheet, show products honestly, handle orders and payments during a live session, reply to viewers, build a regular schedule, reuse your clips, and measure what works.
+
+This is general information, not legal or professional advice. Platform features, fees, rules, and advertising and consumer-protection requirements change often and differ by platform, so check each platform's current terms and confirm what applies to your claims, prices, and refunds with the relevant authority before you go live.
+
+## 1. Understand why live and short video sell
+
+### Customers can see and ask
+Video shows size, texture, and use, and a live chat lets people ask questions in real time. That builds trust faster than a photo can.
+
+### Platforms reward video
+Many social platforms show short videos and live sessions to people who do not yet follow you. Our guide on social media marketing explains how to use these channels.
+
+### It suits many kinds of business
+Food, fashion, plants, crafts, beauty, and services such as classes and repairs can all be shown well on video.
+
+### You do not need a studio
+A phone, good light, and clear sound beat expensive equipment used badly.
+
+### It takes practice
+Expect your first few sessions to feel awkward. Keep going, because small improvements add up quickly. Watch your own recordings with a notebook, and note one thing to improve each time.
+
+## 2. Choose a platform and set a goal
+
+### Pick where your customers already are
+Look at where your customers spend time, and start with one platform, not five. Our guide on selling through marketplaces and social commerce explains the options.
+
+### Decide what you want from each session
+You might aim for sales, new followers, bookings, or simply questions answered. A clear goal shapes the content, and it tells you afterwards whether the session worked.
+
+### Check the rules
+Read the platform's policies on selling, claims, prices, and payments, because they change and can affect your account. Keep a note of the date you last checked, and look again every few months.
+
+### Know the fees
+Some platforms charge commissions or payment fees on live sales, so include them in your pricing. Our guide on understanding profit margins and break-even points explains how.
+
+### Start small
+A short test session with friends and regular customers is a good way to learn without pressure. Ask them what was easy to follow and what was confusing, and fix those points before the next session.
+
+## 3. Set up a simple, affordable studio
+
+### Use the phone you have
+A recent smartphone is enough. Clean the lens, and use the back camera for better quality.
+
+### Hold it steady
+A cheap tripod or phone stand avoids shaky video and frees your hands to show products.
+
+### Get the light right
+Face a window or use a ring light or lamp in front of you, and avoid strong light behind you.
+
+### Make the sound clear
+Choose a quiet spot, and consider a small clip-on microphone, because viewers forgive rough video faster than muffled sound. Switch your phone to do not disturb, so that calls and notifications do not interrupt the session.
+
+### Tidy the background
+A clean, simple background keeps attention on your products. Remove clutter, personal documents, and anything that shows addresses or other private details. Our guide on product photography and content creation explains how to style your shots.
+
+## 4. Plan your run-sheet and content
+
+### Write a simple run-sheet
+List the opening, products in order, offers, and closing, with rough timings, so you do not ramble.
+
+### Open strong
+Greet viewers, say what you will show, and tell them when the main offer will appear, so latecomers stay.
+
+### Show a mix
+Mix new items, bestsellers, demonstrations, and customer questions, rather than just pushing prices. Viewers stay longer when they learn something or enjoy the conversation.
+
+### Prepare your products
+Lay out items in order, check stock, and keep the price list and payment details close by.
+
+### Plan the closing
+Thank viewers, recap the offers, and tell them when you will be live again. A clear last call, such as the final minutes to order, nudges hesitant viewers to decide.
+
+## 5. Show products honestly and clearly
+
+### Show the product clearly
+Show the product clearly, say the price out loud, and hold each item up long enough for viewers to see it. Repeat the price and key details as new people join.
+
+### Be honest about claims
+Describe sizes, materials, and results accurately, and avoid exaggerated or unproven claims. Our guide on running promotions and discounts explains how to keep offers honest.
+
+### Show flaws and limits
+If an item has a small flaw or limited stock, say so. Honesty reduces returns and builds trust.
+
+### Explain how to use it
+A short demonstration answers many questions before they are asked. For food, show the portion size, and for clothing, show how it fits or falls on a real person.
+
+### Keep your pricing clear
+Say whether prices include delivery, and state any limits on quantity or time. Our guide on pricing products and services in Malaysia explains how to price fairly.
+
+## 6. Handle orders, payments, and delivery
+
+### Make ordering easy
+Tell viewers exactly how to order, whether through the platform, a chat link, or a form. Our guide on serving customers on WhatsApp explains how to manage chat orders.
+
+### Offer safe payment options
+Use payment methods you can verify, and confirm payment before you ship. Our guide on accepting digital payments in Malaysia explains the options.
+
+### Keep an order list
+Write down each order as it comes in, with the item, name, and payment status, so none are missed. After the session, check the list against your stock and confirm each order with the customer.
+
+### Plan delivery
+Say when and how items will arrive, and check courier options and costs. Our guide on running deliveries explains how.
+
+### Set your refund and exchange terms
+State them clearly, and confirm what consumer rules apply to your sales. Our guide on customer complaints, refunds, and consumer rights explains the basics.
+
+## 7. Engage viewers and build a routine
+
+### Reply to comments by name
+Greet people and answer questions as they appear, so viewers feel seen. Even a quick thank-you to someone who joined late makes them more likely to stay.
+
+> People buy from people they trust, so speak naturally, answer honestly, and be consistent in when and how often you go live.
+
+### Ask for interaction
+Invite viewers to comment, vote, or share what they want to see next.
+
+### Pick a regular schedule
+Going live at the same time each week helps customers remember. Announce the next session before you finish, and post a reminder a few hours before you start. Our guide on weekly planning and time management explains how to fit it in.
+
+### Keep a helper if you can
+A second person can read comments, take orders, and bring items, which lets you focus on the camera.
+
+### Handle difficult comments calmly
+Ignore trolls, answer fair criticism politely, and use the platform's tools to block abuse. Our guide on handling difficult customers and online reviews explains how.
+
+## 8. Reuse your clips, measure, and protect data
+
+### Cut your best moments into short videos
+Turn demonstrations, product reveals, and customer answers into clips for other platforms and your page. Our guide on creating a simple business website explains how to share them.
+
+### Track what matters
+Note viewers, comments, orders, and sales for each session. Our guide on tracking business performance with KPIs explains how.
+
+### Compare sessions
+Look at which products, times, and styles brought the most orders, and repeat what works. Notice, too, when viewers drop off, since that shows where your session lost their interest.
+
+### Respect viewers' data
+Collect only the details you need, explain how you will use them, and keep them safe. Our guide on PDPA compliance for Malaysian SMEs explains the basics.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find photographers, printers, and advisers near you, and [create a free business listing](/en/signup) so that viewers can also find your business and its contact details.
+
+## Common mistakes Malaysian SMEs make with live and short video
+
+- **Going live with no plan.** Rambling and unclear prices lose viewers, so write a simple run-sheet.
+- **Poor sound and light.** Viewers leave quickly when they cannot hear or see, so fix these before buying fancy equipment.
+- **Making claims you cannot support.** Exaggeration invites complaints and platform action, so be accurate and honest.
+
+## Where to start
+
+- **This week:** Pick one platform and set up your phone, light, and a clean background.
+- **Next:** Write a run-sheet, and do a short test session with friendly viewers.
+- **Then:** Go live on a regular schedule, with clear ordering and payment steps.
+- **Every month:** Review your numbers, keep what works, and reuse your best clips.
+
+Live and short videos work best when they are simple, honest, and regular. Start with the phone in your pocket, plan a little, and let your customers see what makes your business worth buying from.`,
+    faqs: [
+      {
+        question: "Why do live streams and short videos sell well?",
+        answer:
+          "Customers can see size, texture, and use, and can ask questions in real time, which builds trust faster than a photo. Many platforms also show short videos and live sessions to people who do not yet follow you.",
+      },
+      {
+        question: "What equipment do I need?",
+        answer:
+          "A recent smartphone, a cheap tripod or stand, good light from a window, ring light, or lamp, and clear sound, ideally with a small clip-on microphone. Tidy the background and avoid showing private details.",
+      },
+      {
+        question: "How do I choose a platform?",
+        answer:
+          "Start with one platform where your customers already spend time, check its policies on selling, claims, prices, and payments, and include any commissions or fees in your pricing. Rules and fees change, so check current terms.",
+      },
+      {
+        question: "How should I plan a session?",
+        answer:
+          "Write a simple run-sheet with the opening, products in order, offers, and closing. Open strong, tell latecomers when the main offer appears, mix new items with bestsellers and demonstrations, and plan a clear last call.",
+      },
+      {
+        question: "How do I show products honestly?",
+        answer:
+          "Show each item clearly, say the price aloud, describe sizes and materials accurately, mention flaws or limited stock, avoid exaggerated or unproven claims, and say whether prices include delivery.",
+      },
+      {
+        question: "How do I handle orders and payment during a live session?",
+        answer:
+          "Tell viewers exactly how to order, use payment methods you can verify, confirm payment before shipping, keep an order list as orders come in, and state your delivery, refund, and exchange terms.",
+      },
+      {
+        question: "How often should I go live?",
+        answer:
+          "Pick a regular schedule so customers remember, announce the next session before you finish, and post a reminder beforehand. A helper can read comments and take orders while you focus on the camera.",
+      },
+      {
+        question: "How do I know whether it is working?",
+        answer:
+          "Track viewers, comments, orders, and sales for each session, compare which products, times, and styles worked best, and reuse your best moments as short clips. Respect viewers' data and keep it safe.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚中小企业的直播和短视频销售指南",
+        excerpt:
+          "直播和短视频让顾客看到产品动起来、提出问题，并听到真人的回答。本指南帮助马来西亚中小企业选择平台，布置简单的手机拍摄环境，规划流程表，诚实地展示产品，处理直播中的订单和付款，与观众互动，重复利用片段，并衡量什么有效。",
+        body: `直播和短视频改变了许多马来西亚人的购物方式。顾客喜欢看到产品动起来，提出问题，并听到真人的回答。对小型企业来说，一部智能手机往往就是您把冷清的产品页面变成热闹的、能卖货的节目所需的全部设备。
+
+本指南将说明如何选择平台，布置简单而经济的拍摄环境，规划直播流程表，诚实地展示产品，在直播中处理订单和付款，回复观众，建立固定的时间表，重复利用您的片段，并衡量什么有效。
+
+这只是一般性信息，不构成法律或专业建议。平台的功能、费用、规则，以及广告和消费者保护的要求经常变动并因平台而异，所以在开播之前，请查看各平台当前的条款，并向相关机构确认适用于您的说法、价格和退款的规定。
+
+## 1. 了解直播和短视频为何能卖货
+
+### 顾客可以看到也可以提问
+视频展示尺寸、质感和用法，而直播聊天让人们能即时提问。这比一张照片更快建立信任。
+
+### 平台奖励视频
+许多社交平台会把短视频和直播推送给尚未关注您的人。我们关于社交媒体营销的指南说明了如何运用这些渠道。
+
+### 适合许多类型的业务
+食品、时装、植物、手工艺品、美妆，以及课程和维修等服务，都能在视频中很好地展示。
+
+### 您不需要摄影棚
+一部手机、良好的光线和清晰的声音，胜过使用不当的昂贵设备。
+
+### 它需要练习
+预期您最初的几次直播会感到尴尬。坚持下去，因为小小的进步很快就会累积。用笔记本看自己的录像，每次记下一件要改进的事。
+
+## 2. 选择平台并设定目标
+
+### 选择您的顾客已经在的地方
+看看您的顾客把时间花在哪里，从一个平台开始，而不是五个。我们关于通过电商平台和社交商务销售的指南说明了各种选择。
+
+### 决定每次直播您想得到什么
+您的目标可能是销售、新粉丝、预约，或只是回答问题。清楚的目标塑造内容，也让您在事后知道这场直播是否有效。
+
+### 查看规则
+阅读平台关于销售、说法、价格和付款的政策，因为它们会变动，并可能影响您的账号。记下您上次检查的日期，并每隔几个月再看一次。
+
+### 了解费用
+有些平台对直播销售收取佣金或付款手续费，所以要把它们算进您的定价。我们关于了解利润率和收支平衡点的指南说明了方法。
+
+### 从小规模开始
+与朋友和常客进行一场简短的测试直播，是毫无压力地学习的好办法。问问他们哪里容易跟上、哪里令人困惑，并在下次直播之前修正这些地方。
+
+## 3. 布置简单而经济的拍摄环境
+
+### 用您现有的手机
+较新的智能手机就够了。擦干净镜头，并使用后置摄像头以获得更好的画质。
+
+### 固定好它
+便宜的三脚架或手机支架可以避免画面抖动，并解放您的双手来展示产品。
+
+### 把光线弄好
+面向窗户，或在您前方使用环形灯或台灯，并避免身后有强光。
+
+### 让声音清晰
+选择安静的地方，并考虑使用小型夹式麦克风，因为观众对粗糙画面的容忍度高于模糊的声音。把手机调到勿扰模式，这样来电和通知不会打断直播。
+
+### 整理背景
+干净简单的背景让注意力集中在您的产品上。清除杂物、个人文件，以及任何显示地址或其他私人信息的东西。我们关于产品摄影和内容创作的指南说明了如何设计您的镜头。
+
+## 4. 规划您的流程表和内容
+
+### 写一份简单的流程表
+列出开场、依序的产品、优惠和结尾，并附上大致的时间，这样您就不会漫无边际。
+
+### 强势开场
+问候观众，说明您将展示什么，并告诉他们主要优惠何时出现，这样后来的人也会留下。
+
+### 展示多样的内容
+混合新品、畅销品、示范和顾客的提问，而不是只推销价格。观众在学到东西或享受对话时会待得更久。
+
+### 准备您的产品
+把商品按顺序摆好，检查存货，并把价目表和付款信息放在手边。
+
+### 规划结尾
+感谢观众，回顾优惠，并告诉他们您下次何时直播。一个清楚的最后呼吁，例如最后几分钟的下单时间，能推动犹豫的观众做出决定。
+
+## 5. 诚实而清楚地展示产品
+
+### 清楚地展示产品
+把产品展示清楚，大声说出价格，并把每件商品举得够久，让观众看得见。有新的人加入时，重复价格和关键细节。
+
+### 对说法要诚实
+准确描述尺寸、材料和效果，避免夸大或未经证实的说法。我们关于举办促销和折扣的指南说明了如何让优惠保持诚实。
+
+### 展示瑕疵和限制
+如果某件商品有小瑕疵或数量有限，要说明。诚实能减少退货并建立信任。
+
+### 说明如何使用
+一段简短的示范能在问题被提出之前就回答许多疑问。对于食品，展示份量；对于服装，展示它穿在真人身上的合身程度或垂坠感。
+
+### 让您的定价清楚
+说明价格是否包含送货，并说明数量或时间的任何限制。我们关于马来西亚产品与服务定价的指南说明了如何公平定价。
+
+## 6. 处理订单、付款和送货
+
+### 让下单变得容易
+准确告诉观众如何下单，是通过平台、聊天链接还是表格。我们关于在 WhatsApp 上服务顾客的指南说明了如何管理聊天订单。
+
+### 提供安全的付款选择
+使用您能核实的付款方式，并在发货之前确认付款。我们关于在马来西亚接受数字支付的指南说明了各种选择。
+
+### 保留一份订单清单
+每一笔订单进来时就写下来，包括商品、姓名和付款状态，这样不会遗漏。直播结束后，把清单与您的存货核对，并向每位顾客确认订单。
+
+### 规划送货
+说明商品何时、如何送达，并查看快递的选择和费用。我们关于经营送货业务的指南说明了方法。
+
+### 设定您的退款和换货条款
+清楚地说明，并确认哪些消费者规定适用于您的销售。我们关于顾客投诉、退款和消费者权益的指南说明了基本知识。
+
+## 7. 与观众互动并建立例行节奏
+
+### 按名字回复评论
+问候人们，并在问题出现时回答，让观众觉得被看见。即使是对晚加入的人说一声谢谢，也让他们更有可能留下来。
+
+> 人们向他们信任的人购买，所以要自然地说话，诚实地回答，并在开播的时间和频率上保持一致。
+
+### 邀请互动
+邀请观众评论、投票，或分享他们接下来想看什么。
+
+### 选择固定的时间表
+每周在同一时间开播，帮助顾客记住。在结束之前宣布下一场，并在开始前几个小时发一则提醒。我们关于每周规划和时间管理的指南说明了如何安排。
+
+### 尽可能找一位助手
+第二个人可以读评论、接订单和拿商品，让您专注于镜头。
+
+### 冷静地处理难缠的评论
+忽略捣乱的人，礼貌地回答合理的批评，并使用平台的工具屏蔽辱骂。我们关于处理难缠顾客和网络评价的指南说明了方法。
+
+## 8. 重复利用您的片段，衡量成果并保护数据
+
+### 把最精彩的时刻剪成短视频
+把示范、产品亮相和对顾客的回答变成片段，用于其他平台和您的页面。我们关于创建简单商业网站的指南说明了如何分享它们。
+
+### 追踪重要的数字
+记下每场直播的观众、评论、订单和销售额。我们关于用关键绩效指标追踪业务表现的指南说明了方法。
+
+### 比较各场直播
+看看哪些产品、时间和风格带来最多订单，并重复有效的做法。也要留意观众何时流失，因为那显示您的直播在哪里失去了他们的兴趣。
+
+### 尊重观众的数据
+只收集您需要的信息，说明您将如何使用，并妥善保管。我们关于马来西亚中小企业 PDPA 合规的指南说明了基本知识。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的摄影师、印刷商和顾问，并[创建免费的商家列表](/zh/signup)，让观众也能找到您的企业和联系方式。
+
+## 马来西亚中小企业在直播和短视频上常犯的错误
+
+- **没有计划就开播。** 漫无边际和价格不清会让观众流失，所以要写一份简单的流程表。
+- **声音和光线不佳。** 当观众听不清或看不清时，他们很快就会离开，所以在购买高级设备之前先改善这两点。
+- **做出无法证实的说法。** 夸大会招来投诉和平台的处置，所以要准确而诚实。
+
+## 从哪里开始
+
+- **本周：** 选择一个平台，布置好您的手机、光线和干净的背景。
+- **接下来：** 写一份流程表，并与友善的观众做一场简短的测试直播。
+- **然后：** 按固定的时间表开播，并设有清楚的下单和付款步骤。
+- **每个月：** 检讨您的数字，保留有效的做法，并重复利用您最好的片段。
+
+直播和短视频在简单、诚实而规律时效果最好。从您口袋里的手机开始，稍作规划，让您的顾客看到您的企业为什么值得购买。`,
+        faqs: [
+          {
+            question: "为什么直播和短视频能卖货？",
+            answer:
+              "顾客可以看到尺寸、质感和用法，并能即时提问，这比一张照片更快建立信任。许多平台也会把短视频和直播推送给尚未关注您的人。",
+          },
+          {
+            question: "我需要什么设备？",
+            answer:
+              "一部较新的智能手机、一个便宜的三脚架或支架、来自窗户、环形灯或台灯的良好光线，以及清晰的声音，最好使用小型夹式麦克风。整理背景，避免显示私人信息。",
+          },
+          {
+            question: "我如何选择平台？",
+            answer:
+              "从您的顾客已经花时间的一个平台开始，查看它关于销售、说法、价格和付款的政策，并把任何佣金或费用算进您的定价。规则和费用会变动，所以要查看当前条款。",
+          },
+          {
+            question: "我应该如何规划一场直播？",
+            answer:
+              "写一份简单的流程表，包括开场、依序的产品、优惠和结尾。强势开场，告诉后来的人主要优惠何时出现，把新品与畅销品和示范混合，并规划清楚的最后呼吁。",
+          },
+          {
+            question: "我如何诚实地展示产品？",
+            answer:
+              "把每件商品展示清楚，大声说出价格，准确描述尺寸和材料，说明瑕疵或限量，避免夸大或未经证实的说法，并说明价格是否包含送货。",
+          },
+          {
+            question: "直播中我如何处理订单和付款？",
+            answer:
+              "准确告诉观众如何下单，使用您能核实的付款方式，在发货之前确认付款，在订单进来时保留订单清单，并说明您的送货、退款和换货条款。",
+          },
+          {
+            question: "我应该多久直播一次？",
+            answer:
+              "选择固定的时间表让顾客记住，在结束之前宣布下一场，并在开始前发一则提醒。助手可以在您专注镜头时读评论和接订单。",
+          },
+          {
+            question: "我怎么知道有没有效果？",
+            answer:
+              "追踪每场直播的观众、评论、订单和销售额，比较哪些产品、时间和风格最有效，并把您最精彩的时刻重新用作短片段。尊重观众的数据并妥善保管。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menjual dengan Siaran Langsung dan Video Pendek untuk PKS Malaysia",
+        excerpt:
+          "Siaran langsung dan video pendek membolehkan pelanggan melihat produk bergerak, bertanya soalan, dan mendengar orang sebenar menjawab. Panduan ini membantu PKS Malaysia memilih platform, menyediakan studio telefon yang mudah, merancang helaian aturcara, mempamerkan produk dengan jujur, mengendalikan pesanan dan pembayaran langsung, melibatkan penonton, menggunakan semula klip, dan mengukur apa yang berkesan.",
+        body: `Siaran langsung dan video pendek telah mengubah cara ramai rakyat Malaysia membeli-belah. Pelanggan suka melihat produk bergerak, bertanya soalan, dan mendengar orang sebenar menjawab. Bagi perniagaan kecil, telefon pintar sering kali satu-satunya peralatan yang anda perlukan untuk menukar halaman produk yang sunyi kepada persembahan yang meriah dan menjual.
+
+Panduan ini menunjukkan cara memilih platform, menyediakan studio yang mudah dan berpatutan, merancang helaian aturcara, mempamerkan produk dengan jujur, mengendalikan pesanan dan pembayaran semasa sesi langsung, membalas penonton, membina jadual tetap, menggunakan semula klip anda, dan mengukur apa yang berkesan.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau profesional. Ciri platform, yuran, peraturan, dan keperluan pengiklanan serta perlindungan pengguna kerap berubah dan berbeza mengikut platform, jadi semak terma semasa setiap platform dan sahkan apa yang terpakai untuk dakwaan, harga dan bayaran balik anda dengan pihak berkuasa berkaitan sebelum anda bersiaran langsung.
+
+## 1. Fahami mengapa siaran langsung dan video pendek menjual
+
+### Pelanggan boleh melihat dan bertanya
+Video menunjukkan saiz, tekstur dan penggunaan, dan sembang langsung membolehkan orang bertanya soalan serta-merta. Itu membina kepercayaan lebih cepat daripada foto.
+
+### Platform memberi ganjaran kepada video
+Banyak platform sosial menunjukkan video pendek dan sesi langsung kepada orang yang belum mengikuti anda. Panduan kami tentang pemasaran media sosial menerangkan cara menggunakan saluran ini.
+
+### Ia sesuai untuk banyak jenis perniagaan
+Makanan, fesyen, tumbuhan, kraf, kecantikan, dan perkhidmatan seperti kelas dan pembaikan semuanya boleh ditunjukkan dengan baik dalam video.
+
+### Anda tidak memerlukan studio
+Telefon, cahaya yang baik dan bunyi yang jelas mengatasi peralatan mahal yang digunakan dengan buruk.
+
+### Ia memerlukan latihan
+Jangkakan beberapa sesi pertama anda terasa janggal. Teruskan, kerana penambahbaikan kecil cepat terkumpul. Tonton rakaman anda sendiri dengan buku nota, dan catat satu perkara untuk diperbaiki setiap kali.
+
+## 2. Pilih platform dan tetapkan matlamat
+
+### Pilih tempat pelanggan anda sudah berada
+Lihat di mana pelanggan anda menghabiskan masa, dan mulakan dengan satu platform, bukan lima. Panduan kami tentang menjual melalui pasar dalam talian dan perdagangan sosial menerangkan pilihan.
+
+### Tentukan apa yang anda mahu daripada setiap sesi
+Anda mungkin menyasarkan jualan, pengikut baharu, tempahan, atau sekadar soalan dijawab. Matlamat yang jelas membentuk kandungan, dan ia memberitahu anda selepas itu sama ada sesi berkesan.
+
+### Semak peraturan
+Baca dasar platform tentang jualan, dakwaan, harga dan pembayaran, kerana ia berubah dan boleh menjejaskan akaun anda. Catat tarikh anda terakhir menyemak, dan lihat semula setiap beberapa bulan.
+
+### Ketahui yuran
+Sesetengah platform mengenakan komisen atau yuran pembayaran pada jualan langsung, jadi sertakannya dalam harga anda. Panduan kami tentang memahami margin keuntungan dan titik pulang modal menerangkan caranya.
+
+### Mulakan dengan kecil
+Sesi ujian yang singkat dengan rakan dan pelanggan tetap ialah cara yang baik untuk belajar tanpa tekanan. Tanya mereka apa yang mudah diikuti dan apa yang mengelirukan, dan betulkan perkara itu sebelum sesi seterusnya.
+
+## 3. Sediakan studio yang mudah dan berpatutan
+
+### Gunakan telefon yang anda ada
+Telefon pintar terkini sudah memadai. Bersihkan kanta, dan gunakan kamera belakang untuk kualiti yang lebih baik.
+
+### Pegang dengan stabil
+Tripod atau pemegang telefon yang murah mengelakkan video bergegar dan membebaskan tangan anda untuk menunjukkan produk.
+
+### Betulkan cahaya
+Hadap tingkap atau gunakan lampu cincin atau lampu di hadapan anda, dan elakkan cahaya kuat di belakang anda.
+
+### Jadikan bunyi jelas
+Pilih tempat yang sunyi, dan pertimbangkan mikrofon klip kecil, kerana penonton memaafkan video yang kasar lebih cepat daripada bunyi yang kabur. Tukar telefon anda kepada mod jangan ganggu supaya panggilan dan pemberitahuan tidak mengganggu sesi.
+
+### Kemaskan latar belakang
+Latar belakang yang bersih dan mudah memastikan perhatian pada produk anda. Buang kekusutan, dokumen peribadi, dan apa-apa yang menunjukkan alamat atau butiran peribadi yang lain. Panduan kami tentang fotografi produk dan penciptaan kandungan menerangkan cara menggayakan gambar anda.
+
+## 4. Rancang helaian aturcara dan kandungan anda
+
+### Tulis helaian aturcara yang mudah
+Senaraikan pembukaan, produk mengikut urutan, tawaran dan penutup, dengan masa kasar, supaya anda tidak merepek.
+
+### Mulakan dengan kuat
+Sapa penonton, nyatakan apa yang akan anda tunjukkan, dan beritahu mereka bila tawaran utama akan muncul, supaya mereka yang lewat kekal.
+
+### Tunjukkan campuran
+Campurkan item baharu, penjual terbaik, demonstrasi dan soalan pelanggan, dan bukannya hanya menolak harga. Penonton kekal lebih lama apabila mereka belajar sesuatu atau menikmati perbualan.
+
+### Sediakan produk anda
+Susun item mengikut urutan, semak stok, dan simpan senarai harga serta butiran pembayaran berdekatan.
+
+### Rancang penutup
+Berterima kasih kepada penonton, ringkaskan tawaran, dan beritahu mereka bila anda akan bersiaran langsung lagi. Seruan terakhir yang jelas, seperti minit-minit terakhir untuk memesan, mendorong penonton yang teragak-agak untuk membuat keputusan.
+
+## 5. Tunjukkan produk dengan jujur dan jelas
+
+### Tunjukkan produk dengan jelas
+Tunjukkan produk dengan jelas, sebut harga dengan kuat, dan angkat setiap item cukup lama untuk penonton melihatnya. Ulangi harga dan butiran utama apabila orang baharu menyertai.
+
+### Jujur tentang dakwaan
+Terangkan saiz, bahan dan hasil dengan tepat, dan elakkan dakwaan yang keterlaluan atau tidak terbukti. Panduan kami tentang menjalankan promosi dan diskaun menerangkan cara memastikan tawaran jujur.
+
+### Tunjukkan kecacatan dan had
+Jika sesuatu item mempunyai kecacatan kecil atau stok terhad, nyatakannya. Kejujuran mengurangkan pemulangan dan membina kepercayaan.
+
+### Terangkan cara menggunakannya
+Demonstrasi ringkas menjawab banyak soalan sebelum ia ditanya. Untuk makanan, tunjukkan saiz hidangan, dan untuk pakaian, tunjukkan bagaimana ia muat atau jatuh pada orang sebenar.
+
+### Pastikan harga anda jelas
+Nyatakan sama ada harga termasuk penghantaran, dan nyatakan sebarang had kuantiti atau masa. Panduan kami tentang menetapkan harga produk dan perkhidmatan di Malaysia menerangkan cara menetapkan harga dengan adil.
+
+## 6. Kendalikan pesanan, pembayaran dan penghantaran
+
+### Jadikan pesanan mudah
+Beritahu penonton dengan tepat cara membuat pesanan, sama ada melalui platform, pautan sembang atau borang. Panduan kami tentang melayani pelanggan di WhatsApp menerangkan cara menguruskan pesanan sembang.
+
+### Tawarkan pilihan bayaran yang selamat
+Gunakan kaedah pembayaran yang boleh anda sahkan, dan sahkan bayaran sebelum anda menghantar. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan pilihan.
+
+### Simpan senarai pesanan
+Tulis setiap pesanan apabila ia masuk, dengan item, nama dan status pembayaran, supaya tiada yang terlepas. Selepas sesi, semak senarai itu berbanding stok anda dan sahkan setiap pesanan dengan pelanggan.
+
+### Rancang penghantaran
+Nyatakan bila dan bagaimana item akan tiba, dan semak pilihan kurier serta kos. Panduan kami tentang menjalankan penghantaran menerangkan caranya.
+
+### Tetapkan terma bayaran balik dan penukaran anda
+Nyatakan dengan jelas, dan sahkan peraturan pengguna apa yang terpakai untuk jualan anda. Panduan kami tentang aduan pelanggan, bayaran balik dan hak pengguna menerangkan asasnya.
+
+## 7. Libatkan penonton dan bina rutin
+
+### Balas komen dengan menyebut nama
+Sapa orang dan jawab soalan apabila ia muncul, supaya penonton berasa dilihat. Walaupun ucapan terima kasih yang ringkas kepada seseorang yang menyertai lewat menjadikan mereka lebih cenderung kekal.
+
+> Orang membeli daripada orang yang mereka percayai, jadi bercakaplah dengan semula jadi, jawab dengan jujur, dan konsisten tentang bila dan berapa kerap anda bersiaran langsung.
+
+### Minta interaksi
+Jemput penonton untuk berkomen, mengundi, atau berkongsi apa yang mereka mahu lihat seterusnya.
+
+### Pilih jadual tetap
+Bersiaran langsung pada masa yang sama setiap minggu membantu pelanggan mengingati. Umumkan sesi seterusnya sebelum anda tamat, dan siarkan peringatan beberapa jam sebelum anda bermula. Panduan kami tentang perancangan mingguan dan pengurusan masa menerangkan cara menyesuaikannya.
+
+### Ada pembantu jika boleh
+Orang kedua boleh membaca komen, mengambil pesanan dan membawa item, yang membolehkan anda menumpukan pada kamera.
+
+### Tangani komen yang sukar dengan tenang
+Abaikan pengacau, jawab kritikan yang adil dengan sopan, dan gunakan alat platform untuk menyekat penyalahgunaan. Panduan kami tentang menangani pelanggan yang sukar dan ulasan dalam talian menerangkan caranya.
+
+## 8. Guna semula klip anda, ukur dan lindungi data
+
+### Potong detik terbaik anda menjadi video pendek
+Jadikan demonstrasi, pendedahan produk dan jawapan kepada pelanggan sebagai klip untuk platform lain dan halaman anda. Panduan kami tentang mencipta laman web perniagaan yang mudah menerangkan cara berkongsinya.
+
+### Jejaki apa yang penting
+Catat penonton, komen, pesanan dan jualan bagi setiap sesi. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan caranya.
+
+### Bandingkan sesi
+Lihat produk, masa dan gaya mana yang membawa pesanan paling banyak, dan ulangi apa yang berkesan. Perhatikan juga bila penonton meninggalkan, kerana itu menunjukkan di mana sesi anda kehilangan minat mereka.
+
+### Hormati data penonton
+Kumpulkan hanya butiran yang anda perlukan, terangkan bagaimana anda akan menggunakannya, dan simpan dengan selamat. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan asasnya.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari jurugambar, pencetak dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya penonton juga boleh menemui perniagaan anda dan butiran hubungannya.
+
+## Kesilapan biasa PKS Malaysia dengan siaran langsung dan video pendek
+
+- **Bersiaran langsung tanpa pelan.** Merepek dan harga yang tidak jelas membuat penonton pergi, jadi tulis helaian aturcara yang mudah.
+- **Bunyi dan cahaya yang lemah.** Penonton cepat meninggalkan apabila mereka tidak dapat mendengar atau melihat, jadi baiki ini sebelum membeli peralatan mewah.
+- **Membuat dakwaan yang tidak dapat anda sokong.** Keterlaluan mengundang aduan dan tindakan platform, jadi bersikap tepat dan jujur.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Pilih satu platform dan sediakan telefon, cahaya dan latar belakang yang bersih.
+- **Seterusnya:** Tulis helaian aturcara, dan buat sesi ujian singkat dengan penonton yang mesra.
+- **Kemudian:** Bersiaran langsung mengikut jadual tetap, dengan langkah pesanan dan pembayaran yang jelas.
+- **Setiap bulan:** Semak nombor anda, kekalkan apa yang berkesan, dan guna semula klip terbaik anda.
+
+Siaran langsung dan video pendek paling berkesan apabila ia mudah, jujur dan tetap. Mulakan dengan telefon dalam poket anda, rancang sedikit, dan biarkan pelanggan anda melihat apa yang menjadikan perniagaan anda berbaloi untuk dibeli.`,
+        faqs: [
+          {
+            question: "Mengapa siaran langsung dan video pendek menjual dengan baik?",
+            answer:
+              "Pelanggan boleh melihat saiz, tekstur dan penggunaan, dan boleh bertanya soalan serta-merta, yang membina kepercayaan lebih cepat daripada foto. Banyak platform juga menunjukkan video pendek dan sesi langsung kepada orang yang belum mengikuti anda.",
+          },
+          {
+            question: "Apakah peralatan yang saya perlukan?",
+            answer:
+              "Telefon pintar terkini, tripod atau pemegang yang murah, cahaya yang baik daripada tingkap, lampu cincin atau lampu, dan bunyi yang jelas, sebaik-baiknya dengan mikrofon klip kecil. Kemaskan latar belakang dan elakkan menunjukkan butiran peribadi.",
+          },
+          {
+            question: "Bagaimana saya memilih platform?",
+            answer:
+              "Mulakan dengan satu platform di mana pelanggan anda sudah menghabiskan masa, semak dasarnya tentang jualan, dakwaan, harga dan pembayaran, dan sertakan sebarang komisen atau yuran dalam harga anda. Peraturan dan yuran berubah, jadi semak terma semasa.",
+          },
+          {
+            question: "Bagaimana saya patut merancang sesi?",
+            answer:
+              "Tulis helaian aturcara yang mudah dengan pembukaan, produk mengikut urutan, tawaran dan penutup. Mulakan dengan kuat, beritahu mereka yang lewat bila tawaran utama muncul, campurkan item baharu dengan penjual terbaik dan demonstrasi, dan rancang seruan terakhir yang jelas.",
+          },
+          {
+            question: "Bagaimana saya menunjukkan produk dengan jujur?",
+            answer:
+              "Tunjukkan setiap item dengan jelas, sebut harga dengan kuat, terangkan saiz dan bahan dengan tepat, sebut kecacatan atau stok terhad, elakkan dakwaan keterlaluan atau tidak terbukti, dan nyatakan sama ada harga termasuk penghantaran.",
+          },
+          {
+            question: "Bagaimana saya mengendalikan pesanan dan pembayaran semasa sesi langsung?",
+            answer:
+              "Beritahu penonton dengan tepat cara membuat pesanan, gunakan kaedah pembayaran yang boleh anda sahkan, sahkan bayaran sebelum menghantar, simpan senarai pesanan apabila pesanan masuk, dan nyatakan terma penghantaran, bayaran balik dan penukaran anda.",
+          },
+          {
+            question: "Berapa kerap saya patut bersiaran langsung?",
+            answer:
+              "Pilih jadual tetap supaya pelanggan mengingati, umumkan sesi seterusnya sebelum anda tamat, dan siarkan peringatan lebih awal. Pembantu boleh membaca komen dan mengambil pesanan semasa anda menumpukan pada kamera.",
+          },
+          {
+            question: "Bagaimana saya tahu sama ada ia berkesan?",
+            answer:
+              "Jejaki penonton, komen, pesanan dan jualan bagi setiap sesi, bandingkan produk, masa dan gaya mana yang paling berkesan, dan guna semula detik terbaik anda sebagai klip pendek. Hormati data penonton dan simpan dengan selamat.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "working-with-influencers-and-micro-creators-on-a-small-budget-in-malaysia",
+    title: "Working with Influencers and Micro-Creators on a Small Budget in Malaysia",
+    seoTitle: "Working with Influencers and Micro-Creators on a Budget",
+    seoDescription:
+      "Work with small creators: choose an audience that fits, write a clear brief, pick a fair deal, agree terms in writing, disclose honestly and track results.",
+    coverImage: {
+      file: "working-with-influencers-and-micro-creators-on-a-small-budget-in-malaysia-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling woman with short blonde hair, a red wide-brimmed hat and a magenta cardigan photographing a shelf of pastel sculpted candles with her smartphone beside a large window",
+      altTranslations: {
+        zh: "一位留着金色短发、戴着红色宽边帽、身穿洋红色开衫的微笑女士，在一扇大窗户旁用智能手机拍摄一排粉彩色雕塑蜡烛",
+        ms: "Seorang wanita tersenyum berambut pendek perang, bertopi lebar merah dan berkardigan magenta, merakam foto rak lilin berukir warna pastel dengan telefon pintarnya di sebelah tingkap besar",
+      },
+    },
+    contentImages: {
+      cake: {
+        file: "working-with-influencers-and-micro-creators-on-a-small-budget-in-malaysia-cake.webp",
+        mimeType: "image/webp",
+        alt: "A baker in a yellow-green shirt and beige apron seen through a white ring light, presenting a berry-topped drip cake with macarons on a wooden tray, with a phone on a stand filming in the foreground",
+        altTranslations: {
+          zh: "透过白色环形灯看到一位身穿黄绿色衬衫和米色围裙的烘焙师，展示一个铺满莓果的淋面蛋糕，旁边木托盘上有马卡龙，前景有一部支架上的手机正在拍摄",
+          ms: "Seorang pembuat kuih berkemeja kuning kehijauan dan berapron krim dilihat menerusi lampu cincin putih, mempersembahkan kek titisan bertatah beri dengan macaron di atas dulang kayu, dengan telefon pada pemegang sedang merakam di latar depan",
+        },
+        after: "Write a short brief that says what you want, what you will give, and by when.",
+        afterTranslations: {
+          zh: "写一份简短的简报，说明您想要什么、您会提供什么，以及何时完成。",
+          ms: "Tulis taklimat ringkas yang menyatakan apa yang anda mahu, apa yang akan anda berikan, dan menjelang bila.",
+        },
+      },
+    },
+    excerpt:
+      "A recommendation from someone a customer follows can feel more personal than an advertisement, and small creators are often a better fit for local businesses. This guide helps Malaysian SMEs choose creators, write a clear brief, pick a fair deal, agree terms in writing, make sure sponsored content is disclosed honestly, track results, and build lasting relationships.",
+    body: `A recommendation from someone a customer follows can do what a paid advertisement often cannot: it feels personal. That is why many Malaysian businesses work with influencers. But the biggest names are expensive, and a post that reaches thousands of the wrong people sells nothing. For a local shop, cafe, or small brand, micro-creators with a few thousand loyal followers are often a better fit and a smaller risk.
+
+This guide shows how to choose the right creators, set a clear brief, decide between free products, paid posts, and commission, agree deliverables and usage in writing, make sure sponsored content is disclosed honestly, track results, handle problems, and build lasting relationships.
+
+This is general information, not legal, tax, or advertising advice. Rules on advertising, disclosure of paid or gifted content, claims about products, and tax can change and depend on your products and platform, so confirm what applies with the relevant authority and your adviser, and check each platform's current terms before you start.
+
+## 1. Understand why small creators can work well
+
+### Closer relationships with followers
+Micro-creators often know their audience personally and reply to comments, so their recommendations carry real weight.
+
+### Better local fit
+A creator in your town or in your niche can reach the people who might actually visit or buy. Our guide on understanding your customers explains how to define who you want.
+
+### Lower cost and risk
+Fees are smaller, so you can test several creators instead of betting everything on one. Our guide on paid online advertising on a small budget explains how to compare channels.
+
+### Content you can reuse
+Good photos and videos from creators can be used on your own page, with permission. Our guide on product photography and content creation explains how to use them.
+
+### It is not a magic fix
+A single post rarely changes a business. Plan for a series of small steps, and judge results over weeks, not hours. Repeated, consistent mentions are more convincing than one big splash.
+
+## 2. Choose creators whose audience fits
+
+### Start with your own customers
+Look at who already follows and buys from you. Our guide on customer referrals and word of mouth explains how happy customers can become your best advocates.
+
+### Look at the audience, not just the numbers
+Check where followers live, what they talk about, and whether they engage. A smaller engaged audience often beats a large passive one.
+
+### Review the creator's content
+Check the quality, tone, and values of their past posts, and whether they suit your brand. Our guide on building a brand on a small budget explains how to keep your message consistent.
+
+### Check for honesty
+Be cautious about accounts with sudden jumps in followers, generic comments, or a history of misleading claims.
+
+### Talk to them first
+A friendly message that shows you know their work is more effective than a mass request. Mention a post you liked, say what your business does, and ask whether they take collaborations.
+
+## 3. Write a clear brief and set expectations
+
+### Write a clear brief
+Write a short brief that says what you want, what you will give, and by when. Include the product, the key message, the style, and anything they must not say.
+
+### Share what matters about your brand
+Explain who your customers are, what makes you different, and any facts that must be accurate.
+
+### Leave room for their voice
+Their followers trust their style, so give guidance and not a script.
+
+### Agree the call to action
+Decide whether you want visits, orders, sign-ups, or simply awareness, and make it easy for followers to act.
+
+### Be honest about what to expect
+Do not promise sales. A good post can bring attention without guaranteed orders, and a creator who is pressured to oversell can lose their followers' trust and yours.
+
+## 4. Choose the type of deal
+
+### Free product or experience
+For small creators, a free product or meal in exchange for an honest post can work, if you both understand it. Keep cost and margin in mind. Our guide on understanding profit margins and break-even points explains how.
+
+### Paid posts
+A flat fee for defined content gives certainty, but you pay whether or not it sells.
+
+### Commission or affiliate links
+Pay a share of each sale tracked by a code or link. This ties cost to results, but may attract less interest from creators.
+
+### A mix
+Many deals combine a small fee, a free product, and a commission.
+
+### Know what you can afford
+Set a budget per creator and in total, and decide in advance what return would make the deal worthwhile. Start with a small test before you commit to a long series of posts.
+
+## 5. Agree deliverables and usage in writing
+
+### List the deliverables
+State the number of posts, videos, or stories, the platforms, the timing, and any review steps. Our guide on quotations, proposals, and written estimates explains how to write terms clearly.
+
+### Agree on approval
+Decide whether you will review content before it is posted and how many changes are allowed.
+
+### Settle usage rights
+Say whether you may reuse the content on your page or in ads, for how long, and whether this costs extra.
+
+### State payment terms
+Agree the amount, the date, and how it will be paid. Our guide on accepting digital payments in Malaysia explains the options.
+
+> A short written agreement protects both sides, so put the deliverables, deadline, payment, usage rights, and disclosure requirements in writing before any content is made.
+
+### Keep it simple and signed
+A one-page agreement by message or email is better than a verbal promise. Our guide on contracts and terms for small businesses explains the basics.
+
+## 6. Make sure sponsored content is disclosed honestly
+
+### Ask for clear disclosure
+Followers should be able to tell when a post is paid for or based on a free gift. Use the platform's disclosure tools and clear wording, and confirm the current rules with the relevant authority.
+
+### Keep claims truthful
+Creators and businesses both need to avoid false or exaggerated claims about products. Provide accurate information, and correct anything wrong.
+
+### Check regulated products
+For food, health, beauty, or similar products, confirm what claims and labelling rules apply before anyone promotes them.
+
+### Respect privacy
+Do not share customers' personal details, and get permission before featuring anyone. Our guide on PDPA compliance for Malaysian SMEs explains the basics.
+
+### Do not buy fake reviews or followers
+Fake engagement can break platform rules and mislead customers, so avoid it. Ask creators whether any of their numbers are boosted, and walk away if they are.
+
+## 7. Track results and handle problems
+
+### Give each creator a code or link
+A unique discount code or tracking link shows which posts bring orders. Keep the code simple to type, so that followers do not give up at checkout. Our guide on tracking business performance with KPIs explains how to measure results.
+
+### Ask customers how they found you
+A simple question at the counter or checkout adds information that codes cannot.
+
+### Measure more than sales
+Look at reach, comments, saves, new followers, and enquiries, as well as orders.
+
+### Handle problems calmly
+If a post is late, wrong, or off-brand, raise it politely and refer to what you agreed. If a post draws criticism, respond calmly. Our guide on handling difficult customers and online reviews explains how.
+
+### Know when to walk away
+If a creator misses deadlines, breaks the agreement, or damages your reputation, end the arrangement and keep records.
+
+## 8. Build lasting relationships and review the return
+
+### Say thank you
+Thank creators publicly and privately, and pay on time. A reputation for being fair and easy to work with makes better creators want to work with you.
+
+### Work together again
+Creators who understand your business and have done well for you are worth repeating. Our guide on building business networks and partnerships explains how to nurture relationships.
+
+### Invite them to your business
+An invitation to see how you make your products often leads to better, more authentic content. Introduce the team, show the real process, and let the creator ask their own questions.
+
+### Review the return
+Compare the cost of each creator with the orders and attention they brought, and decide who to keep. Our guide on keeping business records explains how to track spending.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find photographers, printers, and advisers near you, and [create a free business listing](/en/signup) so that creators and customers can find your business.
+
+## Common mistakes Malaysian SMEs make with influencers
+
+- **Chasing follower numbers.** A big audience in the wrong place sells nothing, so choose creators whose audience matches your customers.
+- **Working without a written agreement.** Vague deals lead to disputes over deliverables, payment, and usage, so put the key points in writing.
+- **Ignoring disclosure and claims.** Hidden sponsorships and exaggerated claims damage trust and can cause problems, so be open and accurate.
+
+## Where to start
+
+- **This week:** Define your ideal customer and list five small creators they might follow.
+- **Next:** Write a short brief and a one-page agreement, and contact two creators.
+- **Then:** Give each creator a code or link, and agree disclosure and claims.
+- **Every month:** Review results, thank the best creators, and keep or drop each partnership.
+
+Influencer marketing works best when it is local, honest, and well organised. Start small, put things in writing, track what happens, and build relationships that last.`,
+    faqs: [
+      {
+        question: "Why work with micro-creators instead of big influencers?",
+        answer:
+          "Micro-creators often know their audience personally and reply to comments, so recommendations carry weight. Their fees are lower and they may reach a local audience that fits your business, so you can test several.",
+      },
+      {
+        question: "How do I choose the right creator?",
+        answer:
+          "Start from your own customers, check where followers live and whether they engage, review the quality, tone, and values of past posts, watch for odd follower jumps or misleading claims, and send a friendly personal message first.",
+      },
+      {
+        question: "What should a brief include?",
+        answer:
+          "What you want, what you will give, and by when, plus the product, key message, style, facts that must be accurate, anything they must not say, and the call to action. Leave room for the creator's own voice.",
+      },
+      {
+        question: "Should I pay in cash, product, or commission?",
+        answer:
+          "It depends. Free products suit small creators if both sides understand the deal, flat fees give certainty, and commission ties cost to results. Many deals mix a small fee, a free product, and a commission, within a budget you set in advance.",
+      },
+      {
+        question: "What should I put in writing?",
+        answer:
+          "The number and type of posts, platforms, timing, approval and revision steps, usage rights for reusing the content, payment amount and date, and disclosure requirements. A one-page agreement by message or email is enough.",
+      },
+      {
+        question: "Do sponsored posts have to be disclosed?",
+        answer:
+          "Followers should be able to tell when a post is paid for or based on a free gift. Use the platform's disclosure tools and clear wording, and confirm current advertising and disclosure rules with the relevant authority.",
+      },
+      {
+        question: "How do I track results?",
+        answer:
+          "Give each creator a unique code or link, ask customers how they found you, and look at reach, comments, saves, new followers, and enquiries as well as orders. Judge results over weeks, not hours.",
+      },
+      {
+        question: "What if something goes wrong?",
+        answer:
+          "Raise the problem politely and refer to what you agreed, respond calmly if a post draws criticism, and end the arrangement and keep records if a creator repeatedly misses deadlines or damages your reputation.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "在马来西亚以小预算与网红和微型创作者合作",
+        excerpt:
+          "顾客所关注的人的推荐，比广告更让人觉得亲切，而小型创作者往往更适合本地企业。本指南帮助马来西亚中小企业选择创作者，写一份清楚的简报，选择公平的交易，以书面形式商定条款，确保赞助内容得到诚实的披露，追踪成果，并建立长久的关系。",
+        body: `顾客所关注的人的一句推荐，能做到付费广告常常做不到的事：让人觉得亲切。这就是为什么许多马来西亚企业与网红合作。但最大牌的网红价格昂贵，而一则触及数千名错误对象的贴文什么也卖不出去。对本地的店铺、咖啡馆或小品牌来说，拥有几千名忠实粉丝的微型创作者往往更合适，风险也更小。
+
+本指南将说明如何选择合适的创作者，设定清楚的简报，在免费产品、付费贴文和佣金之间做出选择，以书面形式商定交付成果和使用权，确保赞助内容得到诚实的披露，追踪成果，处理问题，并建立长久的关系。
+
+这只是一般性信息，不构成法律、税务或广告建议。关于广告、付费或获赠内容的披露、产品说法以及税务的规定可能会改变，并取决于您的产品和平台，所以请向相关机构和您的顾问确认适用的规定，并在开始之前查看各平台当前的条款。
+
+## 1. 了解为什么小型创作者可能很有效
+
+### 与粉丝更亲近的关系
+微型创作者往往亲自认识自己的受众并回复评论，所以他们的推荐有真正的分量。
+
+### 更好的本地契合
+在您所在城镇或您的细分领域的创作者，能触及真正可能光顾或购买的人。我们关于了解您的顾客的指南说明了如何界定您想要的对象。
+
+### 更低的成本和风险
+费用较少，所以您可以测试几位创作者，而不是把所有赌注押在一位身上。我们关于小预算付费网络广告的指南说明了如何比较各个渠道。
+
+### 可重复利用的内容
+创作者拍出的好照片和视频，在获得许可后可以用在您自己的页面上。我们关于产品摄影和内容创作的指南说明了如何使用它们。
+
+### 它不是灵丹妙药
+一则贴文很少能改变一家企业。要规划一系列的小步骤，并以数周而不是数小时来评判成果。重复而一致的提及，比一次大张旗鼓更有说服力。
+
+## 2. 选择受众相配的创作者
+
+### 从您自己的顾客开始
+看看谁已经在关注并向您购买。我们关于顾客推荐和口碑的指南说明了满意的顾客如何成为您最好的代言人。
+
+### 看受众，而不只是数字
+查看粉丝住在哪里、谈论什么，以及是否有互动。较小而活跃的受众往往胜过庞大而被动的受众。
+
+### 检视创作者的内容
+检查他们过去贴文的质量、语气和价值观，以及是否适合您的品牌。我们关于以小预算打造品牌的指南说明了如何保持信息一致。
+
+### 检查诚信
+对粉丝数突然暴增、评论千篇一律或有误导性说法记录的账号要保持谨慎。
+
+### 先与他们交谈
+一条显示您了解他们作品的友善信息，比群发的请求更有效。提到一则您喜欢的贴文，说明您的企业做什么，并问问他们是否接受合作。
+
+## 3. 写一份清楚的简报并设定期望
+
+### 写一份清楚的简报
+写一份简短的简报，说明您想要什么、您会提供什么，以及何时完成。包括产品、关键信息、风格，以及他们绝不能说的话。
+
+### 分享您品牌的重要之处
+说明您的顾客是谁，您的与众不同之处，以及任何必须准确的事实。
+
+### 为他们的风格留出空间
+他们的粉丝信任他们的风格，所以要给指引而不是剧本。
+
+### 商定行动号召
+决定您想要的是到访、订单、登记还是只是知名度，并让粉丝容易采取行动。
+
+### 对预期诚实
+不要承诺销售。一则好的贴文可以带来关注，却不保证订单，而被迫夸大推销的创作者可能失去粉丝和您的信任。
+
+## 4. 选择交易的类型
+
+### 免费产品或体验
+对小型创作者来说，用免费的产品或一餐换取一则诚实的贴文可能有效，前提是双方都明白。要考虑成本和利润率。我们关于了解利润率和收支平衡点的指南说明了方法。
+
+### 付费贴文
+为明确的内容支付固定费用能带来确定性，但无论是否带来销售，您都要付钱。
+
+### 佣金或联盟链接
+按代码或链接追踪到的每笔销售支付一部分。这把成本与成果挂钩，但创作者的兴趣可能较低。
+
+### 混合方式
+许多交易结合了少量费用、免费产品和佣金。
+
+### 知道您负担得起多少
+为每位创作者和总额设定预算，并事先决定什么样的回报会让这笔交易值得。在承诺一长串贴文之前，先做一次小测试。
+
+## 5. 以书面形式商定交付成果和使用权
+
+### 列出交付成果
+说明贴文、视频或限时动态的数量、平台、时间以及任何审核步骤。我们关于报价单、提案和书面估价的指南说明了如何清楚地写下条款。
+
+### 商定审批
+决定您是否在贴文发布之前审阅内容，以及允许多少次修改。
+
+### 解决使用权
+说明您是否可以在您的页面或广告中重复使用该内容、使用多久，以及是否需要额外付费。
+
+### 说明付款条款
+商定金额、日期以及付款方式。我们关于在马来西亚接受数字支付的指南说明了各种选择。
+
+> 一份简短的书面协议保护双方，所以在制作任何内容之前，要把交付成果、截止日期、付款、使用权和披露要求写成书面形式。
+
+### 保持简单并签署
+通过信息或电邮达成的一页协议，胜过口头承诺。我们关于小型企业合同与条款的指南说明了基本知识。
+
+## 6. 确保赞助内容得到诚实的披露
+
+### 要求清楚的披露
+粉丝应该能够分辨一则贴文是付费的，还是基于免费赠品。使用平台的披露工具和清楚的措辞，并向相关机构确认当前的规定。
+
+### 保持说法真实
+创作者和企业都需要避免对产品做出虚假或夸大的说法。提供准确的信息，并纠正任何错误。
+
+### 检查受监管的产品
+对于食品、保健、美妆或类似的产品，在任何人推广之前，先确认适用哪些说法和标签的规定。
+
+### 尊重隐私
+不要分享顾客的个人资料，并在展示任何人之前取得许可。我们关于马来西亚中小企业 PDPA 合规的指南说明了基本知识。
+
+### 不要购买虚假评价或粉丝
+虚假的互动可能违反平台规则并误导顾客，所以要避免。询问创作者他们的数字是否有被刷高，如果有就不要合作。
+
+## 7. 追踪成果并处理问题
+
+### 给每位创作者一个代码或链接
+独一无二的折扣码或追踪链接显示哪些贴文带来订单。让代码容易输入，这样粉丝不会在结账时放弃。我们关于用关键绩效指标追踪业务表现的指南说明了如何衡量成果。
+
+### 问问顾客是怎么找到您的
+在柜台或结账时问一句简单的话，能补充代码无法提供的信息。
+
+### 衡量的不只是销售
+除了订单，也看触及人数、评论、收藏、新粉丝和咨询。
+
+### 冷静地处理问题
+如果贴文延迟、有误或不符合品牌调性，礼貌地提出，并参照您们商定的内容。如果贴文招来批评，冷静回应。我们关于处理难缠顾客和网络评价的指南说明了方法。
+
+### 知道何时退出
+如果创作者错过期限、违反协议或损害您的声誉，就终止合作并保留记录。
+
+## 8. 建立长久的关系并检讨回报
+
+### 说声谢谢
+公开和私下感谢创作者，并准时付款。以公平、易于合作而闻名，会让更好的创作者愿意与您合作。
+
+### 再次合作
+了解您的企业并且为您做得好的创作者，值得再次合作。我们关于建立商业人脉和合作关系的指南说明了如何培养关系。
+
+### 邀请他们到您的企业
+邀请他们来看您如何制作产品，往往能带来更好、更真实的内容。介绍团队，展示真实的流程，并让创作者提出自己的问题。
+
+### 检讨回报
+把每位创作者的成本与他们带来的订单和关注比较，并决定留下谁。我们关于保存商业记录的指南说明了如何追踪开支。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的摄影师、印刷商和顾问，并[创建免费的商家列表](/zh/signup)，让创作者和顾客能够找到您的企业。
+
+## 马来西亚中小企业在网红合作上常犯的错误
+
+- **追逐粉丝数字。** 错误地方的庞大受众什么也卖不出去，所以要选择受众与您的顾客相符的创作者。
+- **没有书面协议就合作。** 含糊的交易会在交付成果、付款和使用权上引发争议，所以要把要点写成书面形式。
+- **忽视披露和说法。** 隐藏的赞助和夸大的说法损害信任并可能引起问题，所以要公开而准确。
+
+## 从哪里开始
+
+- **本周：** 界定您理想的顾客，并列出五位他们可能关注的小型创作者。
+- **接下来：** 写一份简短的简报和一页纸的协议，并联系两位创作者。
+- **然后：** 给每位创作者一个代码或链接，并商定披露和说法。
+- **每个月：** 检讨成果，感谢最好的创作者，并决定保留或放弃每一段合作。
+
+网红营销在本地化、诚实而有条理时效果最好。从小处开始，把事情写下来，追踪发生的一切，并建立长久的关系。`,
+        faqs: [
+          {
+            question: "为什么与微型创作者而不是大牌网红合作？",
+            answer:
+              "微型创作者往往亲自认识自己的受众并回复评论，所以推荐有分量。他们的费用较低，也可能触及适合您企业的本地受众，让您可以测试几位。",
+          },
+          {
+            question: "我如何选择合适的创作者？",
+            answer:
+              "从您自己的顾客开始，检查粉丝住在哪里以及是否有互动，检视过去贴文的质量、语气和价值观，留意粉丝数异常暴增或有误导性的说法，并先发一条友善的个人信息。",
+          },
+          {
+            question: "简报应该包含什么？",
+            answer:
+              "您想要什么、您会提供什么以及何时完成，再加上产品、关键信息、风格、必须准确的事实、他们绝不能说的话，以及行动号召。为创作者自己的风格留出空间。",
+          },
+          {
+            question: "我应该用现金、产品还是佣金来支付？",
+            answer:
+              "视情况而定。免费产品适合小型创作者，前提是双方都明白交易内容；固定费用带来确定性；佣金则把成本与成果挂钩。许多交易在您事先设定的预算内，结合了少量费用、免费产品和佣金。",
+          },
+          {
+            question: "我应该把什么写成书面形式？",
+            answer:
+              "贴文的数量和类型、平台、时间、审批和修改步骤、重复使用内容的使用权、付款金额和日期，以及披露要求。通过信息或电邮达成的一页协议就够了。",
+          },
+          {
+            question: "赞助贴文必须披露吗？",
+            answer:
+              "粉丝应该能够分辨一则贴文是付费的，还是基于免费赠品。使用平台的披露工具和清楚的措辞，并向相关机构确认当前的广告和披露规定。",
+          },
+          {
+            question: "我如何追踪成果？",
+            answer:
+              "给每位创作者一个独一无二的代码或链接，问问顾客是怎么找到您的，并且除了订单之外，也看触及人数、评论、收藏、新粉丝和咨询。以数周而不是数小时来评判成果。",
+          },
+          {
+            question: "如果出了问题怎么办？",
+            answer:
+              "礼貌地提出问题并参照您们商定的内容，如果贴文招来批评就冷静回应，如果创作者一再错过期限或损害您的声誉，就终止合作并保留记录。",
+          },
+        ],
+      },
+      ms: {
+        title: "Bekerja dengan Pempengaruh dan Pencipta Mikro dengan Bajet Kecil di Malaysia",
+        excerpt:
+          "Saranan daripada seseorang yang diikuti pelanggan boleh terasa lebih peribadi daripada iklan, dan pencipta kecil sering lebih sesuai untuk perniagaan tempatan. Panduan ini membantu PKS Malaysia memilih pencipta, menulis taklimat yang jelas, memilih perjanjian yang adil, bersetuju tentang terma secara bertulis, memastikan kandungan tajaan didedahkan dengan jujur, menjejaki hasil, dan membina hubungan yang berpanjangan.",
+        body: `Saranan daripada seseorang yang diikuti pelanggan boleh melakukan apa yang sering tidak dapat dilakukan oleh iklan berbayar: ia terasa peribadi. Itulah sebabnya ramai perniagaan Malaysia bekerja dengan pempengaruh. Tetapi nama yang paling besar mahal, dan siaran yang sampai kepada ribuan orang yang salah tidak menjual apa-apa. Bagi kedai tempatan, kafe atau jenama kecil, pencipta mikro dengan beberapa ribu pengikut yang setia sering lebih sesuai dan berisiko lebih kecil.
+
+Panduan ini menunjukkan cara memilih pencipta yang betul, menetapkan taklimat yang jelas, memilih antara produk percuma, siaran berbayar dan komisen, bersetuju tentang hasil serahan dan penggunaan secara bertulis, memastikan kandungan tajaan didedahkan dengan jujur, menjejaki hasil, mengendalikan masalah, dan membina hubungan yang berpanjangan.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang, cukai atau pengiklanan. Peraturan tentang pengiklanan, pendedahan kandungan berbayar atau yang diberi percuma, dakwaan tentang produk dan cukai boleh berubah dan bergantung pada produk dan platform anda, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan dan penasihat anda, dan semak terma semasa setiap platform sebelum anda bermula.
+
+## 1. Fahami mengapa pencipta kecil boleh berkesan
+
+### Hubungan yang lebih rapat dengan pengikut
+Pencipta mikro sering mengenali khalayak mereka secara peribadi dan membalas komen, jadi saranan mereka mempunyai bobot yang sebenar.
+
+### Kesesuaian tempatan yang lebih baik
+Pencipta di bandar anda atau dalam niche anda boleh menjangkau orang yang mungkin benar-benar melawat atau membeli. Panduan kami tentang memahami pelanggan anda menerangkan cara menentukan siapa yang anda mahu.
+
+### Kos dan risiko yang lebih rendah
+Yuran lebih kecil, jadi anda boleh menguji beberapa pencipta dan bukannya mempertaruhkan segalanya pada seorang. Panduan kami tentang pengiklanan dalam talian berbayar dengan bajet kecil menerangkan cara membandingkan saluran.
+
+### Kandungan yang boleh digunakan semula
+Foto dan video yang baik daripada pencipta boleh digunakan pada halaman anda sendiri, dengan kebenaran. Panduan kami tentang fotografi produk dan penciptaan kandungan menerangkan cara menggunakannya.
+
+### Ia bukan penyelesaian ajaib
+Satu siaran jarang mengubah perniagaan. Rancang untuk satu siri langkah kecil, dan nilai hasil selama beberapa minggu, bukan beberapa jam. Sebutan yang berulang dan konsisten lebih meyakinkan daripada satu kemunculan besar.
+
+## 2. Pilih pencipta yang khalayaknya sesuai
+
+### Mulakan dengan pelanggan anda sendiri
+Lihat siapa yang sudah mengikuti dan membeli daripada anda. Panduan kami tentang rujukan pelanggan dan dari mulut ke mulut menerangkan bagaimana pelanggan yang gembira boleh menjadi penyokong terbaik anda.
+
+### Lihat khalayak, bukan hanya nombor
+Semak di mana pengikut tinggal, apa yang mereka bualkan, dan sama ada mereka berinteraksi. Khalayak yang lebih kecil tetapi aktif sering mengatasi yang besar tetapi pasif.
+
+### Semak kandungan pencipta
+Semak kualiti, nada dan nilai siaran lepas mereka, dan sama ada ia sesuai dengan jenama anda. Panduan kami tentang membina jenama dengan bajet kecil menerangkan cara mengekalkan mesej yang konsisten.
+
+### Semak kejujuran
+Berhati-hati dengan akaun yang mempunyai lonjakan mendadak dalam pengikut, komen yang generik, atau sejarah dakwaan yang mengelirukan.
+
+### Bercakap dengan mereka dahulu
+Mesej mesra yang menunjukkan anda mengenali hasil kerja mereka lebih berkesan daripada permintaan beramai-ramai. Sebut siaran yang anda suka, nyatakan apa yang dilakukan perniagaan anda, dan tanya sama ada mereka menerima kerjasama.
+
+## 3. Tulis taklimat yang jelas dan tetapkan jangkaan
+
+### Tulis taklimat yang jelas
+Tulis taklimat ringkas yang menyatakan apa yang anda mahu, apa yang akan anda berikan, dan menjelang bila. Sertakan produk, mesej utama, gaya, dan apa-apa yang tidak boleh mereka katakan.
+
+### Kongsi apa yang penting tentang jenama anda
+Terangkan siapa pelanggan anda, apa yang menjadikan anda berbeza, dan sebarang fakta yang mesti tepat.
+
+### Beri ruang untuk suara mereka
+Pengikut mereka mempercayai gaya mereka, jadi beri panduan dan bukan skrip.
+
+### Setujui seruan tindakan
+Tentukan sama ada anda mahukan lawatan, pesanan, pendaftaran atau sekadar kesedaran, dan jadikan mudah untuk pengikut bertindak.
+
+### Jujur tentang apa yang dijangka
+Jangan menjanjikan jualan. Siaran yang baik boleh membawa perhatian tanpa pesanan yang terjamin, dan pencipta yang ditekan untuk menjual berlebihan boleh kehilangan kepercayaan pengikut mereka dan anda.
+
+## 4. Pilih jenis perjanjian
+
+### Produk atau pengalaman percuma
+Bagi pencipta kecil, produk atau hidangan percuma sebagai ganti siaran yang jujur boleh berkesan, jika kedua-dua pihak memahaminya. Ingat kos dan margin. Panduan kami tentang memahami margin keuntungan dan titik pulang modal menerangkan caranya.
+
+### Siaran berbayar
+Yuran tetap untuk kandungan yang ditentukan memberi kepastian, tetapi anda membayar sama ada ia menjual atau tidak.
+
+### Komisen atau pautan afiliasi
+Bayar sebahagian daripada setiap jualan yang dijejaki melalui kod atau pautan. Ini mengaitkan kos dengan hasil, tetapi mungkin menarik minat yang kurang daripada pencipta.
+
+### Campuran
+Banyak perjanjian menggabungkan yuran kecil, produk percuma dan komisen.
+
+### Ketahui apa yang anda mampu
+Tetapkan bajet bagi setiap pencipta dan secara keseluruhan, dan tentukan terlebih dahulu pulangan apa yang menjadikan perjanjian itu berbaloi. Mulakan dengan ujian kecil sebelum anda berkomitmen kepada siri siaran yang panjang.
+
+## 5. Setujui hasil serahan dan penggunaan secara bertulis
+
+### Senaraikan hasil serahan
+Nyatakan bilangan siaran, video atau cerita, platform, masa, dan sebarang langkah semakan. Panduan kami tentang sebut harga, cadangan dan anggaran bertulis menerangkan cara menulis terma dengan jelas.
+
+### Setujui kelulusan
+Tentukan sama ada anda akan menyemak kandungan sebelum ia disiarkan dan berapa banyak perubahan yang dibenarkan.
+
+### Selesaikan hak penggunaan
+Nyatakan sama ada anda boleh menggunakan semula kandungan itu pada halaman atau iklan anda, untuk berapa lama, dan sama ada ini memerlukan bayaran tambahan.
+
+### Nyatakan terma pembayaran
+Setujui jumlah, tarikh, dan cara ia akan dibayar. Panduan kami tentang menerima pembayaran digital di Malaysia menerangkan pilihan.
+
+> Perjanjian bertulis yang ringkas melindungi kedua-dua pihak, jadi tuliskan hasil serahan, tarikh akhir, pembayaran, hak penggunaan dan keperluan pendedahan secara bertulis sebelum sebarang kandungan dibuat.
+
+### Pastikan ia mudah dan bertandatangan
+Perjanjian satu muka surat melalui mesej atau e-mel lebih baik daripada janji lisan. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan asasnya.
+
+## 6. Pastikan kandungan tajaan didedahkan dengan jujur
+
+### Minta pendedahan yang jelas
+Pengikut harus dapat mengetahui apabila siaran dibayar atau berdasarkan hadiah percuma. Gunakan alat pendedahan platform dan perkataan yang jelas, dan sahkan peraturan semasa dengan pihak berkuasa berkaitan.
+
+### Pastikan dakwaan benar
+Pencipta dan perniagaan kedua-duanya perlu mengelakkan dakwaan palsu atau keterlaluan tentang produk. Berikan maklumat yang tepat, dan betulkan apa-apa yang salah.
+
+### Semak produk yang dikawal selia
+Untuk makanan, kesihatan, kecantikan atau produk serupa, sahkan dakwaan dan peraturan pelabelan apa yang terpakai sebelum sesiapa mempromosikannya.
+
+### Hormati privasi
+Jangan kongsi butiran peribadi pelanggan, dan dapatkan kebenaran sebelum memaparkan sesiapa. Panduan kami tentang pematuhan PDPA untuk PKS Malaysia menerangkan asasnya.
+
+### Jangan beli ulasan atau pengikut palsu
+Interaksi palsu boleh melanggar peraturan platform dan mengelirukan pelanggan, jadi elakkannya. Tanya pencipta sama ada mana-mana nombor mereka dipertingkatkan, dan menjauhlah jika ya.
+
+## 7. Jejaki hasil dan kendalikan masalah
+
+### Beri setiap pencipta kod atau pautan
+Kod diskaun unik atau pautan penjejakan menunjukkan siaran mana yang membawa pesanan. Pastikan kod mudah ditaip, supaya pengikut tidak berputus asa semasa pembayaran. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengukur hasil.
+
+### Tanya pelanggan bagaimana mereka menemui anda
+Soalan ringkas di kaunter atau semasa pembayaran menambah maklumat yang tidak dapat diberikan oleh kod.
+
+### Ukur lebih daripada jualan
+Lihat capaian, komen, simpanan, pengikut baharu dan pertanyaan, serta pesanan.
+
+### Kendalikan masalah dengan tenang
+Jika siaran lewat, salah atau tidak sesuai dengan jenama, bangkitkannya dengan sopan dan rujuk apa yang telah dipersetujui. Jika siaran menarik kritikan, balas dengan tenang. Panduan kami tentang menangani pelanggan yang sukar dan ulasan dalam talian menerangkan caranya.
+
+### Ketahui bila hendak berundur
+Jika pencipta terlepas tarikh akhir, melanggar perjanjian atau merosakkan reputasi anda, tamatkan susunan itu dan simpan rekod.
+
+## 8. Bina hubungan yang berpanjangan dan semak pulangan
+
+### Ucapkan terima kasih
+Berterima kasih kepada pencipta secara terbuka dan peribadi, dan bayar tepat pada masanya. Reputasi sebagai adil dan mudah bekerjasama menjadikan pencipta yang lebih baik mahu bekerja dengan anda.
+
+### Bekerjasama lagi
+Pencipta yang memahami perniagaan anda dan telah menunjukkan prestasi yang baik untuk anda berbaloi diulang. Panduan kami tentang membina rangkaian dan perkongsian perniagaan menerangkan cara memupuk hubungan.
+
+### Jemput mereka ke perniagaan anda
+Jemputan untuk melihat bagaimana anda membuat produk anda sering membawa kandungan yang lebih baik dan lebih tulen. Perkenalkan pasukan, tunjukkan proses sebenar, dan biarkan pencipta bertanya soalan mereka sendiri.
+
+### Semak pulangan
+Bandingkan kos setiap pencipta dengan pesanan dan perhatian yang mereka bawa, dan tentukan siapa yang hendak dikekalkan. Panduan kami tentang menyimpan rekod perniagaan menerangkan cara menjejaki perbelanjaan.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari jurugambar, pencetak dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pencipta dan pelanggan boleh menemui perniagaan anda.
+
+## Kesilapan biasa PKS Malaysia dengan pempengaruh
+
+- **Mengejar jumlah pengikut.** Khalayak besar di tempat yang salah tidak menjual apa-apa, jadi pilih pencipta yang khalayaknya sepadan dengan pelanggan anda.
+- **Bekerja tanpa perjanjian bertulis.** Perjanjian yang kabur membawa kepada pertikaian tentang hasil serahan, pembayaran dan penggunaan, jadi tuliskan perkara utama.
+- **Mengabaikan pendedahan dan dakwaan.** Tajaan yang tersembunyi dan dakwaan yang keterlaluan merosakkan kepercayaan dan boleh menyebabkan masalah, jadi bersikap terbuka dan tepat.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Tentukan pelanggan ideal anda dan senaraikan lima pencipta kecil yang mungkin mereka ikuti.
+- **Seterusnya:** Tulis taklimat ringkas dan perjanjian satu muka surat, dan hubungi dua pencipta.
+- **Kemudian:** Beri setiap pencipta kod atau pautan, dan setujui pendedahan serta dakwaan.
+- **Setiap bulan:** Semak hasil, berterima kasih kepada pencipta terbaik, dan kekalkan atau tinggalkan setiap perkongsian.
+
+Pemasaran pempengaruh paling berkesan apabila ia bersifat tempatan, jujur dan tersusun. Mulakan dengan kecil, tuliskan perkara, jejaki apa yang berlaku, dan bina hubungan yang berkekalan.`,
+        faqs: [
+          {
+            question: "Mengapa bekerja dengan pencipta mikro dan bukannya pempengaruh besar?",
+            answer:
+              "Pencipta mikro sering mengenali khalayak mereka secara peribadi dan membalas komen, jadi saranan mempunyai bobot. Yuran mereka lebih rendah dan mereka mungkin menjangkau khalayak tempatan yang sesuai dengan perniagaan anda, jadi anda boleh menguji beberapa orang.",
+          },
+          {
+            question: "Bagaimana saya memilih pencipta yang betul?",
+            answer:
+              "Mulakan daripada pelanggan anda sendiri, semak di mana pengikut tinggal dan sama ada mereka berinteraksi, semak kualiti, nada dan nilai siaran lepas, perhatikan lonjakan pengikut yang pelik atau dakwaan mengelirukan, dan hantar mesej peribadi yang mesra dahulu.",
+          },
+          {
+            question: "Apakah yang patut ada dalam taklimat?",
+            answer:
+              "Apa yang anda mahu, apa yang akan anda berikan, dan menjelang bila, serta produk, mesej utama, gaya, fakta yang mesti tepat, apa-apa yang tidak boleh mereka katakan, dan seruan tindakan. Beri ruang untuk suara pencipta sendiri.",
+          },
+          {
+            question: "Patutkah saya membayar dengan tunai, produk atau komisen?",
+            answer:
+              "Bergantung. Produk percuma sesuai untuk pencipta kecil jika kedua-dua pihak memahami perjanjian, yuran tetap memberi kepastian, dan komisen mengaitkan kos dengan hasil. Banyak perjanjian mencampurkan yuran kecil, produk percuma dan komisen, dalam bajet yang anda tetapkan terlebih dahulu.",
+          },
+          {
+            question: "Apakah yang patut saya tulis secara bertulis?",
+            answer:
+              "Bilangan dan jenis siaran, platform, masa, langkah kelulusan dan semakan, hak penggunaan untuk menggunakan semula kandungan, jumlah dan tarikh bayaran, dan keperluan pendedahan. Perjanjian satu muka surat melalui mesej atau e-mel sudah memadai.",
+          },
+          {
+            question: "Adakah siaran tajaan mesti didedahkan?",
+            answer:
+              "Pengikut harus dapat mengetahui apabila siaran dibayar atau berdasarkan hadiah percuma. Gunakan alat pendedahan platform dan perkataan yang jelas, dan sahkan peraturan pengiklanan dan pendedahan semasa dengan pihak berkuasa berkaitan.",
+          },
+          {
+            question: "Bagaimana saya menjejaki hasil?",
+            answer:
+              "Beri setiap pencipta kod atau pautan yang unik, tanya pelanggan bagaimana mereka menemui anda, dan lihat capaian, komen, simpanan, pengikut baharu dan pertanyaan serta pesanan. Nilai hasil selama beberapa minggu, bukan beberapa jam.",
+          },
+          {
+            question: "Bagaimana jika ada yang tidak kena?",
+            answer:
+              "Bangkitkan masalah dengan sopan dan rujuk apa yang telah dipersetujui, balas dengan tenang jika siaran menarik kritikan, dan tamatkan susunan serta simpan rekod jika pencipta berulang kali terlepas tarikh akhir atau merosakkan reputasi anda.",
+          },
+        ],
+      },
+    },
+  },
 ];
