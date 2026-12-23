@@ -2218,7 +2218,7 @@
         "product"
       ],
       "description": "Woman photographing candles with smartphone indoors",
-      "usedBy": "paid-online-advertising-on-a-small-budget-for-malaysian-smes-phone.webp"
+      "usedBy": "working-with-influencers-and-micro-creators-on-a-small-budget-in-malaysia-cover.webp"
     },
     {
       "id": 12662868,
@@ -2626,6 +2626,36 @@
       ],
       "description": "Woman with documents and a calculator, writing in a notebook",
       "usedBy": "understanding-profit-margins-and-break-even-points-for-malaysian-smes-docs.webp"
+    },
+    {
+      "id": 7676491,
+      "tags": [
+        "video",
+        "livestream",
+        "phone"
+      ],
+      "description": "Asian woman preparing a livestream with a smartphone on a tripod indoors",
+      "usedBy": "selling-with-live-streaming-and-short-videos-for-malaysian-smes-cover.webp"
+    },
+    {
+      "id": 7679822,
+      "tags": [
+        "video",
+        "fashion",
+        "filming"
+      ],
+      "description": "Person filming a woman holding a blue dress for an online fashion business",
+      "usedBy": "selling-with-live-streaming-and-short-videos-for-malaysian-smes-dress.webp"
+    },
+    {
+      "id": 7525181,
+      "tags": [
+        "creator",
+        "food",
+        "photo"
+      ],
+      "description": "Faceless female baker photographing a decorated cake on a phone with a ring light",
+      "usedBy": "working-with-influencers-and-micro-creators-on-a-small-budget-in-malaysia-cake.webp"
     }
   ]
 }
