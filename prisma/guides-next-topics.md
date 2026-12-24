@@ -15,21 +15,22 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Developing Your First Supervisor or Manager Inside a Small Business in Malaysia**
-   — Why owners hit a ceiling when they do everything, spotting who is
-   ready to lead, moving from doing to supervising, setting clear
-   expectations and authority limits, simple coaching and feedback
-   routines, delegating decisions safely, pay and title considerations
-   (to hedge, confirm employment-contract and pay rules with the relevant
-   authority or an adviser), handling team friction, supporting the new
-   leader, and reviewing how it is working.
+1. **Year-End Review and Planning for the New Year for Malaysian SMEs**
+   — Why a short year-end review pays off, gathering the year's numbers
+   (sales, margins, costs, cash), reviewing customers, products and
+   staff, what worked and what did not, setting a small number of clear
+   goals and a simple budget for the new year, planning stock, staffing
+   and cash for the first quarter, tidying records and paperwork before
+   year-end deadlines (to hedge, confirm tax, accounts and filing
+   dates with an accountant or the relevant authority), thanking the
+   team and customers, and turning the plan into monthly checkpoints.
 
-2. **Preparing a Bank-Ready Loan Application for Your Malaysian SME**
-   — Why lenders look at more than sales, deciding how much you really
-   need and what it is for, tidying financial records and statements,
-   a short business summary and repayment plan, understanding what banks
-   and financing providers typically ask for (to hedge, requirements,
-   rates, fees and schemes vary and change, so confirm directly with
-   each lender), personal and business credit records, collateral and
-   guarantees explained simply, comparing offers carefully, avoiding
-   common rejection reasons, and what to do after a decline.
+2. **Professional Phone Calls, Voicemail and Business Hours for Small Businesses in Malaysia**
+   — Why phone manners still matter even in a chat-first market,
+   answering promptly and clearly, a simple greeting and call script,
+   handling complaints and difficult callers, taking messages and
+   following up, voicemail and after-hours messages, sharing business
+   hours and holiday closures honestly, using a dedicated business
+   number, multilingual greetings, call logging, protecting caller
+   privacy (to hedge, confirm call-recording and data rules with the
+   relevant authority), and reviewing missed calls.
