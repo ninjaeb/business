@@ -84253,4 +84253,1296 @@ Pemasaran pempengaruh paling berkesan apabila ia bersifat tempatan, jujur dan te
       },
     },
   },
+  {
+    slug: "developing-your-first-supervisor-or-manager-inside-a-small-business-in-malaysia",
+    title: "Developing Your First Supervisor or Manager Inside a Small Business in Malaysia",
+    seoTitle: "Developing Your First Supervisor or Manager in an SME",
+    seoDescription:
+      "Stop being the bottleneck: spot who is ready to lead, set clear limits, coach with feedback, delegate safely and review how your first supervisor is doing.",
+    coverImage: {
+      file: "developing-your-first-supervisor-or-manager-inside-a-small-business-in-malaysia-cover.webp",
+      mimeType: "image/webp",
+      alt: "Two men in brown aprons talking in a cluttered delicatessen, one in a blue checked shirt gesturing with open hands and one in a white sweatshirt listening, with shelves of jars, boxes and red tins behind them",
+      altTranslations: {
+        zh: "两位身穿棕色围裙的男士在摆满货品的熟食店里交谈，一位穿蓝色格子衬衫、双手张开比划，另一位穿白色卫衣在倾听，身后是摆满罐子、盒子和红色铁罐的货架",
+        ms: "Dua lelaki berapron coklat bercakap di kedai makanan yang sarat barangan, seorang berkemeja petak biru sambil menggerakkan tangan terbuka dan seorang lagi berbaju sweatshirt putih sedang mendengar, dengan rak balang, kotak dan tin merah di belakang mereka",
+      },
+    },
+    contentImages: {
+      stock: {
+        file: "developing-your-first-supervisor-or-manager-inside-a-small-business-in-malaysia-stock.webp",
+        mimeType: "image/webp",
+        alt: "A man in a white sweatshirt and brown apron holding a wooden crate and explaining something to an older colleague in a checked shirt and apron, in a grocery store",
+        altTranslations: {
+          zh: "一位身穿白色卫衣和棕色围裙的男士拿着一个木箱，向一位穿格子衬衫和围裙的年长同事讲解，场景是杂货店",
+          ms: "Seorang lelaki berbaju sweatshirt putih dan berapron coklat memegang peti kayu dan menerangkan sesuatu kepada rakan sekerja yang lebih tua berkemeja petak dan berapron, di kedai runcit",
+        },
+        after: "Hand over one clear responsibility at a time, with the standard you expect and the limits of the person's authority.",
+        afterTranslations: {
+          zh: "一次交出一项明确的责任，并说明您期望的标准以及这个人的权限界限。",
+          ms: "Serahkan satu tanggungjawab yang jelas pada satu masa, dengan piawaian yang anda jangka dan had kuasa orang itu.",
+        },
+      },
+    },
+    excerpt:
+      "When everything runs through the owner, the business hits a ceiling and cannot cope without you. This guide helps Malaysian SMEs recognise when they need a first supervisor, spot who is ready to lead, set clear expectations and limits, coach and delegate safely, think about pay and fairness, handle friction, and review how it is working.",
+    body: `In many small businesses, everything runs through the owner. You open the shop, answer every question, check every order, and settle every dispute. That works at the start, but it becomes a ceiling. If nothing happens unless you are there, you cannot take a day off, open a second outlet, or even think about the future. Developing a first supervisor or manager is how many owners break through.
+
+This guide shows how to tell whether you need one, spot who is ready to lead, move from doing to supervising, set clear expectations and limits, coach and give feedback, delegate decisions safely, think about pay and titles, handle team friction, and check whether the arrangement is working.
+
+This is general information, not legal or professional advice. Employment contracts, pay, overtime, and the treatment of supervisory roles can depend on the role and your agreement and rules can change, so confirm what applies with the relevant authority or an adviser before you change someone's title, duties, or pay.
+
+## 1. Recognise when you need a supervisor
+
+### You are the bottleneck
+If staff keep waiting for you to approve small things, work slows down and mistakes pile up when you are away. Count how many times a day someone asks you a question they could answer themselves.
+
+### You cannot step away
+If the business cannot run for a day without you, you have a risk as well as a limit. Our guide on delegating and avoiding owner burnout explains why this matters.
+
+### Standards slip when you are busy
+Quality, cleanliness, and service often drop when nobody is watching. A supervisor keeps the routine steady.
+
+### Your team has grown
+As a rule of thumb, once a team passes a handful of people, someone needs to guide daily work.
+
+### You want to grow
+Opening another outlet or taking on bigger jobs needs people who can run things without you. Our guide on expanding to a second outlet explains the next step.
+
+## 2. Spot who is ready to lead
+
+### Look at reliability first
+A good supervisor shows up on time, finishes tasks, and cares about quality without being asked. Reliability is easier to teach around than carelessness is to fix.
+
+### Watch how they treat others
+Look for people who help colleagues, stay calm under pressure, and are respected by the team.
+
+### Check their problem-solving
+Notice who solves problems rather than just reporting them, and who learns from mistakes.
+
+### Ask them
+Some people want the role and some do not. Talk about what they would like, and what worries them. A frank conversation early avoids disappointment later, for them and for you.
+
+### Consider hiring from outside
+If nobody is ready, you may need to recruit, but an insider often knows the business better. Our guide on recruiting and interviewing for Malaysian SMEs explains how to hire.
+
+## 3. Move from doing to supervising
+
+### Decide what the role covers
+List the tasks, such as opening and closing, scheduling, handling customer issues, and training new staff.
+
+### Separate doing from leading
+A new supervisor still works, but part of their day must go to guiding others. Be clear about the split.
+
+### Teach the way you work
+Write down your routines and standards, so that the supervisor can pass them on. Our guide on standard operating procedures and checklists explains how.
+
+### Expect a slow start
+Supervising takes time to learn, so give the person room to make small mistakes and improve. Agree a trial period of a few months, with a check-in at the end, so that both sides can reflect.
+
+### Prepare the team
+Tell staff about the new role and why, and ask them to support it. Respect for the supervisor starts with your backing.
+
+## 4. Set clear expectations and limits
+
+### Define the responsibilities
+Write down what the supervisor is responsible for, what results you expect, and how you will judge them.
+
+### Set the limits of authority
+Say what they can decide alone, such as small refunds or swapping shifts, and what needs your approval. Limits protect both of you.
+
+### Agree how you will communicate
+Decide when you will check in, how they should report problems, and what must be escalated at once.
+
+### Put the main points in writing
+A short written description helps avoid confusion later, and it gives the supervisor something to point to when a team member questions their role. Our guide on employee handbook and HR policies explains how to document roles.
+
+### Review after the first month
+Sit down and talk about what is going well and what is not, then adjust.
+
+## 5. Coach and give feedback regularly
+
+### Hand over one task at a time
+Hand over one clear responsibility at a time, with the standard you expect and the limits of the person's authority. A series of small handovers builds confidence faster than a sudden big one.
+
+### Coach instead of taking over
+When they struggle, ask questions and guide them to the answer, rather than doing it yourself.
+
+### Give feedback soon and specifically
+Praise what went well and be clear about what to improve. Our guide on giving employee feedback and performance reviews explains how.
+
+### Hold a short regular check-in
+A weekly ten-minute chat keeps small issues from growing. Ask what is working, what is hard, and what help they need. Write down any action points so that both of you can see progress.
+
+### Support their training
+Look for courses or on-the-job learning. Our guide on training your team with HRD Corp explains one option to check.
+
+## 6. Delegate decisions safely
+
+### Start with low-risk decisions
+Let the supervisor decide things where a mistake is cheap, and expand as trust grows.
+
+### Explain your reasoning
+When you make a decision, say why, so that they learn how you think.
+
+### Resist the urge to override
+If you step in every time, the team learns that the supervisor has no real power.
+
+> A supervisor can only lead if the team sees that you trust them, so give clear authority, back their decisions in public, and correct them in private.
+
+### Correct in private, support in public
+If you disagree with a decision, talk to the supervisor privately, and support them in front of the team unless safety is at risk.
+
+### Keep an eye on the numbers
+Delegating does not mean disappearing. Our guide on tracking business performance with KPIs explains how to follow results without micromanaging.
+
+## 7. Think about pay, title, and fairness
+
+### Review pay and duties together
+A bigger role usually needs fair recognition. Confirm how pay, allowances, overtime, and benefits apply to the new role with an adviser or the relevant authority.
+
+### Update the paperwork
+If duties, title, or pay change, update the employment terms in writing. Our guide on payroll basics and staff scheduling explains how to keep records.
+
+### Be fair to the rest of the team
+Explain why the person was chosen, and show others how they can grow into the role too. When people see a fair path forward, they are more likely to accept a colleague becoming their supervisor.
+
+### Avoid favourites
+Supervisors who are friends with the team can find it hard to be fair. Set clear rules for everyone.
+
+### Protect the person
+Make sure they are not asked to do both a full old job and a full new one for the same pay without a plan.
+
+## 8. Handle friction and review how it is working
+
+### Expect some friction
+Former peers may test the new supervisor, so be ready to listen and to back them. Our guide on workplace conflict and staff complaints explains how to resolve disputes fairly.
+
+### Listen to both sides
+If there is a complaint, hear the supervisor and the team before deciding. Keep notes of what was said and agreed, and follow up so that people see the issue was taken seriously.
+
+### Review results after a few months
+Look at service, mistakes, staff turnover, and your own time. Our guide on keeping your best people explains how to keep strong staff.
+
+### Adjust the role if needed
+If the person struggles, change the scope, provide more support, or reconsider. Not everyone suits supervision, and that is acceptable.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find trainers and advisers near you, and [create a free business listing](/en/signup) so that customers and future recruits can find your business.
+
+## Common mistakes Malaysian SMEs make when promoting a first supervisor
+
+- **Promoting the best worker without preparation.** Being good at the job does not mean being good at leading, so train and support the new supervisor.
+- **Giving the title without the authority.** A supervisor who cannot decide anything has no real role, so set clear limits and respect them.
+- **Undermining them in front of the team.** Overruling in public destroys respect, so correct privately and back them publicly.
+
+## Where to start
+
+- **This week:** List the tasks only you do, and pick two that could be handed over.
+- **Next:** Talk to your most reliable person about whether they want to lead.
+- **Then:** Write down the responsibilities, limits of authority, and how you will check in.
+- **Every month:** Review how it is going, give feedback, and widen their authority step by step.
+
+A good first supervisor frees you to work on the business instead of in it. Choose carefully, set clear limits, coach patiently, and back your new leader in front of the team.`,
+    faqs: [
+      {
+        question: "How do I know I need a supervisor?",
+        answer:
+          "You are the bottleneck if staff wait for you to approve small things, the business cannot run for a day without you, standards slip when you are busy, your team has grown, or you want to open another outlet.",
+      },
+      {
+        question: "Who should I choose?",
+        answer:
+          "Start with reliability, how they treat colleagues, and whether they solve problems instead of only reporting them. Ask them whether they want the role, and consider recruiting from outside only if nobody is ready.",
+      },
+      {
+        question: "How do I move from doing to supervising?",
+        answer:
+          "List the tasks the role covers, separate time for guiding others from time for doing, write down your routines so they can be taught, expect a slow start, and tell the team about the new role and why.",
+      },
+      {
+        question: "What limits should I set?",
+        answer:
+          "Write down responsibilities and expected results, what the supervisor can decide alone, what needs your approval, how you will communicate and what must be escalated. Review after the first month.",
+      },
+      {
+        question: "How should I coach and give feedback?",
+        answer:
+          "Hand over one clear responsibility at a time, ask questions instead of taking over, give specific feedback soon after, and hold a short weekly check-in. Support their learning with training where it helps.",
+      },
+      {
+        question: "How can I delegate decisions safely?",
+        answer:
+          "Start with low-risk decisions, explain your reasoning, resist overriding, correct in private and support in public, and follow the numbers without micromanaging.",
+      },
+      {
+        question: "What about pay and title?",
+        answer:
+          "A bigger role usually needs fair recognition. Confirm how pay, allowances, overtime, and benefits apply with an adviser or the relevant authority, and update the employment terms in writing.",
+      },
+      {
+        question: "What if it is not working?",
+        answer:
+          "Listen to both sides, review results after a few months, then change the scope, give more support, or reconsider. Not everyone suits supervision, and that is acceptable.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "在马来西亚的小型企业内部培养第一位主管或经理",
+        excerpt:
+          "当一切都经过业主时，企业会碰到天花板，没有您就无法应付。本指南帮助马来西亚中小企业认清何时需要第一位主管，找出谁已准备好带领他人，设定清楚的期望和界限，安全地辅导和授权，考虑薪酬和公平，处理摩擦，并检讨是否有效。",
+        body: `在许多小型企业里，一切都经过业主。您开店、回答每一个问题、检查每一张订单，并化解每一次纠纷。这在起步时行得通，但它会变成一个天花板。如果您不在就什么都不会发生，您就无法休一天假、开第二家分店，甚至无法思考未来。培养第一位主管或经理，是许多业主突破的方式。
+
+本指南将说明如何判断您是否需要一位主管，找出谁已经准备好带领他人，从亲力亲为转变为监督，设定清楚的期望和界限，进行辅导和提供反馈，安全地下放决策，考虑薪酬和职称，处理团队摩擦，并检查这样的安排是否有效。
+
+这只是一般性信息，不构成法律或专业建议。雇佣合同、薪酬、加班以及主管职位的处理方式，可能取决于该职位和您的协议，规定也可能会改变，所以在您更改某人的职称、职责或薪酬之前，请先向相关机构或顾问确认适用的规定。
+
+## 1. 认清何时需要一位主管
+
+### 您成了瓶颈
+如果员工总是等您批准小事，工作就会变慢，您不在时错误也会堆积。数一数每天有多少次有人问您一个他们自己能回答的问题。
+
+### 您无法抽身
+如果企业离了您一天就无法运作，您面对的既是限制也是风险。我们关于授权和避免业主倦怠的指南说明了为什么这很重要。
+
+### 您忙碌时标准就会下滑
+品质、清洁和服务往往在没人看着时下降。主管能让日常流程保持稳定。
+
+### 您的团队壮大了
+经验法则是，团队一旦超过寥寥几个人，就需要有人指导日常工作。
+
+### 您想要成长
+开设另一家分店或承接更大的工作，需要能在没有您的情况下运作的人。我们关于开设第二家分店的指南说明了下一步。
+
+## 2. 找出谁已经准备好带领他人
+
+### 先看可靠性
+好的主管准时上班，完成任务，不用人催就关心品质。可靠性比粗心更容易在其基础上培养。
+
+### 观察他们如何对待别人
+寻找那些帮助同事、在压力下保持冷静并受到团队尊重的人。
+
+### 检查他们解决问题的能力
+留意谁是解决问题而不只是汇报问题，以及谁会从错误中学习。
+
+### 问问他们
+有些人想要这个角色，有些人不想。谈谈他们想要什么，以及他们担心什么。坦率的早期对话能避免日后的失望，对他们和对您都一样。
+
+### 考虑从外面聘请
+如果没有人准备好，您可能需要招聘，但内部人员往往更了解业务。我们关于马来西亚中小企业招聘和面试的指南说明了如何聘用。
+
+## 3. 从亲力亲为转变为监督
+
+### 决定这个角色涵盖什么
+列出任务，例如开店和打烊、排班、处理顾客问题和培训新员工。
+
+### 把做事与带领分开
+新主管仍然要工作，但他们一天中必须有一部分用于指导他人。要清楚划分。
+
+### 教他们您的工作方式
+写下您的流程和标准，让主管能传授给别人。我们关于标准作业程序和清单的指南说明了方法。
+
+### 预期慢慢起步
+监督需要时间学习，所以要给这个人犯小错并改进的空间。约定几个月的试用期，并在期末检讨，让双方都能反思。
+
+### 为团队做好准备
+告诉员工这个新角色及其原因，并请他们支持。对主管的尊重始于您的支持。
+
+## 4. 设定清楚的期望和界限
+
+### 界定责任
+写下主管负责什么、您期望什么结果，以及您将如何评判。
+
+### 设定权限的界限
+说明他们可以独自决定什么，例如小额退款或调换班次，以及什么需要您的批准。界限保护你们双方。
+
+### 商定如何沟通
+决定您何时检查进度，他们应如何汇报问题，以及什么必须立即上报。
+
+### 把要点写成书面形式
+一份简短的书面说明有助于避免日后的混淆，也让主管在团队成员质疑其角色时有可依据的东西。我们关于员工手册和人力资源政策的指南说明了如何记录职责。
+
+### 第一个月后检讨
+坐下来谈谈哪些顺利、哪些不顺，然后调整。
+
+## 5. 定期辅导并提供反馈
+
+### 一次交出一项任务
+一次交出一项明确的责任，并说明您期望的标准以及这个人的权限界限。一连串小小的交接，比突然的大交接更快建立信心。
+
+### 辅导而不是接手
+当他们遇到困难时，提出问题并引导他们找到答案，而不是自己动手做。
+
+### 及时而具体地给出反馈
+赞扬做得好的地方，并清楚说明要改进什么。我们关于给予员工反馈和绩效评估的指南说明了方法。
+
+### 举行简短的定期检查
+每周十分钟的谈话能防止小问题变大。问问什么有效、什么困难，以及他们需要什么帮助。写下行动要点，让你们双方都能看到进展。
+
+### 支持他们的培训
+寻找课程或在职学习的机会。我们关于通过 HRD Corp 培训您的团队的指南说明了一种可以研究的选择。
+
+## 6. 安全地下放决策
+
+### 从低风险的决策开始
+让主管决定那些犯错成本低的事情，并随着信任的增加而扩大。
+
+### 解释您的理由
+当您做决定时，说明原因，让他们学会您的思路。
+
+### 克制想要推翻的冲动
+如果您每次都插手，团队就会知道主管没有真正的权力。
+
+> 只有当团队看到您信任主管时，主管才能带领他们，所以要给予清楚的权限，公开支持他们的决定，并私下纠正他们。
+
+### 私下纠正，公开支持
+如果您不同意某项决定，私下与主管谈，并在团队面前支持他们，除非涉及安全。
+
+### 留意数字
+下放不等于消失。我们关于用关键绩效指标追踪业务表现的指南说明了如何在不事事插手的情况下跟踪成果。
+
+## 7. 考虑薪酬、职称和公平
+
+### 一并检讨薪酬和职责
+更大的角色通常需要公平的认可。请向顾问或相关机构确认薪酬、津贴、加班和福利如何适用于新的角色。
+
+### 更新文件
+如果职责、职称或薪酬有变，请以书面形式更新雇佣条款。我们关于薪资基础知识和员工排班的指南说明了如何保存记录。
+
+### 对其他团队成员公平
+解释为什么选择这个人，并向其他人展示他们也可以如何成长到这个角色。当人们看到公平的晋升路径，就更有可能接受同事成为自己的主管。
+
+### 避免偏袒
+与团队成为朋友的主管可能很难做到公平。为每个人设定清楚的规则。
+
+### 保护这个人
+确保他们不会在没有计划的情况下，以同样的薪水被要求同时做完整的旧工作和完整的新工作。
+
+## 8. 处理摩擦并检讨是否有效
+
+### 预期会有一些摩擦
+以前的同事可能会试探新主管，所以要准备好倾听并支持他们。我们关于职场冲突和员工投诉的指南说明了如何公平地解决纠纷。
+
+### 倾听双方
+如果有投诉，在决定之前先听主管和团队的说法。记下所说和商定的内容，并跟进，让人们看到问题受到了认真对待。
+
+### 几个月后检讨成果
+查看服务、失误、员工流动率和您自己的时间。我们关于留住最优秀人才的指南说明了如何留住优秀的员工。
+
+### 必要时调整角色
+如果这个人感到吃力，就改变范围、提供更多支持或重新考虑。并非每个人都适合监督，这是可以接受的。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的培训师和顾问，并[创建免费的商家列表](/zh/signup)，让顾客和未来的新员工能够找到您的企业。
+
+## 马来西亚中小企业在提拔第一位主管时常犯的错误
+
+- **没有准备就提拔最好的员工。** 工作做得好不等于善于带领，所以要培训并支持新的主管。
+- **给了头衔却没有权力。** 什么都不能决定的主管没有真正的角色，所以要设定清楚的界限并尊重它们。
+- **在团队面前拆他们的台。** 公开推翻会破坏尊重，所以要私下纠正，公开支持。
+
+## 从哪里开始
+
+- **本周：** 列出只有您才做的任务，并挑出两项可以交出去的。
+- **接下来：** 与您最可靠的人谈谈他们是否想要带领他人。
+- **然后：** 写下责任、权限的界限，以及您将如何检查进度。
+- **每个月：** 检讨进展，给予反馈，并逐步扩大他们的权限。
+
+好的第一位主管让您得以经营企业，而不是困在企业里。仔细选择，设定清楚的界限，耐心辅导，并在团队面前支持您的新领导者。`,
+        faqs: [
+          {
+            question: "我怎么知道自己需要一位主管？",
+            answer:
+              "如果员工总是等您批准小事、企业离了您一天就无法运作、您忙碌时标准下滑、团队壮大了，或者您想开设另一家分店，那么您就是瓶颈。",
+          },
+          {
+            question: "我应该选谁？",
+            answer:
+              "先看可靠性、他们如何对待同事，以及他们是解决问题还是只汇报问题。问问他们是否想要这个角色，只有在没有人准备好时才考虑从外面招聘。",
+          },
+          {
+            question: "我如何从亲力亲为转变为监督？",
+            answer:
+              "列出这个角色涵盖的任务，把指导他人的时间与做事的时间分开，写下您的流程以便传授，预期慢慢起步，并告诉团队这个新角色及其原因。",
+          },
+          {
+            question: "我应该设定哪些界限？",
+            answer:
+              "写下责任和预期结果、主管可以独自决定什么、什么需要您的批准、您将如何沟通以及什么必须上报。第一个月后检讨。",
+          },
+          {
+            question: "我应该如何辅导并提供反馈？",
+            answer:
+              "一次交出一项明确的责任，提问而不是接手，在事后不久给出具体的反馈，并举行每周的简短检查。在有帮助的地方通过培训支持他们的学习。",
+          },
+          {
+            question: "我如何安全地下放决策？",
+            answer:
+              "从低风险的决策开始，解释您的理由，克制推翻的冲动，私下纠正、公开支持，并在不事事插手的情况下关注数字。",
+          },
+          {
+            question: "薪酬和职称怎么办？",
+            answer:
+              "更大的角色通常需要公平的认可。请向顾问或相关机构确认薪酬、津贴、加班和福利如何适用，并以书面形式更新雇佣条款。",
+          },
+          {
+            question: "如果行不通怎么办？",
+            answer:
+              "倾听双方，几个月后检讨成果，然后改变范围、提供更多支持或重新考虑。并非每个人都适合监督，这是可以接受的。",
+          },
+        ],
+      },
+      ms: {
+        title: "Membangunkan Penyelia atau Pengurus Pertama Anda dalam Perniagaan Kecil di Malaysia",
+        excerpt:
+          "Apabila segala-galanya melalui pemilik, perniagaan menemui siling dan tidak dapat bertahan tanpa anda. Panduan ini membantu PKS Malaysia mengenali bila mereka memerlukan penyelia pertama, mengesan siapa yang bersedia memimpin, menetapkan jangkaan dan had yang jelas, melatih dan mewakilkan dengan selamat, memikirkan gaji dan keadilan, mengendalikan geseran, dan menyemak sama ada ia berfungsi.",
+        body: `Dalam banyak perniagaan kecil, segala-galanya melalui pemilik. Anda membuka kedai, menjawab setiap soalan, menyemak setiap pesanan, dan menyelesaikan setiap pertikaian. Itu berfungsi pada awalnya, tetapi ia menjadi siling. Jika tiada apa yang berlaku melainkan anda ada, anda tidak boleh bercuti sehari, membuka outlet kedua, malah memikirkan masa depan. Membangunkan penyelia atau pengurus pertama ialah cara ramai pemilik menembusinya.
+
+Panduan ini menunjukkan cara mengenal pasti sama ada anda memerlukannya, mengesan siapa yang bersedia memimpin, beralih daripada melakukan kepada menyelia, menetapkan jangkaan dan had yang jelas, melatih dan memberi maklum balas, mewakilkan keputusan dengan selamat, memikirkan gaji dan jawatan, mengendalikan geseran pasukan, dan menyemak sama ada susunan itu berfungsi.
+
+Ini ialah maklumat umum, bukan nasihat undang-undang atau profesional. Kontrak pekerjaan, gaji, kerja lebih masa, dan layanan peranan penyeliaan boleh bergantung pada peranan dan perjanjian anda serta peraturan boleh berubah, jadi sahkan apa yang terpakai dengan pihak berkuasa berkaitan atau penasihat sebelum anda mengubah jawatan, tugas atau gaji seseorang.
+
+## 1. Kenali bila anda memerlukan penyelia
+
+### Anda menjadi halangan
+Jika kakitangan terus menunggu anda meluluskan perkara kecil, kerja menjadi perlahan dan kesilapan menimbun apabila anda tiada. Kira berapa kali sehari seseorang bertanya soalan yang boleh mereka jawab sendiri.
+
+### Anda tidak boleh berundur
+Jika perniagaan tidak boleh berjalan sehari tanpa anda, anda mempunyai risiko serta had. Panduan kami tentang mewakilkan tugas dan mengelakkan keletihan pemilik menerangkan mengapa ini penting.
+
+### Piawaian merosot apabila anda sibuk
+Kualiti, kebersihan dan perkhidmatan sering menurun apabila tiada siapa memerhati. Penyelia mengekalkan rutin yang stabil.
+
+### Pasukan anda telah membesar
+Sebagai petua kasar, apabila pasukan melebihi beberapa orang, seseorang perlu membimbing kerja harian.
+
+### Anda mahu berkembang
+Membuka outlet lain atau mengambil kerja yang lebih besar memerlukan orang yang boleh menjalankan perkara tanpa anda. Panduan kami tentang berkembang ke outlet kedua menerangkan langkah seterusnya.
+
+## 2. Kesan siapa yang bersedia memimpin
+
+### Lihat kebolehpercayaan dahulu
+Penyelia yang baik datang tepat pada masanya, menyiapkan tugas, dan mengambil berat tentang kualiti tanpa disuruh. Kebolehpercayaan lebih mudah dijadikan asas daripada kecuaian yang perlu dibetulkan.
+
+### Perhatikan bagaimana mereka melayan orang lain
+Cari orang yang membantu rakan sekerja, kekal tenang di bawah tekanan, dan dihormati oleh pasukan.
+
+### Semak kebolehan menyelesaikan masalah mereka
+Perhatikan siapa yang menyelesaikan masalah dan bukan sekadar melaporkannya, dan siapa yang belajar daripada kesilapan.
+
+### Tanya mereka
+Sesetengah orang mahukan peranan itu dan sesetengah tidak. Berbincang tentang apa yang mereka mahu, dan apa yang membimbangkan mereka. Perbualan yang terus terang pada awalnya mengelakkan kekecewaan kemudian, untuk mereka dan untuk anda.
+
+### Pertimbangkan mengambil dari luar
+Jika tiada siapa yang bersedia, anda mungkin perlu merekrut, tetapi orang dalam sering lebih mengenali perniagaan. Panduan kami tentang merekrut dan menemu duga untuk PKS Malaysia menerangkan cara mengambil pekerja.
+
+## 3. Beralih daripada melakukan kepada menyelia
+
+### Tentukan apa yang dirangkumi peranan itu
+Senaraikan tugas, seperti pembukaan dan penutupan, penjadualan, mengendalikan isu pelanggan, dan melatih kakitangan baharu.
+
+### Asingkan melakukan daripada memimpin
+Penyelia baharu masih bekerja, tetapi sebahagian hari mereka mesti digunakan untuk membimbing orang lain. Jelaskan pembahagiannya.
+
+### Ajar cara anda bekerja
+Tulis rutin dan piawaian anda, supaya penyelia boleh menyampaikannya. Panduan kami tentang prosedur operasi standard dan senarai semak menerangkan caranya.
+
+### Jangkakan permulaan yang perlahan
+Menyelia mengambil masa untuk dipelajari, jadi beri ruang kepada orang itu untuk membuat kesilapan kecil dan memperbaiki diri. Setujui tempoh percubaan beberapa bulan, dengan semakan pada penghujungnya, supaya kedua-dua pihak boleh membuat refleksi.
+
+### Sediakan pasukan
+Beritahu kakitangan tentang peranan baharu itu dan sebabnya, dan minta mereka menyokongnya. Penghormatan terhadap penyelia bermula dengan sokongan anda.
+
+## 4. Tetapkan jangkaan dan had yang jelas
+
+### Takrifkan tanggungjawab
+Tulis apa yang menjadi tanggungjawab penyelia, apa hasil yang anda jangka, dan bagaimana anda akan menilai mereka.
+
+### Tetapkan had kuasa
+Nyatakan apa yang boleh mereka putuskan sendiri, seperti bayaran balik kecil atau menukar syif, dan apa yang memerlukan kelulusan anda. Had melindungi kedua-dua anda.
+
+### Setujui cara berkomunikasi
+Tentukan bila anda akan menyemak, bagaimana mereka patut melaporkan masalah, dan apa yang mesti dinaikkan segera.
+
+### Tulis perkara utama secara bertulis
+Penerangan bertulis yang ringkas membantu mengelakkan kekeliruan kemudian, dan ia memberi penyelia sesuatu untuk dirujuk apabila ahli pasukan mempersoalkan peranan mereka. Panduan kami tentang buku panduan pekerja dan dasar HR menerangkan cara mendokumenkan peranan.
+
+### Semak selepas bulan pertama
+Duduk dan berbincang tentang apa yang berjalan lancar dan apa yang tidak, kemudian laraskan.
+
+## 5. Latih dan beri maklum balas dengan kerap
+
+### Serahkan satu tugas pada satu masa
+Serahkan satu tanggungjawab yang jelas pada satu masa, dengan piawaian yang anda jangka dan had kuasa orang itu. Siri penyerahan kecil membina keyakinan lebih cepat daripada yang besar dan mendadak.
+
+### Latih dan bukannya mengambil alih
+Apabila mereka bergelut, tanya soalan dan bimbing mereka ke jawapan, dan bukannya melakukannya sendiri.
+
+### Beri maklum balas dengan segera dan khusus
+Puji apa yang berjalan baik dan jelaskan apa yang perlu diperbaiki. Panduan kami tentang memberi maklum balas pekerja dan penilaian prestasi menerangkan caranya.
+
+### Adakan semakan ringkas yang tetap
+Sembang sepuluh minit setiap minggu menghalang isu kecil daripada membesar. Tanya apa yang berkesan, apa yang sukar, dan apa bantuan yang mereka perlukan. Tulis perkara tindakan supaya kedua-dua anda dapat melihat kemajuan.
+
+### Sokong latihan mereka
+Cari kursus atau pembelajaran semasa bekerja. Panduan kami tentang melatih pasukan anda dengan HRD Corp menerangkan satu pilihan untuk disemak.
+
+## 6. Wakilkan keputusan dengan selamat
+
+### Mulakan dengan keputusan berisiko rendah
+Biarkan penyelia memutuskan perkara di mana kesilapan murah, dan luaskan apabila kepercayaan bertambah.
+
+### Terangkan sebab anda
+Apabila anda membuat keputusan, nyatakan sebabnya, supaya mereka belajar cara anda berfikir.
+
+### Tahan dorongan untuk membatalkan
+Jika anda masuk campur setiap kali, pasukan belajar bahawa penyelia tiada kuasa sebenar.
+
+> Penyelia hanya boleh memimpin jika pasukan melihat bahawa anda mempercayai mereka, jadi beri kuasa yang jelas, sokong keputusan mereka secara terbuka, dan betulkan mereka secara peribadi.
+
+### Betulkan secara peribadi, sokong secara terbuka
+Jika anda tidak bersetuju dengan keputusan, berbincang dengan penyelia secara peribadi, dan sokong mereka di hadapan pasukan melainkan keselamatan terancam.
+
+### Perhatikan nombor
+Mewakilkan tidak bermakna menghilang. Panduan kami tentang menjejaki prestasi perniagaan dengan KPI menerangkan cara mengikuti hasil tanpa campur tangan berlebihan.
+
+## 7. Fikirkan tentang gaji, jawatan dan keadilan
+
+### Semak gaji dan tugas bersama
+Peranan yang lebih besar biasanya memerlukan pengiktirafan yang adil. Sahkan bagaimana gaji, elaun, kerja lebih masa dan faedah terpakai untuk peranan baharu dengan penasihat atau pihak berkuasa berkaitan.
+
+### Kemas kini dokumen
+Jika tugas, jawatan atau gaji berubah, kemas kini terma pekerjaan secara bertulis. Panduan kami tentang asas gaji dan penjadualan kakitangan menerangkan cara menyimpan rekod.
+
+### Bersikap adil kepada pasukan yang lain
+Terangkan mengapa orang itu dipilih, dan tunjukkan kepada orang lain bagaimana mereka juga boleh berkembang ke peranan itu. Apabila orang melihat laluan yang adil ke hadapan, mereka lebih cenderung menerima rakan sekerja menjadi penyelia mereka.
+
+### Elakkan pilih kasih
+Penyelia yang berkawan dengan pasukan mungkin sukar bersikap adil. Tetapkan peraturan yang jelas untuk semua orang.
+
+### Lindungi orang itu
+Pastikan mereka tidak diminta melakukan kedua-dua kerja lama yang penuh dan kerja baharu yang penuh dengan gaji yang sama tanpa pelan.
+
+## 8. Tangani geseran dan semak sama ada ia berfungsi
+
+### Jangkakan sedikit geseran
+Bekas rakan sebaya mungkin menguji penyelia baharu, jadi bersedialah untuk mendengar dan menyokong mereka. Panduan kami tentang konflik tempat kerja dan aduan kakitangan menerangkan cara menyelesaikan pertikaian dengan adil.
+
+### Dengar kedua-dua pihak
+Jika ada aduan, dengar penyelia dan pasukan sebelum membuat keputusan. Catat apa yang dikatakan dan dipersetujui, dan buat susulan supaya orang melihat isu itu diambil serius.
+
+### Semak hasil selepas beberapa bulan
+Lihat perkhidmatan, kesilapan, pusing ganti kakitangan, dan masa anda sendiri. Panduan kami tentang mengekalkan pekerja terbaik anda menerangkan cara mengekalkan kakitangan yang kuat.
+
+### Laraskan peranan jika perlu
+Jika orang itu bergelut, ubah skop, beri lebih sokongan, atau pertimbangkan semula. Bukan semua orang sesuai untuk penyeliaan, dan itu boleh diterima.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari jurulatih dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pelanggan dan bakal pekerja boleh menemui perniagaan anda.
+
+## Kesilapan biasa PKS Malaysia semasa menaikkan pangkat penyelia pertama
+
+- **Menaikkan pangkat pekerja terbaik tanpa persediaan.** Pandai dalam kerja tidak bermakna pandai memimpin, jadi latih dan sokong penyelia baharu.
+- **Memberi jawatan tanpa kuasa.** Penyelia yang tidak boleh memutuskan apa-apa tidak mempunyai peranan sebenar, jadi tetapkan had yang jelas dan hormatinya.
+- **Melemahkan mereka di hadapan pasukan.** Membatalkan keputusan secara terbuka merosakkan penghormatan, jadi betulkan secara peribadi dan sokong secara terbuka.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Senaraikan tugas yang hanya anda lakukan, dan pilih dua yang boleh diserahkan.
+- **Seterusnya:** Berbincang dengan orang anda yang paling boleh dipercayai tentang sama ada mereka mahu memimpin.
+- **Kemudian:** Tulis tanggungjawab, had kuasa, dan bagaimana anda akan menyemak.
+- **Setiap bulan:** Semak perkembangan, beri maklum balas, dan luaskan kuasa mereka langkah demi langkah.
+
+Penyelia pertama yang baik membebaskan anda untuk bekerja pada perniagaan dan bukannya di dalamnya. Pilih dengan teliti, tetapkan had yang jelas, latih dengan sabar, dan sokong pemimpin baharu anda di hadapan pasukan.`,
+        faqs: [
+          {
+            question: "Bagaimana saya tahu saya memerlukan penyelia?",
+            answer:
+              "Anda ialah halangan jika kakitangan menunggu anda meluluskan perkara kecil, perniagaan tidak boleh berjalan sehari tanpa anda, piawaian merosot apabila anda sibuk, pasukan anda telah membesar, atau anda mahu membuka outlet lain.",
+          },
+          {
+            question: "Siapa yang patut saya pilih?",
+            answer:
+              "Mulakan dengan kebolehpercayaan, bagaimana mereka melayan rakan sekerja, dan sama ada mereka menyelesaikan masalah dan bukan sekadar melaporkannya. Tanya mereka sama ada mereka mahukan peranan itu, dan pertimbangkan merekrut dari luar hanya jika tiada siapa yang bersedia.",
+          },
+          {
+            question: "Bagaimana saya beralih daripada melakukan kepada menyelia?",
+            answer:
+              "Senaraikan tugas yang dirangkumi peranan itu, asingkan masa untuk membimbing orang lain daripada masa untuk melakukan, tulis rutin anda supaya boleh diajar, jangkakan permulaan yang perlahan, dan beritahu pasukan tentang peranan baharu itu dan sebabnya.",
+          },
+          {
+            question: "Apakah had yang patut saya tetapkan?",
+            answer:
+              "Tulis tanggungjawab dan hasil yang dijangka, apa yang boleh diputuskan oleh penyelia sendiri, apa yang memerlukan kelulusan anda, bagaimana anda akan berkomunikasi dan apa yang mesti dinaikkan. Semak selepas bulan pertama.",
+          },
+          {
+            question: "Bagaimana saya patut melatih dan memberi maklum balas?",
+            answer:
+              "Serahkan satu tanggungjawab yang jelas pada satu masa, tanya soalan dan bukannya mengambil alih, beri maklum balas yang khusus tidak lama selepas itu, dan adakan semakan mingguan yang ringkas. Sokong pembelajaran mereka dengan latihan jika membantu.",
+          },
+          {
+            question: "Bagaimana saya boleh mewakilkan keputusan dengan selamat?",
+            answer:
+              "Mulakan dengan keputusan berisiko rendah, terangkan sebab anda, tahan dorongan untuk membatalkan, betulkan secara peribadi dan sokong secara terbuka, dan ikuti nombor tanpa campur tangan berlebihan.",
+          },
+          {
+            question: "Bagaimana dengan gaji dan jawatan?",
+            answer:
+              "Peranan yang lebih besar biasanya memerlukan pengiktirafan yang adil. Sahkan bagaimana gaji, elaun, kerja lebih masa dan faedah terpakai dengan penasihat atau pihak berkuasa berkaitan, dan kemas kini terma pekerjaan secara bertulis.",
+          },
+          {
+            question: "Bagaimana jika ia tidak berfungsi?",
+            answer:
+              "Dengar kedua-dua pihak, semak hasil selepas beberapa bulan, kemudian ubah skop, beri lebih sokongan atau pertimbangkan semula. Bukan semua orang sesuai untuk penyeliaan, dan itu boleh diterima.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "preparing-a-bank-ready-loan-application-for-your-malaysian-sme",
+    title: "Preparing a Bank-Ready Loan Application for Your Malaysian SME",
+    seoTitle: "Preparing a Bank-Ready Loan Application for Your SME",
+    seoDescription:
+      "Apply with confidence: decide how much you need, tidy your records, write a short business summary, know your credit, compare offers and avoid rejection.",
+    coverImage: {
+      file: "preparing-a-bank-ready-loan-application-for-your-malaysian-sme-cover.webp",
+      mimeType: "image/webp",
+      alt: "A young woman with curly hair sitting at a laptop on a blue desk with a pen pot, mug and plant, while a standing person in a denim shirt hands her a black folder of documents in a tidy office",
+      altTranslations: {
+        zh: "一位留着卷发的年轻女士坐在蓝色书桌前的笔记本电脑旁，桌上有笔筒、马克杯和植物，一位穿牛仔衬衫的站立者在整洁的办公室里递给她一个黑色文件夹",
+        ms: "Seorang wanita muda berambut kerinting duduk di hadapan komputer riba di meja biru dengan bekas pen, mug dan pokok, sementara seseorang berkemeja denim yang berdiri menyerahkan folder hitam berisi dokumen kepadanya di pejabat yang kemas",
+      },
+    },
+    contentImages: {
+      desk: {
+        file: "preparing-a-bank-ready-loan-application-for-your-malaysian-sme-desk.webp",
+        mimeType: "image/webp",
+        alt: "A standing woman in a brown blazer with glasses holding a tablet while a seated man in a white sweater writes on printed charts at a white desk with a laptop and phone, under a skylight",
+        altTranslations: {
+          zh: "一位戴眼镜、身穿棕色西装外套的站立女士拿着平板电脑，一位穿白色毛衣的男士坐在白色桌子旁，在印有图表的纸上书写，桌上有笔记本电脑和手机，上方是天窗",
+          ms: "Seorang wanita berkaca mata dan berblazer coklat berdiri memegang tablet sementara seorang lelaki berbaju sweater putih yang duduk menulis pada carta bercetak di meja putih dengan komputer riba dan telefon, di bawah tingkap bumbung",
+        },
+        after: "Write a one-page business summary that explains what you do, who your customers are, and how the loan will help.",
+        afterTranslations: {
+          zh: "写一页纸的业务概要，说明您做什么、您的顾客是谁，以及贷款将如何帮助您。",
+          ms: "Tulis ringkasan perniagaan satu muka surat yang menerangkan apa yang anda lakukan, siapa pelanggan anda, dan bagaimana pinjaman akan membantu.",
+        },
+      },
+    },
+    excerpt:
+      "A lender is not asking whether you work hard but whether it can be confident of being repaid, which it judges from your records, plan, and history. This guide helps Malaysian SMEs decide how much to borrow, tidy their records, write a short summary and repayment plan, understand collateral and guarantees, compare offers, avoid common rejection reasons, and know what to do if declined.",
+    body: `Many small business owners are surprised when a loan application is declined, because the business felt busy and profitable. But a lender is not asking whether you work hard. It is asking whether it can be confident of being repaid, and it decides that from your records, your plan, and your history. A well-prepared application tells that story clearly. A rushed one leaves the lender guessing.
+
+This guide shows how to decide how much you need and what for, tidy your financial records, write a short business summary and repayment plan, understand what lenders usually ask for, know your credit position, understand collateral and guarantees in simple terms, compare offers carefully, avoid common reasons for rejection, and decide what to do if you are declined.
+
+This is general information, not financial, legal, or tax advice. Lenders and financing providers set their own requirements, rates, fees, and schemes, and these change, so confirm the details directly with each lender and speak to an accountant or adviser before you borrow or sign anything.
+
+## 1. Decide how much you need and what it is for
+
+### Start with the purpose
+Be specific: new equipment, stock for a busy season, renovation, or working capital. Lenders are more comfortable with a clear purpose.
+
+### Work out the amount
+Add up the real costs, include a modest buffer, and avoid asking for far more than you can justify. Our guide on managing cash flow for Malaysian SMEs explains how to find the gap.
+
+### Match the loan to the need
+A short-term need, like seasonal stock, suits a short facility, while a long-lived asset suits a longer one. Ask each lender which products fit.
+
+### Check that you can afford repayments
+Estimate monthly repayments and test them against slow months, not just good ones. Our guide on managing business debt and loan repayments explains how to plan.
+
+### Consider alternatives
+Look at savings, supplier terms, grants, or a smaller loan first. Our guide on SME grants and funding explains options to check.
+
+## 2. Tidy your financial records
+
+### Keep up-to-date accounts
+Lenders usually want to see recent financial statements, and bank statements that show a steady flow of money. Our guide on bookkeeping and accounting basics explains how to keep your books.
+
+### Separate business and personal money
+Mixed accounts make it hard for a lender to see what the business earns. Our guide on opening a business bank account explains why this matters.
+
+### Explain unusual items
+Be ready to explain big one-off sales, a bad month, or a large expense, before the lender asks.
+
+### Gather tax and registration documents
+Keep your business registration, licences, and tax records in order. Our guide on staying compliant with SSM records explains one part of this.
+
+### Know your own numbers
+Be able to explain your sales trend, margins, and break-even point without looking at notes. Our guide on understanding profit margins and break-even points explains how.
+
+## 3. Write a short business summary and repayment plan
+
+### Write a one-page summary
+Write a one-page business summary that explains what you do, who your customers are, and how the loan will help. Keep it clear and factual.
+
+### Show how the loan improves the business
+Explain how the money will lead to more sales, lower costs, or greater capacity, with realistic numbers.
+
+### Present a repayment plan
+Show the monthly repayment, where the money will come from, and what you will do if sales dip.
+
+### Be honest about the risks
+Mention the main risks and how you will handle them. Lenders trust owners who understand their risks, such as a key customer leaving, a rise in costs, or a slow season.
+
+### Keep it short and tidy
+A neat, short package is easier to review than a pile of loose papers. Our guide on writing a business plan for a Malaysian SME explains how to build a fuller plan if one is needed.
+
+## 4. Understand what lenders usually ask for
+
+### Expect questions about the business
+Lenders commonly ask how long you have operated, who your customers are, who owns the business, and how you make money.
+
+### Expect questions about the numbers
+They usually look at sales, profit, existing debts, and how steady your income is.
+
+### Expect to supply documents
+This often includes registration documents, financial statements, bank statements, and identification, but the exact list differs, so ask each lender for its checklist.
+
+### Ask about the process and timing
+Find out how long a decision takes, who will contact you, and what happens next. Plan around that timing so that you do not borrow in a rush.
+
+### Do not hide anything
+Missing or inaccurate information can lead to rejection and damage trust. If something is weak, explain it and show what you are doing about it.
+
+## 5. Know your credit position
+
+### Check your credit reports
+Both the business and the owners may have credit records. Find out how to request your reports from the official channels, and check them for errors.
+
+### Fix what you can
+Settle small overdue amounts, correct mistakes, and avoid late payments in the months before you apply.
+
+### Avoid many applications at once
+Applying to many lenders in a short time can look risky. Choose carefully and apply with purpose.
+
+### Understand personal responsibility
+For small businesses, owners may be asked to guarantee a loan personally, so read what that means for you.
+
+### Keep paying existing debts on time
+A good repayment history is one of the strongest things you can show. Set reminders or automatic payments so that a busy week never causes a late payment.
+
+## 6. Understand collateral and guarantees in simple terms
+
+### What collateral is
+Collateral is an asset, such as property or equipment, that a lender can claim if the loan is not repaid. Some loans need it and some do not.
+
+### What a guarantee is
+A guarantee means someone, such as an owner or a guarantee scheme, promises to cover the loan if the business cannot. Ask what exactly you would be responsible for.
+
+### Look for support schemes
+Government or industry schemes may help eligible businesses with guarantees or financing, and they change, so confirm what exists and who qualifies.
+
+> Never sign a loan agreement you do not fully understand, so ask the lender to explain every fee, charge, and consequence of missing a payment, and have an adviser read it if you are unsure.
+
+### Read the whole agreement
+Check the interest or profit rate, fees, repayment schedule, early repayment terms, and what happens if you miss a payment. Our guide on contracts and terms for small businesses explains how to read the fine print.
+
+### Know the risks to your assets
+Understand which of your business or personal assets could be at risk if you cannot repay.
+
+## 7. Compare offers and avoid common rejection reasons
+
+### Compare the total cost
+Look beyond the headline rate to fees, insurance, and the total you will repay. Ask each lender to show the full cost in writing.
+
+### Compare flexibility
+Check what happens if you want to repay early, or if you need to restructure when business is slow.
+
+### Beware of offers that sound too easy
+Be careful with lenders who ask for upfront fees, pressure you to sign, or do not give clear terms.
+
+### Know the common reasons for rejection
+Weak or messy records, mixed personal and business money, too much existing debt, unclear purpose, and an unrealistic repayment plan are common.
+
+### Ask for the reason if you are declined
+A lender may be willing to explain, and the answer shows what to fix.
+
+## 8. If you are declined, and where to get help
+
+### Do not give up
+A decline often means "not yet". Fix what you can and try again later.
+
+### Strengthen the weak points
+Improve your records, reduce debt, build a track record, or reduce the amount you ask for.
+
+### Try other routes
+Consider other lenders, support schemes, supplier credit, or a smaller first step. Our guide on raising capital for your Malaysian SME explains other funding routes.
+
+### Be careful with expensive or unregulated credit
+Avoid borrowing from sources that charge very high costs or are unclear about the terms. Our guide on collecting late payments in Malaysia explains how to protect your cash flow before you borrow.
+
+### Ask for help when needed
+You can [browse the directory](/en) to find accountants and advisers near you, and [create a free business listing](/en/signup) so that lenders, partners, and customers can find your business and see that it is real and established.
+
+## Common mistakes Malaysian SMEs make when applying for loans
+
+- **Applying without tidy records.** Messy or mixed accounts make lenders hesitate, so organise your books and separate business and personal money first.
+- **Borrowing without testing repayments.** A loan that only works in good months is risky, so test your plan against slow months.
+- **Signing without understanding.** Hidden fees and personal guarantees can be costly, so read everything and ask questions before you sign.
+
+## Where to start
+
+- **This week:** Write down the purpose and amount, and check that you can afford repayments.
+- **Next:** Tidy your records, separate your accounts, and gather your documents.
+- **Then:** Write a one-page summary and a repayment plan, and ask each lender for its checklist.
+- **Before you sign:** Compare the total cost of offers and have an adviser review the agreement.
+
+A strong loan application is clear, honest, and well documented. Know your numbers, borrow only what you can repay, and read every page before you sign.`,
+    faqs: [
+      {
+        question: "Why do lenders decline applications from busy businesses?",
+        answer:
+          "Lenders judge whether they can be confident of repayment from your records, plan, and history, not from how busy you are. Messy records, mixed personal and business money, heavy existing debt, and an unclear purpose are common reasons.",
+      },
+      {
+        question: "How much should I borrow?",
+        answer:
+          "Be specific about the purpose, add up the real costs with a modest buffer, match the loan to the need, and test the monthly repayment against slow months. Consider savings, supplier terms, or grants first.",
+      },
+      {
+        question: "What records should I prepare?",
+        answer:
+          "Up-to-date accounts, bank statements showing steady cash flow, registration, licence, and tax documents, and an explanation of unusual items. Keep business and personal money separate. Each lender has its own checklist, so ask for it.",
+      },
+      {
+        question: "What should my business summary include?",
+        answer:
+          "A clear one-page summary of what you do, who your customers are, how the loan will help, a realistic repayment plan with a fallback for slow months, and the main risks and how you will handle them.",
+      },
+      {
+        question: "How does my credit history matter?",
+        answer:
+          "Both the business and the owners may have credit records. Find out how to request your reports through official channels, correct errors, settle small overdue amounts, and avoid applying to many lenders at once.",
+      },
+      {
+        question: "What are collateral and guarantees?",
+        answer:
+          "Collateral is an asset, such as property or equipment, the lender can claim if the loan is not repaid. A guarantee means someone, such as an owner or a guarantee scheme, promises to cover the loan. Ask exactly what you are responsible for.",
+      },
+      {
+        question: "How do I compare loan offers?",
+        answer:
+          "Compare the total cost, including fees and insurance, not just the headline rate. Check early repayment terms, flexibility if business slows, and be wary of upfront fees or pressure to sign. Have an adviser read the agreement.",
+      },
+      {
+        question: "What if my application is declined?",
+        answer:
+          "Ask for the reason, strengthen the weak points, such as records, debt, or the amount, and try again later. Consider other lenders, support schemes, or a smaller first step, and avoid very expensive or unclear credit.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "为您的马来西亚中小企业准备一份符合银行要求的贷款申请",
+        excerpt:
+          "贷款机构问的不是您是否努力工作，而是它能否有信心收回款项，这是根据您的记录、计划和历史来判断的。本指南帮助马来西亚中小企业决定借多少，整理记录，撰写简短的概要和还款计划，了解抵押品和担保，比较报价，避免常见的被拒原因，并知道被拒后该怎么做。",
+        body: `许多小型企业的业主在贷款申请被拒时会感到意外，因为他们觉得生意忙碌而且赚钱。但贷款机构问的并不是您是否努力工作，而是它能否有信心收回款项，而这是根据您的记录、您的计划和您的历史来决定的。一份准备充分的申请能清楚地讲述这个故事，而仓促的申请则让贷款机构只能猜测。
+
+本指南将说明如何决定您需要多少以及用于什么，整理您的财务记录，撰写简短的业务概要和还款计划，了解贷款机构通常会要求什么，掌握您的信用状况，用简单的话了解抵押品和担保，仔细比较报价，避免常见的被拒原因，并决定被拒后该怎么做。
+
+这只是一般性信息，不构成财务、法律或税务建议。贷款机构和融资提供者自行设定要求、利率、费用和计划，而这些会改变，所以请直接向每一家贷款机构确认细节，并在借款或签署任何文件之前咨询会计师或顾问。
+
+## 1. 决定您需要多少以及用于什么
+
+### 从用途开始
+要具体：新设备、旺季的存货、装修或营运资金。贷款机构对明确的用途更有信心。
+
+### 算出金额
+加总真实的成本，加上适度的缓冲，并避免要求远超出您能说明的金额。我们关于管理马来西亚中小企业现金流的指南说明了如何找出缺口。
+
+### 让贷款与需求相配
+短期的需求（如季节性存货）适合短期的融资，而使用寿命长的资产适合期限较长的融资。询问每家贷款机构哪些产品适合。
+
+### 检查您是否负担得起还款
+估算每月还款额，并用淡月而不只是好月份来测试。我们关于管理商业债务和贷款还款的指南说明了如何规划。
+
+### 考虑其他选择
+先看看储蓄、供应商的条件、补助或较小的贷款。我们关于马来西亚中小企业补助和融资的指南说明了可以研究的选择。
+
+## 2. 整理您的财务记录
+
+### 保持最新的账目
+贷款机构通常想看最近的财务报表，以及显示稳定资金流动的银行月结单。我们关于簿记和会计基础的指南说明了如何记账。
+
+### 把企业和个人的钱分开
+混用的账户让贷款机构很难看出企业赚多少。我们关于开设商业银行账户的指南说明了为什么这很重要。
+
+### 解释不寻常的项目
+要准备好在贷款机构询问之前，解释大额的一次性销售、糟糕的一个月或一笔大额开支。
+
+### 收集税务和注册文件
+让您的企业注册、执照和税务记录保持有序。我们关于遵守 SSM 记录的指南说明了其中一个方面。
+
+### 了解您自己的数字
+能够不看笔记就解释您的销售趋势、利润率和收支平衡点。我们关于了解利润率和收支平衡点的指南说明了方法。
+
+## 3. 撰写简短的业务概要和还款计划
+
+### 写一页纸的概要
+写一页纸的业务概要，说明您做什么、您的顾客是谁，以及贷款将如何帮助您。保持清楚和符合事实。
+
+### 展示贷款如何改善业务
+用切实的数字说明这笔钱将如何带来更多销售、更低成本或更大的产能。
+
+### 提出还款计划
+显示每月的还款额、款项来自哪里，以及如果销售下滑您会怎么做。
+
+### 对风险诚实
+提到主要的风险以及您将如何应对。贷款机构信任了解自己风险的业主，例如主要客户流失、成本上升或淡季。
+
+### 保持简短整洁
+一份整洁简短的资料，比一堆散乱的文件更容易审阅。我们关于撰写马来西亚中小企业商业计划书的指南说明了如果需要，如何建立更完整的计划。
+
+## 4. 了解贷款机构通常要求什么
+
+### 预期会被问到关于业务的问题
+贷款机构通常会问您经营了多久、您的顾客是谁、谁拥有这家企业，以及您如何赚钱。
+
+### 预期会被问到关于数字的问题
+他们通常会看销售、利润、现有的债务，以及您的收入有多稳定。
+
+### 预期要提供文件
+这通常包括注册文件、财务报表、银行月结单和身份证明，但确切的清单各不相同，所以要向每家贷款机构索取它的清单。
+
+### 询问流程和时间
+了解做出决定需要多久、谁会联系您，以及接下来会怎样。按这个时间来规划，这样您就不会在匆忙中借款。
+
+### 不要隐瞒任何事情
+遗漏或不准确的信息可能导致被拒并损害信任。如果有薄弱之处，就解释它，并说明您正在如何处理。
+
+## 5. 了解您的信用状况
+
+### 检查您的信用报告
+企业和业主都可能有信用记录。了解如何通过官方渠道索取您的报告，并检查其中是否有错误。
+
+### 修正您能修正的
+还清小额的逾期款项，更正错误，并在申请之前的几个月避免延迟付款。
+
+### 避免一次申请许多家
+在短时间内向许多贷款机构申请可能显得有风险。要谨慎选择，并有目的地申请。
+
+### 了解个人的责任
+对小型企业来说，业主可能会被要求以个人名义为贷款担保，所以要读清楚这对您意味着什么。
+
+### 准时偿还现有的债务
+良好的还款记录是您能展示的最有力的东西之一。设置提醒或自动付款，让忙碌的一周永远不会造成延迟付款。
+
+## 6. 用简单的话了解抵押品和担保
+
+### 什么是抵押品
+抵押品是一项资产，例如房产或设备，如果贷款没有偿还，贷款机构可以主张权利。有些贷款需要它，有些则不需要。
+
+### 什么是担保
+担保是指某人（例如业主或担保计划）承诺在企业无法偿还时承担贷款。要问清楚您究竟要负什么责任。
+
+### 寻找扶持计划
+政府或行业的计划可能为符合条件的企业提供担保或融资，而它们会变动，所以要确认有什么计划以及谁符合资格。
+
+> 绝不要签署您没有完全理解的贷款协议，所以要请贷款机构解释每一项费用、收费，以及漏付一期的后果，如果您不确定，请顾问阅读。
+
+### 阅读整份协议
+检查利率或利润率、费用、还款时间表、提前还款条款，以及漏付一期会怎样。我们关于小型企业合同与条款的指南说明了如何阅读细则。
+
+### 了解您资产面临的风险
+了解如果您无法偿还，您的哪些企业资产或个人资产可能会面临风险。
+
+## 7. 比较报价并避免常见的被拒原因
+
+### 比较总成本
+不要只看标榜的利率，也要看费用、保险以及您将偿还的总额。要求每家贷款机构以书面形式显示完整的成本。
+
+### 比较灵活性
+检查如果您想提前还款，或在生意清淡时需要重组，会怎样。
+
+### 提防听起来太容易的报价
+对要求预付费用、催您签字或不给出清楚条款的放款人要小心。
+
+### 了解常见的被拒原因
+薄弱或杂乱的记录、个人与企业资金混在一起、现有债务过多、用途不明确，以及不切实际的还款计划，都很常见。
+
+### 被拒时询问原因
+贷款机构可能愿意解释，而答案会显示该修正什么。
+
+## 8. 如果被拒，以及从哪里获得帮助
+
+### 不要放弃
+被拒往往意味着"还不是时候"。修正您能修正的，稍后再试。
+
+### 强化薄弱的环节
+改善您的记录，减少债务，建立业绩记录，或降低您申请的金额。
+
+### 尝试其他途径
+考虑其他贷款机构、扶持计划、供应商信贷或较小的第一步。我们关于为马来西亚中小企业筹集资金的指南说明了其他融资途径。
+
+### 对昂贵或不受监管的信贷要小心
+避免向收费极高或条款不清的来源借款。我们关于在马来西亚追收逾期付款的指南说明了如何在借款之前保护您的现金流。
+
+### 需要时寻求帮助
+您可以[浏览目录](/zh)找到您附近的会计师和顾问，并[创建免费的商家列表](/zh/signup)，让贷款机构、合作伙伴和顾客能够找到您的企业，并看到它是真实且已经成立的。
+
+## 马来西亚中小企业在申请贷款时常犯的错误
+
+- **在记录没有整理好的情况下申请。** 杂乱或混用的账目让贷款机构犹豫，所以先整理账簿，并把企业和个人的钱分开。
+- **没有测试还款就借款。** 只在好月份才行得通的贷款有风险，所以要用淡月来测试您的计划。
+- **没有理解就签字。** 隐藏的费用和个人担保可能代价高昂，所以在签字之前要阅读所有内容并提出问题。
+
+## 从哪里开始
+
+- **本周：** 写下用途和金额，并检查您是否负担得起还款。
+- **接下来：** 整理您的记录，把账户分开，并收集您的文件。
+- **然后：** 写一页纸的概要和还款计划，并向每家贷款机构索取它的清单。
+- **签字之前：** 比较各个报价的总成本，并请顾问审阅协议。
+
+强有力的贷款申请清楚、诚实而且有充分的文件。了解您的数字，只借您能偿还的，并在签字之前阅读每一页。`,
+        faqs: [
+          {
+            question: "为什么贷款机构会拒绝忙碌企业的申请？",
+            answer:
+              "贷款机构是根据您的记录、计划和历史来判断它能否有信心收回款项，而不是看您有多忙。杂乱的记录、个人与企业资金混在一起、现有债务沉重以及用途不明确，都是常见的原因。",
+          },
+          {
+            question: "我应该借多少？",
+            answer:
+              "要明确用途，加总真实的成本并加上适度的缓冲，让贷款与需求相配，并用淡月来测试每月的还款额。先考虑储蓄、供应商条件或补助。",
+          },
+          {
+            question: "我应该准备哪些记录？",
+            answer:
+              "最新的账目、显示稳定现金流的银行月结单、注册、执照和税务文件，以及对不寻常项目的说明。把企业和个人的钱分开。每家贷款机构都有自己的清单，所以要向它索取。",
+          },
+          {
+            question: "我的业务概要应该包含什么？",
+            answer:
+              "一份清楚的一页纸概要，说明您做什么、您的顾客是谁、贷款将如何帮助您，一份切实的还款计划以及淡月的应对办法，还有主要的风险以及您将如何处理。",
+          },
+          {
+            question: "我的信用记录有多重要？",
+            answer:
+              "企业和业主都可能有信用记录。了解如何通过官方渠道索取您的报告，更正错误，还清小额的逾期款项，并避免一次向许多贷款机构申请。",
+          },
+          {
+            question: "什么是抵押品和担保？",
+            answer:
+              "抵押品是一项资产，例如房产或设备，如果贷款没有偿还，贷款机构可以主张权利。担保是指某人（例如业主或担保计划）承诺承担贷款。要问清楚您究竟要负什么责任。",
+          },
+          {
+            question: "我如何比较贷款报价？",
+            answer:
+              "比较总成本，包括费用和保险，而不只是标榜的利率。检查提前还款的条款、生意放缓时的灵活性，并对预付费用或催促签约保持警惕。请顾问阅读协议。",
+          },
+          {
+            question: "如果我的申请被拒怎么办？",
+            answer:
+              "询问原因，强化薄弱的环节，例如记录、债务或金额，稍后再试。考虑其他贷款机构、扶持计划或较小的第一步，并避免非常昂贵或条款不清的信贷。",
+          },
+        ],
+      },
+      ms: {
+        title: "Menyediakan Permohonan Pinjaman yang Sedia Bank untuk PKS Malaysia Anda",
+        excerpt:
+          "Pemberi pinjaman tidak bertanya sama ada anda bekerja keras tetapi sama ada ia boleh yakin akan dibayar balik, yang dinilainya daripada rekod, pelan dan sejarah anda. Panduan ini membantu PKS Malaysia menentukan berapa banyak yang hendak dipinjam, mengemas rekod, menulis ringkasan dan pelan bayaran balik yang ringkas, memahami cagaran dan jaminan, membandingkan tawaran, mengelakkan sebab biasa penolakan, dan mengetahui apa yang hendak dilakukan jika ditolak.",
+        body: `Ramai pemilik perniagaan kecil terkejut apabila permohonan pinjaman ditolak, kerana perniagaan terasa sibuk dan menguntungkan. Tetapi pemberi pinjaman tidak bertanya sama ada anda bekerja keras. Ia bertanya sama ada ia boleh yakin akan dibayar balik, dan ia memutuskannya daripada rekod, pelan dan sejarah anda. Permohonan yang disediakan dengan baik menceritakan kisah itu dengan jelas. Permohonan yang tergesa-gesa membiarkan pemberi pinjaman meneka.
+
+Panduan ini menunjukkan cara menentukan berapa banyak yang anda perlukan dan untuk apa, mengemas rekod kewangan anda, menulis ringkasan perniagaan dan pelan bayaran balik yang ringkas, memahami apa yang biasanya diminta oleh pemberi pinjaman, mengetahui kedudukan kredit anda, memahami cagaran dan jaminan dengan mudah, membandingkan tawaran dengan teliti, mengelakkan sebab biasa penolakan, dan memutuskan apa yang hendak dilakukan jika anda ditolak.
+
+Ini ialah maklumat umum, bukan nasihat kewangan, undang-undang atau cukai. Pemberi pinjaman dan penyedia pembiayaan menetapkan keperluan, kadar, yuran dan skim mereka sendiri, dan ini berubah, jadi sahkan butirannya secara terus dengan setiap pemberi pinjaman dan berbincang dengan akauntan atau penasihat sebelum anda meminjam atau menandatangani apa-apa.
+
+## 1. Tentukan berapa banyak yang anda perlukan dan untuk apa
+
+### Mulakan dengan tujuan
+Jadilah khusus: peralatan baharu, stok untuk musim sibuk, pengubahsuaian atau modal kerja. Pemberi pinjaman lebih selesa dengan tujuan yang jelas.
+
+### Kira jumlahnya
+Jumlahkan kos sebenar, sertakan penampan yang sederhana, dan elakkan meminta jauh lebih banyak daripada yang boleh anda justifikasikan. Panduan kami tentang menguruskan aliran tunai untuk PKS Malaysia menerangkan cara mencari jurang itu.
+
+### Padankan pinjaman dengan keperluan
+Keperluan jangka pendek, seperti stok bermusim, sesuai dengan kemudahan jangka pendek, manakala aset yang tahan lama sesuai dengan yang lebih panjang. Tanya setiap pemberi pinjaman produk mana yang sesuai.
+
+### Semak bahawa anda mampu membayar balik
+Anggarkan bayaran bulanan dan uji terhadap bulan yang perlahan, bukan hanya bulan yang baik. Panduan kami tentang menguruskan hutang dan bayaran pinjaman perniagaan menerangkan cara merancang.
+
+### Pertimbangkan alternatif
+Lihat simpanan, terma pembekal, geran atau pinjaman yang lebih kecil dahulu. Panduan kami tentang geran dan pembiayaan PKS di Malaysia menerangkan pilihan untuk disemak.
+
+## 2. Kemaskan rekod kewangan anda
+
+### Simpan akaun yang terkini
+Pemberi pinjaman biasanya mahu melihat penyata kewangan terkini, dan penyata bank yang menunjukkan aliran wang yang stabil. Panduan kami tentang asas simpan kira dan perakaunan menerangkan cara menyimpan buku anda.
+
+### Asingkan wang perniagaan dan peribadi
+Akaun bercampur menyukarkan pemberi pinjaman melihat apa yang diperoleh perniagaan. Panduan kami tentang membuka akaun bank perniagaan menerangkan mengapa ini penting.
+
+### Terangkan item yang luar biasa
+Bersedialah untuk menerangkan jualan besar sekali sahaja, bulan yang buruk atau perbelanjaan besar, sebelum pemberi pinjaman bertanya.
+
+### Kumpulkan dokumen cukai dan pendaftaran
+Pastikan pendaftaran perniagaan, lesen dan rekod cukai anda teratur. Panduan kami tentang mematuhi rekod SSM menerangkan satu bahagian ini.
+
+### Ketahui nombor anda sendiri
+Mampu menerangkan aliran jualan, margin dan titik pulang modal anda tanpa melihat nota. Panduan kami tentang memahami margin keuntungan dan titik pulang modal menerangkan caranya.
+
+## 3. Tulis ringkasan perniagaan dan pelan bayaran balik yang ringkas
+
+### Tulis ringkasan satu muka surat
+Tulis ringkasan perniagaan satu muka surat yang menerangkan apa yang anda lakukan, siapa pelanggan anda, dan bagaimana pinjaman akan membantu. Pastikan ia jelas dan berdasarkan fakta.
+
+### Tunjukkan bagaimana pinjaman memperbaiki perniagaan
+Terangkan bagaimana wang itu akan membawa kepada lebih banyak jualan, kos yang lebih rendah atau kapasiti yang lebih besar, dengan nombor yang realistik.
+
+### Kemukakan pelan bayaran balik
+Tunjukkan bayaran bulanan, dari mana wang itu datang, dan apa yang akan anda lakukan jika jualan menurun.
+
+### Jujur tentang risiko
+Sebut risiko utama dan bagaimana anda akan menanganinya. Pemberi pinjaman mempercayai pemilik yang memahami risiko mereka, seperti pelanggan utama pergi, kos meningkat atau musim perlahan.
+
+### Pastikan ia ringkas dan kemas
+Pakej yang kemas dan ringkas lebih mudah disemak daripada longgokan kertas yang bertaburan. Panduan kami tentang menulis pelan perniagaan untuk PKS Malaysia menerangkan cara membina pelan yang lebih lengkap jika diperlukan.
+
+## 4. Fahami apa yang biasanya diminta oleh pemberi pinjaman
+
+### Jangka soalan tentang perniagaan
+Pemberi pinjaman biasanya bertanya berapa lama anda telah beroperasi, siapa pelanggan anda, siapa yang memiliki perniagaan, dan bagaimana anda menjana wang.
+
+### Jangka soalan tentang nombor
+Mereka biasanya melihat jualan, keuntungan, hutang sedia ada, dan betapa stabilnya pendapatan anda.
+
+### Jangka untuk membekalkan dokumen
+Ini sering termasuk dokumen pendaftaran, penyata kewangan, penyata bank dan pengenalan, tetapi senarai yang tepat berbeza, jadi minta setiap pemberi pinjaman untuk senarai semaknya.
+
+### Tanya tentang proses dan masa
+Ketahui berapa lama keputusan diambil, siapa yang akan menghubungi anda, dan apa yang berlaku seterusnya. Rancang mengikut masa itu supaya anda tidak meminjam dengan tergesa-gesa.
+
+### Jangan sembunyikan apa-apa
+Maklumat yang tertinggal atau tidak tepat boleh membawa kepada penolakan dan merosakkan kepercayaan. Jika ada sesuatu yang lemah, terangkan dan tunjukkan apa yang sedang anda lakukan mengenainya.
+
+## 5. Ketahui kedudukan kredit anda
+
+### Semak laporan kredit anda
+Kedua-dua perniagaan dan pemilik mungkin mempunyai rekod kredit. Ketahui cara meminta laporan anda melalui saluran rasmi, dan semak kesilapan.
+
+### Betulkan apa yang boleh
+Selesaikan jumlah tertunggak yang kecil, betulkan kesilapan, dan elakkan bayaran lewat dalam bulan-bulan sebelum anda memohon.
+
+### Elakkan banyak permohonan serentak
+Memohon kepada ramai pemberi pinjaman dalam masa singkat boleh kelihatan berisiko. Pilih dengan teliti dan mohon dengan tujuan.
+
+### Fahami tanggungjawab peribadi
+Bagi perniagaan kecil, pemilik mungkin diminta menjamin pinjaman secara peribadi, jadi baca apa maksudnya untuk anda.
+
+### Teruskan membayar hutang sedia ada tepat pada masanya
+Sejarah bayaran balik yang baik ialah salah satu perkara paling kuat yang boleh anda tunjukkan. Tetapkan peringatan atau bayaran automatik supaya minggu yang sibuk tidak pernah menyebabkan bayaran lewat.
+
+## 6. Fahami cagaran dan jaminan dengan mudah
+
+### Apa itu cagaran
+Cagaran ialah aset, seperti hartanah atau peralatan, yang boleh dituntut oleh pemberi pinjaman jika pinjaman tidak dibayar balik. Sesetengah pinjaman memerlukannya dan sesetengah tidak.
+
+### Apa itu jaminan
+Jaminan bermaksud seseorang, seperti pemilik atau skim jaminan, berjanji menampung pinjaman jika perniagaan tidak mampu. Tanya apa sebenarnya yang menjadi tanggungjawab anda.
+
+### Cari skim sokongan
+Skim kerajaan atau industri mungkin membantu perniagaan yang layak dengan jaminan atau pembiayaan, dan ia berubah, jadi sahkan apa yang wujud dan siapa yang layak.
+
+> Jangan sekali-kali menandatangani perjanjian pinjaman yang tidak anda fahami sepenuhnya, jadi minta pemberi pinjaman menerangkan setiap yuran, caj dan akibat terlepas satu bayaran, dan minta penasihat membacanya jika anda tidak pasti.
+
+### Baca keseluruhan perjanjian
+Semak kadar faedah atau keuntungan, yuran, jadual bayaran balik, terma bayaran awal, dan apa yang berlaku jika anda terlepas satu bayaran. Panduan kami tentang kontrak dan terma untuk perniagaan kecil menerangkan cara membaca cetakan halus.
+
+### Ketahui risiko kepada aset anda
+Fahami aset perniagaan atau peribadi anda yang mana mungkin berisiko jika anda tidak dapat membayar balik.
+
+## 7. Bandingkan tawaran dan elakkan sebab biasa penolakan
+
+### Bandingkan jumlah kos
+Lihat melangkaui kadar yang dihebahkan kepada yuran, insurans dan jumlah yang akan anda bayar balik. Minta setiap pemberi pinjaman menunjukkan kos penuh secara bertulis.
+
+### Bandingkan kelenturan
+Semak apa yang berlaku jika anda mahu membayar balik awal, atau jika anda perlu menyusun semula apabila perniagaan perlahan.
+
+### Berhati-hati dengan tawaran yang kedengaran terlalu mudah
+Berwaspada dengan pemberi pinjaman yang meminta yuran pendahuluan, menekan anda untuk menandatangani, atau tidak memberi terma yang jelas.
+
+### Ketahui sebab biasa penolakan
+Rekod yang lemah atau bersepah, wang peribadi dan perniagaan bercampur, terlalu banyak hutang sedia ada, tujuan yang tidak jelas, dan pelan bayaran balik yang tidak realistik adalah perkara biasa.
+
+### Tanya sebabnya jika anda ditolak
+Pemberi pinjaman mungkin sudi menerangkan, dan jawapannya menunjukkan apa yang perlu dibetulkan.
+
+## 8. Jika anda ditolak, dan di mana untuk mendapatkan bantuan
+
+### Jangan berputus asa
+Penolakan sering bermaksud "belum lagi". Betulkan apa yang boleh dan cuba lagi kemudian.
+
+### Perkukuh titik lemah
+Perbaiki rekod anda, kurangkan hutang, bina rekod prestasi, atau kurangkan jumlah yang anda minta.
+
+### Cuba laluan lain
+Pertimbangkan pemberi pinjaman lain, skim sokongan, kredit pembekal, atau langkah pertama yang lebih kecil. Panduan kami tentang mengumpul modal untuk PKS Malaysia anda menerangkan laluan pembiayaan lain.
+
+### Berhati-hati dengan kredit yang mahal atau tidak dikawal selia
+Elakkan meminjam daripada sumber yang mengenakan kos sangat tinggi atau tidak jelas tentang terma. Panduan kami tentang mengutip bayaran lewat di Malaysia menerangkan cara melindungi aliran tunai anda sebelum anda meminjam.
+
+### Minta bantuan apabila perlu
+Anda boleh [layari direktori](/ms) untuk mencari akauntan dan penasihat berhampiran anda, dan [cipta penyenaraian perniagaan percuma](/ms/signup) supaya pemberi pinjaman, rakan kongsi dan pelanggan boleh menemui perniagaan anda dan melihat bahawa ia sebenar dan mantap.
+
+## Kesilapan biasa PKS Malaysia semasa memohon pinjaman
+
+- **Memohon tanpa rekod yang kemas.** Akaun yang bersepah atau bercampur membuat pemberi pinjaman teragak-agak, jadi susun buku anda dan asingkan wang perniagaan dan peribadi dahulu.
+- **Meminjam tanpa menguji bayaran balik.** Pinjaman yang hanya berfungsi pada bulan yang baik berisiko, jadi uji pelan anda terhadap bulan yang perlahan.
+- **Menandatangani tanpa memahami.** Yuran tersembunyi dan jaminan peribadi boleh mahal, jadi baca semuanya dan tanya soalan sebelum anda menandatangani.
+
+## Di mana untuk bermula
+
+- **Minggu ini:** Tulis tujuan dan jumlah, dan semak bahawa anda mampu membayar balik.
+- **Seterusnya:** Kemaskan rekod anda, asingkan akaun anda, dan kumpulkan dokumen anda.
+- **Kemudian:** Tulis ringkasan satu muka surat dan pelan bayaran balik, dan minta senarai semak daripada setiap pemberi pinjaman.
+- **Sebelum anda menandatangani:** Bandingkan jumlah kos tawaran dan minta penasihat menyemak perjanjian.
+
+Permohonan pinjaman yang kukuh adalah jelas, jujur dan didokumenkan dengan baik. Ketahui nombor anda, pinjam hanya apa yang boleh anda bayar balik, dan baca setiap muka surat sebelum anda menandatangani.`,
+        faqs: [
+          {
+            question: "Mengapa pemberi pinjaman menolak permohonan daripada perniagaan yang sibuk?",
+            answer:
+              "Pemberi pinjaman menilai sama ada ia boleh yakin akan bayaran balik daripada rekod, pelan dan sejarah anda, bukan daripada betapa sibuknya anda. Rekod yang bersepah, wang peribadi dan perniagaan bercampur, hutang sedia ada yang berat, dan tujuan yang tidak jelas adalah sebab biasa.",
+          },
+          {
+            question: "Berapa banyak yang patut saya pinjam?",
+            answer:
+              "Jadilah khusus tentang tujuan, jumlahkan kos sebenar dengan penampan yang sederhana, padankan pinjaman dengan keperluan, dan uji bayaran bulanan terhadap bulan yang perlahan. Pertimbangkan simpanan, terma pembekal atau geran dahulu.",
+          },
+          {
+            question: "Apakah rekod yang patut saya sediakan?",
+            answer:
+              "Akaun terkini, penyata bank yang menunjukkan aliran tunai yang stabil, dokumen pendaftaran, lesen dan cukai, dan penjelasan tentang item yang luar biasa. Asingkan wang perniagaan dan peribadi. Setiap pemberi pinjaman mempunyai senarai semaknya sendiri, jadi mintalah.",
+          },
+          {
+            question: "Apakah yang patut ada dalam ringkasan perniagaan saya?",
+            answer:
+              "Ringkasan satu muka surat yang jelas tentang apa yang anda lakukan, siapa pelanggan anda, bagaimana pinjaman akan membantu, pelan bayaran balik yang realistik dengan alternatif untuk bulan perlahan, dan risiko utama serta cara anda akan menanganinya.",
+          },
+          {
+            question: "Bagaimana sejarah kredit saya penting?",
+            answer:
+              "Kedua-dua perniagaan dan pemilik mungkin mempunyai rekod kredit. Ketahui cara meminta laporan anda melalui saluran rasmi, betulkan kesilapan, selesaikan jumlah tertunggak yang kecil, dan elakkan memohon kepada ramai pemberi pinjaman serentak.",
+          },
+          {
+            question: "Apakah cagaran dan jaminan?",
+            answer:
+              "Cagaran ialah aset, seperti hartanah atau peralatan, yang boleh dituntut oleh pemberi pinjaman jika pinjaman tidak dibayar balik. Jaminan bermaksud seseorang, seperti pemilik atau skim jaminan, berjanji menampung pinjaman. Tanya apa sebenarnya yang menjadi tanggungjawab anda.",
+          },
+          {
+            question: "Bagaimana saya membandingkan tawaran pinjaman?",
+            answer:
+              "Bandingkan jumlah kos, termasuk yuran dan insurans, bukan sekadar kadar yang dihebahkan. Semak terma bayaran awal, kelenturan jika perniagaan perlahan, dan berwaspada dengan yuran pendahuluan atau tekanan untuk menandatangani. Minta penasihat membaca perjanjian.",
+          },
+          {
+            question: "Bagaimana jika permohonan saya ditolak?",
+            answer:
+              "Tanya sebabnya, perkukuh titik lemah, seperti rekod, hutang atau jumlah, dan cuba lagi kemudian. Pertimbangkan pemberi pinjaman lain, skim sokongan atau langkah pertama yang lebih kecil, dan elakkan kredit yang sangat mahal atau tidak jelas.",
+          },
+        ],
+      },
+    },
+  },
 ];

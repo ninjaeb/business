@@ -2119,7 +2119,7 @@
         "staff"
       ],
       "description": "Two colleagues in aprons talking in a grocery store",
-      "usedBy": "price-negotiation-and-haggling-with-customers-for-malaysian-smes-chat.webp"
+      "usedBy": "developing-your-first-supervisor-or-manager-inside-a-small-business-in-malaysia-cover.webp"
     },
     {
       "id": 5486833,
@@ -2656,6 +2656,36 @@
       ],
       "description": "Faceless female baker photographing a decorated cake on a phone with a ring light",
       "usedBy": "working-with-influencers-and-micro-creators-on-a-small-budget-in-malaysia-cake.webp"
+    },
+    {
+      "id": 8475203,
+      "tags": [
+        "team",
+        "grocery",
+        "employees"
+      ],
+      "description": "Two male employees organizing products in a cozy grocery store",
+      "usedBy": "developing-your-first-supervisor-or-manager-inside-a-small-business-in-malaysia-stock.webp"
+    },
+    {
+      "id": 36764804,
+      "tags": [
+        "loan",
+        "office",
+        "laptop"
+      ],
+      "description": "Two professionals collaborating in an office with a laptop and documents",
+      "usedBy": "preparing-a-bank-ready-loan-application-for-your-malaysian-sme-cover.webp"
+    },
+    {
+      "id": 7698831,
+      "tags": [
+        "loan",
+        "documents",
+        "office"
+      ],
+      "description": "Two business professionals working on documents at an office desk",
+      "usedBy": "preparing-a-bank-ready-loan-application-for-your-malaysian-sme-desk.webp"
     }
   ]
 }
