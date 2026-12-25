@@ -85545,4 +85545,482 @@ Permohonan pinjaman yang kukuh adalah jelas, jujur dan didokumenkan dengan baik.
       },
     },
   },
+  {
+    slug: "year-end-review-for-your-small-business-in-malaysia",
+    title: "Year-End Review for Your Small Business in Malaysia and Planning the New Year",
+    seoTitle: "Year-End Review for Small Business in Malaysia: Plan 2027",
+    seoDescription:
+      "Year-end review for small business in Malaysia: gather your numbers, check sales, margins and cash, tidy records, and set simple goals for the new year.",
+    coverImage: {
+      file: "year-end-review-for-your-small-business-in-malaysia-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with long black hair and a white T-shirt writing in a notebook with a pen at a desk, with a laptop and a green glass in the foreground",
+      altTranslations: {
+        zh: "一位留着黑色长发、身穿白色T恤的女士坐在桌前用笔在笔记本上书写，前景有一台笔记本电脑和一个绿色玻璃杯",
+        ms: "Seorang wanita berambut hitam panjang dan berbaju-T putih menulis dalam buku nota dengan pen di meja, dengan komputer riba dan gelas hijau di latar depan",
+      },
+    },
+    contentImages: {
+      notes: {
+        file: "year-end-review-for-your-small-business-in-malaysia-notes.webp",
+        mimeType: "image/webp",
+        alt: "A woman in a white shirt and red-framed glasses sitting at a desk writing notes, with a laptop, a phone and a red notebook beside her, in front of a green moss wall",
+        altTranslations: {
+          zh: "一位身穿白衬衫、戴红框眼镜的女士坐在桌前写笔记，旁边有笔记本电脑、手机和红色笔记本，背后是绿色苔藓墙",
+          ms: "Seorang wanita berkemeja putih dan berkaca mata bingkai merah duduk di meja menulis nota, dengan komputer riba, telefon dan buku nota merah di sisinya, di hadapan dinding lumut hijau",
+        },
+        after: "Write down five to eight figures on a single page so you can compare year to year.",
+        afterTranslations: {
+          zh: "在一页纸上写下五到八个数字，方便逐年比较。",
+          ms: "Tulis lima hingga lapan angka pada satu muka surat supaya anda boleh membandingkan dari tahun ke tahun.",
+        },
+      },
+    },
+    excerpt:
+      "A year-end review for a small business in Malaysia does not need software or a consultant, just your records and honest questions. This guide shows how to gather the numbers, review sales, margins, cash, customers and team, tidy records before deadlines, and set simple goals and a budget for the new year.",
+    body: `A year-end review for a small business in Malaysia is a short, structured look back at the year's sales, costs, cash, customers and team, followed by a simple plan for the next twelve months. Block out half a day, gather your numbers, ask what worked and what did not, then set two or three goals and a rough budget.
+
+Many owners skip this because the last weeks of the year are busy with festive sales, staff leave and supplier cut-offs. That is exactly why a review pays off: without one, the new year starts on autopilot and the same problems come back. A review does not need software or a consultant. It needs your records, a quiet room and honest questions.
+
+This guide walks through gathering the numbers, reviewing sales, margins and cash, looking at customers, products and the team, tidying records before filing deadlines, setting goals and a budget, and turning the plan into monthly checkpoints. It is general information, not accounting, tax or legal advice. Tax, statutory and filing dates change, so confirm them with your accountant or the relevant authority.
+
+## 1. Prepare the review
+
+### Block out time and choose a date
+Pick a half day in the last week of December or the first fortnight of January, and treat it like a customer meeting. Switch off the shop phone if you can, and invite your bookkeeper or one trusted staff member. Reviewing alone is fine, but a second voice stops you from only remembering the good months.
+
+### Gather the year's numbers
+Collect your sales records, bank statements, supplier invoices, payroll summaries and stock counts for the year. If your books are up to date, print a profit and loss statement and a cash summary month by month. If they are not, use bank statements and invoices to build a rough version. A rough view today is more useful than a perfect one in March. Write down where each number came from, so next year's review takes minutes instead of hours.
+
+### Pick your one-page scorecard
+Write down five to eight figures on a single page so you can compare year to year. Good choices are total sales, gross profit, main costs (rent, wages, stock), net profit, cash at the bank, money owed by customers, money owed to suppliers and the number of repeat customers. Keep the same scorecard every year.
+
+## 2. Review sales, margins and cash
+
+### Look at sales by month and by product
+Plot or list sales for each month and note the peaks and dips. Ask what caused each one, rather than just recording it. Compare them with festive periods, school holidays, promotions and any disruptions such as floods or road works. Then rank your products or services by sales and by profit, because the best sellers are not always the most profitable.
+
+### Check your margins
+Gross margin is the share of each sale left after paying for the goods or direct costs. Compare it for the first and last quarter of the year. If it has dropped, your supplier costs have probably risen faster than your prices. That is a signal to review prices, portions or suppliers in the new year.
+
+### Study your cash, not just your profit
+A business can be profitable on paper and still run short of cash. Look at the lowest cash balance in the year, when it happened and why. Late customer payments, large stock purchases and one-off bills are the usual causes. Note the three tightest months, because they tell you where to build a buffer.
+
+> Tip: Profit is an opinion, cash is a fact. If you can only check one number this week, check how many weeks of expenses your cash balance would cover.
+
+## 3. Review customers, products and costs
+
+### Find your best and worst customers
+List your top ten customers by sales and note how many bought more than once. For business customers, check who pays late. Decide which relationships deserve more attention and which cost you more effort than they return.
+
+### Trim what does not earn its place
+Look at slow-moving stock, products you rarely sell and services that take long but pay little. Decide whether to discount, bundle, discontinue or keep them. Do the same for subscriptions, software and monthly bills. Cancel anything nobody can explain.
+
+### Ask customers what they think
+Read your reviews and chat messages from the year, and ask five loyal customers what they like and what annoys them. Short, direct answers often show a fix that costs almost nothing.
+
+## 4. Review your team and yourself
+
+### Recognise what people achieved
+Note what each staff member did well and where they grew. A sincere thank-you, and a small bonus if you can afford one, cost little and help retain good people.
+
+### Check workload, roles and training
+Ask whether anyone is overloaded, whether jobs are clear and what one skill would help each person most next year. If you plan to hire, decide the role now rather than in a rush.
+
+### Look after the owner too
+Count how many days off you took and how many evenings you worked. Burnout quietly damages decisions. Decide what you will stop, delegate or simplify next year.
+
+## 5. Tidy records before deadlines
+
+### Reconcile the books
+Match your bank statements to your records, record cash sales properly, and check that unpaid invoices and bills are listed. Count your stock and note anything damaged or expired. Where you have equipment, confirm the list of what the business owns.
+
+### Gather payroll and statutory papers
+If you employ staff, confirm that payroll records, EPF, SOCSO, EIS and monthly tax deductions are complete. Employers normally issue annual employee tax statements early in the new year, and yearly employer returns are due soon after, according to the Inland Revenue Board of Malaysia (LHDN). Dates and forms change, so check LHDN's official page or ask your accountant.
+
+### Note your own filing dates
+A company's income tax return is generally due some months after its financial year ends, and a sole proprietor's return follows a different cycle. If you are registered for sales and service tax, returns follow the Royal Malaysian Customs Department's schedule. Write each date on your calendar, and keep receipts and supporting documents in an organised file for the required retention period.
+
+## 6. Set goals and a simple budget
+
+### Choose two or three goals
+Resist the urge to write a long list. Pick goals you can measure, such as raising gross margin by two points, adding fifty repeat customers or cutting late payments in half. Write each as a number with a deadline, and name one person who is responsible for it.
+
+### Build a simple budget
+Use last year's figures as the baseline. Estimate sales by month, then list fixed costs and variable costs, and check what is left. Add a line for savings or a buffer. If your costs are rising, as many Malaysian small firms expect for 2027, plan prices and spending around that rather than hoping.
+
+### Decide what you will not do
+Every yes costs time and money. Write down one or two things you will say no to, such as a low-margin product line or a distant market.
+
+## 7. Plan the first quarter
+
+### Map the calendar
+List known events for January to March, including school reopening, Chinese New Year, Ramadan and Hari Raya, depending on the year's dates. Mark when stock must be ordered and when staff leave is likely.
+
+### Plan stock, staffing and cash
+Work out what stock you need for the first peak, who will be on shift, and how much cash you need before the money comes in. If a tight month is coming, speak to suppliers early and chase overdue invoices now.
+
+### Prepare one promotion
+Choose one simple offer for the first quarter and decide how you will tell customers. Small and early beats big and late.
+
+## 8. Thank people and set checkpoints
+
+### Thank customers and suppliers
+A short message to loyal customers and key suppliers, written in your own words, strengthens relationships. Mention something specific from the year, such as a rush order they helped with or a delay they were patient about.
+
+### Turn goals into monthly checkpoints
+Put a fifteen-minute checkpoint in your calendar for the same day each month. Compare your scorecard with the plan, note one thing to fix and one thing to repeat. If you want a place to show customers your updated business details, you can [create a free business listing](/en/signup) or refresh yours, and [browse the directory](/en) for ideas and possible suppliers.
+
+## Common mistakes to avoid
+
+- **Reviewing only profit.** Cash, stock and money owed tell a fuller story, so always look at all four.
+- **Setting too many goals.** Ten goals mean none get done. Keep it to two or three that you can measure.
+- **Leaving paperwork to the last minute.** Missing receipts and unmatched bank entries are hard to fix in the rush before a deadline.
+
+## Where to start
+
+Start small this week. Set a date, print your monthly sales and bank balance, and write your five-to-eight-figure scorecard. Then spend an hour on the three questions that matter most: what sold best, where did cash run tight, and what will you change. Confirm tax and filing dates with your accountant or LHDN, and set your first monthly checkpoint before you close the book on the year. If the review shows more problems than you can fix at once, choose the one that costs you the most money and start there. Progress on one real problem beats a perfect plan for ten.`,
+    faqs: [
+      {
+        question: "How do I do a year-end review for my small business in Malaysia?",
+        answer:
+          "Block out half a day, gather the year's sales, costs, cash and stock figures, and compare them with last year. Ask what worked and what did not, review customers and staff, then set two or three measurable goals and a simple budget for the new year.",
+      },
+      {
+        question: "What should be on a small business year-end checklist?",
+        answer:
+          "Reconcile bank statements, count stock, list unpaid invoices and bills, check payroll and statutory records, review sales and margins by month, review customers and costs, and note your tax and filing dates. Finish with goals, a budget and monthly checkpoints.",
+      },
+      {
+        question: "What numbers should I review at the end of the year?",
+        answer:
+          "Use a one-page scorecard: total sales, gross profit, main costs, net profit, cash at the bank, money owed by customers and to suppliers, and repeat customers. Keep the same scorecard every year so you can compare results.",
+      },
+      {
+        question: "How long does a year-end business review take?",
+        answer:
+          "A first review usually takes half a day if your records are up to date, and longer if you must rebuild numbers from bank statements. Once you keep a scorecard, later reviews take much less time.",
+      },
+      {
+        question: "What are the year-end deadlines for Malaysian businesses?",
+        answer:
+          "They depend on your business type and financial year. Employers normally issue employee tax statements early in the new year, and company tax returns fall due some months after the financial year ends, according to LHDN. Confirm exact dates with LHDN, RMCD or your accountant.",
+      },
+      {
+        question: "Do I need an accountant for a year-end review?",
+        answer:
+          "You can review sales, costs, cash and goals yourself, but an accountant helps with tax, statutory filings and closing the books correctly. Ask them to confirm filing dates and what records you should keep.",
+      },
+      {
+        question: "How do I set goals for the new year for my small business?",
+        answer:
+          "Choose two or three goals you can measure, such as raising gross margin by two points or cutting late payments in half. Write each as a number with a deadline and a named owner, then break it into monthly checkpoints.",
+      },
+      {
+        question: "How often should I review my business after the year-end review?",
+        answer:
+          "A fifteen-minute checkpoint each month is enough for most small businesses. Compare your scorecard with the plan, note one thing to fix and one thing to repeat, and adjust the plan if conditions change.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚小生意的年终盘点与新年规划",
+        excerpt:
+          "马来西亚小生意的年终盘点不需要软件或顾问，只需要您的记录和诚实的提问。本指南教您收集数字，检讨销售、利润率、现金、顾客和团队，在期限前整理记录，并为新年订立简单的目标和预算。",
+        body: `马来西亚小生意的年终盘点，是对全年销售、成本、现金、顾客和团队做一次简短而有条理的回顾，再为未来十二个月订一个简单的计划。请预留半天，收集数字，问问哪些做对了、哪些没做好，然后定下两三个目标和一个大致的预算。
+
+许多老板因为年底忙于节庆销售、员工请假和供应商截单而跳过这一步。但正因为忙，盘点才更值得做：不盘点，新年就会在“自动驾驶”中开始，同样的问题还会再来。盘点不需要软件，也不需要顾问，只需要您的记录、一个安静的房间和诚实的提问。
+
+本指南将带您逐步收集数字，检讨销售、利润率和现金，审视顾客、产品和团队，在报税期限前整理记录，订立目标和预算，并把计划变成每月的检查点。内容仅供一般参考，不构成会计、税务或法律意见。税务、法定和申报日期会变动，请向您的会计师或相关机构确认。
+
+## 1. 准备盘点
+
+### 预留时间并选定日期
+在十二月最后一周或一月上半月选一个半天，把它当作与客户的会议。可以的话关掉店里的电话，并邀请您的记账员或一位信任的员工参加。独自盘点也可以，但多一个声音能避免您只记得好的月份。
+
+### 收集全年的数字
+收集全年的销售记录、银行月结单、供应商发票、薪资汇总和库存盘点。如果账目是最新的，请打印按月的损益表和现金摘要；如果不是，就用银行月结单和发票做一个粗略版本。今天的粗略图景，比三月才出炉的完美图景更有用。请记下每个数字的来源，这样明年的盘点只需几分钟，而不是几小时。
+
+### 订一张一页纸的成绩单
+在一页纸上写下五到八个数字，方便逐年比较。合适的选择包括总销售额、毛利、主要成本（租金、薪资、库存）、净利润、银行现金、顾客欠款、欠供应商的款项，以及回头客人数。每年都使用同一张成绩单。
+
+## 2. 检讨销售、利润率和现金
+
+### 按月份和产品查看销售
+把每个月的销售画成图表或列成清单，记下高峰和低谷，并对照节庆、学校假期、促销以及水灾或道路施工等干扰。逐一问问是什么原因造成的，而不只是记录下来。然后按销售额和利润为产品或服务排名，因为畅销的不一定最赚钱。
+
+### 检查利润率
+毛利率是每笔销售在扣除货品或直接成本后剩下的比例。请比较全年第一季和最后一季。如果下降了，多半是供应商成本涨得比您的售价快，这提示您在新年检讨价格、份量或供应商。
+
+### 看现金，而不只是利润
+一家公司可能账面赚钱，现金却不够用。请查看全年现金最低的时点、发生时间和原因。顾客延迟付款、大笔进货和一次性账单是常见原因。记下最紧张的三个月，因为它们告诉您应该在哪里预留缓冲。
+
+> 提示：利润是意见，现金才是事实。如果这周只能查一个数字，就查您的现金余额够支付几周的开销。
+
+## 3. 检讨顾客、产品和成本
+
+### 找出最好和最差的顾客
+列出销售额最高的十位顾客，并记下有多少人买过不止一次。对企业客户，查看谁付款迟。决定哪些关系值得多花心思，哪些花的力气超过回报。
+
+### 精简不值得保留的项目
+检视滞销库存、很少卖出的产品，以及耗时长但收入低的服务。决定是打折、搭配、停售还是保留。对订阅、软件和每月账单也这样做。无人能说明用途的，一律取消。
+
+### 问问顾客的想法
+阅读全年的评论和聊天记录，并问五位忠实顾客喜欢什么、不满什么。简短直接的回答往往能指出几乎不花钱的改进办法。
+
+## 4. 检讨团队和您自己
+
+### 肯定大家的成就
+记下每位员工做得好的地方和成长之处。一句真诚的谢谢，以及力所能及的小额奖金，成本很低，却有助于留住好员工。
+
+### 检查工作量、职责和培训
+问问是否有人负担过重、职责是否清楚，以及明年哪一项技能对每个人最有帮助。如果打算招聘，现在就确定职位，而不是匆忙决定。
+
+### 也照顾好老板
+算算您休了几天假、加班了几个晚上。过度疲劳会悄悄损害决策。决定明年要停止、委派或简化什么。
+
+## 5. 在期限前整理记录
+
+### 核对账目
+把银行月结单与记录核对，妥善记录现金销售，并确认未付发票和账单都已列出。盘点库存，记下损坏或过期的货品。如有设备，确认公司拥有的清单。
+
+### 整理薪资和法定文件
+如果您有雇员，请确认薪资记录、员工公积金（EPF）、社险（SOCSO）、就业保险（EIS）和每月税务扣除都完整。根据马来西亚内陆税收局（LHDN）的规定，雇主通常在新年初发出员工年度税务报表，雇主年度申报随后不久到期。日期和表格会变，请查看 LHDN 官方网页或请教您的会计师。
+
+### 记下您自己的申报日期
+公司的所得税申报表通常在财政年度结束后数个月到期，独资经营者则适用不同的周期。如果您已注册销售与服务税，申报按皇家关税局的时间表进行。请把每个日期写进日历，并把收据和证明文件有条理地归档，保存规定的年限。
+
+## 6. 订立目标和简单预算
+
+### 选两三个目标
+忍住不要列一长串。选择可以衡量的目标，例如把毛利率提高两个百分点、增加五十位回头客，或把迟付款减半。把每个目标写成带期限的数字，并指定一位负责人。
+
+### 编一个简单预算
+以去年的数字为基础。按月估算销售，再列出固定成本和变动成本，看看还剩多少。加一行储蓄或缓冲。如果成本在上升，正如许多马来西亚小企业对 2027 年的预期，请围绕这一点规划价格和开支，而不是寄望于好运。
+
+### 决定哪些事不做
+每一个“好”都要花时间和金钱。写下一两件您会说不的事，例如低利润的产品线或遥远的市场。
+
+## 7. 规划第一季度
+
+### 排出日历
+列出一月到三月的已知事项，包括学校开学、农历新年、斋戒月和开斋节（视当年日期而定）。标出何时必须订货、何时员工可能请假。
+
+### 规划库存、人手和现金
+算出第一个旺季需要的库存、谁来排班，以及收款前需要多少现金。如果有紧张的月份要来，请及早与供应商沟通，并现在就追收逾期发票。
+
+### 准备一个促销活动
+为第一季选一个简单的优惠，并决定如何告知顾客。小而早，胜过大而晚。
+
+## 8. 感谢大家并订立检查点
+
+### 感谢顾客和供应商
+用您自己的话给忠实顾客和主要供应商发一条简短的信息，能加深关系。请提到这一年里的具体事情，例如他们帮忙的一张急单，或对延误的耐心。
+
+### 把目标变成每月检查点
+在日历上每月同一天安排十五分钟的检查点。把成绩单与计划对照，记下一件要改的事和一件要延续的事。如果您想让顾客看到更新后的业务资料，可以[创建免费的商家列表](/zh/signup)或更新您的资料，也可以[浏览商家目录](/zh)寻找灵感和可能的供应商。
+
+## 要避免的常见错误
+
+- **只看利润。** 现金、库存和欠款能说明更完整的情况，所以四项都要看。
+- **目标订得太多。** 十个目标等于一个都做不成。请保持在两三个可衡量的目标。
+- **把文书工作拖到最后一刻。** 缺失的收据和对不上的银行记录，在期限前的匆忙中很难补救。
+
+## 从哪里开始
+
+本周就从小处着手。定好日期，打印每月销售和银行余额，并写下您的五到八个数字的成绩单。然后花一小时处理最重要的三个问题：什么卖得最好、现金在哪里紧张、您要改变什么。请向会计师或 LHDN 确认税务和申报日期，并在为这一年画上句号之前订好第一个每月检查点。如果盘点显示的问题多得无法一次解决，就选最耗钱的那一个先动手。解决一个真实的问题，胜过为十个问题订一份完美的计划。`,
+        faqs: [
+          {
+            question: "马来西亚小生意的年终盘点该怎么做？",
+            answer:
+              "预留半天，收集全年的销售、成本、现金和库存数字，并与去年比较。问问哪些做对了、哪些没做好，检讨顾客和员工，然后为新年订两三个可衡量的目标和一个简单预算。",
+          },
+          {
+            question: "小生意的年终盘点清单应包括什么？",
+            answer:
+              "核对银行月结单、盘点库存、列出未付发票和账单、检查薪资和法定记录、按月检讨销售和利润率、检讨顾客和成本，并记下您的税务和申报日期。最后订立目标、预算和每月检查点。",
+          },
+          {
+            question: "年底应该检讨哪些数字？",
+            answer:
+              "使用一页纸的成绩单：总销售额、毛利、主要成本、净利润、银行现金、顾客欠款和欠供应商的款项，以及回头客。每年使用同一张成绩单，才能比较结果。",
+          },
+          {
+            question: "年终业务盘点需要多久？",
+            answer:
+              "如果记录是最新的，第一次盘点通常需要半天；如果要从银行月结单重建数字，则需要更久。一旦养成使用成绩单的习惯，以后的盘点会快得多。",
+          },
+          {
+            question: "马来西亚企业的年底申报期限是什么时候？",
+            answer:
+              "视您的业务类型和财政年度而定。根据 LHDN，雇主通常在新年初发出员工税务报表，公司的所得税申报表在财政年度结束后数个月到期。请向 LHDN、皇家关税局或会计师确认确切日期。",
+          },
+          {
+            question: "年终盘点需要请会计师吗？",
+            answer:
+              "销售、成本、现金和目标您可以自己检讨，但会计师能协助处理税务、法定申报和正确结账。请他们确认申报日期以及您应保存哪些记录。",
+          },
+          {
+            question: "小生意要如何订立新年目标？",
+            answer:
+              "选两三个可衡量的目标，例如把毛利率提高两个百分点，或把迟付款减半。把每个目标写成带期限和负责人的数字，再分解成每月检查点。",
+          },
+          {
+            question: "年终盘点之后，多久检讨一次业务？",
+            answer:
+              "对大多数小生意来说，每月十五分钟的检查点就够了。把成绩单与计划对照，记下一件要改的事和一件要延续的事，条件变化时调整计划。",
+          },
+        ],
+      },
+      ms: {
+        title: "Semakan Akhir Tahun untuk Perniagaan Kecil Anda di Malaysia dan Perancangan Tahun Baharu",
+        excerpt:
+          "Semakan akhir tahun untuk perniagaan kecil di Malaysia tidak memerlukan perisian atau perunding, hanya rekod anda dan soalan yang jujur. Panduan ini menunjukkan cara mengumpul angka, menyemak jualan, margin, tunai, pelanggan dan pasukan, mengemas rekod sebelum tarikh akhir, dan menetapkan matlamat serta bajet mudah untuk tahun baharu.",
+        body: `Semakan akhir tahun untuk perniagaan kecil di Malaysia ialah imbasan ringkas dan teratur tentang jualan, kos, tunai, pelanggan dan pasukan sepanjang tahun, diikuti rancangan mudah untuk dua belas bulan akan datang. Luangkan separuh hari, kumpulkan angka, tanya apa yang berjaya dan apa yang tidak, kemudian tetapkan dua atau tiga matlamat dan bajet kasar.
+
+Ramai pemilik melangkau langkah ini kerana minggu-minggu terakhir tahun sibuk dengan jualan musim perayaan, cuti pekerja dan tarikh akhir pembekal. Itulah sebabnya semakan berbaloi: tanpanya, tahun baharu bermula secara auto-pilot dan masalah yang sama kembali. Semakan tidak memerlukan perisian atau perunding. Ia memerlukan rekod anda, bilik yang tenang dan soalan yang jujur.
+
+Panduan ini membimbing anda mengumpul angka, menyemak jualan, margin dan tunai, melihat pelanggan, produk dan pasukan, mengemas rekod sebelum tarikh akhir pemfailan, menetapkan matlamat dan bajet, serta menukar rancangan kepada pemeriksaan bulanan. Ini maklumat am, bukan nasihat perakaunan, cukai atau undang-undang. Tarikh cukai, berkanun dan pemfailan berubah, jadi sahkan dengan akauntan anda atau pihak berkuasa berkenaan.
+
+## 1. Sediakan semakan
+
+### Peruntukkan masa dan pilih tarikh
+Pilih separuh hari pada minggu terakhir Disember atau dua minggu pertama Januari, dan layan ia seperti mesyuarat dengan pelanggan. Matikan telefon kedai jika boleh, dan jemput kerani akaun atau seorang pekerja yang dipercayai. Menyemak seorang diri tidak mengapa, tetapi suara kedua menghalang anda daripada hanya mengingati bulan-bulan yang baik.
+
+### Kumpulkan angka sepanjang tahun
+Kumpulkan rekod jualan, penyata bank, invois pembekal, ringkasan gaji dan bilangan stok untuk tahun itu. Jika akaun anda terkini, cetak penyata untung rugi dan ringkasan tunai mengikut bulan. Jika tidak, gunakan penyata bank dan invois untuk membina versi kasar. Gambaran kasar hari ini lebih berguna daripada gambaran sempurna pada bulan Mac. Catat dari mana setiap angka datang, supaya semakan tahun depan mengambil masa beberapa minit dan bukan beberapa jam.
+
+### Pilih kad skor satu muka surat
+Tulis lima hingga lapan angka pada satu muka surat supaya anda boleh membandingkan dari tahun ke tahun. Pilihan yang baik ialah jumlah jualan, untung kasar, kos utama (sewa, gaji, stok), untung bersih, tunai di bank, wang yang pelanggan hutang, wang yang anda hutang kepada pembekal dan bilangan pelanggan berulang. Gunakan kad skor yang sama setiap tahun.
+
+## 2. Semak jualan, margin dan tunai
+
+### Lihat jualan mengikut bulan dan produk
+Plot atau senaraikan jualan setiap bulan dan catat puncak serta lembahnya. Bandingkan dengan musim perayaan, cuti sekolah, promosi dan gangguan seperti banjir atau kerja jalan. Tanya apa yang menyebabkan setiap satu, bukan sekadar merekodkannya. Kemudian susun produk atau perkhidmatan anda mengikut jualan dan keuntungan, kerana yang paling laris tidak semestinya yang paling menguntungkan.
+
+### Semak margin anda
+Margin kasar ialah bahagian setiap jualan yang tinggal selepas membayar barangan atau kos langsung. Bandingkan suku pertama dan suku terakhir tahun itu. Jika ia menurun, kos pembekal anda mungkin naik lebih cepat daripada harga anda. Itu isyarat untuk menyemak harga, hidangan atau pembekal pada tahun baharu.
+
+### Kaji tunai anda, bukan hanya untung
+Perniagaan boleh untung di atas kertas tetapi masih kekurangan tunai. Lihat baki tunai terendah dalam setahun, bila ia berlaku dan mengapa. Bayaran lewat pelanggan, pembelian stok besar dan bil sekali-sekala ialah punca biasa. Catat tiga bulan paling suntuk, kerana ia menunjukkan di mana anda perlu membina penampan.
+
+> Petua: Untung ialah pendapat, tunai ialah fakta. Jika anda hanya boleh menyemak satu angka minggu ini, semaklah berapa minggu perbelanjaan yang boleh ditampung oleh baki tunai anda.
+
+## 3. Semak pelanggan, produk dan kos
+
+### Cari pelanggan terbaik dan terlemah
+Senaraikan sepuluh pelanggan teratas mengikut jualan dan catat berapa ramai yang membeli lebih sekali. Untuk pelanggan perniagaan, semak siapa yang membayar lewat. Putuskan hubungan mana yang patut diberi perhatian lebih dan mana yang memerlukan usaha melebihi pulangannya.
+
+### Kurangkan apa yang tidak wajar dikekalkan
+Lihat stok yang bergerak perlahan, produk yang jarang dijual dan perkhidmatan yang memakan masa lama tetapi bayarannya kecil. Putuskan sama ada untuk beri diskaun, bungkus bersama, hentikan atau kekalkan. Lakukan perkara yang sama untuk langganan, perisian dan bil bulanan. Batalkan apa-apa yang tiada siapa dapat jelaskan.
+
+### Tanya pelanggan pendapat mereka
+Baca ulasan dan mesej sembang sepanjang tahun, dan tanya lima pelanggan setia apa yang mereka suka dan apa yang menjengkelkan mereka. Jawapan ringkas dan terus terang sering menunjukkan pembaikan yang hampir tidak memerlukan kos.
+
+## 4. Semak pasukan dan diri anda
+
+### Iktiraf pencapaian orang
+Catat apa yang setiap pekerja lakukan dengan baik dan di mana mereka berkembang. Ucapan terima kasih yang ikhlas, dan bonus kecil jika mampu, murah tetapi membantu mengekalkan pekerja yang baik.
+
+### Semak beban kerja, peranan dan latihan
+Tanya sama ada sesiapa terlalu terbeban, sama ada tugas jelas dan satu kemahiran apa yang paling membantu setiap orang tahun depan. Jika anda merancang untuk mengambil pekerja, tentukan peranannya sekarang dan bukan secara tergesa-gesa.
+
+### Jaga pemilik juga
+Kira berapa hari anda bercuti dan berapa malam anda bekerja. Keletihan melampau diam-diam merosakkan keputusan. Putuskan apa yang akan anda hentikan, serahkan atau permudah tahun depan.
+
+## 5. Kemas rekod sebelum tarikh akhir
+
+### Padankan akaun
+Padankan penyata bank dengan rekod anda, rekodkan jualan tunai dengan betul, dan pastikan invois serta bil yang belum dibayar disenaraikan. Kira stok anda dan catat apa-apa yang rosak atau tamat tempoh. Jika anda mempunyai peralatan, sahkan senarai apa yang dimiliki perniagaan.
+
+### Kumpulkan dokumen gaji dan berkanun
+Jika anda mengambil pekerja, sahkan rekod gaji, KWSP, PERKESO, SIP dan potongan cukai bulanan lengkap. Majikan biasanya mengeluarkan penyata cukai tahunan pekerja pada awal tahun baharu, dan penyata tahunan majikan perlu dikemukakan tidak lama selepas itu, menurut Lembaga Hasil Dalam Negeri Malaysia (LHDN). Tarikh dan borang berubah, jadi semak laman rasmi LHDN atau tanya akauntan anda.
+
+### Catat tarikh pemfailan anda sendiri
+Borang cukai pendapatan syarikat biasanya perlu dikemukakan beberapa bulan selepas tahun kewangannya berakhir, dan pemilik tunggal mengikut kitaran yang berbeza. Jika anda berdaftar untuk cukai jualan dan perkhidmatan, penyata mengikut jadual Jabatan Kastam Diraja Malaysia. Tulis setiap tarikh dalam kalendar anda, dan simpan resit serta dokumen sokongan dalam fail yang teratur untuk tempoh penyimpanan yang diperlukan.
+
+## 6. Tetapkan matlamat dan bajet mudah
+
+### Pilih dua atau tiga matlamat
+Tahan diri daripada menulis senarai panjang. Pilih matlamat yang boleh diukur, seperti menaikkan margin kasar dua mata, menambah lima puluh pelanggan berulang atau mengurangkan bayaran lewat separuh. Tulis setiap satu sebagai nombor dengan tarikh akhir, dan namakan seorang yang bertanggungjawab.
+
+### Bina bajet mudah
+Gunakan angka tahun lepas sebagai asas. Anggar jualan mengikut bulan, kemudian senaraikan kos tetap dan kos berubah, dan lihat apa yang tinggal. Tambah satu baris untuk simpanan atau penampan. Jika kos meningkat, seperti yang dijangka ramai perniagaan kecil Malaysia untuk 2027, rancang harga dan perbelanjaan berdasarkan itu dan bukan sekadar berharap.
+
+### Putuskan apa yang tidak akan anda lakukan
+Setiap persetujuan memerlukan masa dan wang. Tulis satu atau dua perkara yang akan anda tolak, seperti barisan produk bermargin rendah atau pasaran yang jauh.
+
+## 7. Rancang suku pertama
+
+### Petakan kalendar
+Senaraikan acara yang diketahui untuk Januari hingga Mac, termasuk persekolahan semula, Tahun Baharu Cina, Ramadan dan Hari Raya, bergantung pada tarikh tahun itu. Tandakan bila stok mesti dipesan dan bila cuti pekerja mungkin berlaku.
+
+### Rancang stok, kakitangan dan tunai
+Kira stok yang diperlukan untuk puncak pertama, siapa yang bertugas, dan berapa banyak tunai yang anda perlukan sebelum wang masuk. Jika bulan yang suntuk akan tiba, berbincang dengan pembekal lebih awal dan kejar invois tertunggak sekarang.
+
+### Sediakan satu promosi
+Pilih satu tawaran mudah untuk suku pertama dan putuskan bagaimana anda memberitahu pelanggan. Kecil dan awal lebih baik daripada besar dan lewat.
+
+## 8. Berterima kasih dan tetapkan pemeriksaan
+
+### Berterima kasih kepada pelanggan dan pembekal
+Mesej ringkas kepada pelanggan setia dan pembekal utama, ditulis dengan kata-kata anda sendiri, mengukuhkan hubungan. Sebut sesuatu yang khusus daripada tahun itu, seperti pesanan segera yang mereka bantu atau kelewatan yang mereka sabar menunggu.
+
+### Tukar matlamat kepada pemeriksaan bulanan
+Letakkan pemeriksaan lima belas minit dalam kalendar anda pada hari yang sama setiap bulan. Bandingkan kad skor dengan rancangan, catat satu perkara untuk dibaiki dan satu untuk diulang. Jika anda mahu pelanggan melihat butiran perniagaan terkini anda, anda boleh [membuat penyenaraian perniagaan percuma](/ms/signup) atau mengemas kini penyenaraian anda, dan [layari direktori](/ms) untuk idea dan pembekal yang mungkin.
+
+## Kesilapan lazim yang perlu dielakkan
+
+- **Hanya menyemak untung.** Tunai, stok dan wang tertunggak memberi gambaran lebih penuh, jadi sentiasa semak keempat-empatnya.
+- **Menetapkan terlalu banyak matlamat.** Sepuluh matlamat bermakna tiada satu pun siap. Kekalkan dua atau tiga yang boleh diukur.
+- **Membiarkan kerja dokumen hingga saat akhir.** Resit yang hilang dan catatan bank yang tidak sepadan sukar dibaiki dalam kesesakan sebelum tarikh akhir.
+
+## Di mana untuk bermula
+
+Mulakan kecil minggu ini. Tetapkan tarikh, cetak jualan bulanan dan baki bank anda, dan tulis kad skor lima hingga lapan angka anda. Kemudian luangkan satu jam untuk tiga soalan yang paling penting: apa yang paling laris, di mana tunai menjadi suntuk dan apa yang akan anda ubah. Sahkan tarikh cukai dan pemfailan dengan akauntan atau LHDN, dan tetapkan pemeriksaan bulanan pertama anda sebelum menutup buku tahun ini. Jika semakan menunjukkan lebih banyak masalah daripada yang dapat dibaiki sekali gus, pilih yang paling banyak menelan wang anda dan mulakan di situ. Kemajuan pada satu masalah sebenar mengatasi rancangan sempurna untuk sepuluh.`,
+        faqs: [
+          {
+            question: "Bagaimana melakukan semakan akhir tahun untuk perniagaan kecil saya di Malaysia?",
+            answer:
+              "Peruntukkan separuh hari, kumpulkan angka jualan, kos, tunai dan stok setahun, dan bandingkan dengan tahun lepas. Tanya apa yang berjaya dan tidak, semak pelanggan serta pekerja, kemudian tetapkan dua atau tiga matlamat boleh diukur dan bajet mudah untuk tahun baharu.",
+          },
+          {
+            question: "Apakah yang patut ada dalam senarai semak akhir tahun perniagaan kecil?",
+            answer:
+              "Padankan penyata bank, kira stok, senaraikan invois dan bil belum dibayar, semak rekod gaji dan berkanun, semak jualan dan margin mengikut bulan, semak pelanggan dan kos, serta catat tarikh cukai dan pemfailan. Akhiri dengan matlamat, bajet dan pemeriksaan bulanan.",
+          },
+          {
+            question: "Apakah angka yang perlu disemak pada akhir tahun?",
+            answer:
+              "Gunakan kad skor satu muka surat: jumlah jualan, untung kasar, kos utama, untung bersih, tunai di bank, wang hutang pelanggan dan kepada pembekal, serta pelanggan berulang. Gunakan kad skor yang sama setiap tahun supaya keputusan boleh dibandingkan.",
+          },
+          {
+            question: "Berapa lama semakan perniagaan akhir tahun mengambil masa?",
+            answer:
+              "Semakan pertama biasanya separuh hari jika rekod anda terkini, dan lebih lama jika anda perlu membina semula angka daripada penyata bank. Setelah anda menyimpan kad skor, semakan seterusnya jauh lebih singkat.",
+          },
+          {
+            question: "Bilakah tarikh akhir hujung tahun untuk perniagaan Malaysia?",
+            answer:
+              "Ia bergantung pada jenis perniagaan dan tahun kewangan anda. Majikan biasanya mengeluarkan penyata cukai pekerja pada awal tahun baharu, dan borang cukai syarikat perlu dikemukakan beberapa bulan selepas tahun kewangan tamat, menurut LHDN. Sahkan tarikh tepat dengan LHDN, JKDM atau akauntan anda.",
+          },
+          {
+            question: "Adakah saya perlukan akauntan untuk semakan akhir tahun?",
+            answer:
+              "Anda boleh menyemak jualan, kos, tunai dan matlamat sendiri, tetapi akauntan membantu dengan cukai, pemfailan berkanun dan penutupan buku dengan betul. Minta mereka mengesahkan tarikh pemfailan dan rekod yang patut anda simpan.",
+          },
+          {
+            question: "Bagaimana menetapkan matlamat tahun baharu untuk perniagaan kecil saya?",
+            answer:
+              "Pilih dua atau tiga matlamat yang boleh diukur, seperti menaikkan margin kasar dua mata atau mengurangkan bayaran lewat separuh. Tulis setiap satu sebagai nombor dengan tarikh akhir dan pemilik, kemudian pecahkan kepada pemeriksaan bulanan.",
+          },
+          {
+            question: "Berapa kerap saya patut menyemak perniagaan selepas semakan akhir tahun?",
+            answer:
+              "Pemeriksaan lima belas minit setiap bulan sudah memadai untuk kebanyakan perniagaan kecil. Bandingkan kad skor dengan rancangan, catat satu perkara untuk dibaiki dan satu untuk diulang, dan laraskan rancangan jika keadaan berubah.",
+          },
+        ],
+      },
+    },
+  },
 ];
