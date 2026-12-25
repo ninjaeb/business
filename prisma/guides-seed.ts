@@ -86023,4 +86023,482 @@ Mulakan kecil minggu ini. Tetapkan tarikh, cetak jualan bulanan dan baki bank an
       },
     },
   },
+  {
+    slug: "answering-business-phone-calls-professionally-in-malaysia",
+    title: "How to Answer Business Phone Calls Professionally in Malaysia",
+    seoTitle: "How to Answer Business Phone Calls Professionally (MY)",
+    seoDescription:
+      "How to answer business phone calls professionally in Malaysia: a simple greeting, call script, voicemail, business hours, missed calls and caller privacy.",
+    coverImage: {
+      file: "answering-business-phone-calls-professionally-in-malaysia-cover.webp",
+      mimeType: "image/webp",
+      alt: "A smiling woman in a white shirt holding a black corded phone handset to her ear and a desk phone in her other hand, beside a window and a green plant",
+      altTranslations: {
+        zh: "一位身穿白衬衫、面带微笑的女士一手把黑色有线电话听筒贴在耳边，另一手拿着座机，旁边是窗户和绿色植物",
+        ms: "Seorang wanita berkemeja putih tersenyum memegang gagang telefon berwayar hitam di telinga dan telefon meja di tangan lain, di sebelah tingkap dan pokok hijau",
+      },
+    },
+    contentImages: {
+      phone: {
+        file: "answering-business-phone-calls-professionally-in-malaysia-phone.webp",
+        mimeType: "image/webp",
+        alt: "A smiling woman in a white shirt leaning on a desk with a black corded phone at her ear, with an open folder in front of her and a colleague writing beside her",
+        altTranslations: {
+          zh: "一位身穿白衬衫、面带微笑的女士趴在桌上，耳边贴着黑色有线电话听筒，面前摊开一个文件夹，旁边有同事在书写",
+          ms: "Seorang wanita berkemeja putih tersenyum bersandar di meja dengan gagang telefon berwayar hitam di telinga, dengan fail terbuka di hadapannya dan seorang rakan sekerja menulis di sebelah",
+        },
+        after: "Write down the greeting, the five questions callers ask most often, the standard answers and the sentence for closing the call.",
+        afterTranslations: {
+          zh: "写下问候语、来电者最常问的五个问题、标准答案以及结束通话的句子。",
+          ms: "Tulis salam, lima soalan yang paling kerap ditanya pemanggil, jawapan standard dan ayat untuk menamatkan panggilan.",
+        },
+      },
+    },
+    excerpt:
+      "Answering business phone calls professionally in Malaysia takes a short script, a few habits and a plan for missed calls, not a call centre. This guide covers greetings, complaints, messages, voicemail, business hours, multilingual greetings, call logs and caller privacy.",
+    body: `To answer business phone calls professionally in Malaysia, pick up within three rings, greet with the time of day, your business name and your own name, and offer help. Listen without interrupting, repeat the key details, and end by saying what happens next. Use a short script, so every caller gets the same polite, clear experience.
+
+Malaysian customers chat on WhatsApp all day, yet a phone call still signals something important: a booking that cannot wait, a complaint, a large order or a nervous first-time buyer. How you handle that call often decides whether the customer stays. You do not need a call centre or expensive software. You need a simple script, a few habits and a clear plan for missed calls.
+
+This guide covers answering promptly, a greeting you can copy, handling complaints, taking messages and following up, voicemail and after-hours messages, sharing business hours and holiday closures honestly, multilingual greetings, call logging, caller privacy and reviewing missed calls. It is general information, not legal advice. Rules on personal data and call recording can change, so confirm them with the Personal Data Protection Department or a professional adviser.
+
+## 1. Answer promptly and clearly
+
+### Know why phone manners still matter
+A phone call usually comes from someone with a real and often urgent need. Customers who call are typically closer to buying, booking or complaining than those who browse online. A rude or rushed answer loses that customer, and a warm one earns a repeat buyer.
+
+### Pick up within three rings
+Common phone-skills guidance, including Malaysian university training material, recommends answering within about three rings. If you cannot answer, let someone else pick up or make sure the call goes to a proper voicemail. A phone that rings out unanswered tells the caller you are not open.
+
+### Prepare before you pick up
+Keep a pen, notepad or your booking system within reach, and smile before you speak, because callers can hear it. Lower background noise by turning down music, and step away from the counter for longer calls. If a customer is standing in front of you, say a quick "one moment please" and then give the caller your attention, rather than trying to serve both at once.
+
+## 2. Use a simple greeting and call script
+
+### Greet in three parts
+The standard greeting has three parts: a time-of-day greeting, your business name and your own name. For example, "Good morning, Sunrise Bakery, Aisyah speaking. How may I help you?" Choose wording that suits your customers and keep it the same for everyone on your team.
+
+### Write a one-page call script
+Write down the greeting, the five questions callers ask most often, the standard answers and the sentence for closing the call. A script is a framework, not a recording, so adapt the words to the caller while keeping the structure. It stops staff from forgetting key details, and it helps new hires sound confident on day one.
+
+### Close every call with the next step
+End by repeating what you agreed, such as the booking time or the callback you promised, and thank the caller by name. A closing line like "I will message you the quotation by five o'clock today" removes doubt.
+
+> Tip: Say the caller's name once near the start and once at the end. It shows you were listening, and it helps you remember who you spoke to.
+
+## 3. Handle complaints and difficult callers
+
+### Let the caller finish
+An angry caller often calms down once they feel heard. Do not interrupt, argue or defend yourself while they explain. Take brief notes of dates, names and what they want.
+
+### Apologise, then solve
+Say a sincere "I am sorry this happened", then explain what you will do and by when. Offer a fix inside your authority, and promise a callback if you need to check. Avoid blaming other staff or the customer.
+
+### Know when to escalate
+Decide in advance who handles refund requests, threats or abusive language. If a caller becomes abusive, you may calmly say you will end the call and offer to continue in writing. Record the conversation in your call log afterwards.
+
+## 4. Take messages and follow up
+
+### Capture the five details
+When the right person is not available, note the caller's name, number, business or order reference, the reason for the call and the best time to call back. Read the number back to avoid wrong digits.
+
+### Pass messages on quickly
+A message left on a scrap of paper often gets lost. Use a shared notebook, a group chat or a simple spreadsheet, and tell the person straight away. Include the time the call came in.
+
+### Follow up within the promised time
+If you say you will call back by noon, call by noon, even if the answer is "still checking". Reliable follow-up is one of the cheapest ways to look more professional than competitors, and it costs only a few minutes of discipline each day.
+
+## 5. Set up voicemail and after-hours messages
+
+### Record a short voicemail greeting
+Keep it under twenty seconds: your business name, a polite apology that nobody can answer, a request for name, number and reason, and a promise of when you will call back. Speak clearly and avoid background noise.
+
+### Prepare separate messages
+Have different greetings for regular hours, after hours and holiday closures, and for busy periods if you are often engaged. Update the holiday message before festive breaks such as Chinese New Year or Hari Raya, so callers know when you reopen. Remember to switch it back on the first working day.
+
+### Check voicemail on a schedule
+Check voicemail at least at the start of every day and after lunch, and return messages in the order they arrived. A voicemail unanswered for two days is a lost customer.
+
+## 6. Share business hours and closures honestly
+
+### Match your hours everywhere
+Make sure your phone greeting, website, social media and your listing on our directory all show the same business hours. Conflicting hours frustrate customers more than short hours do. Review all of them whenever your schedule changes, and ask staff to tell you if customers mention a mismatch.
+
+### Announce holiday and special closures early
+Post closure dates a week or two in advance and repeat them on the voicemail. State when you will be back and who customers can contact in an emergency.
+
+### Avoid promises you cannot keep
+Do not say "open until midnight" if the last staff member leaves at nine. Being honest about hours builds more trust than appearing generous.
+
+## 7. Use a dedicated number and multilingual greetings
+
+### Separate business and personal calls
+A dedicated business number, whether a second SIM, a landline or a virtual number, keeps personal calls out of work time and lets you hand the phone to a colleague. Put the number on your listing and your invoices.
+
+### Greet in the language your customers use
+Malaysian callers may prefer English, Bahasa Malaysia or Mandarin. Learn a short greeting and a polite closing line in each language your customers use, and switch to the caller's language when they start speaking it. If nobody on the team speaks a language, say so politely and offer a callback or a message instead.
+
+## 8. Log calls, protect privacy and review missed calls
+
+### Keep a simple call log
+Record the date, time, caller, reason and outcome for important calls, whether in a notebook or a spreadsheet. A log helps resolve disputes, spot repeated problems and prove that you followed up.
+
+### Protect caller privacy
+Treat names, phone numbers, addresses and order details as personal data. Share them only with staff who need them, do not read them out where others can hear, and store messages securely. If you record calls, tell callers at the start and explain why. Recording rules may change, so check the Personal Data Protection Department's guidance or ask a professional.
+
+### Review missed calls every week
+Once a week, count missed calls, note the busiest hours and call people back who were not reached. If many calls are missed at lunch, change the roster. If you want customers to find the correct number and hours, you can [create a free business listing](/en/signup) and [browse the directory](/en) to see how other local businesses present theirs.
+
+## Common mistakes to avoid
+
+- **Letting the phone ring out.** Callers rarely leave a message, so a missed call usually means a lost customer. Put a backup person or a proper voicemail in place.
+- **Answering with just "Hello?"** Without the business name, callers wonder whether they dialled correctly. Use the same three-part greeting every time.
+- **Promising a callback and forgetting.** A broken promise hurts more than not promising. Write every callback in a log and clear it daily.
+
+## Where to start
+
+Start with one improvement this week. Write your three-part greeting and your five most common answers on one page, and stick it next to the phone. Then record a short voicemail and an after-hours message, and make sure your business hours match everywhere online. Next week, add a call log and review your missed calls. Within a month, your team will sound consistent and your customers will notice. If a change feels like too much, begin with the greeting alone, because it is the first thing every caller hears and the easiest habit to build. Confirm any call-recording or personal-data rules with the official authority before you start recording.`,
+    faqs: [
+      {
+        question: "How do I answer business phone calls professionally?",
+        answer:
+          "Pick up within three rings, greet with the time of day, your business name and your name, then offer help. Listen without interrupting, repeat key details, and close by saying what happens next.",
+      },
+      {
+        question: "What is a good greeting for answering a business phone?",
+        answer:
+          "Use three parts: a time-of-day greeting, your business name and your name, for example \"Good morning, Sunrise Bakery, Aisyah speaking. How may I help you?\" Keep the wording the same across your team.",
+      },
+      {
+        question: "How many rings should I wait before answering a business call?",
+        answer:
+          "Aim to answer within about three rings. If nobody can pick up, divert the call to another person or to a proper voicemail so callers are not left ringing.",
+      },
+      {
+        question: "What should a business voicemail greeting say?",
+        answer:
+          "Keep it under twenty seconds: your business name, a polite apology that nobody can answer, a request for name, number and reason, and when you will call back. Record separate versions for after hours and holidays.",
+      },
+      {
+        question: "How do I handle an angry customer on the phone?",
+        answer:
+          "Let them finish without interrupting, apologise sincerely, then explain what you will do and by when. Offer a fix within your authority, promise a callback if you need to check, and escalate abuse or refund disputes to a named person.",
+      },
+      {
+        question: "What should I do about missed calls?",
+        answer:
+          "Return them as soon as you can, in the order received, and log them. Review missed calls weekly, look for busy hours and adjust the roster or add a backup person.",
+      },
+      {
+        question: "Can I record customer phone calls in Malaysia?",
+        answer:
+          "Recorded calls can contain personal data, so tell callers you are recording and why, and store recordings securely. The rules can change, so confirm with the Personal Data Protection Department or a professional adviser before you record.",
+      },
+      {
+        question: "What business hours information should I share with callers?",
+        answer:
+          "Share your regular hours, any holiday or special closures with the reopening date, and who to contact in an emergency. Keep the phone greeting, website, social media and directory listing consistent.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "如何在马来西亚专业地接听生意电话",
+        excerpt:
+          "在马来西亚专业地接听生意电话，只需要一份简短的话术、几个好习惯和应对漏接电话的方案，不需要呼叫中心。本指南涵盖问候语、处理投诉、留言、语音信箱、营业时间、多语问候、通话记录和来电者隐私。",
+        body: `在马来西亚专业地接听生意电话，要在响三声内接起，用问候语加上公司名称和您的姓名开场，并主动询问能否帮忙。认真听完不打断，重复关键细节，最后说明接下来会怎么做。用一份简短的话术，让每位来电者都得到同样礼貌、清晰的对待。
+
+马来西亚的顾客整天在 WhatsApp 上聊天，但一通电话仍然意味着重要的事：不能等的预订、投诉、大订单，或是紧张的新顾客。您如何处理这通电话，往往决定顾客是留下还是离开。您不需要呼叫中心或昂贵的软件，只需要一份简单的话术、几个好习惯和一个应对漏接电话的清楚方案。
+
+本指南涵盖及时接听、可直接套用的问候语、处理投诉、记录留言和跟进、语音信箱和下班后留言、诚实地告知营业时间和假期休业、多语问候、通话记录、来电者隐私以及检讨漏接电话。内容仅供一般参考，不构成法律意见。个人资料和通话录音的规定可能变动，请向个人资料保护局或专业顾问确认。
+
+## 1. 及时而清晰地接听
+
+### 了解电话礼仪为何仍然重要
+来电通常出自真实而往往紧急的需求。打电话来的顾客，通常比在网上浏览的人更接近购买、预订或投诉。粗鲁或匆忙的回应会失去这位顾客，温暖的回应则能赢得回头客。
+
+### 在三声内接起
+常见的电话技巧指南，包括马来西亚大学的培训教材，都建议在大约三声内接听。如果无法接听，请让同事接起，或确保电话转到正规的语音信箱。电话一直响而无人接听，等于告诉来电者您没有营业。
+
+### 接电话前先做好准备
+把笔、记事本或预订系统放在手边，开口前先微笑，因为来电者听得出来。调低音乐以减少背景噪音，较长的通话请离开柜台接听。如果有顾客正站在您面前，先说一声“请稍等”，再把注意力放在来电者身上，而不要同时应付两边。
+
+## 2. 使用简单的问候语和通话话术
+
+### 三段式问候
+标准问候语有三部分：时间问候、公司名称和您的姓名。例如：“早安，朝阳面包店，我是艾莎，请问有什么可以帮您？”选择适合您顾客的措辞，并让团队所有人都使用相同的说法。
+
+### 写一页纸的通话话术
+写下问候语、来电者最常问的五个问题、标准答案以及结束通话的句子。话术是框架，不是录音，所以在保持结构的同时，可以根据来电者调整用词。它能避免员工遗漏关键细节，也让新员工第一天就能显得自信。
+
+### 每通电话都以下一步作结
+结束时重复双方商定的事项，例如预订时间或您承诺的回电，并称呼来电者的姓名向其道谢。像“我今天五点前把报价单发给您”这样的结束语能消除疑虑。
+
+> 提示：在开头和结尾各说一次来电者的名字。这表示您在认真听，也有助于您记住和谁通过话。
+
+## 3. 处理投诉和难缠的来电者
+
+### 让对方把话说完
+愤怒的来电者一旦觉得被倾听，往往会平静下来。他们说明时不要打断、争辩或辩解。简要记下日期、姓名和对方的要求。
+
+### 先道歉，再解决
+真诚地说一句“很抱歉发生这样的事”，然后说明您会怎么做以及何时完成。提供您权限范围内的解决办法，需要查证的话就承诺回电。避免责怪其他员工或顾客。
+
+### 知道何时上报
+事先决定由谁处理退款要求、威胁或辱骂。如果来电者变得粗暴，您可以平静地表示将结束通话，并提议改用书面方式继续。事后把这次对话记在通话记录里。
+
+## 4. 记录留言并跟进
+
+### 记下五项资料
+当要找的人不在时，记下来电者的姓名、号码、公司或订单编号、来电原因，以及最适合回电的时间。把号码复述一遍以避免数字出错。
+
+### 尽快转达留言
+写在纸片上的留言很容易遗失。请使用共用的笔记本、群组聊天或简单的电子表格，并立刻告知当事人。记下来电的时间。
+
+### 在承诺的时间内跟进
+如果您说中午前回电，就在中午前回电，即使答案是“还在查”。可靠的跟进是让您比竞争对手更专业的最便宜方法之一，而且每天只需要几分钟的自律。
+
+## 5. 设置语音信箱和下班后留言
+
+### 录一段简短的语音信箱问候
+控制在二十秒以内：公司名称、无人接听的礼貌致歉、请对方留下姓名、号码和原因，以及您何时回电的承诺。说话清晰，避免背景噪音。
+
+### 准备不同的留言
+为正常营业时间、下班后和假期休业准备不同的问候语，如果您常常忙线，也可以再准备一个。在农历新年或开斋节等节日假期之前更新假期留言，让来电者知道您何时恢复营业。别忘了在第一个工作日改回来。
+
+### 定时检查语音信箱
+至少在每天开始时和午饭后检查语音信箱，并按先后顺序回复。一条两天无人回复的留言，就是一位流失的顾客。
+
+## 6. 诚实地告知营业时间和休业
+
+### 让各处的营业时间一致
+确保电话问候语、网站、社交媒体以及您在我们目录中的列表显示相同的营业时间。营业时间互相矛盾，比营业时间短更令顾客恼火。每当时间表变动就逐一检查，并请员工在顾客提到不一致时告知您。
+
+### 及早公布假期和特别休业
+提前一两个星期公布休业日期，并在语音信箱中重复。说明何时恢复营业，以及紧急情况下顾客可以联系谁。
+
+### 不要承诺做不到的事
+如果最后一位员工九点就离开，就不要说“营业到午夜”。诚实地说明营业时间，比显得慷慨更能建立信任。
+
+## 7. 使用专用号码和多语问候
+
+### 区分业务电话和私人电话
+专用的业务号码，无论是第二张 SIM 卡、座机还是虚拟号码，都能避免私人电话占用工作时间，也方便您把电话交给同事。把号码放在您的列表和发票上。
+
+### 用顾客使用的语言问候
+马来西亚的来电者可能偏好英语、马来语或华语。请为顾客使用的每一种语言学一句简短的问候语和礼貌的结束语，当来电者开始说某种语言时就切换过去。如果团队里没有人会某种语言，请礼貌地说明，并提议回电或留言。
+
+## 8. 记录通话、保护隐私并检讨漏接电话
+
+### 保留简单的通话记录
+为重要的电话记录日期、时间、来电者、原因和结果，用笔记本或电子表格都可以。记录有助于解决纠纷、发现重复出现的问题，并证明您确实跟进过。
+
+### 保护来电者的隐私
+把姓名、电话号码、地址和订单详情视为个人资料。只与需要的员工分享，不要在别人听得到的地方念出来，并妥善保存留言。如果您录音，请在开头告知来电者并说明原因。录音规定可能变动，请查看个人资料保护局的指引或请教专业人士。
+
+### 每周检讨漏接电话
+每周一次，统计漏接的电话，记下最忙的时段，并回电给没能接通的人。如果午饭时间漏接很多，就调整排班。如果您想让顾客找到正确的号码和营业时间，可以[创建免费的商家列表](/zh/signup)，并[浏览商家目录](/zh)，看看其他本地商家是如何展示的。
+
+## 要避免的常见错误
+
+- **让电话一直响。** 来电者很少会留言，所以漏接通常意味着失去一位顾客。请安排后备人员或正规的语音信箱。
+- **只说一声“喂？”来接听。** 没有公司名称，来电者会怀疑自己是否拨错号码。每次都使用同样的三段式问候。
+- **承诺回电却忘记。** 失信比不承诺伤害更大。把每个回电写进记录，并每天清理。
+
+## 从哪里开始
+
+本周只做一项改进。把您的三段式问候语和最常见的五个答案写在一页纸上，贴在电话旁边。然后录一段简短的语音信箱和下班后留言，并确保网上各处的营业时间一致。下周再加上通话记录并检讨漏接电话。一个月内，您的团队听起来会很一致，顾客也会注意到。如果觉得改动太多，就先从问候语开始，因为它是每位来电者最先听到的，也是最容易养成的习惯。开始录音之前，请向官方机构确认通话录音或个人资料的相关规定。`,
+        faqs: [
+          {
+            question: "如何专业地接听生意电话？",
+            answer:
+              "在三声内接起，用时间问候、公司名称和您的姓名开场，然后主动询问能否帮忙。认真听完不打断，重复关键细节，最后说明接下来会怎么做。",
+          },
+          {
+            question: "接听公司电话的好问候语是什么？",
+            answer:
+              "使用三部分：时间问候、公司名称和您的姓名，例如“早安，朝阳面包店，我是艾莎，请问有什么可以帮您？”让团队所有人使用同样的说法。",
+          },
+          {
+            question: "接听生意电话前应该等几声？",
+            answer:
+              "目标是在大约三声内接听。如果没有人能接，请把电话转给其他人或正规的语音信箱，以免来电者一直等候。",
+          },
+          {
+            question: "公司的语音信箱问候应该说什么？",
+            answer:
+              "控制在二十秒以内：公司名称、无人接听的礼貌致歉、请对方留下姓名、号码和原因，以及您何时回电。为下班后和假期分别录制不同的版本。",
+          },
+          {
+            question: "电话里遇到愤怒的顾客该怎么办？",
+            answer:
+              "让对方把话说完，不要打断，真诚道歉，然后说明您会怎么做以及何时完成。提供您权限范围内的解决办法，需要查证就承诺回电，并把辱骂或退款纠纷交给指定的人处理。",
+          },
+          {
+            question: "漏接电话该怎么处理？",
+            answer:
+              "尽快按先后顺序回电并记录。每周检讨漏接电话，找出忙碌时段，并调整排班或安排后备人员。",
+          },
+          {
+            question: "在马来西亚可以录下顾客的电话吗？",
+            answer:
+              "录音可能包含个人资料，所以请告知来电者正在录音及原因，并妥善保存录音。规定可能变动，录音前请向个人资料保护局或专业顾问确认。",
+          },
+          {
+            question: "应该向来电者提供哪些营业时间信息？",
+            answer:
+              "告知正常营业时间、任何假期或特别休业及恢复营业的日期，以及紧急情况下该联系谁。让电话问候语、网站、社交媒体和目录列表保持一致。",
+          },
+        ],
+      },
+      ms: {
+        title: "Cara Menjawab Panggilan Telefon Perniagaan Secara Profesional di Malaysia",
+        excerpt:
+          "Menjawab panggilan telefon perniagaan secara profesional di Malaysia memerlukan skrip ringkas, beberapa tabiat dan pelan untuk panggilan terlepas, bukan pusat panggilan. Panduan ini merangkumi salam, aduan, pesanan, mel suara, waktu operasi, salam pelbagai bahasa, log panggilan dan privasi pemanggil.",
+        body: `Untuk menjawab panggilan telefon perniagaan secara profesional di Malaysia, angkat dalam tiga deringan, beri salam mengikut waktu, sebut nama perniagaan dan nama anda, kemudian tawarkan bantuan. Dengar tanpa memotong, ulang butiran penting, dan akhiri dengan menyatakan apa yang akan berlaku seterusnya. Gunakan skrip ringkas supaya setiap pemanggil mendapat layanan yang sopan dan jelas.
+
+Pelanggan Malaysia berbual di WhatsApp sepanjang hari, namun panggilan telefon masih menandakan sesuatu yang penting: tempahan yang tidak boleh menunggu, aduan, pesanan besar atau pembeli baharu yang gugup. Cara anda mengendalikan panggilan itu sering menentukan sama ada pelanggan kekal. Anda tidak memerlukan pusat panggilan atau perisian mahal. Anda memerlukan skrip mudah, beberapa tabiat dan pelan yang jelas untuk panggilan terlepas.
+
+Panduan ini merangkumi menjawab dengan segera, salam yang boleh anda tiru, mengendalikan aduan, mengambil pesanan dan menyusul, mel suara dan mesej luar waktu operasi, berkongsi waktu operasi dan penutupan cuti dengan jujur, salam pelbagai bahasa, log panggilan, privasi pemanggil dan menyemak panggilan terlepas. Ini maklumat am, bukan nasihat undang-undang. Peraturan data peribadi dan rakaman panggilan boleh berubah, jadi sahkan dengan Jabatan Perlindungan Data Peribadi atau penasihat profesional.
+
+## 1. Jawab dengan segera dan jelas
+
+### Fahami mengapa adab telefon masih penting
+Panggilan telefon biasanya datang daripada seseorang yang mempunyai keperluan sebenar dan sering mendesak. Pelanggan yang menelefon biasanya lebih hampir untuk membeli, menempah atau mengadu berbanding mereka yang melayari dalam talian. Jawapan kasar atau tergesa-gesa menghilangkan pelanggan itu, manakala jawapan mesra memenangi pembeli berulang.
+
+### Angkat dalam tiga deringan
+Panduan kemahiran telefon yang lazim, termasuk bahan latihan universiti Malaysia, mengesyorkan menjawab dalam kira-kira tiga deringan. Jika anda tidak dapat menjawab, minta orang lain mengangkat atau pastikan panggilan masuk ke mel suara yang sempurna. Telefon yang berdering tanpa jawapan memberitahu pemanggil bahawa anda tidak dibuka.
+
+### Bersedia sebelum mengangkat
+Simpan pen, buku nota atau sistem tempahan dalam jangkauan, dan senyum sebelum bercakap kerana pemanggil boleh mendengarnya. Kurangkan bunyi latar dengan memperlahankan muzik, dan menjauhi kaunter untuk panggilan yang lebih panjang. Jika pelanggan sedang berdiri di hadapan anda, ucapkan "sebentar ya" dengan pantas dan kemudian beri perhatian kepada pemanggil, bukannya cuba melayan kedua-duanya serentak.
+
+## 2. Gunakan salam dan skrip panggilan yang mudah
+
+### Beri salam dalam tiga bahagian
+Salam standard mempunyai tiga bahagian: ucapan mengikut waktu, nama perniagaan dan nama anda. Contohnya, "Selamat pagi, Kedai Roti Mentari, Aisyah bercakap. Boleh saya bantu?" Pilih kata-kata yang sesuai dengan pelanggan anda dan kekalkan sama untuk semua ahli pasukan.
+
+### Tulis skrip panggilan satu muka surat
+Tulis salam, lima soalan yang paling kerap ditanya pemanggil, jawapan standard dan ayat untuk menamatkan panggilan. Skrip ialah kerangka, bukan rakaman, jadi sesuaikan kata-kata dengan pemanggil sambil mengekalkan strukturnya. Ia menghalang kakitangan terlupa butiran penting, dan membantu pekerja baharu kedengaran yakin pada hari pertama.
+
+### Akhiri setiap panggilan dengan langkah seterusnya
+Tamatkan dengan mengulang apa yang dipersetujui, seperti masa tempahan atau panggilan balik yang anda janjikan, dan ucap terima kasih dengan menyebut nama pemanggil. Ayat penutup seperti "Saya akan mesej sebut harga sebelum pukul lima hari ini" menghapuskan keraguan.
+
+> Petua: Sebut nama pemanggil sekali pada awal dan sekali pada akhir. Ia menunjukkan anda mendengar, dan membantu anda ingat siapa yang anda bercakap.
+
+## 3. Kendalikan aduan dan pemanggil yang sukar
+
+### Biarkan pemanggil habis bercakap
+Pemanggil yang marah sering tenang apabila mereka berasa didengari. Jangan memotong, berbalah atau mempertahankan diri semasa mereka menerangkan. Catat secara ringkas tarikh, nama dan apa yang mereka mahu.
+
+### Minta maaf, kemudian selesaikan
+Ucapkan "Saya minta maaf perkara ini berlaku" dengan ikhlas, kemudian terangkan apa yang akan anda lakukan dan bila. Tawarkan penyelesaian dalam bidang kuasa anda, dan janjikan panggilan balik jika perlu menyemak. Elakkan menyalahkan kakitangan lain atau pelanggan.
+
+### Tahu bila perlu merujuk kepada orang lain
+Tentukan lebih awal siapa yang mengendalikan permintaan bayaran balik, ugutan atau kata-kata kesat. Jika pemanggil menjadi kasar, anda boleh dengan tenang menyatakan anda akan menamatkan panggilan dan menawarkan untuk menyambung secara bertulis. Rekodkan perbualan itu dalam log panggilan selepas itu.
+
+## 4. Ambil pesanan dan menyusul
+
+### Catat lima butiran
+Apabila orang yang dicari tiada, catat nama pemanggil, nombor, perniagaan atau rujukan pesanan, sebab panggilan dan waktu terbaik untuk menelefon semula. Baca semula nombor itu untuk mengelakkan digit yang salah.
+
+### Sampaikan pesanan dengan cepat
+Pesanan yang ditinggalkan pada sehelai kertas sering hilang. Gunakan buku nota bersama, sembang kumpulan atau hamparan mudah, dan beritahu orang berkenaan serta-merta. Sertakan waktu panggilan masuk.
+
+### Menyusul dalam masa yang dijanjikan
+Jika anda berkata akan menelefon semula sebelum tengah hari, telefonlah sebelum tengah hari, walaupun jawapannya "masih menyemak". Susulan yang boleh dipercayai ialah salah satu cara paling murah untuk kelihatan lebih profesional daripada pesaing, dan ia hanya memerlukan beberapa minit disiplin setiap hari.
+
+## 5. Sediakan mel suara dan mesej luar waktu operasi
+
+### Rakam salam mel suara yang ringkas
+Kekalkan di bawah dua puluh saat: nama perniagaan, permohonan maaf yang sopan kerana tiada siapa dapat menjawab, permintaan nama, nombor dan sebab, serta janji bila anda akan menelefon balik. Bercakap dengan jelas dan elakkan bunyi latar.
+
+### Sediakan mesej berasingan
+Sediakan salam berbeza untuk waktu biasa, luar waktu operasi dan penutupan cuti, dan untuk waktu sibuk jika anda kerap sedang melayan orang lain. Kemas kini mesej cuti sebelum cuti perayaan seperti Tahun Baharu Cina atau Hari Raya, supaya pemanggil tahu bila anda dibuka semula. Ingat untuk menukarnya semula pada hari bekerja pertama.
+
+### Semak mel suara mengikut jadual
+Semak mel suara sekurang-kurangnya pada awal setiap hari dan selepas makan tengah hari, dan balas mesej mengikut susunan ia diterima. Mel suara yang tidak dijawab selama dua hari ialah pelanggan yang hilang.
+
+## 6. Kongsi waktu operasi dan penutupan dengan jujur
+
+### Samakan waktu operasi di semua tempat
+Pastikan salam telefon, laman web, media sosial dan penyenaraian anda dalam direktori kami menunjukkan waktu operasi yang sama. Waktu yang bercanggah lebih menjengkelkan pelanggan berbanding waktu yang pendek. Semak semuanya setiap kali jadual berubah, dan minta kakitangan memberitahu anda jika pelanggan menyebut ketidakpadanan.
+
+### Umumkan penutupan cuti dan khas lebih awal
+Siarkan tarikh penutupan seminggu atau dua minggu lebih awal dan ulanginya dalam mel suara. Nyatakan bila anda kembali dan siapa yang boleh dihubungi pelanggan dalam kecemasan.
+
+### Elakkan janji yang tidak dapat ditepati
+Jangan kata "buka hingga tengah malam" jika kakitangan terakhir pulang pada pukul sembilan. Kejujuran tentang waktu membina lebih banyak kepercayaan berbanding kelihatan pemurah.
+
+## 7. Gunakan nombor khas dan salam pelbagai bahasa
+
+### Asingkan panggilan perniagaan dan peribadi
+Nombor perniagaan khas, sama ada SIM kedua, talian tetap atau nombor maya, menjauhkan panggilan peribadi daripada waktu kerja dan membolehkan anda menyerahkan telefon kepada rakan sekerja. Letakkan nombor itu pada penyenaraian dan invois anda.
+
+### Beri salam dalam bahasa yang digunakan pelanggan
+Pemanggil Malaysia mungkin lebih suka bahasa Inggeris, Bahasa Malaysia atau Mandarin. Pelajari salam ringkas dan ayat penutup yang sopan dalam setiap bahasa yang digunakan pelanggan anda, dan beralih kepada bahasa pemanggil apabila mereka mula menggunakannya. Jika tiada sesiapa dalam pasukan yang bertutur dalam sesuatu bahasa, katakan dengan sopan dan tawarkan panggilan balik atau mesej.
+
+## 8. Log panggilan, lindungi privasi dan semak panggilan terlepas
+
+### Simpan log panggilan yang mudah
+Rekodkan tarikh, masa, pemanggil, sebab dan hasil untuk panggilan penting, sama ada dalam buku nota atau hamparan. Log membantu menyelesaikan pertikaian, mengesan masalah berulang dan membuktikan anda telah menyusul.
+
+### Lindungi privasi pemanggil
+Layan nama, nombor telefon, alamat dan butiran pesanan sebagai data peribadi. Kongsi hanya dengan kakitangan yang memerlukannya, jangan membacanya dengan kuat di tempat orang lain boleh mendengar, dan simpan mesej dengan selamat. Jika anda merakam panggilan, beritahu pemanggil pada awalnya dan terangkan sebabnya. Peraturan rakaman boleh berubah, jadi semak panduan Jabatan Perlindungan Data Peribadi atau minta nasihat profesional.
+
+### Semak panggilan terlepas setiap minggu
+Seminggu sekali, kira panggilan terlepas, catat waktu paling sibuk dan telefon semula mereka yang tidak dapat dihubungi. Jika banyak panggilan terlepas pada waktu makan tengah hari, ubah jadual syif. Jika anda mahu pelanggan menemui nombor dan waktu yang betul, anda boleh [membuat penyenaraian perniagaan percuma](/ms/signup) dan [layari direktori](/ms) untuk melihat bagaimana perniagaan tempatan lain mempersembahkannya.
+
+## Kesilapan lazim yang perlu dielakkan
+
+- **Membiarkan telefon berdering tanpa jawapan.** Pemanggil jarang meninggalkan mesej, jadi panggilan terlepas biasanya bermakna pelanggan hilang. Sediakan orang sandaran atau mel suara yang sempurna.
+- **Menjawab dengan hanya "Helo?"** Tanpa nama perniagaan, pemanggil tertanya-tanya sama ada mereka mendail nombor yang betul. Gunakan salam tiga bahagian yang sama setiap kali.
+- **Berjanji akan menelefon balik tetapi terlupa.** Janji yang dimungkiri lebih menyakitkan daripada tidak berjanji. Tulis setiap panggilan balik dalam log dan bersihkannya setiap hari.
+
+## Di mana untuk bermula
+
+Mulakan dengan satu penambahbaikan minggu ini. Tulis salam tiga bahagian anda dan lima jawapan paling biasa pada satu muka surat, dan lekatkan di sebelah telefon. Kemudian rakam mel suara ringkas dan mesej luar waktu operasi, dan pastikan waktu operasi anda sama di semua tempat dalam talian. Minggu depan, tambah log panggilan dan semak panggilan terlepas anda. Dalam sebulan, pasukan anda akan kedengaran konsisten dan pelanggan akan menyedarinya. Jika perubahan terasa terlalu banyak, mulakan dengan salam sahaja, kerana ia perkara pertama yang didengar setiap pemanggil dan tabiat paling mudah dibina. Sahkan sebarang peraturan rakaman panggilan atau data peribadi dengan pihak berkuasa rasmi sebelum anda mula merakam.`,
+        faqs: [
+          {
+            question: "Bagaimana menjawab panggilan telefon perniagaan secara profesional?",
+            answer:
+              "Angkat dalam tiga deringan, beri salam mengikut waktu, sebut nama perniagaan dan nama anda, kemudian tawarkan bantuan. Dengar tanpa memotong, ulang butiran penting dan akhiri dengan menyatakan apa yang berlaku seterusnya.",
+          },
+          {
+            question: "Apakah salam yang baik untuk menjawab telefon perniagaan?",
+            answer:
+              "Gunakan tiga bahagian: ucapan mengikut waktu, nama perniagaan dan nama anda, contohnya \"Selamat pagi, Kedai Roti Mentari, Aisyah bercakap. Boleh saya bantu?\" Kekalkan kata-kata yang sama untuk seluruh pasukan.",
+          },
+          {
+            question: "Berapa deringan sebelum saya patut menjawab panggilan perniagaan?",
+            answer:
+              "Sasarkan untuk menjawab dalam kira-kira tiga deringan. Jika tiada sesiapa dapat mengangkat, alihkan panggilan kepada orang lain atau mel suara yang sempurna supaya pemanggil tidak dibiarkan berdering.",
+          },
+          {
+            question: "Apakah yang patut ada dalam salam mel suara perniagaan?",
+            answer:
+              "Kekalkan di bawah dua puluh saat: nama perniagaan, permohonan maaf yang sopan kerana tiada siapa menjawab, permintaan nama, nombor dan sebab, serta bila anda akan menelefon balik. Rakam versi berasingan untuk luar waktu operasi dan cuti.",
+          },
+          {
+            question: "Bagaimana mengendalikan pelanggan yang marah di telefon?",
+            answer:
+              "Biarkan mereka habis bercakap tanpa dipotong, minta maaf dengan ikhlas, kemudian terangkan apa yang akan anda lakukan dan bila. Tawarkan penyelesaian dalam bidang kuasa anda, janjikan panggilan balik jika perlu menyemak, dan rujuk kata-kata kesat atau pertikaian bayaran balik kepada orang yang dinamakan.",
+          },
+          {
+            question: "Apakah yang perlu saya lakukan tentang panggilan terlepas?",
+            answer:
+              "Balas secepat mungkin mengikut susunan diterima dan catatkannya. Semak panggilan terlepas setiap minggu, cari waktu sibuk dan laraskan jadual atau tambah orang sandaran.",
+          },
+          {
+            question: "Bolehkah saya merakam panggilan telefon pelanggan di Malaysia?",
+            answer:
+              "Rakaman panggilan boleh mengandungi data peribadi, jadi beritahu pemanggil bahawa anda merakam dan sebabnya, dan simpan rakaman dengan selamat. Peraturan boleh berubah, jadi sahkan dengan Jabatan Perlindungan Data Peribadi atau penasihat profesional sebelum merakam.",
+          },
+          {
+            question: "Apakah maklumat waktu operasi yang patut dikongsi dengan pemanggil?",
+            answer:
+              "Kongsi waktu biasa, sebarang penutupan cuti atau khas beserta tarikh dibuka semula, dan siapa yang dihubungi dalam kecemasan. Pastikan salam telefon, laman web, media sosial dan penyenaraian direktori konsisten.",
+          },
+        ],
+      },
+    },
+  },
 ];

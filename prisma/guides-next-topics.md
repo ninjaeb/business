@@ -15,20 +15,7 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Professional Phone Calls, Voicemail and Business Hours for Small Businesses in Malaysia**
-   — Target search phrase: "how to answer business phone calls professionally" (also "business phone etiquette Malaysia").
-   Search evidence: WebSearch on 2026-12-25 returned many "how to answer the phone professionally" and
-   call-script guides for small businesses (Podium, Zonitel, ReceptionHQ, OpenPhone), but none for Malaysia.
-   Angle: why phone manners still matter even in a chat-first market,
-   answering promptly and clearly, a simple greeting and call script,
-   handling complaints and difficult callers, taking messages and
-   following up, voicemail and after-hours messages, sharing business
-   hours and holiday closures honestly, using a dedicated business
-   number, multilingual greetings, call logging, protecting caller
-   privacy (to hedge, confirm call-recording and data rules with the
-   relevant authority), and reviewing missed calls.
-
-2. **Paying Minimum Wage, Overtime and Public Holiday Pay Correctly in Malaysia**
+1. **Paying Minimum Wage, Overtime and Public Holiday Pay Correctly in Malaysia**
    — Target search phrase: "minimum wage Malaysia 2026 overtime public holiday pay for employers".
    Search evidence: WebSearch on 2026-12-25 returned many 2026 guides (Incorp, RinggitPlus, ASEAN Briefing,
    HRStacks, DataOn) on the RM1,700 minimum wage, overtime multipliers and holiday pay, and some already
@@ -39,3 +26,14 @@ Routine prompt for the full process). Each daily cycle:
    Act, payslip basics, employer cost on top of wages (EPF, SOCSO, EIS), part-time and hourly staff, and
    a simple monthly payroll check. Check it does not duplicate `payroll-basics-and-staff-scheduling-for-malaysian-smes`, `hiring-your-first-employee-in-malaysia-epf-socso-eis`
    or `employee-leave-and-public-holidays-in-malaysia`; focus on pay calculation.
+
+2. **Paying Yourself and Separating Personal and Business Money for Malaysian Business Owners**
+   — Target search phrase: "how to separate personal and business finances Malaysia" (also "how to pay yourself as a business owner Malaysia").
+   Search evidence: WebSearch on 2026-12-25 returned Malaysian bank and finance blogs (Alliance Bank, Hong Leong Bank,
+   RinggitPlus, Funding Societies, Xero Malaysia) on separating accounts and on owner drawings vs salary, director's fees
+   and dividends, but few that compare sole proprietor and Sdn Bhd side by side.
+   Angle: why mixing money causes problems, sole proprietor drawings vs Sdn Bhd salary, director's fees and dividends
+   (hedge: confirm tax treatment with LHDN or an accountant), setting a regular owner pay, a personal emergency fund,
+   avoiding director loans, simple monthly routine, and records to keep. Check it does not duplicate
+   `opening-a-business-bank-account-in-malaysia` or `bookkeeping-and-accounting-basics-for-malaysian-smes`;
+   focus on how the owner takes money out.
