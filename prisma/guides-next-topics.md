@@ -15,18 +15,11 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Year-End Review and Planning for the New Year for Malaysian SMEs**
-   — Why a short year-end review pays off, gathering the year's numbers
-   (sales, margins, costs, cash), reviewing customers, products and
-   staff, what worked and what did not, setting a small number of clear
-   goals and a simple budget for the new year, planning stock, staffing
-   and cash for the first quarter, tidying records and paperwork before
-   year-end deadlines (to hedge, confirm tax, accounts and filing
-   dates with an accountant or the relevant authority), thanking the
-   team and customers, and turning the plan into monthly checkpoints.
-
-2. **Professional Phone Calls, Voicemail and Business Hours for Small Businesses in Malaysia**
-   — Why phone manners still matter even in a chat-first market,
+1. **Professional Phone Calls, Voicemail and Business Hours for Small Businesses in Malaysia**
+   — Target search phrase: "how to answer business phone calls professionally" (also "business phone etiquette Malaysia").
+   Search evidence: WebSearch on 2026-12-25 returned many "how to answer the phone professionally" and
+   call-script guides for small businesses (Podium, Zonitel, ReceptionHQ, OpenPhone), but none for Malaysia.
+   Angle: why phone manners still matter even in a chat-first market,
    answering promptly and clearly, a simple greeting and call script,
    handling complaints and difficult callers, taking messages and
    following up, voicemail and after-hours messages, sharing business
@@ -34,3 +27,15 @@ Routine prompt for the full process). Each daily cycle:
    number, multilingual greetings, call logging, protecting caller
    privacy (to hedge, confirm call-recording and data rules with the
    relevant authority), and reviewing missed calls.
+
+2. **Paying Minimum Wage, Overtime and Public Holiday Pay Correctly in Malaysia**
+   — Target search phrase: "minimum wage Malaysia 2026 overtime public holiday pay for employers".
+   Search evidence: WebSearch on 2026-12-25 returned many 2026 guides (Incorp, RinggitPlus, ASEAN Briefing,
+   HRStacks, DataOn) on the RM1,700 minimum wage, overtime multipliers and holiday pay, and some already
+   discuss a further increase announced for 2027 (hedge; confirm on the Labour Department / Ministry of
+   Human Resources pages).
+   Angle: what the minimum wage covers and what it does not (allowances), how to work out hourly and
+   daily rates, overtime on normal days, rest days and public holidays, who is covered by the Employment
+   Act, payslip basics, employer cost on top of wages (EPF, SOCSO, EIS), part-time and hourly staff, and
+   a simple monthly payroll check. Check it does not duplicate `payroll-basics-and-staff-scheduling-for-malaysian-smes`, `hiring-your-first-employee-in-malaysia-epf-socso-eis`
+   or `employee-leave-and-public-holidays-in-malaysia`; focus on pay calculation.
