@@ -86501,4 +86501,491 @@ Mulakan dengan satu penambahbaikan minggu ini. Tulis salam tiga bahagian anda da
       },
     },
   },
+  {
+    slug: "paying-minimum-wage-overtime-and-public-holiday-pay-in-malaysia",
+    title: "Minimum Wage in Malaysia (2026): Paying Overtime and Public Holiday Pay Correctly",
+    seoTitle: "Minimum Wage Malaysia 2026: Overtime and Holiday Pay Guide",
+    seoDescription:
+      "Minimum wage Malaysia 2026 explained: RM1,700 basic pay, hourly rates, overtime, rest-day and public holiday pay, and what to expect from the 2027 rise.",
+    coverImage: {
+      file: "paying-minimum-wage-overtime-and-public-holiday-pay-in-malaysia-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman in a cream top and linen apron working behind a wooden counter in a dimly lit cafe, lit by a small lamp, with mugs hanging on the wall",
+      altTranslations: {
+        zh: "一位身穿米白上衣和亚麻围裙的女士在光线昏暗的咖啡馆木质柜台后工作，一盏小灯照亮她，墙上挂着马克杯",
+        ms: "Seorang wanita berbaju krim dan apron linen bekerja di sebalik kaunter kayu di kafe yang malap, disinari lampu kecil, dengan mug tergantung di dinding",
+      },
+    },
+    contentImages: {
+      talk: {
+        file: "paying-minimum-wage-overtime-and-public-holiday-pay-in-malaysia-talk.webp",
+        mimeType: "image/webp",
+        alt: "A smiling woman with a lanyard in a striped shirt and black coat talking with a man in glasses and a navy jacket in a bright office kitchen",
+        altTranslations: {
+          zh: "一位挂着工作证带、身穿条纹衬衫和黑色外套的微笑女士，在明亮的办公室茶水间与一位戴眼镜、穿藏青色外套的男士交谈",
+          ms: "Seorang wanita tersenyum dengan tali lanyard, berbaju belang dan kot hitam berbual dengan lelaki berkaca mata dan berjaket biru tua di dapur pejabat yang cerah",
+        },
+        after: "A common method divides the monthly wage by 26 to get the daily rate, then divides by the normal daily hours to get the hourly rate.",
+        afterTranslations: {
+          zh: "常见的方法是把月薪除以 26 得出日薪，再除以每日正常工时得出时薪。",
+          ms: "Kaedah lazim membahagikan gaji bulanan dengan 26 untuk mendapatkan kadar harian, kemudian membahagikan dengan waktu kerja harian biasa untuk kadar sejam.",
+        },
+      },
+    },
+    excerpt:
+      "The minimum wage in Malaysia is RM1,700 a month, but many small employers slip up on allowances, hourly rates and overtime. This guide explains what the minimum covers, how to calculate rates, how overtime, rest-day and public holiday pay work, and how to prepare for the announced 2027 rise.",
+    body: `The minimum wage in Malaysia is RM1,700 a month, for employers of every size since 1 August 2025. Meet it with basic wages alone, not allowances, and pay overtime, rest-day and holiday work at the higher Employment Act 1955 rates. A rise to RM2,000 is announced for June 2027, so confirm details with the Ministry of Human Resources.
+
+Many small employers are caught out not by the headline figure but by the details: whether an allowance counts, how to turn a monthly wage into an hourly rate, and what to pay when someone works on a Sunday or a public holiday. Labour Department inspections have already found employers breaching the order, and penalties can be heavy. A short, repeatable check each month prevents most problems.
+
+This guide explains what the minimum wage covers, how to check your basic pay, how to calculate hourly and daily rates, how overtime, rest-day and public holiday pay work, who is covered, the costs on top of wages, how to pay part-time and hourly staff, how to prepare for the 2027 change and a simple monthly payroll check. It is general information, not legal advice. Rates, formulas and coverage can change, so confirm them with the Labour Department or the Ministry of Human Resources.
+
+## 1. Know what the minimum wage covers
+
+### Understand the current rate and who it covers
+Under the Minimum Wages Order 2024, the rate is RM1,700 a month, which sources commonly convert to about RM8.72 an hour. It took effect on 1 February 2025 for larger employers and was extended to the smallest employers, including those with fewer than five staff, from 1 August 2025. It also covers non-citizen staff and contract apprentices. Domestic workers remain outside the order.
+
+### Count only basic wages
+The minimum must be met by basic wages alone. Allowances, bonuses, commissions and overtime payments cannot be counted towards it. If basic pay is RM1,500 and you add a RM200 transport allowance, you are still below the minimum, so move the amount into the basic wage.
+
+### Remember the penalty
+Employers who fail to pay can face fines of up to RM10,000 per affected worker under the National Wages Consultative Council Act 2011, according to news reports of Labour Department enforcement. Back pay may also be owed. Treat compliance as a basic cost of employing people, and build it into your prices from the start rather than discovering the gap during an inspection.
+
+## 2. Check your basic pay
+
+### Compare each person with the minimum
+List every employee, their basic monthly wage and their allowances. Highlight anyone whose basic wage is below RM1,700 for a full month. Include part-timers by converting their pay to an hourly rate, as explained below.
+
+### Look for hidden shortfalls
+Check deductions, unpaid hours and meal breaks that are treated as work. A worker who has to stay until closing without pay, or whose training time is unpaid, may effectively earn less than the minimum.
+
+### Keep proof
+Keep contracts, payslips and attendance records. If an officer asks, clear records show you pay correctly, and they protect you if an employee disputes the amount.
+
+## 3. Calculate hourly and daily rates
+
+### Find the ordinary rate of pay
+A common method divides the monthly wage by 26 to get the daily rate, then divides by the normal daily hours to get the hourly rate. For RM1,700, that gives about RM65.38 a day and roughly RM8.17 an hour on an eight-hour day. Some sources show RM8.72 because they use a different weekly-hours formula, so check the exact method with the Labour Department.
+
+### Write the method down
+Choose the formula your payroll will use, write it in your staff handbook and use it every month. Using one method consistently avoids arguments and makes your payslips easy to explain.
+
+### Recalculate when pay changes
+Every raise or allowance change affects the hourly rate. Update your payroll sheet whenever a wage changes, and again when the minimum wage changes in 2027. A raise that looks small on a payslip can add up once overtime and contributions are recalculated.
+
+## 4. Pay overtime, rest days and public holidays
+
+### Overtime on a normal working day
+Commonly cited rates are 1.5 times the hourly rate for overtime on a normal working day. With an hourly rate of RM8.17, an hour of overtime would be about RM12.26. Overtime should be agreed and recorded, so staff and managers know it was worked.
+
+### Work on a rest day
+Work on a weekly rest day is generally paid at higher rates than normal days, and hours beyond the normal day are paid at about twice the hourly rate. The exact rules differ for monthly-paid, daily-paid and hourly-paid staff, so check the Employment Act 1955 or ask the Labour Department.
+
+### Work on a public holiday
+Public holiday work is paid at higher rates still. Commonly cited figures are two days' wages for normal hours worked on a public holiday, plus holiday pay, and three times the hourly rate for overtime hours. Confirm the exact formula for your type of staff before running payroll.
+
+> Tip: Put the pay rule for each type of day, with an example in ringgit, on one page next to your timesheet. Staff and managers will stop guessing, and mistakes drop quickly.
+
+## 5. Know who the Employment Act covers
+
+### Check the salary and job-type limits
+Under the amended Employment Act 1955, protections such as overtime pay generally apply to employees earning RM4,000 a month or less, and to manual workers regardless of pay. Staff above the limit may have different arrangements set by contract. Check the current coverage with the Ministry of Human Resources.
+
+### Treat all staff fairly in writing
+Even where the Act does not apply, a clear written contract that states wages, hours and overtime protects both sides. Do not rely on verbal promises, and give each employee a signed copy.
+
+### Keep up with changes
+The Act and its schedules have been amended in recent years, and further changes are possible. Subscribe to Labour Department updates, or ask your accountant or payroll provider to alert you.
+
+## 6. Add the costs on top of wages
+
+### Budget for EPF, SOCSO and EIS
+Employers pay contributions to the Employees Provident Fund, the Social Security Organisation (SOCSO) and the Employment Insurance System (EIS) on top of wages. Rates and wage ceilings change, so check the current tables on the official sites. A common estimate is that a minimum-wage worker costs noticeably more than RM1,700 a month once contributions are added.
+
+### Include leave and other benefits
+Paid leave, public holidays, sick leave and any bonuses are part of the true cost of a worker. Include them when you price your products and plan your cash.
+
+### Pay on time
+Pay wages and statutory contributions by their due dates. Late payment can bring penalties, and it quickly damages trust with staff.
+
+## 7. Pay part-time and hourly staff correctly
+
+### Use the hourly rate for part-timers
+Convert the minimum wage to an hourly equivalent and make sure every part-timer earns at least that for each hour worked. Record start and finish times, because short shifts add up.
+
+### Include all working time
+Count briefing time, setting up, cleaning and waiting time if staff must stay at work. Unrecorded time is where shortfalls usually hide.
+
+### Put terms in writing
+Give each part-timer a short contract showing the rate, the days and hours, and how overtime works. If you want to reach reliable local workers, you can [create a free business listing](/en/signup) and show your shop's hours, or [browse the directory](/en) to see how similar businesses present themselves.
+
+## 8. Prepare for 2027 and run a monthly check
+
+### Plan for the June 2027 change
+The government announced in Budget 2027 that the minimum wage will rise to RM2,000 from June 2027, with reports of an exemption for some micro, small and medium enterprises based on annual sales. The exact conditions were still being finalised when this guide was written, so check the Ministry of Human Resources before relying on them, and keep in mind that the exemption concerns the new rate, not the current RM1,700 floor. Work out now what the higher rate would cost.
+
+### Run a five-step monthly payroll check
+Each month, confirm basic pay against the minimum, check overtime and holiday hours, calculate pay with your set formula, add statutory contributions, and keep a copy of each payslip. Ten minutes a month saves expensive corrections later.
+
+### Review prices and rosters
+If wage costs rise, review your prices, rosters and productivity together, rather than cutting hours or pay below the legal level.
+
+## Common mistakes to avoid
+
+- **Counting allowances towards the minimum.** The minimum must be met by basic wages alone, so move allowances into basic pay where needed.
+- **Ignoring unrecorded hours.** Unpaid setup, cleaning and waiting time can push real pay below the minimum, so record all working time.
+- **Using different formulas each month.** Pick one method for rates and overtime, write it down and apply it consistently.
+
+## Where to start
+
+Start with a one-hour audit this week. List every employee, their basic wage and allowances, and compare each against RM1,700. Choose your hourly-rate formula and write it on a one-page rate sheet with an overtime example. Then check the Labour Department's pages for the current rules, and mark June 2027 in your calendar so the higher rate does not surprise you. If you are unsure about any figure, ask an accountant or the Labour Department before you pay.`,
+    faqs: [
+      {
+        question: "What is the minimum wage in Malaysia in 2026?",
+        answer:
+          "The minimum wage is RM1,700 a month under the Minimum Wages Order 2024, and since 1 August 2025 it applies to employers of every size. A rise to RM2,000 has been announced for June 2027, so confirm details with the Ministry of Human Resources.",
+      },
+      {
+        question: "Do allowances count towards the minimum wage in Malaysia?",
+        answer:
+          "No. The minimum must be met by basic wages alone. Allowances, bonuses, commissions and overtime payments cannot be counted, so move allowances into basic pay if basic pay is below RM1,700.",
+      },
+      {
+        question: "How do I calculate the hourly rate from a monthly salary in Malaysia?",
+        answer:
+          "A common method divides the monthly wage by 26 for the daily rate, then by the normal daily hours. For RM1,700 that is about RM65.38 a day and roughly RM8.17 an hour on an eight-hour day. Confirm the exact formula with the Labour Department.",
+      },
+      {
+        question: "How much is overtime pay in Malaysia?",
+        answer:
+          "Commonly cited rates are 1.5 times the hourly rate on a normal working day, about two times on a rest day for hours beyond the normal day, and three times on a public holiday for overtime hours. Check the Employment Act 1955 for your type of staff.",
+      },
+      {
+        question: "Who is covered by overtime pay under the Employment Act 1955?",
+        answer:
+          "Overtime protections generally apply to employees earning RM4,000 a month or less, and to manual workers regardless of pay. Check current coverage with the Ministry of Human Resources.",
+      },
+      {
+        question: "What is the penalty for not paying the minimum wage in Malaysia?",
+        answer:
+          "News reports on Labour Department enforcement cite fines of up to RM10,000 per affected worker under the National Wages Consultative Council Act 2011, and back pay may be owed. Confirm current penalties with the Labour Department.",
+      },
+      {
+        question: "Do I have to pay the minimum wage to part-time workers?",
+        answer:
+          "Yes. Convert the minimum wage to an hourly equivalent and make sure each part-timer earns at least that for every hour worked, including setup, cleaning and waiting time if they must stay at work.",
+      },
+      {
+        question: "Will the minimum wage go up to RM2,000 in 2027?",
+        answer:
+          "Budget 2027 announced a rise from RM1,700 to RM2,000 from June 2027, with reported exemptions for some micro, small and medium enterprises based on annual sales. The conditions were still being finalised, so check the Ministry of Human Resources.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "马来西亚最低工资（2026）：正确支付加班和公共假期工资",
+        excerpt:
+          "马来西亚的最低工资是每月 RM1,700，但许多小雇主在津贴、时薪和加班上出错。本指南说明最低工资涵盖什么，如何计算费率，加班、休息日和公共假期工资如何运作，以及如何为已宣布的 2027 年调整做准备。",
+        body: `马来西亚的最低工资是每月 RM1,700，自 2025 年 8 月 1 日起适用于所有规模的雇主。请只用基本工资来达标，不能用津贴凑数，并按 1955 年雇佣法令的较高费率支付加班、休息日和公共假期工作的工资。已宣布将在 2027 年 6 月调高至 RM2,000，请向人力资源部确认详情。
+
+许多小雇主出问题，不是因为最低工资这个数字，而是细节：津贴算不算、月薪如何换算成时薪，以及员工在星期日或公共假期上班时该付多少。劳工局的巡查已经发现有雇主违反规定，罚则可能很重。每月做一次简短而固定的核对，就能避免大多数问题。
+
+本指南说明最低工资涵盖什么，如何核对基本工资，如何计算时薪和日薪，加班、休息日和公共假期工资如何运作，谁受到保障，工资之外的成本，如何支付兼职和计时员工，如何为 2027 年的变动做准备，以及一个简单的每月薪资核对。内容仅供一般参考，不构成法律意见。费率、公式和适用范围可能变动，请向劳工局或人力资源部确认。
+
+## 1. 了解最低工资涵盖什么
+
+### 了解现行费率和适用对象
+根据《2024 年最低工资令》，费率为每月 RM1,700，一般资料将其换算为约每小时 RM8.72。它于 2025 年 2 月 1 日对较大的雇主生效，并自 2025 年 8 月 1 日起扩大到最小的雇主，包括员工少于五人的雇主。它也涵盖非公民员工和合约学徒。家庭佣工仍不在该令范围内。
+
+### 只计算基本工资
+最低工资必须单靠基本工资达到。津贴、花红、佣金和加班费都不能算进去。如果基本工资是 RM1,500，再加 RM200 交通津贴，仍然低于最低工资，所以要把这笔钱并入基本工资。
+
+### 记住罚则
+根据有关劳工局执法的新闻报道，未支付最低工资的雇主，可根据《2011 年国家工资咨询理事会法令》，每名受影响的员工被罚款最高 RM10,000。雇主也可能需要补发工资。请把守法视为雇用员工的基本成本，从一开始就把它计入售价，而不是在巡查时才发现缺口。
+
+## 2. 核对基本工资
+
+### 逐一对照最低工资
+列出每位员工、其每月基本工资和津贴。标出整月基本工资低于 RM1,700 的人。兼职员工请按下文所述换算成时薪后再对照。
+
+### 找出隐藏的差额
+检查扣款、未付工时，以及被视为工作的用餐时间。如果员工必须无偿留到打烊，或培训时间没有付薪，实际收入可能低于最低工资。
+
+### 保留证明
+保存合约、薪资单和考勤记录。如果官员查问，清楚的记录能证明您支付无误，也能在员工对金额有争议时保护您。
+
+## 3. 计算时薪和日薪
+
+### 找出正常工资率
+常见的方法是把月薪除以 26 得出日薪，再除以每日正常工时得出时薪。以 RM1,700 计算，日薪约 RM65.38，按每天八小时算时薪约 RM8.17。有些资料显示 RM8.72，是因为采用了不同的每周工时公式，所以请向劳工局确认确切的计算方法。
+
+### 把方法写下来
+选定薪资使用的公式，写进员工手册，并每月沿用。始终使用同一种方法能避免争执，也让薪资单容易解释。
+
+### 工资变动时重新计算
+每次加薪或津贴变动都会影响时薪。每当工资变动，以及 2027 年最低工资调整时，都要更新您的薪资表。看似很小的加薪，在重新计算加班和供款后，金额可能累积起来。
+
+## 4. 支付加班、休息日和公共假期工资
+
+### 正常工作日的加班
+常被引用的费率是正常工作日加班按时薪的 1.5 倍。以时薪 RM8.17 计，加班一小时约为 RM12.26。加班应事先同意并记录下来，让员工和经理都知道确实做过。
+
+### 休息日工作
+每周休息日的工作，一般按高于平日的费率支付，超过正常工时的部分约按时薪的两倍支付。具体规定因月薪、日薪和时薪员工而异，请查阅 1955 年雇佣法令或询问劳工局。
+
+### 公共假期工作
+公共假期工作的费率更高。常被引用的数字是：公共假期正常工时按两天工资加假日工资计算，加班时数按时薪的三倍计算。在发放薪资前，请针对您员工的类别确认确切的公式。
+
+> 提示：把每种日子的薪资规则连同一个令吉的例子写在一页纸上，放在考勤表旁边。员工和经理就不会再靠猜测，错误也会迅速减少。
+
+## 5. 了解雇佣法令涵盖谁
+
+### 检查薪资和工作类别的限制
+根据修订后的 1955 年雇佣法令，加班费等保障一般适用于月薪 RM4,000 或以下的员工，以及不论薪资多少的体力工作者。超过限额的员工，可能依合约另有安排。请向人力资源部确认现行的适用范围。
+
+### 以书面公平对待所有员工
+即使法令不适用，一份清楚写明工资、工时和加班的书面合约也能保护双方。不要依赖口头承诺，并让每位员工拿到一份签名的副本。
+
+### 留意变动
+该法令及其附表近年来经过修订，日后可能还有变动。请订阅劳工局的最新消息，或请会计师或薪资服务商提醒您。
+
+## 6. 加上工资以外的成本
+
+### 为 EPF、SOCSO 和 EIS 编列预算
+雇主除了工资之外，还要向雇员公积金局（EPF）、社会保险机构（SOCSO）和就业保险制度（EIS）缴纳供款。费率和工资上限会变动，请查看官方网站上的最新表格。一般估计，加上供款后，一名最低工资员工的成本明显高于每月 RM1,700。
+
+### 计入假期和其他福利
+带薪假、公共假期、病假和任何花红，都是一名员工真实成本的一部分。为产品定价和规划现金时，请把它们算进去。
+
+### 准时付款
+请在到期日前支付工资和法定供款。迟付可能招致罚款，也会迅速损害员工的信任。
+
+## 7. 正确支付兼职和计时员工
+
+### 对兼职员工使用时薪
+把最低工资换算成时薪，确保每位兼职员工每工作一小时至少赚到这个数目。请记录上下班时间，因为短班次累积起来数目不小。
+
+### 计入所有工作时间
+如果员工必须留在工作场所，请把简报、准备、清洁和等候时间都计算在内。没有记录的时间，正是差额最常藏身之处。
+
+### 条款要写下来
+给每位兼职员工一份简短的合约，写明薪资率、工作日和工时，以及加班如何计算。如果您想接触可靠的本地员工，可以[创建免费的商家列表](/zh/signup)并展示店铺的营业时间，或[浏览商家目录](/zh)，看看类似的商家是如何展示自己的。
+
+## 8. 为 2027 年做准备并进行每月核对
+
+### 为 2027 年 6 月的变动做规划
+政府在 2027 年财政预算案中宣布，最低工资将从 2027 年 6 月起调高至 RM2,000，并有报道称，部分按年销售额划分的微型、小型和中型企业可获豁免。撰写本指南时，具体条件仍在敲定中，所以请在依赖之前向人力资源部确认，并记住该豁免涉及的是新费率，而不是目前的 RM1,700 底线。现在就算算较高的费率会花多少钱。
+
+### 每月做五步薪资核对
+每个月，对照最低工资确认基本工资，检查加班和假日工时，用您选定的公式计算工资，加上法定供款，并保留每张薪资单的副本。每月花十分钟，可省下日后昂贵的更正。
+
+### 检讨价格和排班
+如果工资成本上升，请把价格、排班和生产力放在一起检讨，而不是把工时或薪资削减到法定水平以下。
+
+## 要避免的常见错误
+
+- **把津贴算进最低工资。** 最低工资必须单靠基本工资达到，必要时把津贴并入基本工资。
+- **忽略没有记录的工时。** 无偿的准备、清洁和等候时间，可能让实际收入低于最低工资，所以要记录所有工作时间。
+- **每月使用不同的公式。** 为费率和加班选定一种方法，写下来并一致地使用。
+
+## 从哪里开始
+
+本周先做一次一小时的审查。列出每位员工、其基本工资和津贴，并逐一对照 RM1,700。选定您的时薪公式，写在一页纸的费率表上，并附一个加班的例子。然后查看劳工局网页上的现行规定，并在日历上标出 2027 年 6 月，让较高的费率不至于令您措手不及。如果对任何数字不确定，请在发薪前询问会计师或劳工局。`,
+        faqs: [
+          {
+            question: "2026 年马来西亚的最低工资是多少？",
+            answer:
+              "根据《2024 年最低工资令》，最低工资为每月 RM1,700，自 2025 年 8 月 1 日起适用于所有规模的雇主。已宣布 2027 年 6 月起调高至 RM2,000，请向人力资源部确认详情。",
+          },
+          {
+            question: "津贴可以算进马来西亚的最低工资吗？",
+            answer:
+              "不可以。最低工资必须单靠基本工资达到。津贴、花红、佣金和加班费都不能计算在内，所以如果基本工资低于 RM1,700，请把津贴并入基本工资。",
+          },
+          {
+            question: "在马来西亚如何从月薪计算时薪？",
+            answer:
+              "常见的方法是把月薪除以 26 得出日薪，再除以每日正常工时。以 RM1,700 计，日薪约 RM65.38，按每天八小时算时薪约 RM8.17。请向劳工局确认确切的公式。",
+          },
+          {
+            question: "马来西亚的加班费是多少？",
+            answer:
+              "常被引用的费率是：正常工作日按时薪 1.5 倍，休息日超过正常工时的部分约两倍，公共假期的加班时数三倍。请根据您员工的类别查阅 1955 年雇佣法令。",
+          },
+          {
+            question: "1955 年雇佣法令下，谁享有加班费保障？",
+            answer:
+              "加班等保障一般适用于月薪 RM4,000 或以下的员工，以及不论薪资多少的体力工作者。请向人力资源部确认现行适用范围。",
+          },
+          {
+            question: "在马来西亚不支付最低工资有什么罚则？",
+            answer:
+              "有关劳工局执法的新闻报道提到，根据《2011 年国家工资咨询理事会法令》，每名受影响的员工最高可罚款 RM10,000，并可能需要补发工资。请向劳工局确认现行罚则。",
+          },
+          {
+            question: "兼职员工也必须支付最低工资吗？",
+            answer:
+              "必须。把最低工资换算成时薪，确保每位兼职员工每工作一小时至少赚到这个数目，如果必须留在工作场所，准备、清洁和等候时间也要计算在内。",
+          },
+          {
+            question: "最低工资会在 2027 年调高到 RM2,000 吗？",
+            answer:
+              "2027 年财政预算案宣布，最低工资将从 2027 年 6 月起由 RM1,700 调高至 RM2,000，并有报道称部分按年销售额划分的微型、小型和中型企业可获豁免。条件仍在敲定中，请向人力资源部确认。",
+          },
+        ],
+      },
+      ms: {
+        title: "Gaji Minimum di Malaysia (2026): Membayar Kerja Lebih Masa dan Cuti Umum dengan Betul",
+        excerpt:
+          "Gaji minimum di Malaysia ialah RM1,700 sebulan, tetapi ramai majikan kecil tersilap tentang elaun, kadar sejam dan kerja lebih masa. Panduan ini menerangkan apa yang dilindungi gaji minimum, cara mengira kadar, cara kerja lebih masa, hari rehat dan cuti umum dibayar, dan cara bersedia untuk kenaikan 2027 yang diumumkan.",
+        body: `Gaji minimum di Malaysia ialah RM1,700 sebulan, untuk majikan semua saiz sejak 1 Ogos 2025. Penuhi dengan gaji asas sahaja, bukan elaun, dan bayar kerja lebih masa, hari rehat dan cuti umum mengikut kadar lebih tinggi Akta Kerja 1955. Kenaikan kepada RM2,000 diumumkan untuk Jun 2027, jadi sahkan butiran dengan Kementerian Sumber Manusia.
+
+Ramai majikan kecil tersilap bukan kerana angka utama, tetapi butirannya: sama ada elaun dikira, cara menukar gaji bulanan kepada kadar sejam, dan apa yang perlu dibayar apabila seseorang bekerja pada hari Ahad atau cuti umum. Pemeriksaan Jabatan Tenaga Kerja sudah mendapati majikan melanggar perintah itu, dan penalti boleh berat. Semakan bulanan yang ringkas dan berulang dapat mencegah kebanyakan masalah.
+
+Panduan ini menerangkan apa yang dilindungi gaji minimum, cara menyemak gaji asas, cara mengira kadar sejam dan harian, cara kerja lebih masa, hari rehat dan cuti umum dibayar, siapa yang dilindungi, kos selain gaji, cara membayar pekerja sambilan dan bergaji sejam, cara bersedia untuk perubahan 2027 dan semakan gaji bulanan yang mudah. Ini maklumat am, bukan nasihat undang-undang. Kadar, formula dan liputan boleh berubah, jadi sahkan dengan Jabatan Tenaga Kerja atau Kementerian Sumber Manusia.
+
+## 1. Fahami apa yang dilindungi gaji minimum
+
+### Fahami kadar semasa dan siapa yang dilindungi
+Di bawah Perintah Gaji Minimum 2024, kadarnya RM1,700 sebulan, yang sering ditukar oleh sumber kepada kira-kira RM8.72 sejam. Ia berkuat kuasa pada 1 Februari 2025 untuk majikan lebih besar dan dilanjutkan kepada majikan terkecil, termasuk yang mempunyai kurang daripada lima pekerja, mulai 1 Ogos 2025. Ia juga meliputi pekerja bukan warganegara dan perantis kontrak. Pekerja domestik kekal di luar perintah itu.
+
+### Kira gaji asas sahaja
+Gaji minimum mesti dipenuhi dengan gaji asas sahaja. Elaun, bonus, komisen dan bayaran kerja lebih masa tidak boleh dikira. Jika gaji asas ialah RM1,500 dan anda menambah elaun pengangkutan RM200, anda masih di bawah gaji minimum, jadi pindahkan jumlah itu ke dalam gaji asas.
+
+### Ingat penalti
+Majikan yang gagal membayar boleh berdepan denda sehingga RM10,000 bagi setiap pekerja terjejas di bawah Akta Majlis Perundingan Gaji Negara 2011, menurut laporan berita tentang penguatkuasaan Jabatan Tenaga Kerja. Bayaran tertunggak juga mungkin perlu dibayar. Anggap pematuhan sebagai kos asas mengambil pekerja, dan masukkannya dalam harga anda dari awal dan bukan menemui jurangnya semasa pemeriksaan.
+
+## 2. Semak gaji asas anda
+
+### Bandingkan setiap orang dengan gaji minimum
+Senaraikan setiap pekerja, gaji asas bulanan dan elaun mereka. Tandakan sesiapa yang gaji asasnya di bawah RM1,700 untuk sebulan penuh. Sertakan pekerja sambilan dengan menukar gaji mereka kepada kadar sejam seperti dijelaskan di bawah.
+
+### Cari kekurangan tersembunyi
+Semak potongan, jam tidak berbayar dan waktu makan yang dianggap kerja. Pekerja yang perlu kekal sehingga kedai tutup tanpa bayaran, atau yang masa latihannya tidak dibayar, mungkin sebenarnya memperoleh kurang daripada gaji minimum.
+
+### Simpan bukti
+Simpan kontrak, slip gaji dan rekod kehadiran. Jika pegawai bertanya, rekod yang jelas menunjukkan anda membayar dengan betul, dan melindungi anda jika pekerja mempertikaikan jumlahnya.
+
+## 3. Kira kadar sejam dan harian
+
+### Cari kadar gaji biasa
+Kaedah lazim membahagikan gaji bulanan dengan 26 untuk mendapatkan kadar harian, kemudian membahagikan dengan waktu kerja harian biasa untuk kadar sejam. Bagi RM1,700, itu memberi kira-kira RM65.38 sehari dan lebih kurang RM8.17 sejam pada hari lapan jam. Sesetengah sumber menunjukkan RM8.72 kerana menggunakan formula jam mingguan yang berbeza, jadi sahkan kaedah tepatnya dengan Jabatan Tenaga Kerja.
+
+### Tulis kaedah itu
+Pilih formula yang akan digunakan gaji anda, tulis dalam buku panduan pekerja dan gunakan setiap bulan. Menggunakan satu kaedah secara konsisten mengelakkan pertelingkahan dan memudahkan slip gaji anda diterangkan.
+
+### Kira semula apabila gaji berubah
+Setiap kenaikan gaji atau perubahan elaun menjejaskan kadar sejam. Kemas kini helaian gaji anda setiap kali gaji berubah, dan sekali lagi apabila gaji minimum berubah pada 2027. Kenaikan yang kelihatan kecil pada slip gaji boleh bertambah apabila kerja lebih masa dan caruman dikira semula.
+
+## 4. Bayar kerja lebih masa, hari rehat dan cuti umum
+
+### Kerja lebih masa pada hari bekerja biasa
+Kadar yang lazim disebut ialah 1.5 kali kadar sejam untuk kerja lebih masa pada hari bekerja biasa. Dengan kadar sejam RM8.17, satu jam kerja lebih masa ialah kira-kira RM12.26. Kerja lebih masa patut dipersetujui dan direkodkan, supaya pekerja dan pengurus tahu ia benar-benar dilakukan.
+
+### Kerja pada hari rehat
+Kerja pada hari rehat mingguan umumnya dibayar pada kadar lebih tinggi daripada hari biasa, dan jam melebihi hari biasa dibayar pada kira-kira dua kali kadar sejam. Peraturan tepatnya berbeza untuk pekerja bergaji bulanan, harian dan sejam, jadi semak Akta Kerja 1955 atau tanya Jabatan Tenaga Kerja.
+
+### Kerja pada cuti umum
+Kerja pada cuti umum dibayar pada kadar yang lebih tinggi lagi. Angka yang lazim disebut ialah gaji dua hari untuk jam biasa yang bekerja pada cuti umum, ditambah gaji cuti, dan tiga kali kadar sejam untuk jam kerja lebih masa. Sahkan formula tepat untuk jenis pekerja anda sebelum menjalankan gaji.
+
+> Petua: Letakkan peraturan bayaran bagi setiap jenis hari, dengan contoh dalam ringgit, pada satu muka surat di sebelah helaian waktu kerja. Pekerja dan pengurus akan berhenti meneka, dan kesilapan berkurangan dengan cepat.
+
+## 5. Ketahui siapa yang dilindungi Akta Kerja
+
+### Semak had gaji dan jenis kerja
+Di bawah Akta Kerja 1955 yang dipinda, perlindungan seperti bayaran kerja lebih masa umumnya terpakai kepada pekerja bergaji RM4,000 sebulan atau kurang, dan pekerja manual tanpa mengira gaji. Pekerja melebihi had mungkin mempunyai aturan berbeza yang ditetapkan dalam kontrak. Semak liputan semasa dengan Kementerian Sumber Manusia.
+
+### Layan semua pekerja dengan adil secara bertulis
+Walaupun Akta tidak terpakai, kontrak bertulis yang jelas menyatakan gaji, waktu kerja dan kerja lebih masa melindungi kedua-dua pihak. Jangan bergantung pada janji lisan, dan beri setiap pekerja salinan yang ditandatangani.
+
+### Ikuti perubahan
+Akta dan jadualnya telah dipinda dalam beberapa tahun kebelakangan ini, dan perubahan lanjut mungkin berlaku. Langgan kemas kini Jabatan Tenaga Kerja, atau minta akauntan atau penyedia gaji anda memaklumkan.
+
+## 6. Tambah kos selain gaji
+
+### Bajet untuk KWSP, PERKESO dan SIP
+Majikan membayar caruman kepada Kumpulan Wang Simpanan Pekerja (KWSP), Pertubuhan Keselamatan Sosial (PERKESO) dan Sistem Insurans Pekerjaan (SIP) selain gaji. Kadar dan had gaji berubah, jadi semak jadual semasa di laman rasmi. Anggaran lazim ialah pekerja bergaji minimum menelan kos yang jelas lebih tinggi daripada RM1,700 sebulan setelah caruman ditambah.
+
+### Masukkan cuti dan faedah lain
+Cuti bergaji, cuti umum, cuti sakit dan sebarang bonus ialah sebahagian daripada kos sebenar seorang pekerja. Masukkannya apabila anda menetapkan harga produk dan merancang tunai.
+
+### Bayar tepat pada masanya
+Bayar gaji dan caruman berkanun menjelang tarikh akhir. Bayaran lewat boleh membawa penalti, dan ia cepat merosakkan kepercayaan pekerja.
+
+## 7. Bayar pekerja sambilan dan bergaji sejam dengan betul
+
+### Gunakan kadar sejam untuk pekerja sambilan
+Tukar gaji minimum kepada setara sejam dan pastikan setiap pekerja sambilan memperoleh sekurang-kurangnya jumlah itu bagi setiap jam bekerja. Rekodkan waktu mula dan tamat, kerana syif pendek bertambah.
+
+### Masukkan semua waktu bekerja
+Kira masa taklimat, menyediakan, membersih dan menunggu jika pekerja mesti kekal di tempat kerja. Masa yang tidak direkodkan ialah tempat kekurangan biasanya bersembunyi.
+
+### Tulis syarat secara bertulis
+Beri setiap pekerja sambilan kontrak ringkas yang menunjukkan kadar, hari dan jam, serta cara kerja lebih masa berfungsi. Jika anda mahu mendapatkan pekerja tempatan yang boleh dipercayai, anda boleh [membuat penyenaraian perniagaan percuma](/ms/signup) dan menunjukkan waktu operasi kedai anda, atau [layari direktori](/ms) untuk melihat bagaimana perniagaan serupa mempersembahkan diri.
+
+## 8. Bersedia untuk 2027 dan jalankan semakan bulanan
+
+### Rancang untuk perubahan Jun 2027
+Kerajaan mengumumkan dalam Bajet 2027 bahawa gaji minimum akan naik kepada RM2,000 mulai Jun 2027, dengan laporan tentang pengecualian untuk sesetengah perusahaan mikro, kecil dan sederhana berdasarkan jualan tahunan. Syarat tepatnya masih dimuktamadkan semasa panduan ini ditulis, jadi semak Kementerian Sumber Manusia sebelum bergantung kepadanya, dan ingat bahawa pengecualian itu berkaitan kadar baharu, bukan paras RM1,700 semasa. Kira sekarang berapa kos kadar yang lebih tinggi.
+
+### Jalankan semakan gaji bulanan lima langkah
+Setiap bulan, sahkan gaji asas berbanding gaji minimum, semak jam lebih masa dan cuti, kira gaji dengan formula yang anda tetapkan, tambah caruman berkanun, dan simpan salinan setiap slip gaji. Sepuluh minit sebulan menjimatkan pembetulan yang mahal kemudian.
+
+### Semak harga dan jadual kerja
+Jika kos gaji meningkat, semak harga, jadual kerja dan produktiviti bersama-sama, dan bukannya mengurangkan jam atau gaji di bawah paras undang-undang.
+
+## Kesilapan lazim yang perlu dielakkan
+
+- **Mengira elaun sebagai sebahagian gaji minimum.** Gaji minimum mesti dipenuhi dengan gaji asas sahaja, jadi pindahkan elaun ke dalam gaji asas jika perlu.
+- **Mengabaikan jam yang tidak direkodkan.** Masa menyediakan, membersih dan menunggu yang tidak dibayar boleh menolak gaji sebenar di bawah gaji minimum, jadi rekodkan semua waktu bekerja.
+- **Menggunakan formula berbeza setiap bulan.** Pilih satu kaedah untuk kadar dan kerja lebih masa, tulis dan gunakan secara konsisten.
+
+## Di mana untuk bermula
+
+Mulakan dengan audit satu jam minggu ini. Senaraikan setiap pekerja, gaji asas dan elaun mereka, dan bandingkan setiap seorang dengan RM1,700. Pilih formula kadar sejam anda dan tulis pada helaian kadar satu muka surat dengan contoh kerja lebih masa. Kemudian semak laman Jabatan Tenaga Kerja untuk peraturan semasa, dan tandakan Jun 2027 dalam kalendar anda supaya kadar yang lebih tinggi tidak mengejutkan anda. Jika anda tidak pasti tentang sebarang angka, tanya akauntan atau Jabatan Tenaga Kerja sebelum anda membayar.`,
+        faqs: [
+          {
+            question: "Berapakah gaji minimum di Malaysia pada 2026?",
+            answer:
+              "Gaji minimum ialah RM1,700 sebulan di bawah Perintah Gaji Minimum 2024, dan sejak 1 Ogos 2025 ia terpakai kepada majikan semua saiz. Kenaikan kepada RM2,000 diumumkan untuk Jun 2027, jadi sahkan butiran dengan Kementerian Sumber Manusia.",
+          },
+          {
+            question: "Adakah elaun dikira sebagai gaji minimum di Malaysia?",
+            answer:
+              "Tidak. Gaji minimum mesti dipenuhi dengan gaji asas sahaja. Elaun, bonus, komisen dan bayaran kerja lebih masa tidak boleh dikira, jadi pindahkan elaun ke dalam gaji asas jika gaji asas di bawah RM1,700.",
+          },
+          {
+            question: "Bagaimana mengira kadar sejam daripada gaji bulanan di Malaysia?",
+            answer:
+              "Kaedah lazim membahagikan gaji bulanan dengan 26 untuk kadar harian, kemudian dengan waktu kerja harian biasa. Bagi RM1,700, itu kira-kira RM65.38 sehari dan lebih kurang RM8.17 sejam pada hari lapan jam. Sahkan formula tepat dengan Jabatan Tenaga Kerja.",
+          },
+          {
+            question: "Berapakah bayaran kerja lebih masa di Malaysia?",
+            answer:
+              "Kadar yang lazim disebut ialah 1.5 kali kadar sejam pada hari bekerja biasa, kira-kira dua kali pada hari rehat untuk jam melebihi hari biasa, dan tiga kali pada cuti umum untuk jam lebih masa. Semak Akta Kerja 1955 untuk jenis pekerja anda.",
+          },
+          {
+            question: "Siapa yang dilindungi bayaran kerja lebih masa di bawah Akta Kerja 1955?",
+            answer:
+              "Perlindungan kerja lebih masa umumnya terpakai kepada pekerja bergaji RM4,000 sebulan atau kurang, dan pekerja manual tanpa mengira gaji. Semak liputan semasa dengan Kementerian Sumber Manusia.",
+          },
+          {
+            question: "Apakah penalti kerana tidak membayar gaji minimum di Malaysia?",
+            answer:
+              "Laporan berita tentang penguatkuasaan Jabatan Tenaga Kerja menyebut denda sehingga RM10,000 bagi setiap pekerja terjejas di bawah Akta Majlis Perundingan Gaji Negara 2011, dan bayaran tertunggak mungkin perlu dibayar. Sahkan penalti semasa dengan Jabatan Tenaga Kerja.",
+          },
+          {
+            question: "Adakah saya perlu membayar gaji minimum kepada pekerja sambilan?",
+            answer:
+              "Ya. Tukar gaji minimum kepada setara sejam dan pastikan setiap pekerja sambilan memperoleh sekurang-kurangnya jumlah itu bagi setiap jam bekerja, termasuk masa menyediakan, membersih dan menunggu jika mereka mesti kekal di tempat kerja.",
+          },
+          {
+            question: "Adakah gaji minimum akan naik kepada RM2,000 pada 2027?",
+            answer:
+              "Bajet 2027 mengumumkan kenaikan daripada RM1,700 kepada RM2,000 mulai Jun 2027, dengan laporan pengecualian untuk sesetengah perusahaan mikro, kecil dan sederhana berdasarkan jualan tahunan. Syaratnya masih dimuktamadkan, jadi semak Kementerian Sumber Manusia.",
+          },
+        ],
+      },
+    },
+  },
 ];
