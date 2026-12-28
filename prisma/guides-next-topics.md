@@ -15,19 +15,7 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Paying Minimum Wage, Overtime and Public Holiday Pay Correctly in Malaysia**
-   — Target search phrase: "minimum wage Malaysia 2026 overtime public holiday pay for employers".
-   Search evidence: WebSearch on 2026-12-25 returned many 2026 guides (Incorp, RinggitPlus, ASEAN Briefing,
-   HRStacks, DataOn) on the RM1,700 minimum wage, overtime multipliers and holiday pay, and some already
-   discuss a further increase announced for 2027 (hedge; confirm on the Labour Department / Ministry of
-   Human Resources pages).
-   Angle: what the minimum wage covers and what it does not (allowances), how to work out hourly and
-   daily rates, overtime on normal days, rest days and public holidays, who is covered by the Employment
-   Act, payslip basics, employer cost on top of wages (EPF, SOCSO, EIS), part-time and hourly staff, and
-   a simple monthly payroll check. Check it does not duplicate `payroll-basics-and-staff-scheduling-for-malaysian-smes`, `hiring-your-first-employee-in-malaysia-epf-socso-eis`
-   or `employee-leave-and-public-holidays-in-malaysia`; focus on pay calculation.
-
-2. **Paying Yourself and Separating Personal and Business Money for Malaysian Business Owners**
+1. **Paying Yourself and Separating Personal and Business Money for Malaysian Business Owners**
    — Target search phrase: "how to separate personal and business finances Malaysia" (also "how to pay yourself as a business owner Malaysia").
    Search evidence: WebSearch on 2026-12-25 returned Malaysian bank and finance blogs (Alliance Bank, Hong Leong Bank,
    RinggitPlus, Funding Societies, Xero Malaysia) on separating accounts and on owner drawings vs salary, director's fees
@@ -37,3 +25,15 @@ Routine prompt for the full process). Each daily cycle:
    avoiding director loans, simple monthly routine, and records to keep. Check it does not duplicate
    `opening-a-business-bank-account-in-malaysia` or `bookkeeping-and-accounting-basics-for-malaysian-smes`;
    focus on how the owner takes money out.
+
+2. **Choosing a POS System for Your Malaysian Shop or Cafe**
+   — Target search phrase: "best POS system Malaysia small business" (also "POS system for cafe Malaysia price").
+   Search evidence: WebSearch on 2026-12-28 returned many Malaysian POS comparison and price guides (HitPay, Klikit,
+   HashMicro, Eats365, SoftwareSuggest), but they are mostly written by vendors; no neutral buyer's guide for small
+   owners.
+   Angle: what a POS does beyond a cash register, retail vs cafe needs, monthly fee vs per-transaction models,
+   hardware purchase vs rental and lock-in contracts, DuitNow QR, FPX, e-wallets and card coverage, delivery-app
+   and e-invoice readiness (hedge: confirm e-invoicing rules with LHDN), stock and sales reports, staff logins,
+   trials and a simple scorecard for comparing two or three vendors. Check it does not duplicate
+   `accepting-digital-payments-in-malaysia`, `managing-inventory-and-stock-for-malaysian-smes` or
+   `choosing-accounting-software-for-your-malaysian-sme`; focus on the till and sales system choice.
