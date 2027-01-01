@@ -86988,4 +86988,458 @@ Mulakan dengan audit satu jam minggu ini. Senaraikan setiap pekerja, gaji asas d
       },
     },
   },
+  {
+    slug: "paying-yourself-and-separating-personal-and-business-money-in-malaysia",
+    title: "How to Separate Personal and Business Finances in Malaysia",
+    seoTitle: "Separate Personal and Business Finances in Malaysia",
+    seoDescription:
+      "How to separate personal and business finances in Malaysia: a business bank account, sole proprietor drawings, and Sdn Bhd salary, fees and dividends.",
+    coverImage: {
+      file: "paying-yourself-and-separating-personal-and-business-money-in-malaysia-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman with dark hair in a black blazer sitting at a desk, reaching forward to organize stacks of papers and documents in a bright room with a window and curtains",
+      altTranslations: {
+        zh: "一位留着深色头发、身穿黑色西装外套的女士坐在书桌前，伸手整理一叠叠文件，房间明亮，有窗户和窗帘",
+        ms: "Seorang wanita berambut gelap dan berblazer hitam duduk di meja, menghulurkan tangan untuk menyusun timbunan kertas dan dokumen di bilik yang cerah dengan tingkap dan langsir",
+      },
+    },
+    contentImages: {
+      records: {
+        file: "paying-yourself-and-separating-personal-and-business-money-in-malaysia-records.webp",
+        mimeType: "image/webp",
+        alt: "A woman with long black hair sitting at a desk, smiling while looking through a notebook and documents with a laptop beside her",
+        altTranslations: {
+          zh: "一位留着黑色长发的女士坐在桌前，微笑着翻阅笔记本和文件，旁边放着一台笔记本电脑",
+          ms: "Seorang wanita berambut hitam panjang duduk di meja, tersenyum sambil menyemak buku nota dan dokumen dengan komputer riba di sebelahnya",
+        },
+        after: "Keep business bank statements, payslips or director's fee resolutions, and dividend vouchers.",
+        afterTranslations: {
+          zh: "保留商业银行月结单、薪资单或董事袍金决议，以及股息凭证。",
+          ms: "Simpan penyata bank perniagaan, slip gaji atau resolusi fi pengarah, dan baucar dividen.",
+        },
+      },
+    },
+    excerpt:
+      "Separating personal and business finances in Malaysia starts with a dedicated bank account and depends on your structure: a sole proprietor takes drawings, while a Sdn Bhd owner is paid through salary, director's fees or dividends. This guide covers both paths, the director's loan trap and a simple monthly routine.",
+    body: `To separate personal and business finances in Malaysia, open a dedicated business bank account, decide how you will take money out (drawings for a sole proprietor, or salary, director's fees and dividends for a Sdn Bhd), and record every transfer. Keeping the two apart protects you legally, makes your books accurate and prepares you for tax season and loan applications.
+
+Many Malaysian owners start out paying a supplier from their personal account or topping up the shop float from their own wallet, because it feels simpler when the business is small. The trouble starts later: nobody can say what the business actually made, personal spending looks like a business expense, and a lender or LHDN officer cannot tell what is real business income. The fix is not complicated, but it depends on your business structure.
+
+This guide explains why mixing money causes problems, how a sole proprietor takes drawings, how a Sdn Bhd owner is paid through salary, director's fees or dividends, how to set a regular amount, why a director's loan account is risky, a simple monthly routine and the records to keep. It is general information, not tax or legal advice. Tax treatment, forms and thresholds can change, so confirm the details with LHDN, the Companies Commission of Malaysia (SSM) or an accountant before you act.
+
+## 1. Understand why mixing money causes problems
+
+### You lose sight of real profit
+When personal and business money sit in one account, it is hard to tell whether the business is profitable or you are simply spending less than total cash in. A clean separation makes your numbers trustworthy, to you and to anyone who reviews them, and it turns a vague feeling of "business is okay" into an actual number you can act on.
+
+### It weakens your legal protection
+If you registered a Sdn Bhd partly for limited liability, paying personal bills from the company account blurs the line between you and the company. Courts and creditors can look past that separation if the company's money is treated as the owner's personal wallet.
+
+### It complicates tax and loan applications
+LHDN, banks and grant agencies all want to see business income and expenses on their own. Mixed accounts mean hours of sorting receipts later, and a weaker, slower loan or grant application now.
+
+## 2. Open a dedicated business account
+
+### Choose the right account type
+A sole proprietor can usually open a business current account in the registered business name. A Sdn Bhd must have its own company bank account, since the company is a separate legal entity from its owners.
+
+### Route every transaction through it
+Pay suppliers, receive customer payments and pay yourself from this account only. Keep a small float of cash for daily sales, but record it and bank it regularly rather than letting it live in a drawer indefinitely, and note the float amount so it is not mistaken for profit.
+
+### Give yourself an emergency fund, separately
+Keep personal savings in your own account, untouched by the business. A owner who dips into personal savings every time the business is tight often ends up unable to tell which losses were the business's and which were personal sacrifices.
+
+## 3. Pay yourself correctly as a sole proprietor
+
+### Understand that drawings are not salary
+A sole proprietorship has no legal identity separate from its owner, so you cannot pay yourself a salary or director's fee. Money you take out of the business account for personal use is called a drawing, and the business's profit, not the drawing, is what LHDN taxes as your personal income under Form B. This means drawing more money in a given month does not increase your tax bill, and drawing less does not reduce it, because tax follows the profit the business earned, not what you personally withdrew.
+
+### Set a regular drawing amount
+Decide a fixed amount or percentage of profit you will draw each month, rather than withdrawing whenever cash is available. A steady drawing is easier to budget around and makes it obvious when the business is genuinely short of cash.
+
+### Keep drawings recorded
+Note every drawing in your books, even though it has no tax form of its own. A clear drawings record shows a lender or an LHDN officer exactly how business profit became personal income.
+
+## 4. Pay yourself correctly through a Sdn Bhd
+
+### Choose salary, director's fees or dividends
+As a director of a Sdn Bhd, you can be paid a salary for work you do, director's fees approved by the company, or dividends from after-tax distributable profit. Many owner-directors use a mix: a modest salary for steady income, with dividends on top when the company is profitable, adjusting the balance as the business matures.
+
+> Tip: Whatever you choose, put it through a proper payroll or board resolution and document it. An unlabelled transfer from the company account to your personal account is the single most common thing an auditor or tax officer questions.
+
+### Understand the tax difference
+Salary and director's fees are subject to Monthly Tax Deduction (PCB), and the company deducts this before paying you. Dividends are paid from profit that the company has already been taxed on. Each path has different paperwork and different timing, so ask an accountant which mix suits your situation before deciding. A common pattern is a modest monthly salary that covers EPF and SOCSO contributions, topped up with an annual or quarterly dividend once the accounts are finalised.
+
+### File both returns
+A Sdn Bhd owner-director generally needs two tax filings: a personal return for the salary, fees or dividends received, and the company's own corporate tax return. Confirm current forms and deadlines with LHDN, since filing requirements and dates can change.
+
+## 5. Avoid the director's loan trap
+
+### Know what a director's loan account is
+If you take money out of the company beyond your approved salary or dividends, it can be treated as the company lending to you, or you lending to the company, depending on the direction. Either way, it needs to be tracked and eventually settled.
+
+### Watch for personal expenses paid from company funds
+Family travel, private rent, school fees or groceries paid straight from the business account are a common way director's loan balances build up unnoticed. Separate business costs and personal costs at the point of approval, not months later when you reconcile the books.
+
+### Settle balances properly
+If a loan balance does build up, agree on terms in writing and repay it on a schedule, or convert it into a properly approved salary or dividend. Leaving it open and growing is the situation most likely to draw LHDN's attention.
+
+## 6. Build a simple monthly routine
+
+### Pick one day each month
+On the same day every month, review the business account, pay yourself the agreed amount, and set aside money for tax and statutory contributions. Routine beats a memory of "I'll do it when things are quieter," which rarely arrives on its own.
+
+### Reconcile before you pay yourself
+Check that sales and expenses for the month are recorded before you draw a salary or dividend, so you are paying yourself from an accurate picture rather than a guess.
+
+### Review the amount every few months
+As the business grows or tightens, revisit how much you pay yourself. A business directory listing can help you reach more customers if cash flow is part of the problem, so consider whether to [create a free business listing](/en/signup) or check how other businesses present themselves by browsing the [local directory](/en).
+
+## 7. Keep the right records
+
+### Bank statements and payslips
+Keep business bank statements, payslips or director's fee resolutions, and dividend vouchers. These show exactly how money moved from the company to you and support both tax returns.
+
+### Board resolutions and minutes
+For a Sdn Bhd, keep a written record of decisions on salary, fees and dividends, even for a one-person company. A resolution is a simple document, and it protects you if a decision is ever questioned, whether by a bank, an auditor or LHDN.
+
+### Receipts for business expenses
+Keep receipts that clearly belong to the business, separate from personal ones. If a purchase serves both, decide and record a reasonable business-use portion rather than leaving it unclear, and apply the same split consistently each time.
+
+## Common mistakes to avoid
+
+- **Using one bank account for everything.** This makes it nearly impossible to know your real profit and slows down every tax or loan application.
+- **Treating company money as a personal wallet.** Regular personal spending from the company account, even if you mean to repay it later, is the fastest way to build a confusing director's loan balance.
+- **Paying yourself an undocumented, irregular amount.** Without payslips, resolutions or a drawings record, nobody, including you, can later explain how the money moved.
+
+## Where to start
+
+Open a separate business bank account this week if you have not already, and route every business transaction through it. Decide whether you are a sole proprietor taking drawings or a Sdn Bhd director choosing salary, fees and dividends, and set a fixed, documented amount you will pay yourself each month. Put one day on the calendar to reconcile and pay yourself, and ask your accountant to confirm the current LHDN forms and deadlines for your structure before the next filing season, so the routine you build today still matches the rules when it matters.`,
+    faqs: [
+      {
+        question: "How do I separate personal and business finances in Malaysia?",
+        answer:
+          "Open a dedicated business bank account and route every business transaction through it. Decide how you take money out (drawings for a sole proprietor, or salary, director's fees and dividends for a Sdn Bhd), and record every transfer.",
+      },
+      {
+        question: "How do I pay myself as a sole proprietor in Malaysia?",
+        answer:
+          "You take a drawing from the business account rather than a salary, since a sole proprietorship has no legal identity separate from its owner. LHDN taxes the business's profit as your personal income under Form B, not the drawing amount itself.",
+      },
+      {
+        question: "How do I pay myself as a Sdn Bhd director in Malaysia?",
+        answer:
+          "You can be paid a salary for work you do, director's fees approved by the company, or dividends from after-tax distributable profit. Many owner-directors use a mix, documented through payroll or a board resolution.",
+      },
+      {
+        question: "What is a director's loan account and why is it risky?",
+        answer:
+          "It is the balance created when a director takes money from the company beyond approved salary or dividends, or lends money to the company. Unclear or growing balances, often from personal expenses paid by the company, are one of the things LHDN is most likely to question.",
+      },
+      {
+        question: "Do I need a separate bank account for a sole proprietorship in Malaysia?",
+        answer:
+          "It is not legally required but is strongly recommended. A dedicated business account makes it possible to see real profit, simplifies bookkeeping and supports tax filing and loan applications.",
+      },
+      {
+        question: "Are director's fees and dividends taxed differently in Malaysia?",
+        answer:
+          "Yes. Salary and director's fees are subject to Monthly Tax Deduction (PCB), deducted by the company before payment. Dividends are paid from profit the company has already been taxed on. Confirm the current treatment with LHDN or an accountant.",
+      },
+      {
+        question: "How much should I pay myself from my business?",
+        answer:
+          "Set a fixed amount or percentage of profit you draw or pay yourself each month, reconciled against actual sales and expenses rather than however much cash happens to be available, and review it every few months as the business changes.",
+      },
+      {
+        question: "What records should I keep for paying myself from my business?",
+        answer:
+          "Keep bank statements, payslips or director's fee resolutions, dividend vouchers, board resolutions, and receipts that clearly separate business and personal expenses, since these support both your personal and company tax filings.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "如何在马来西亚区分个人和生意的钱",
+        excerpt:
+          "在马来西亚区分个人和生意的钱，首先要开设专用银行账户，接着按您的生意结构行事：独资经营者用提款，私人有限公司东主则通过薪金、董事袍金或股息支薪。本指南涵盖这两条路径、董事贷款的陷阱，以及一个简单的每月流程。",
+        body: `要在马来西亚区分个人和生意的钱，请开设专用的商业银行账户，决定如何支取金钱（独资经营者用“提款”，私人有限公司东主则用薪金、董事袍金和股息），并记录每一笔转账。把两者分开，能在法律上保护您，让账目准确，也为报税季和贷款申请做好准备。
+
+许多马来西亚老板一开始会用个人账户支付供应商，或从自己的钱包补充店里的零用现金，因为生意小的时候这样做感觉比较简单。问题会在后面出现：没人说得清生意到底赚了多少，私人开销看起来像是生意开支，银行或内陆税收局（LHDN）官员也分不清哪些才是真实的生意收入。解决方法并不复杂，但取决于您的生意结构。
+
+本指南说明为何混用资金会造成问题、独资经营者如何提款、私人有限公司东主如何通过薪金、董事袍金或股息支薪、如何设定固定金额、为何董事贷款账户有风险、一个简单的每月流程，以及应保留的记录。内容仅供一般参考，不构成税务或法律意见。税务处理、表格和门槛可能变动，请在行动前向 LHDN、马来西亚公司委员会（SSM）或会计师确认详情。
+
+## 1. 了解混用资金为何会造成问题
+
+### 您会看不清真实利润
+当个人和生意的钱放在同一个账户里，很难判断生意是否真的赚钱，还是您只是花得比总现金收入少。清楚的区分能让您的数字变得可信，对您自己和任何审阅者都是如此，也能把“生意还行”这种模糊的感觉变成一个您真正能据以行动的数字。
+
+### 会削弱您的法律保护
+如果您注册私人有限公司部分是为了有限责任的保护，用公司账户支付私人账单会模糊您和公司之间的界线。如果公司的钱被当成东主的私人钱包，法院和债权人可以不理会这层区分。
+
+### 会让报税和贷款申请变复杂
+LHDN、银行和补助机构都希望单独看到生意的收入和开支。资金混用意味着日后要花数小时整理收据，也会让现在的贷款或补助申请更弱、更慢。
+
+## 2. 开设专用的商业账户
+
+### 选择合适的账户类型
+独资经营者通常可以用已注册的商号名称开设商业往来账户。私人有限公司必须有自己的公司银行账户，因为公司在法律上是与东主分开的独立实体。
+
+### 让每一笔交易都经过这个账户
+只用这个账户支付供应商、收取顾客款项和支付自己的薪酬。为日常销售保留一小笔零用现金，但要定期记录并存入银行，不要让它无限期地放在抽屉里。
+
+### 另外为自己准备应急资金
+把个人储蓄放在自己的账户里，不要动用生意的钱。如果东主每次生意吃紧就动用个人储蓄，常常到最后分不清哪些是生意的亏损，哪些是个人的牺牲。
+
+## 3. 作为独资经营者正确支薪给自己
+
+### 了解提款不是薪金
+独资经营在法律上与东主没有分开的身份，所以您不能给自己发薪金或董事袍金。您为个人用途从生意账户取出的钱称为“提款”，LHDN 按照《B 表格》征税的是生意的利润，而不是提款本身。这意味着某个月多提一些钱并不会增加您的税单，少提也不会减少，因为税是按生意赚到的利润计算，而不是按您个人提取的金额。
+
+### 设定固定的提款金额
+决定每月提取的固定金额或利润百分比，而不是手头有现金就提。固定的提款更容易编列预算，也能更清楚地显示生意何时真的缺钱。
+
+### 保留提款记录
+把每一笔提款都记在账目里，即使它没有专属的报税表格。清楚的提款记录能向贷款机构或 LHDN 官员准确展示生意利润是如何变成个人收入的。
+
+## 4. 通过私人有限公司正确支薪给自己
+
+### 选择薪金、董事袍金或股息
+作为私人有限公司的董事，您可以因工作获发薪金，经公司批准领取董事袍金，或从税后可分配利润中领取股息。许多东主兼董事会两者并用：用不高的薪金维持稳定收入，公司盈利时再加发股息，并随生意成长调整比例。
+
+> 提示：无论您选择哪种方式，都要通过正规的薪资系统或董事会决议来处理，并记录在案。从公司账户转到个人账户却没有注明用途的款项，是稽查员或税务官员最常质疑的问题。
+
+### 了解税务上的差别
+薪金和董事袍金须缴纳月度预扣税（PCB），由公司在支付前先行扣除。股息则来自公司已经纳税的利润。两条路径的手续和时间点都不同，所以在决定前请先询问会计师哪种组合最适合您的情况。常见的做法是每月发放不高的薪金，足以缴纳公积金和社险供款，待账目结算后再每年或每季发放一次股息。
+
+### 申报两份报税表
+私人有限公司的东主兼董事通常需要提交两份报税表：一份是就所领取的薪金、袍金或股息申报的个人报税表，另一份是公司本身的企业所得税报税表。由于申报要求和日期可能变动，请向 LHDN 确认现行的表格和期限。
+
+## 5. 避免董事贷款的陷阱
+
+### 了解什么是董事贷款账户
+如果您从公司提取的款项超过已核准的薪金或股息，视方向而定，这可能被视为公司借钱给您，或您借钱给公司。无论哪一种，都需要追踪并最终清算。
+
+### 留意用公司资金支付的私人开销
+家庭旅行、私人房租、学费或日常买菜，如果直接从生意账户支付，是董事贷款余额在不知不觉中累积的常见方式。请在审批当下就区分生意开支和私人开支，而不是等几个月后对账时才处理。
+
+### 妥善清理余额
+如果贷款余额确实累积起来，请以书面形式商定条款并按计划偿还，或把它转为经正式核准的薪金或股息。任由它一直敞开并不断增加，最容易引起 LHDN 的注意。
+
+## 6. 建立简单的每月流程
+
+### 选定每月一天
+每个月在同一天，检查生意账户、支付自己约定的金额，并预留税务和法定供款所需的资金。固定的流程胜过“等事情不那么忙时再做”这种想法，而那个时刻很少会自己到来。
+
+### 支薪前先对账
+在支取薪金或股息之前，确认当月的销售和开支都已记录，这样您是根据准确的情况，而不是猜测来支付自己。
+
+### 每隔几个月检讨一次金额
+随着生意成长或收紧，重新考虑自己该支取多少。如果现金流是问题的一部分，商家目录的列表能帮助您接触更多顾客，可以考虑[创建免费的商家列表](/zh/signup)，或浏览[本地目录](/zh)看看其他商家是如何展示自己的。
+
+## 7. 保留正确的记录
+
+### 银行月结单和薪资单
+保留商业银行月结单、薪资单或董事袍金决议，以及股息凭证。这些能准确展示资金如何从公司流向您，并支持两份报税表。
+
+### 董事会决议和会议记录
+对私人有限公司而言，即使是单人公司，也要为薪金、袍金和股息的决定保留书面记录。决议只是一份简单的文件，但在决定日后遭到质疑时，无论是银行、审计师还是 LHDN 提出，它都能保护您。
+
+### 生意开支的收据
+保留明显属于生意的收据，与私人收据分开存放。如果某笔购买同时涉及两者，请决定并记录一个合理的生意用途比例，而不是含糊不清，并且每次都一致地采用同样的划分方式。
+
+## 要避免的常见错误
+
+- **所有用途都用同一个银行账户。** 这让您几乎无法了解真实利润，也会拖慢每一次报税或贷款申请。
+- **把公司的钱当成私人钱包。** 经常从公司账户支出私人开销，即使打算日后偿还，也是最快让董事贷款余额变得混乱的方式。
+- **支付自己的金额没有记录、时多时少。** 没有薪资单、决议或提款记录，日后包括您自己在内，谁都无法说清这笔钱是怎么流动的。
+
+## 从哪里开始
+
+如果还没有，本周就开设一个单独的商业银行账户，让每一笔生意交易都经过它。先弄清楚自己是独资经营者用提款，还是私人有限公司董事要选择薪金、袍金和股息，然后设定一个固定、有记录的每月支薪金额。在日历上订下一天用于对账和支薪，并在下一个报税季之前，请会计师确认适用于您的生意结构的现行 LHDN 表格和期限，好让您今天建立的流程到时仍然符合规定。`,
+        faqs: [
+          {
+            question: "在马来西亚如何区分个人和生意的钱？",
+            answer:
+              "开设专用的商业银行账户，让每一笔生意交易都经过它。决定如何支取金钱（独资经营者用提款，私人有限公司东主则用薪金、董事袍金和股息），并记录每一笔转账。",
+          },
+          {
+            question: "在马来西亚作为独资经营者该如何支薪给自己？",
+            answer:
+              "您是从生意账户提款，而不是领薪金，因为独资经营在法律上与东主没有分开的身份。LHDN 按《B 表格》对生意的利润征税，作为您的个人收入，而不是对提款金额本身征税。",
+          },
+          {
+            question: "在马来西亚作为私人有限公司董事该如何支薪给自己？",
+            answer:
+              "您可以因工作获发薪金，经公司批准领取董事袍金，或从税后可分配利润中领取股息。许多东主兼董事会两者并用，并通过正规的薪资系统或董事会决议来记录。",
+          },
+          {
+            question: "什么是董事贷款账户，为何有风险？",
+            answer:
+              "这是当董事提取超过已核准薪金或股息的金额，或借钱给公司时产生的余额。不清楚或不断增加的余额，通常源自由公司支付的私人开销，是 LHDN 最可能质疑的事项之一。",
+          },
+          {
+            question: "在马来西亚，独资经营需要单独的银行账户吗？",
+            answer:
+              "法律上并非强制要求，但强烈建议这样做。专用的商业账户能让您看清真实利润，简化记账，并有助于报税和贷款申请。",
+          },
+          {
+            question: "在马来西亚，董事袍金和股息的税务处理不同吗？",
+            answer:
+              "是的。薪金和董事袍金须缴纳月度预扣税（PCB），由公司在支付前先行扣除。股息则来自公司已经纳税的利润。请向 LHDN 或会计师确认现行的处理方式。",
+          },
+          {
+            question: "我该从生意里支取多少钱给自己？",
+            answer:
+              "设定每月提取或支付给自己的固定金额或利润百分比，并根据实际销售和开支对账，而不是看手头有多少现金，并随生意变化每隔几个月检讨一次。",
+          },
+          {
+            question: "为自己从生意支薪，应该保留哪些记录？",
+            answer:
+              "保留银行月结单、薪资单或董事袍金决议、股息凭证、董事会决议，以及清楚区分生意和私人开支的收据，这些都能支持您的个人和公司报税。",
+          },
+        ],
+      },
+      ms: {
+        title: "Cara Mengasingkan Kewangan Peribadi dan Perniagaan di Malaysia",
+        excerpt:
+          "Mengasingkan kewangan peribadi dan perniagaan di Malaysia bermula dengan akaun bank khusus dan bergantung pada struktur anda: pemilik tunggal membuat pengeluaran, manakala pemilik Sdn Bhd dibayar melalui gaji, fi pengarah atau dividen. Panduan ini merangkumi kedua-dua laluan, perangkap pinjaman pengarah dan satu rutin bulanan yang mudah.",
+        body: `Untuk mengasingkan kewangan peribadi dan perniagaan di Malaysia, buka akaun bank perniagaan khusus, putuskan cara anda mengeluarkan wang (pengeluaran untuk pemilik tunggal, atau gaji, fi pengarah dan dividen untuk Sdn Bhd), dan rekodkan setiap pemindahan. Mengasingkan kedua-duanya melindungi anda dari segi undang-undang, menjadikan akaun anda tepat dan menyediakan anda untuk musim cukai serta permohonan pinjaman.
+
+Ramai pemilik perniagaan Malaysia mulanya membayar pembekal daripada akaun peribadi mereka atau menambah tunai apungan kedai daripada poket sendiri, kerana ia terasa lebih mudah ketika perniagaan masih kecil. Masalah bermula kemudian: tiada siapa dapat mengatakan berapa sebenarnya perniagaan itu meraih keuntungan, perbelanjaan peribadi kelihatan seperti perbelanjaan perniagaan, dan pemberi pinjaman atau pegawai LHDN tidak dapat membezakan apa yang sebenarnya pendapatan perniagaan. Penyelesaiannya tidak rumit, tetapi bergantung pada struktur perniagaan anda.
+
+Panduan ini menerangkan mengapa mencampurkan wang menimbulkan masalah, bagaimana pemilik tunggal membuat pengeluaran, bagaimana pemilik Sdn Bhd dibayar melalui gaji, fi pengarah atau dividen, cara menetapkan jumlah tetap, mengapa akaun pinjaman pengarah berisiko, satu rutin bulanan yang mudah dan rekod yang perlu disimpan. Ini maklumat am, bukan nasihat cukai atau undang-undang. Layanan cukai, borang dan had boleh berubah, jadi sahkan butiran dengan LHDN, Suruhanjaya Syarikat Malaysia (SSM) atau akauntan sebelum anda bertindak.
+
+## 1. Fahami mengapa mencampurkan wang menimbulkan masalah
+
+### Anda hilang pandangan tentang untung sebenar
+Apabila wang peribadi dan perniagaan berada dalam satu akaun, sukar untuk mengetahui sama ada perniagaan itu menguntungkan atau anda hanya berbelanja kurang daripada jumlah tunai yang masuk. Pengasingan yang jelas menjadikan angka anda boleh dipercayai, untuk anda sendiri dan sesiapa yang menyemaknya, dan menukar perasaan kabur "perniagaan okay sahaja" menjadi angka sebenar yang boleh anda bertindak atasnya.
+
+### Ia melemahkan perlindungan undang-undang anda
+Jika anda mendaftarkan Sdn Bhd sebahagiannya untuk liabiliti terhad, membayar bil peribadi daripada akaun syarikat mengaburkan garis antara anda dan syarikat. Mahkamah dan pemiutang boleh mengenepikan pengasingan itu jika wang syarikat dilayan sebagai dompet peribadi pemiliknya.
+
+### Ia merumitkan cukai dan permohonan pinjaman
+LHDN, bank dan agensi geran semuanya mahu melihat pendapatan dan perbelanjaan perniagaan secara berasingan. Akaun yang bercampur bermakna berjam-jam menyusun resit kemudian, dan permohonan pinjaman atau geran yang lebih lemah dan perlahan sekarang.
+
+## 2. Buka akaun perniagaan khusus
+
+### Pilih jenis akaun yang betul
+Pemilik tunggal biasanya boleh membuka akaun semasa perniagaan atas nama perniagaan berdaftar. Sdn Bhd mesti mempunyai akaun bank syarikat sendiri, kerana syarikat itu ialah entiti undang-undang berasingan daripada pemiliknya.
+
+### Salurkan setiap transaksi melaluinya
+Bayar pembekal, terima bayaran pelanggan dan bayar diri anda hanya daripada akaun ini. Simpan sedikit tunai apungan untuk jualan harian, tetapi rekodkan dan masukkan ke bank secara kerap dan bukannya membiarkannya berada dalam laci tanpa had masa, dan catatkan jumlah apungan itu supaya tidak tersilap dianggap sebagai untung.
+
+### Sediakan dana kecemasan anda sendiri, secara berasingan
+Simpan simpanan peribadi dalam akaun anda sendiri, tidak disentuh oleh perniagaan. Pemilik yang mengambil simpanan peribadi setiap kali perniagaan tegang sering akhirnya tidak dapat membezakan kerugian mana milik perniagaan dan mana pengorbanan peribadi.
+
+## 3. Bayar diri anda dengan betul sebagai pemilik tunggal
+
+### Fahami bahawa pengeluaran bukan gaji
+Pemilikan tunggal tiada identiti undang-undang berasingan daripada pemiliknya, jadi anda tidak boleh membayar diri anda gaji atau fi pengarah. Wang yang anda keluarkan daripada akaun perniagaan untuk kegunaan peribadi dipanggil pengeluaran, dan untung perniagaan, bukan pengeluaran itu, yang dikenakan cukai oleh LHDN sebagai pendapatan peribadi anda di bawah Borang B. Ini bermakna mengeluarkan lebih banyak wang pada bulan tertentu tidak meningkatkan bil cukai anda, dan mengeluarkan kurang tidak menguranginya, kerana cukai mengikut untung yang diperoleh perniagaan, bukan apa yang anda keluarkan secara peribadi.
+
+### Tetapkan jumlah pengeluaran tetap
+Putuskan jumlah tetap atau peratusan untung yang akan anda keluarkan setiap bulan, dan bukannya mengeluarkan bila-bila tunai ada. Pengeluaran yang tetap lebih mudah dibajetkan dan menjadikan lebih jelas bila perniagaan benar-benar kekurangan tunai.
+
+### Simpan rekod pengeluaran
+Catat setiap pengeluaran dalam buku akaun anda, walaupun ia tiada borang cukainya sendiri. Rekod pengeluaran yang jelas menunjukkan kepada pemberi pinjaman atau pegawai LHDN dengan tepat bagaimana untung perniagaan menjadi pendapatan peribadi.
+
+## 4. Bayar diri anda dengan betul melalui Sdn Bhd
+
+### Pilih gaji, fi pengarah atau dividen
+Sebagai pengarah Sdn Bhd, anda boleh dibayar gaji untuk kerja yang anda lakukan, fi pengarah yang diluluskan syarikat, atau dividen daripada untung boleh agih selepas cukai. Ramai pemilik-pengarah menggunakan gabungan kedua-duanya: gaji sederhana untuk pendapatan tetap, dengan dividen tambahan apabila syarikat untung, dan melaraskan imbangan itu seiring perniagaan berkembang.
+
+> Petua: Apa sahaja yang anda pilih, laksanakannya melalui sistem gaji atau resolusi lembaga yang betul dan dokumenkannya. Pemindahan tanpa label daripada akaun syarikat ke akaun peribadi anda ialah perkara yang paling kerap dipersoalkan oleh juruaudit atau pegawai cukai.
+
+### Fahami perbezaan cukai
+Gaji dan fi pengarah dikenakan Potongan Cukai Bulanan (PCB), dan syarikat memotongnya sebelum membayar anda. Dividen dibayar daripada untung yang syarikat sudah dikenakan cukai ke atasnya. Setiap laluan mempunyai dokumentasi dan masa yang berbeza, jadi tanya akauntan gabungan mana yang sesuai dengan keadaan anda sebelum memutuskan. Corak biasa ialah gaji bulanan sederhana yang merangkumi caruman KWSP dan PERKESO, ditambah dengan dividen tahunan atau suku tahunan sebaik sahaja akaun dimuktamadkan.
+
+### Failkan kedua-dua penyata
+Pemilik-pengarah Sdn Bhd umumnya memerlukan dua pemfailan cukai: penyata peribadi untuk gaji, fi atau dividen yang diterima, dan penyata cukai korporat syarikat itu sendiri. Sahkan borang dan tarikh akhir semasa dengan LHDN, kerana keperluan dan tarikh pemfailan boleh berubah.
+
+## 5. Elakkan perangkap pinjaman pengarah
+
+### Ketahui apa itu akaun pinjaman pengarah
+Jika anda mengeluarkan wang daripada syarikat melebihi gaji atau dividen yang diluluskan, ia boleh dianggap syarikat meminjamkan kepada anda, atau anda meminjamkan kepada syarikat, bergantung pada arahnya. Apa pun, ia perlu dijejaki dan akhirnya diselesaikan.
+
+### Berwaspada terhadap perbelanjaan peribadi yang dibayar daripada dana syarikat
+Perjalanan keluarga, sewa peribadi, yuran sekolah atau barangan runcit yang dibayar terus daripada akaun perniagaan ialah cara biasa baki pinjaman pengarah terkumpul tanpa disedari. Asingkan kos perniagaan dan kos peribadi pada peringkat kelulusan, bukan beberapa bulan kemudian semasa anda menyesuaikan akaun.
+
+### Selesaikan baki dengan betul
+Jika baki pinjaman memang terkumpul, persetujui terma secara bertulis dan bayar balik mengikut jadual, atau tukarkannya menjadi gaji atau dividen yang diluluskan dengan betul. Membiarkannya terbuka dan terus bertambah ialah keadaan yang paling berkemungkinan menarik perhatian LHDN.
+
+## 6. Bina rutin bulanan yang mudah
+
+### Pilih satu hari setiap bulan
+Pada hari yang sama setiap bulan, semak akaun perniagaan, bayar diri anda jumlah yang dipersetujui, dan sisihkan wang untuk cukai dan caruman berkanun. Rutin mengatasi ingatan "saya akan buat bila lebih lapang," yang jarang tiba dengan sendirinya.
+
+### Sesuaikan akaun sebelum membayar diri anda
+Pastikan jualan dan perbelanjaan bulan itu direkodkan sebelum anda mengeluarkan gaji atau dividen, supaya anda membayar diri anda berdasarkan gambaran yang tepat dan bukan tekaan.
+
+### Semak semula jumlah itu setiap beberapa bulan
+Seiring perniagaan berkembang atau mengetat, semak semula berapa banyak anda membayar diri anda. Penyenaraian direktori perniagaan boleh membantu anda menjangkau lebih ramai pelanggan jika aliran tunai sebahagian daripada masalahnya, jadi pertimbangkan untuk [membuat penyenaraian perniagaan percuma](/ms/signup) atau lihat bagaimana perniagaan lain mempersembahkan diri dengan melayari [direktori tempatan](/ms).
+
+## 7. Simpan rekod yang betul
+
+### Penyata bank dan slip gaji
+Simpan penyata bank perniagaan, slip gaji atau resolusi fi pengarah, dan baucar dividen. Ini menunjukkan dengan tepat bagaimana wang berpindah daripada syarikat kepada anda dan menyokong kedua-dua penyata cukai.
+
+### Resolusi dan minit lembaga pengarah
+Untuk Sdn Bhd, simpan rekod bertulis keputusan mengenai gaji, fi dan dividen, walaupun untuk syarikat seorang pemilik. Resolusi ialah dokumen yang ringkas, dan ia melindungi anda jika sesuatu keputusan dipersoalkan, sama ada oleh bank, juruaudit atau LHDN.
+
+### Resit untuk perbelanjaan perniagaan
+Simpan resit yang jelas milik perniagaan, berasingan daripada yang peribadi. Jika sesuatu pembelian melibatkan kedua-duanya, putuskan dan rekodkan bahagian penggunaan perniagaan yang munasabah dan bukannya membiarkannya tidak jelas, serta gunakan pembahagian yang sama secara konsisten setiap kali.
+
+## Kesilapan lazim yang perlu dielakkan
+
+- **Menggunakan satu akaun bank untuk semuanya.** Ini menjadikan hampir mustahil untuk mengetahui untung sebenar anda dan melambatkan setiap permohonan cukai atau pinjaman.
+- **Melayan wang syarikat sebagai dompet peribadi.** Perbelanjaan peribadi tetap daripada akaun syarikat, walaupun anda berniat membayarnya balik kemudian, ialah cara tercepat membina baki pinjaman pengarah yang mengelirukan.
+- **Membayar diri anda jumlah yang tidak didokumentasikan dan tidak tetap.** Tanpa slip gaji, resolusi atau rekod pengeluaran, tiada siapa, termasuk anda, yang dapat menerangkan kemudian bagaimana wang itu berpindah.
+
+## Di mana untuk bermula
+
+Buka akaun bank perniagaan berasingan minggu ini jika belum ada, dan salurkan setiap transaksi perniagaan melaluinya. Putuskan sama ada anda pemilik tunggal yang membuat pengeluaran atau pengarah Sdn Bhd yang memilih gaji, fi dan dividen, dan tetapkan jumlah tetap yang didokumentasikan untuk dibayar kepada diri anda setiap bulan. Letakkan satu hari dalam kalendar untuk menyesuaikan akaun dan membayar diri anda, dan minta akauntan anda mengesahkan borang dan tarikh akhir LHDN semasa untuk struktur anda sebelum musim pemfailan seterusnya, supaya rutin yang anda bina hari ini masih sepadan dengan peraturan apabila ia penting.`,
+        faqs: [
+          {
+            question: "Bagaimana mengasingkan kewangan peribadi dan perniagaan di Malaysia?",
+            answer:
+              "Buka akaun bank perniagaan khusus dan salurkan setiap transaksi perniagaan melaluinya. Putuskan cara anda mengeluarkan wang (pengeluaran untuk pemilik tunggal, atau gaji, fi pengarah dan dividen untuk Sdn Bhd), dan rekodkan setiap pemindahan.",
+          },
+          {
+            question: "Bagaimana saya membayar diri sendiri sebagai pemilik tunggal di Malaysia?",
+            answer:
+              "Anda membuat pengeluaran daripada akaun perniagaan dan bukannya gaji, kerana pemilikan tunggal tiada identiti undang-undang berasingan daripada pemiliknya. LHDN mengenakan cukai ke atas untung perniagaan sebagai pendapatan peribadi anda di bawah Borang B, bukan jumlah pengeluaran itu sendiri.",
+          },
+          {
+            question: "Bagaimana saya membayar diri sendiri sebagai pengarah Sdn Bhd di Malaysia?",
+            answer:
+              "Anda boleh dibayar gaji untuk kerja yang dilakukan, fi pengarah yang diluluskan syarikat, atau dividen daripada untung boleh agih selepas cukai. Ramai pemilik-pengarah menggunakan gabungan kedua-duanya, didokumentasikan melalui sistem gaji atau resolusi lembaga.",
+          },
+          {
+            question: "Apakah akaun pinjaman pengarah dan mengapa ia berisiko?",
+            answer:
+              "Ia ialah baki yang terbentuk apabila pengarah mengeluarkan wang daripada syarikat melebihi gaji atau dividen yang diluluskan, atau meminjamkan wang kepada syarikat. Baki yang tidak jelas atau terus bertambah, sering daripada perbelanjaan peribadi yang dibayar syarikat, ialah antara perkara yang paling berkemungkinan dipersoalkan LHDN.",
+          },
+          {
+            question: "Adakah saya perlu akaun bank berasingan untuk pemilikan tunggal di Malaysia?",
+            answer:
+              "Tidak diwajibkan dari segi undang-undang, tetapi amat disyorkan. Akaun perniagaan khusus membolehkan anda melihat untung sebenar, memudahkan pembukuan, dan menyokong pemfailan cukai serta permohonan pinjaman.",
+          },
+          {
+            question: "Adakah fi pengarah dan dividen dikenakan cukai secara berbeza di Malaysia?",
+            answer:
+              "Ya. Gaji dan fi pengarah dikenakan Potongan Cukai Bulanan (PCB), dipotong oleh syarikat sebelum pembayaran. Dividen dibayar daripada untung yang syarikat sudah dikenakan cukai ke atasnya. Sahkan layanan semasa dengan LHDN atau akauntan.",
+          },
+          {
+            question: "Berapa banyak patut saya bayar kepada diri sendiri daripada perniagaan?",
+            answer:
+              "Tetapkan jumlah tetap atau peratusan untung yang anda keluarkan atau bayar kepada diri sendiri setiap bulan, diselaraskan dengan jualan dan perbelanjaan sebenar dan bukan berapa banyak tunai yang ada, dan semak semula setiap beberapa bulan seiring perniagaan berubah.",
+          },
+          {
+            question: "Apakah rekod yang patut saya simpan untuk membayar diri sendiri daripada perniagaan?",
+            answer:
+              "Simpan penyata bank, slip gaji atau resolusi fi pengarah, baucar dividen, resolusi lembaga, dan resit yang jelas mengasingkan perbelanjaan perniagaan dan peribadi, kerana ini menyokong kedua-dua pemfailan cukai peribadi dan syarikat anda.",
+          },
+        ],
+      },
+    },
+  },
 ];
