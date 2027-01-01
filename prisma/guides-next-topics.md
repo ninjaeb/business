@@ -15,25 +15,26 @@ Routine prompt for the full process). Each daily cycle:
 
 ## Queued for the next cycle
 
-1. **Paying Yourself and Separating Personal and Business Money for Malaysian Business Owners**
-   — Target search phrase: "how to separate personal and business finances Malaysia" (also "how to pay yourself as a business owner Malaysia").
-   Search evidence: WebSearch on 2026-12-25 returned Malaysian bank and finance blogs (Alliance Bank, Hong Leong Bank,
-   RinggitPlus, Funding Societies, Xero Malaysia) on separating accounts and on owner drawings vs salary, director's fees
-   and dividends, but few that compare sole proprietor and Sdn Bhd side by side.
-   Angle: why mixing money causes problems, sole proprietor drawings vs Sdn Bhd salary, director's fees and dividends
-   (hedge: confirm tax treatment with LHDN or an accountant), setting a regular owner pay, a personal emergency fund,
-   avoiding director loans, simple monthly routine, and records to keep. Check it does not duplicate
-   `opening-a-business-bank-account-in-malaysia` or `bookkeeping-and-accounting-basics-for-malaysian-smes`;
-   focus on how the owner takes money out.
+1. **Staff Uniform and Dress Code Policies for Malaysian Small Businesses**
+   — Target search phrase: "staff uniform dress code policy Malaysia" (also "dress code policy template small business").
+   Search evidence: WebSearch on 2027-01-01 returned a Malaysia-specific uniform policy template (Genie AI) citing the
+   Federal Constitution and Industrial Relations Act 1967, plus general HR guides (Gusto, Indeed, Builtin) on what a
+   dress code policy should cover.
+   Angle: why a written policy helps, matching dress level to role (retail/F&B uniform vs office smart-casual),
+   what the uniform policy should state (items, when worn, replacements, laundering, who pays), respecting religious
+   dress and cultural diversity (hedge: confirm against the Federal Constitution and Employment Act with a lawyer
+   or HRD advisor), an exceptions process, grooming standards, consequences for breaches, and putting it in the
+   employee handbook. Check it does not duplicate `employee-handbook-and-hr-policies-for-malaysian-smes`; focus
+   narrowly on uniform and dress/grooming standards, not general HR policies.
 
-2. **Choosing a POS System for Your Malaysian Shop or Cafe**
-   — Target search phrase: "best POS system Malaysia small business" (also "POS system for cafe Malaysia price").
-   Search evidence: WebSearch on 2026-12-28 returned many Malaysian POS comparison and price guides (HitPay, Klikit,
-   HashMicro, Eats365, SoftwareSuggest), but they are mostly written by vendors; no neutral buyer's guide for small
-   owners.
-   Angle: what a POS does beyond a cash register, retail vs cafe needs, monthly fee vs per-transaction models,
-   hardware purchase vs rental and lock-in contracts, DuitNow QR, FPX, e-wallets and card coverage, delivery-app
-   and e-invoice readiness (hedge: confirm e-invoicing rules with LHDN), stock and sales reports, staff logins,
-   trials and a simple scorecard for comparing two or three vendors. Check it does not duplicate
-   `accepting-digital-payments-in-malaysia`, `managing-inventory-and-stock-for-malaysian-smes` or
-   `choosing-accounting-software-for-your-malaysian-sme`; focus on the till and sales system choice.
+2. **Reporting a Workplace Accident to SOCSO (PERKESO) for Malaysian Employers**
+   — Target search phrase: "workplace accident SOCSO report employer Malaysia" (also "SOCSO claim employee injury").
+   Search evidence: WebSearch on 2027-01-01 returned ajobthing, DataOn, PERKESO's own site, and news reports (FMT,
+   DayakDaily, Borneo Post) on the 48-hour accident reporting deadline, accident report forms and past fines for
+   late employer reporting.
+   Angle: what counts as a reportable workplace accident (including the commute), the employer's duty to get the
+   employee medical attention, reporting within 48 hours (hedge: confirm the current form number and deadline with
+   PERKESO, since sources disagree on Form 21 vs Form 34), what happens if the employer does not report, SOCSO
+   registration from day one, and a simple incident checklist for a small business. Check it does not duplicate
+   `hiring-your-first-employee-in-malaysia-epf-socso-eis` or `workplace-safety-for-malaysian-smes`; focus on the
+   accident-reporting process itself.
