@@ -81,17 +81,6 @@
       "usedBy": "anti-bribery-and-business-ethics-signing.webp"
     },
     {
-      "id": 7964411,
-      "tags": [
-        "hr",
-        "team",
-        "meeting",
-        "office"
-      ],
-      "description": "Business team in an office meeting room",
-      "usedBy": null
-    },
-    {
       "id": 8101492,
       "tags": [
         "documents",
@@ -2742,6 +2731,26 @@
       ],
       "description": "Two Asian coworkers in friendly conversation in office",
       "usedBy": "paying-minimum-wage-overtime-and-public-holiday-pay-in-malaysia-talk.webp"
+    },
+    {
+      "id": 7845068,
+      "tags": [
+        "asian",
+        "paperwork",
+        "office"
+      ],
+      "description": "Asian woman reviewing paperwork in bright modern office",
+      "usedBy": "paying-yourself-and-separating-personal-and-business-money-in-malaysia-cover.webp"
+    },
+    {
+      "id": 6538439,
+      "tags": [
+        "asian",
+        "paperwork",
+        "office"
+      ],
+      "description": "Asian businesswoman handling paperwork in a modern office",
+      "usedBy": "paying-yourself-and-separating-personal-and-business-money-in-malaysia-records.webp"
     }
   ]
 }
