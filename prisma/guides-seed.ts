@@ -87442,4 +87442,491 @@ Buka akaun bank perniagaan berasingan minggu ini jika belum ada, dan salurkan se
       },
     },
   },
+  {
+    slug: "choosing-a-pos-system-for-your-malaysian-shop-or-cafe",
+    title: "Choosing the Best POS System for Your Malaysian Shop or Cafe",
+    seoTitle: "Best POS System for Small Business in Malaysia",
+    seoDescription:
+      "Choosing the best POS system for a small business in Malaysia: pricing models, hardware contracts, DuitNow QR coverage and e-invoice readiness all compared.",
+    coverImage: {
+      file: "choosing-a-pos-system-for-your-malaysian-shop-or-cafe-cover.webp",
+      mimeType: "image/webp",
+      alt: "A woman in profile using a touchscreen point-of-sale terminal at a wooden counter in a cozy cafe, with plants and string lights in the background",
+      altTranslations: {
+        zh: "一位女士侧身在舒适咖啡馆的木制柜台前使用触屏收银终端，背景有植物和串灯",
+        ms: "Seorang wanita dari sisi menggunakan terminal tempat jualan skrin sentuh di kaunter kayu dalam kafe yang selesa, dengan tumbuhan dan lampu rentetan di latar belakang",
+      },
+    },
+    contentImages: {
+      checkout: {
+        file: "choosing-a-pos-system-for-your-malaysian-shop-or-cafe-checkout.webp",
+        mimeType: "image/webp",
+        alt: "Close-up of hands in a denim apron holding a card payment terminal with a blank screen over a tiled counter",
+        altTranslations: {
+          zh: "特写镜头：一双戴着牛仔围裙的手，拿着屏幕空白的刷卡终端，柜台铺着瓷砖",
+          ms: "Close-up tangan berapron denim memegang terminal pembayaran kad berskrin kosong di atas kaunter berjubin",
+        },
+        after: "Ask every vendor for one number: your estimated total monthly cost at your actual sales volume, including software, hardware rental and payment fees.",
+        afterTranslations: {
+          zh: "向每家厂商索取一个数字：以您实际的销售量计算，每月总成本大约是多少，包括软件、硬件租金和支付手续费。",
+          ms: "Minta satu angka daripada setiap vendor: anggaran jumlah kos bulanan anda pada jumlah jualan sebenar anda, termasuk perisian, sewaan perkakasan dan yuran pembayaran.",
+        },
+      },
+    },
+    excerpt:
+      "The best POS system for a small business in Malaysia matches how you serve customers, supports DuitNow QR, and fits your budget with no hidden fees. This guide covers pricing models, hardware contracts, local payment and e-invoice readiness, and a simple scorecard for comparing vendors.",
+    body: `The best POS system for a small business in Malaysia is the one that matches how you serve customers (table service, counter queue or delivery), supports DuitNow QR and local e-wallets, fits your budget with no hidden fees, and is ready for LHDN e-invoicing. There is no single winner; the right choice depends on whether you run a cafe, a retail shop or both.
+
+A point-of-sale system is more than a cash register. It tracks every sale, keeps stock counts current, prints or emails receipts, logs which staff member rang up a sale, and increasingly connects to e-invoicing, delivery apps and accounting software. Most comparison articles online are written by the vendors themselves, so owners are often left comparing marketing claims rather than real costs. This guide sets out the real decisions to make before you sign up.
+
+This guide covers what a POS does beyond a till, the difference between retail and cafe needs, monthly fee versus per-transaction pricing, hardware purchase versus rental and lock-in contracts, local payment coverage, delivery-app and e-invoice readiness, stock and sales reports, staff logins, running a trial, and a simple scorecard for comparing vendors. It is general information, not a product recommendation for any single vendor. Prices, features and e-invoicing integrations change quickly, so confirm current details directly with each vendor before signing a contract.
+
+## 1. Know what a POS system actually does
+
+### More than a cash register
+A modern POS records each sale against a product or menu item, which means you can see what is actually selling without counting stock by hand. It also prints or sends receipts, applies discounts consistently, and keeps a running log of who served which customer.
+
+### Reports you can act on
+A good system shows daily and weekly sales totals, best and worst sellers, and staff performance, without you building a spreadsheet yourself. These reports are often the real reason a POS pays for itself, because they surface decisions a handwritten ledger never would.
+
+### A bridge to other systems
+Many systems now connect to accounting software, delivery platforms and, increasingly, LHDN's e-invoicing system. Ask specifically whether a system's integrations cover the tools you already use, rather than assuming a popular system covers everything, and get the answer in writing rather than from a sales pitch.
+
+## 2. Match the system to your business type
+
+### Retail needs
+A shop selling physical goods needs strong inventory tracking, barcode scanning, and the ability to handle variants like size or colour. Look for stock alerts so you know when to reorder before you run out.
+
+### Cafe and restaurant needs
+A cafe or restaurant needs a system built around a menu, table or queue numbers, and fast order entry during a rush. If you take table orders, check whether the system supports splitting bills and sending orders straight to the kitchen.
+
+### Hybrid and small setups
+A small shop that also sells a few drinks, or a home-based seller moving into a physical counter, may do fine with a simple tablet-based system rather than a full retail or restaurant package. Match the system's complexity to your actual daily routine, not to features you might use someday, since an overbuilt system can slow down a small team more than it helps.
+
+## 3. Understand the pricing models
+
+### Monthly subscription
+Most established vendors charge a monthly or annual fee, commonly cited in the RM80 to RM300 range for a single outlet, with more features at higher tiers. Annual plans are often cheaper per month than paying monthly, but they lock you in longer.
+
+### Per-transaction pricing
+Some providers charge no monthly fee and instead take a percentage of each sale. This can suit a seasonal stall, a pop-up or a very new business with uncertain sales volume, but it can cost more once your sales grow.
+
+> Tip: Ask every vendor for one number: your estimated total monthly cost at your actual sales volume, including software, hardware rental and payment fees. Compare that number, not the headline price.
+
+### Watch for add-on charges
+Inventory management, customer loyalty programmes and multi-outlet reporting are sometimes sold as paid add-ons rather than included in the base price. Ask for a full feature list with what is included versus extra before you commit.
+
+## 4. Decide on hardware and contracts
+
+### Buy or rent the hardware
+Some vendors sell the tablet, printer and cash drawer outright; others rent it as part of the monthly fee. Renting lowers your upfront cost but usually costs more over a year or two, and you may not keep the hardware if you switch providers, so read the fine print on what happens to it when you cancel.
+
+### Check the contract length
+Ask directly how long you are locked in, what happens if you cancel early, and whether the hardware is yours to keep if you leave. A short trial period with no long commitment is far less risky than a multi-year contract signed on day one, even if the monthly price looks slightly higher.
+
+### Confirm offline support
+Internet outages happen, especially with older shoplot wiring. Ask whether the system can still take sales offline and sync later, since a system that stops working without internet can lose you sales during a power or network outage.
+
+## 5. Check local payment and e-invoice readiness
+
+### Local payment methods
+Make sure the system accepts DuitNow QR and the e-wallets your customers actually use, such as Touch 'n Go, GrabPay, ShopeePay and Boost, alongside cards. A system without DuitNow QR is increasingly a gap for Malaysian customers who expect to scan and pay.
+
+### Tourist and cross-border payments
+If you serve tourists, ask whether the system also takes Alipay+ or WeChat Pay, which let you accept payments from visitors without handling foreign cash.
+
+### E-invoice readiness
+Some vendors advertise integration with LHDN's e-invoicing system, but coverage and timing vary, and vendor claims about being first or fully integrated should be treated as marketing until you confirm them. Ask the vendor in writing how their system handles e-invoicing for your business size and sector, and check current requirements on LHDN's own pages, since thresholds and phases have changed over time.
+
+## 6. Use stock, staff and sales features well
+
+### Set up stock alerts early
+Load your product list and reorder points when you set up the system, not months later. A system only helps with stock if the data in it is accurate from day one.
+
+### Give each staff member their own login
+Separate logins let you see who processed each sale, which deters till shortages and helps with training. It also means you are not sharing one password that nobody can change when staff turn over, which is a quiet security risk most owners only notice after someone leaves on bad terms.
+
+### Review your sales reports weekly
+Set a short weekly habit of checking best sellers, slow stock and peak hours. A business directory listing can help new customers find your shop's hours and location, so consider whether to [create a free business listing](/en/signup), and you can browse the [local directory](/en) to see how similar businesses in your area present themselves.
+
+## 7. Run a real trial before committing
+
+### Test with your actual menu or catalogue
+Load your real products or menu into the trial, not a demo dataset, and run a full day or weekend of real transactions if the vendor allows it. Problems usually show up in the details, not the sales pitch.
+
+### Involve your staff in the trial
+Have the people who will use the system daily try ringing up sales, applying discounts and printing receipts. A system that looks simple to you may frustrate a new or part-time staff member during a rush.
+
+### Ask for a written quote
+Request a written quote covering software, hardware, payment fees and contract length before you sign anything verbally agreed over a call.
+
+## 8. Compare vendors with a simple scorecard
+
+### List your must-haves first
+Before looking at any vendor, write down the five features you cannot do without, such as offline mode, DuitNow QR, multi-outlet reporting or kitchen printing. Score each vendor against your list rather than their marketing page.
+
+### Get at least two or three quotes
+Comparing only one vendor means comparing against nothing. Ask each for the same information: total monthly cost, contract length, hardware ownership and e-invoice support.
+
+### Decide, document and revisit
+Once you choose, keep the quote and contract terms on file, and set a reminder a few months before any lock-in period ends to review whether the system still fits your business.
+
+## Common mistakes to avoid
+
+- **Comparing only the headline price.** The real cost includes hardware, payment fees and add-ons, which can double the advertised monthly rate.
+- **Skipping the trial with real data.** A demo using sample products hides problems that only show up with your actual menu or stock list.
+- **Ignoring the contract length.** A long lock-in with an early-termination penalty can trap you in a system that stops suiting your business as it grows.
+
+## Where to start
+
+List your five must-have features this week, including whether you need strong inventory tools, fast table service, or simply a reliable till with DuitNow QR. Request quotes from two or three vendors covering the true all-in monthly cost, ask each in writing about offline mode and e-invoice support, and run a real trial with your own products before you sign anything longer than a month.`,
+    faqs: [
+      {
+        question: "What is the best POS system for a small business in Malaysia?",
+        answer:
+          "There is no single best system; the right choice matches how you serve customers, supports DuitNow QR and local e-wallets, fits your budget with no hidden fees, and is ready for LHDN e-invoicing. Compare at least two or three vendors against your own must-have list.",
+      },
+      {
+        question: "How much does a POS system cost in Malaysia?",
+        answer:
+          "Monthly subscriptions commonly range from about RM80 to RM300 per outlet, while some providers charge no monthly fee and instead take a percentage of each transaction. A full hardware and software setup can easily exceed RM2,000 upfront.",
+      },
+      {
+        question: "Does a POS system need to support DuitNow QR?",
+        answer:
+          "Yes, for most Malaysian small businesses. Customers increasingly expect to scan and pay, so a system without DuitNow QR and common e-wallets such as Touch 'n Go and GrabPay is a real gap.",
+      },
+      {
+        question: "Should I buy or rent POS hardware?",
+        answer:
+          "Buying costs more upfront but you keep the hardware if you switch providers. Renting lowers your initial cost but usually costs more over one or two years, so check what happens to the hardware if you cancel.",
+      },
+      {
+        question: "Is a POS system ready for LHDN e-invoicing?",
+        answer:
+          "Some vendors advertise e-invoicing integration, but coverage and timing vary, and vendor marketing claims should be verified directly. Ask the vendor in writing how their system handles e-invoicing for your business size and sector, and check current requirements on LHDN's own pages.",
+      },
+      {
+        question: "What is the difference between a retail and a cafe POS system?",
+        answer:
+          "A retail system needs strong inventory tracking, barcode scanning and product variants. A cafe or restaurant system needs menu and table or queue management and fast order entry, often with kitchen printing and bill splitting.",
+      },
+      {
+        question: "Can a POS system work without internet?",
+        answer:
+          "Some systems support offline mode, taking sales without internet and syncing later, while others stop working entirely during an outage. Ask this directly, since older shoplot wiring makes outages more likely.",
+      },
+      {
+        question: "How do I compare POS system vendors?",
+        answer:
+          "List your five must-have features first, then get at least two or three written quotes covering total monthly cost, contract length, hardware ownership and e-invoice support. Run a real trial with your own products before signing anything longer than a month.",
+      },
+    ],
+    translations: {
+      zh: {
+        title: "为马来西亚店铺或咖啡馆选择最适合的收银系统",
+        excerpt:
+          "马来西亚小生意最好的收银系统要配合您服务顾客的方式，支持 DuitNow QR，并且费用在预算之内、没有隐藏收费。本指南涵盖定价模式、硬件合约、本地支付和电子发票的就绪情况，以及比较厂商的简单评分表。",
+        body: `马来西亚小生意最好的收银（POS）系统，要能配合您服务顾客的方式（桌边点餐、柜台排队或外卖），支持 DuitNow QR 和本地电子钱包，费用在您的预算之内且没有隐藏收费，并且为 LHDN 电子发票做好准备。没有单一的最佳答案；合适的选择取决于您经营的是咖啡馆、零售店，还是两者兼有。
+
+收银系统不只是一台现金抽屉。它记录每一笔销售，让库存数字保持最新，打印或发送收据，记录是哪位员工完成了这笔交易，而且越来越多地与电子发票、外送平台和会计软件连接。网上大多数比较文章都是由厂商自己撰写的，结果老板比较的常常是营销说辞，而不是真实成本。本指南说明在您签约之前需要做出的实际决定。
+
+本指南涵盖收银系统到底做什么、零售和咖啡馆需求的差别、按月收费与按交易抽成的定价模式、购买或租用硬件以及绑约合同、本地支付方式的覆盖、外送平台和电子发票的就绪情况、库存和销售报表、员工登录，以及如何试用和用一份简单的评分表比较厂商。内容仅供一般参考，并非对任何单一厂商的推荐。价格、功能和电子发票对接会不断变化，请在签约前直接向每家厂商确认现行详情。
+
+## 1. 了解收银系统到底做什么
+
+### 不只是现金抽屉
+现代收银系统会把每一笔销售对应到某个商品或菜单项目，这意味着您不必手动盘点库存，就能看出什么卖得最好。它也会打印或发送收据，一致地套用折扣，并持续记录是谁为哪位顾客服务。
+
+### 可据以行动的报表
+好的系统能显示每日和每周的销售总额、最畅销和最滞销的商品，以及员工表现，不必自己动手做表格。这些报表往往才是收银系统真正物有所值的原因，因为它们揭示了手写账本永远不会呈现的决定。
+
+### 通向其他系统的桥梁
+现在许多系统都能与会计软件、外送平台连接，并且越来越多地对接 LHDN 的电子发票系统。请具体询问该系统的对接功能是否涵盖您已经在用的工具，而不是假设一个热门系统什么都能覆盖，并且要以书面形式取得答案，而不只是听销售人员的说法。
+
+## 2. 把系统配对到您的生意类型
+
+### 零售需求
+销售实体商品的店铺需要强大的库存追踪、条码扫描，以及处理尺码或颜色等款式的能力。留意库存提醒功能，让您在缺货前就知道该补货。
+
+### 咖啡馆和餐厅需求
+咖啡馆或餐厅需要围绕菜单、桌号或排队号码设计的系统，并能在繁忙时段快速落单。如果您接受堂食点餐，请查看系统是否支持拆分账单，以及能否把订单直接传送到厨房。
+
+### 混合和小型经营
+一间也卖几款饮料的小店，或从居家经营转为实体柜台的卖家，用简单的平板式系统可能就够了，不必上全套的零售或餐饮系统。请让系统的复杂程度配合您实际的每日流程，而不是配合您也许有朝一日才会用到的功能，因为功能过多的系统反而会拖慢小团队的速度。
+
+## 3. 了解定价模式
+
+### 按月订阅
+大多数知名厂商按月或按年收费，常被引用的单店费用介于 RM80 至 RM300 之间，较高档次提供更多功能。按年计划通常比按月付费更便宜，但绑约时间也更长。
+
+### 按交易抽成
+有些供应商不收月费，而是从每笔销售中抽取一定比例。这适合季节性摊位、快闪店或销量尚不稳定的新生意，但一旦销量增长，成本可能更高。
+
+> 提示：向每家厂商索取一个数字：以您实际的销售量计算，每月总成本大约是多少，包括软件、硬件租金和支付手续费。比较的是这个数字，而不是宣传的起价。
+
+### 留意附加收费
+库存管理、顾客忠诚计划和多门店报表，有时是作为付费附加功能出售，而不包含在基本价格里。请在决定之前索取完整的功能清单，标明哪些已包含、哪些需额外付费。
+
+## 4. 决定硬件和合约
+
+### 购买还是租用硬件
+有些厂商把平板电脑、打印机和收银抽屉直接卖给您；有些则把它们作为月费的一部分出租。租用能降低前期费用，但一两年下来通常总成本更高，而且如果您更换供应商，可能无法保留这些硬件，所以要看清楚取消时硬件归属的细则。
+
+### 检查合约期限
+直接询问绑约多长时间、提前取消会有什么后果，以及如果您离开，硬件是否归您所有。一个短期试用、没有长期承诺的方案，远比第一天就签下的多年合约风险小得多，即使月费看起来稍高一点。
+
+### 确认离线支持
+网络中断是会发生的，尤其是在较旧的商铺线路中。请询问系统在没有网络时是否仍能完成销售并在之后同步，因为一个没有网络就无法运作的系统，会让您在停电或断网期间流失销售。
+
+## 5. 检查本地支付和电子发票的就绪情况
+
+### 本地支付方式
+确保系统接受 DuitNow QR，以及您顾客实际使用的电子钱包，例如 Touch 'n Go、GrabPay、ShopeePay 和 Boost，还有银行卡。对马来西亚顾客而言，一个不支持 DuitNow QR 的系统，正越来越成为一个缺口，因为他们已经习惯扫码付款。
+
+### 游客和跨境支付
+如果您的顾客包括游客，请询问系统是否也接受支付宝或微信支付，这样您就能收取游客的付款，而不必处理外币现金。
+
+### 电子发票就绪
+有些厂商宣传与 LHDN 电子发票系统对接，但覆盖范围和时间点各不相同，厂商关于“第一个”或“完全对接”的说法，在您自行确认之前应视为营销用语。请要求厂商以书面形式说明其系统如何针对您的生意规模和行业处理电子发票，并在 LHDN 官方网页上查看现行要求，因为门槛和阶段会随时间变动。
+
+## 6. 善用库存、员工和销售功能
+
+### 及早设置库存提醒
+在设置系统时就导入您的商品清单和补货点，而不是等几个月后才做。系统只有在数据从第一天起就准确，才能真正帮上库存管理的忙。
+
+### 为每位员工设置各自的登录账号
+分开的登录账号能让您看出是谁处理了每一笔交易，有助于遏止收银短缺，也方便培训。这也意味着您不用共用一个没人能改、员工流动时也无法更换的密码。
+
+### 每周检讨销售报表
+养成每周检查最畅销商品、滞销库存和高峰时段的简短习惯。商家目录的列表能帮助新顾客找到您店铺的营业时间和位置，可以考虑[创建免费的商家列表](/zh/signup)，并浏览[本地目录](/zh)，看看您所在地区类似的商家是如何展示自己的。
+
+## 7. 在签约前做一次真正的试用
+
+### 用您真实的菜单或商品目录测试
+把您真实的商品或菜单导入试用系统，而不是用示范数据，如果厂商允许，就用真实交易跑完完整的一天或一个周末。问题通常出现在细节上，而不是在销售说辞里。
+
+### 让员工参与试用
+让日常会使用这个系统的人试着完成销售、套用折扣和打印收据。一个您觉得简单的系统，可能会在繁忙时段让新员工或兼职员工感到吃力。
+
+### 索取书面报价
+在电话里口头谈定任何条件之前，请索取涵盖软件、硬件、支付手续费和合约期限的书面报价。
+
+## 8. 用一份简单的评分表比较厂商
+
+### 先列出您的必备条件
+在查看任何厂商之前，先写下您缺不了的五项功能，例如离线模式、DuitNow QR、多门店报表或厨房打印。按您自己的清单为每家厂商打分，而不是按他们的宣传页面。
+
+### 至少取得两三份报价
+只比较一家厂商，等于没有比较对象。向每家厂商询问同样的信息：每月总成本、合约期限、硬件归属，以及是否支持电子发票。
+
+### 做出决定、记录下来，并定期检讨
+一旦选定系统，请保存报价单和合约条款，并在任何绑约期结束前几个月设定提醒，检讨这个系统是否仍然适合您的生意。
+
+## 要避免的常见错误
+
+- **只比较表面价格。** 真实成本包括硬件、支付手续费和附加功能，可能让实际月费达到宣传价的两倍。
+- **跳过用真实数据做的试用。** 用示范商品做的演示，会掩盖只有在您真实的菜单或库存清单中才会出现的问题。
+- **忽略合约期限。** 长期绑约加上提前解约罚款，可能把您困在一个随着生意成长已不再适合的系统里。
+
+## 从哪里开始
+
+本周先列出您必备的五项功能，包括是否需要强大的库存工具、快速的桌边点餐服务，还是只需要一台支持 DuitNow QR 的可靠收银机。向两三家厂商索取涵盖真实全包月费的报价，以书面方式询问每家关于离线模式和电子发票支持的情况，并用您自己的商品做一次真正的试用，之后再签署任何超过一个月的合约。`,
+        faqs: [
+          {
+            question: "马来西亚小生意最好的收银系统是什么？",
+            answer:
+              "没有单一的最佳系统；合适的选择要配合您服务顾客的方式，支持 DuitNow QR 和本地电子钱包，费用在预算之内且无隐藏收费，并为 LHDN 电子发票做好准备。请按自己的必备清单比较至少两三家厂商。",
+          },
+          {
+            question: "马来西亚的收银系统要多少钱？",
+            answer:
+              "按月订阅通常每间门店介于约 RM80 至 RM300 之间，有些供应商不收月费，而是从每笔交易中抽成。完整的硬件加软件配置，前期费用很容易超过 RM2,000。",
+          },
+          {
+            question: "收银系统需要支持 DuitNow QR 吗？",
+            answer:
+              "对大多数马来西亚小生意来说是需要的。顾客越来越习惯扫码付款，所以一个不支持 DuitNow QR 和 Touch 'n Go、GrabPay 等常见电子钱包的系统，是一个真实的缺口。",
+          },
+          {
+            question: "收银硬件应该购买还是租用？",
+            answer:
+              "购买的前期费用较高，但更换供应商时硬件仍归您所有。租用能降低初期成本，但一两年下来通常总成本更高，所以要弄清楚取消时硬件会如何处理。",
+          },
+          {
+            question: "收银系统是否已为 LHDN 电子发票做好准备？",
+            answer:
+              "有些厂商宣传电子发票对接功能，但覆盖范围和时间点各不相同，厂商的营销说法应自行核实。请厂商以书面形式说明其系统如何针对您的生意规模和行业处理电子发票，并在 LHDN 官方网页查看现行要求。",
+          },
+          {
+            question: "零售和咖啡馆的收银系统有什么区别？",
+            answer:
+              "零售系统需要强大的库存追踪、条码扫描和款式管理。咖啡馆或餐厅系统需要菜单及桌号或排队管理，并能快速落单，通常还需厨房打印和拆分账单功能。",
+          },
+          {
+            question: "收银系统在没有网络时能用吗？",
+            answer:
+              "有些系统支持离线模式，没有网络时仍能完成销售，之后再同步；有些则在断网期间完全无法运作。请直接询问这一点，因为较旧的商铺线路更容易断网。",
+          },
+          {
+            question: "如何比较不同的收银系统厂商？",
+            answer:
+              "先列出您必备的五项功能，再至少取得两三份书面报价，涵盖每月总成本、合约期限、硬件归属和电子发票支持。在签署任何超过一个月的合约之前，用您自己的商品做一次真正的试用。",
+          },
+        ],
+      },
+      ms: {
+        title: "Memilih Sistem POS Terbaik untuk Kedai atau Kafe Anda di Malaysia",
+        excerpt:
+          "Sistem POS terbaik untuk perniagaan kecil di Malaysia sepadan dengan cara anda melayan pelanggan, menyokong DuitNow QR, dan sesuai dengan bajet anda tanpa yuran tersembunyi. Panduan ini merangkumi model penetapan harga, kontrak perkakasan, kesediaan pembayaran tempatan dan e-invois, serta kad skor mudah untuk membandingkan vendor.",
+        body: `Sistem POS terbaik untuk perniagaan kecil di Malaysia ialah sistem yang sepadan dengan cara anda melayan pelanggan (layanan meja, giliran kaunter atau penghantaran), menyokong DuitNow QR dan e-dompet tempatan, sesuai dengan bajet anda tanpa yuran tersembunyi, dan bersedia untuk e-invois LHDN. Tiada satu jawapan yang menang untuk semua; pilihan yang betul bergantung sama ada anda menjalankan kafe, kedai runcit, atau kedua-duanya.
+
+Sistem tempat jualan (POS) lebih daripada sekadar mesin daftar tunai. Ia merekodkan setiap jualan, mengekalkan kiraan stok terkini, mencetak atau menghantar resit, mencatat kakitangan mana yang mengendalikan setiap jualan, dan semakin kerap bersambung kepada e-invois, aplikasi penghantaran dan perisian perakaunan. Kebanyakan artikel perbandingan dalam talian ditulis oleh vendor sendiri, jadi pemilik sering terpaksa membandingkan dakwaan pemasaran dan bukannya kos sebenar. Panduan ini menggariskan keputusan sebenar yang perlu dibuat sebelum anda mendaftar.
+
+Panduan ini merangkumi apa yang sebenarnya dilakukan POS selain daripada mesin daftar, perbezaan antara keperluan runcit dan kafe, harga yuran bulanan berbanding setiap transaksi, membeli atau menyewa perkakasan dan kontrak terikat, liputan pembayaran tempatan, kesediaan aplikasi penghantaran dan e-invois, laporan stok dan jualan, log masuk kakitangan, menjalankan percubaan, dan kad skor mudah untuk membandingkan vendor. Ini maklumat am, bukan cadangan produk untuk mana-mana vendor tunggal. Harga, ciri dan integrasi e-invois berubah dengan cepat, jadi sahkan butiran semasa terus dengan setiap vendor sebelum menandatangani kontrak.
+
+## 1. Fahami apa sebenarnya dilakukan sistem POS
+
+### Lebih daripada mesin daftar tunai
+POS moden merekodkan setiap jualan berbanding produk atau item menu, bermakna anda dapat melihat apa yang sebenarnya laris tanpa mengira stok secara manual. Ia juga mencetak atau menghantar resit, mengenakan diskaun secara konsisten, dan mengekalkan log siapa melayani pelanggan mana.
+
+### Laporan yang boleh anda gunakan
+Sistem yang baik menunjukkan jumlah jualan harian dan mingguan, produk paling laris dan paling lembap, serta prestasi kakitangan, tanpa anda perlu membina hamparan sendiri. Laporan ini sering menjadi sebab sebenar sistem POS berbaloi dengan kosnya, kerana ia menonjolkan keputusan yang tidak akan pernah muncul dalam buku akaun bertulis tangan.
+
+### Jambatan kepada sistem lain
+Ramai sistem kini bersambung kepada perisian perakaunan, platform penghantaran dan, semakin kerap, sistem e-invois LHDN. Tanya secara khusus sama ada integrasi sistem itu merangkumi alat yang sudah anda gunakan, dan bukannya menganggap sistem popular merangkumi semuanya, dan dapatkan jawapan secara bertulis dan bukan daripada jurujual.
+
+## 2. Padankan sistem dengan jenis perniagaan anda
+
+### Keperluan runcit
+Kedai yang menjual barangan fizikal memerlukan penjejakan inventori yang kukuh, pengimbasan kod bar, dan keupayaan mengendalikan variasi seperti saiz atau warna. Cari amaran stok supaya anda tahu bila perlu membuat pesanan semula sebelum kehabisan.
+
+### Keperluan kafe dan restoran
+Kafe atau restoran memerlukan sistem yang dibina di sekitar menu, nombor meja atau giliran, dan kemasukan pesanan yang pantas semasa waktu sibuk. Jika anda menerima pesanan di meja, semak sama ada sistem menyokong pembahagian bil dan menghantar pesanan terus ke dapur.
+
+### Persediaan hibrid dan kecil
+Kedai kecil yang juga menjual beberapa minuman, atau penjual berasaskan rumah yang beralih ke kaunter fizikal, mungkin cukup dengan sistem berasaskan tablet yang mudah dan bukannya pakej runcit atau restoran yang lengkap. Padankan kerumitan sistem dengan rutin harian sebenar anda, bukan dengan ciri yang mungkin anda gunakan suatu hari nanti, kerana sistem yang terlalu kompleks boleh melambatkan pasukan kecil lebih daripada ia membantu.
+
+## 3. Fahami model penetapan harga
+
+### Langganan bulanan
+Kebanyakan vendor mapan mengenakan yuran bulanan atau tahunan, lazimnya disebut dalam julat RM80 hingga RM300 untuk satu cawangan, dengan lebih banyak ciri pada peringkat lebih tinggi. Pelan tahunan selalunya lebih murah sebulan berbanding membayar bulanan, tetapi ia mengikat anda lebih lama.
+
+### Harga setiap transaksi
+Sesetengah penyedia tidak mengenakan yuran bulanan dan sebaliknya mengambil peratusan daripada setiap jualan. Ini boleh sesuai untuk gerai bermusim, pop-up atau perniagaan baharu dengan jumlah jualan yang belum menentu, tetapi ia boleh menelan kos lebih apabila jualan anda berkembang.
+
+> Petua: Minta satu angka daripada setiap vendor: anggaran jumlah kos bulanan anda pada jumlah jualan sebenar anda, termasuk perisian, sewaan perkakasan dan yuran pembayaran. Bandingkan angka itu, bukan harga utama yang diiklankan.
+
+### Berwaspada terhadap caj tambahan
+Pengurusan inventori, program kesetiaan pelanggan dan laporan pelbagai cawangan kadangkala dijual sebagai tambahan berbayar dan bukannya termasuk dalam harga asas. Minta senarai ciri lengkap yang menunjukkan apa yang termasuk berbanding tambahan sebelum anda komited.
+
+## 4. Putuskan perkakasan dan kontrak
+
+### Beli atau sewa perkakasan
+Sesetengah vendor menjual tablet, pencetak dan laci wang secara terus; yang lain menyewakannya sebagai sebahagian daripada yuran bulanan. Menyewa menurunkan kos awal anda tetapi biasanya menelan kos lebih tinggi dalam setahun atau dua tahun, dan anda mungkin tidak dapat menyimpan perkakasan itu jika anda bertukar penyedia, jadi baca teliti apa yang berlaku kepada perkakasan itu apabila anda membatalkan.
+
+### Semak tempoh kontrak
+Tanya secara terus berapa lama anda terikat, apa yang berlaku jika anda membatalkan awal, dan sama ada perkakasan itu milik anda untuk disimpan jika anda berhenti. Tempoh percubaan yang pendek tanpa komitmen jangka panjang jauh kurang berisiko berbanding kontrak berbilang tahun yang ditandatangani pada hari pertama, walaupun harga bulanan kelihatan sedikit lebih tinggi.
+
+### Sahkan sokongan luar talian
+Gangguan internet berlaku, terutamanya dengan pendawaian kedai lama. Tanya sama ada sistem masih boleh menerima jualan secara luar talian dan menyegerak kemudian, kerana sistem yang berhenti berfungsi tanpa internet boleh menghilangkan jualan anda semasa gangguan kuasa atau rangkaian.
+
+## 5. Semak kesediaan pembayaran tempatan dan e-invois
+
+### Kaedah pembayaran tempatan
+Pastikan sistem menerima DuitNow QR dan e-dompet yang benar-benar digunakan pelanggan anda, seperti Touch 'n Go, GrabPay, ShopeePay dan Boost, selain kad. Sistem tanpa DuitNow QR semakin menjadi jurang bagi pelanggan Malaysia yang sudah biasa mengimbas dan membayar.
+
+### Pembayaran pelancong dan rentas sempadan
+Jika anda melayan pelancong, tanya sama ada sistem juga menerima Alipay+ atau WeChat Pay, yang membolehkan anda menerima bayaran daripada pelawat tanpa mengendalikan tunai asing.
+
+### Kesediaan e-invois
+Sesetengah vendor mengiklankan integrasi dengan sistem e-invois LHDN, tetapi liputan dan masanya berbeza-beza, dan dakwaan vendor tentang menjadi yang pertama atau bersepadu sepenuhnya patut dianggap sebagai pemasaran sehingga anda sendiri mengesahkannya. Minta vendor menyatakan secara bertulis bagaimana sistem mereka mengendalikan e-invois untuk saiz dan sektor perniagaan anda, dan semak keperluan semasa di laman rasmi LHDN, kerana ambang dan fasa berubah dari semasa ke semasa.
+
+## 6. Gunakan ciri stok, kakitangan dan jualan dengan baik
+
+### Sediakan amaran stok lebih awal
+Muat naik senarai produk dan titik pesanan semula anda semasa anda menyediakan sistem, bukan beberapa bulan kemudian. Sistem hanya membantu dalam hal stok jika datanya tepat sejak hari pertama.
+
+### Beri setiap kakitangan log masuk mereka sendiri
+Log masuk berasingan membolehkan anda melihat siapa memproses setiap jualan, yang menghalang kekurangan tunai di kaunter dan membantu latihan. Ia juga bermakna anda tidak berkongsi satu kata laluan yang tiada siapa dapat menukar apabila kakitangan bertukar, yang merupakan risiko keselamatan senyap yang kebanyakan pemilik hanya perasan selepas seseorang berhenti dalam keadaan tidak baik.
+
+### Semak laporan jualan anda setiap minggu
+Tetapkan tabiat mingguan yang ringkas untuk menyemak produk paling laris, stok lembap dan waktu puncak. Penyenaraian direktori perniagaan boleh membantu pelanggan baharu menemui waktu operasi dan lokasi kedai anda, jadi pertimbangkan untuk [membuat penyenaraian perniagaan percuma](/ms/signup), dan anda boleh melayari [direktori tempatan](/ms) untuk melihat bagaimana perniagaan serupa di kawasan anda mempersembahkan diri.
+
+## 7. Jalankan percubaan sebenar sebelum komited
+
+### Uji dengan menu atau katalog sebenar anda
+Muat naik produk atau menu sebenar anda ke dalam percubaan, bukan set data demo, dan jalankan sehari penuh atau hujung minggu transaksi sebenar jika vendor membenarkan. Masalah biasanya muncul dalam butiran, bukan dalam persembahan jualan.
+
+### Libatkan kakitangan anda dalam percubaan
+Minta orang yang akan menggunakan sistem setiap hari mencuba membuat jualan, mengenakan diskaun dan mencetak resit. Sistem yang kelihatan mudah bagi anda mungkin mengecewakan kakitangan baharu atau sambilan semasa waktu sibuk.
+
+### Minta sebut harga bertulis
+Minta sebut harga bertulis yang merangkumi perisian, perkakasan, yuran pembayaran dan tempoh kontrak sebelum anda menandatangani apa-apa yang dipersetujui secara lisan melalui panggilan.
+
+## 8. Bandingkan vendor dengan kad skor mudah
+
+### Senaraikan keperluan wajib anda dahulu
+Sebelum melihat mana-mana vendor, tulis lima ciri yang anda tidak boleh tanpainya, seperti mod luar talian, DuitNow QR, laporan pelbagai cawangan atau pencetakan dapur. Nilai setiap vendor berbanding senarai anda dan bukan halaman pemasaran mereka.
+
+### Dapatkan sekurang-kurangnya dua atau tiga sebut harga
+Membandingkan hanya satu vendor bermakna membandingkan dengan tiada apa-apa. Tanya setiap vendor maklumat yang sama: jumlah kos bulanan, tempoh kontrak, pemilikan perkakasan dan sokongan e-invois.
+
+### Putuskan, dokumenkan dan semak semula
+Setelah anda memilih, simpan sebut harga dan terma kontrak dalam fail, dan tetapkan peringatan beberapa bulan sebelum mana-mana tempoh terikat tamat untuk menyemak sama ada sistem itu masih sesuai dengan perniagaan anda.
+
+## Kesilapan lazim yang perlu dielakkan
+
+- **Hanya membandingkan harga utama.** Kos sebenar termasuk perkakasan, yuran pembayaran dan tambahan, yang boleh menggandakan kadar bulanan yang diiklankan.
+- **Melangkau percubaan dengan data sebenar.** Demo menggunakan produk contoh menyembunyikan masalah yang hanya muncul dengan menu atau senarai stok sebenar anda.
+- **Mengabaikan tempoh kontrak.** Terikat jangka panjang dengan penalti penamatan awal boleh memerangkap anda dalam sistem yang berhenti sesuai dengan perniagaan anda apabila ia berkembang.
+
+## Di mana untuk bermula
+
+Senaraikan lima ciri wajib anda minggu ini, termasuk sama ada anda memerlukan alat inventori yang kukuh, layanan meja yang pantas, atau sekadar mesin daftar yang boleh dipercayai dengan DuitNow QR. Minta sebut harga daripada dua atau tiga vendor yang merangkumi jumlah kos bulanan sebenar, tanya setiap satu secara bertulis tentang mod luar talian dan sokongan e-invois, dan jalankan percubaan sebenar dengan produk anda sendiri sebelum anda menandatangani apa-apa yang lebih lama daripada sebulan.`,
+        faqs: [
+          {
+            question: "Apakah sistem POS terbaik untuk perniagaan kecil di Malaysia?",
+            answer:
+              "Tiada satu sistem terbaik yang menang untuk semua; pilihan yang betul sepadan dengan cara anda melayan pelanggan, menyokong DuitNow QR dan e-dompet tempatan, sesuai dengan bajet anda tanpa yuran tersembunyi, dan bersedia untuk e-invois LHDN. Bandingkan sekurang-kurangnya dua atau tiga vendor berbanding senarai wajib anda sendiri.",
+          },
+          {
+            question: "Berapakah kos sistem POS di Malaysia?",
+            answer:
+              "Langganan bulanan lazimnya antara RM80 hingga RM300 sebulan untuk satu cawangan, manakala sesetengah penyedia tidak mengenakan yuran bulanan dan sebaliknya mengambil peratusan daripada setiap transaksi. Persediaan perkakasan dan perisian lengkap boleh mudah melebihi RM2,000 pada peringkat awal.",
+          },
+          {
+            question: "Perlukah sistem POS menyokong DuitNow QR?",
+            answer:
+              "Ya, bagi kebanyakan perniagaan kecil Malaysia. Pelanggan semakin mengharapkan untuk mengimbas dan membayar, jadi sistem tanpa DuitNow QR dan e-dompet biasa seperti Touch 'n Go dan GrabPay ialah jurang yang nyata.",
+          },
+          {
+            question: "Patutkah saya membeli atau menyewa perkakasan POS?",
+            answer:
+              "Membeli menelan kos lebih tinggi pada peringkat awal tetapi anda menyimpan perkakasan itu jika bertukar penyedia. Menyewa menurunkan kos awal tetapi biasanya menelan kos lebih tinggi dalam satu atau dua tahun, jadi semak apa yang berlaku kepada perkakasan jika anda membatalkan.",
+          },
+          {
+            question: "Adakah sistem POS bersedia untuk e-invois LHDN?",
+            answer:
+              "Sesetengah vendor mengiklankan integrasi e-invois, tetapi liputan dan masanya berbeza-beza, dan dakwaan pemasaran vendor patut disahkan secara terus. Minta vendor menyatakan secara bertulis bagaimana sistem mereka mengendalikan e-invois untuk saiz dan sektor perniagaan anda, dan semak keperluan semasa di laman rasmi LHDN.",
+          },
+          {
+            question: "Apakah perbezaan antara sistem POS runcit dan kafe?",
+            answer:
+              "Sistem runcit memerlukan penjejakan inventori yang kukuh, pengimbasan kod bar dan pengurusan variasi produk. Sistem kafe atau restoran memerlukan pengurusan menu dan meja atau giliran serta kemasukan pesanan yang pantas, selalunya dengan pencetakan dapur dan pembahagian bil.",
+          },
+          {
+            question: "Bolehkah sistem POS berfungsi tanpa internet?",
+            answer:
+              "Sesetengah sistem menyokong mod luar talian, menerima jualan tanpa internet dan menyegerak kemudian, manakala yang lain berhenti berfungsi sepenuhnya semasa gangguan. Tanya ini secara terus, kerana pendawaian kedai lama menjadikan gangguan lebih berkemungkinan.",
+          },
+          {
+            question: "Bagaimana saya membandingkan vendor sistem POS?",
+            answer:
+              "Senaraikan lima ciri wajib anda dahulu, kemudian dapatkan sekurang-kurangnya dua atau tiga sebut harga bertulis yang merangkumi jumlah kos bulanan, tempoh kontrak, pemilikan perkakasan dan sokongan e-invois. Jalankan percubaan sebenar dengan produk anda sendiri sebelum menandatangani apa-apa yang lebih lama daripada sebulan.",
+          },
+        ],
+      },
+    },
+  },
 ];
